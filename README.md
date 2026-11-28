@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 17:21 UTC
+## Latest list — 2026-11-28 18:20 UTC
 
-New extensions published between 2026-11-28 15:21 UTC and 2026-11-28 17:21 UTC.
+New extensions published between 2026-11-28 16:20 UTC and 2026-11-28 18:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-28T17-21-43-051368Z.csv)
+[Full CSV](data/new-extensions-2026-11-28T18-20-22-747913Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-28 16:17:57 | [RockstarLang.rockstar-syntax-highlighting](https://marketplace.visualstudio.com/items?itemName=RockstarLang.rockstar-syntax-highlighting) | Rockstar Syntax Highlighting | 2.0.45 | Syntax highlighting for the Rockstar programming language, driven by the Rockst… |
-| 2026-11-28 16:20:34 | [devstash.stackfizz](https://marketplace.visualstudio.com/items?itemName=devstash.stackfizz) | Stackfizz | 0.0.1 | Your local dev dashboard inside VS Code. Live Server with instant reload, QR ph… |
-| 2026-11-28 16:32:11 | [notsujansharma.corporate-network-doctor](https://marketplace.visualstudio.com/items?itemName=notsujansharma.corporate-network-doctor) | Corporate Network Doctor | 0.1.0 | Fix "unable to get local issuer certificate" on networks that inspect TLS (Zsca… |
-| 2026-11-28 16:34:13 | [micstn.semantic-canvas](https://marketplace.visualstudio.com/items?itemName=micstn.semantic-canvas) | Semantic Canvas | 0.2.1 | A zoomable optical canvas for prose, tasks, and Markdown in VS Code where AI he… |
-| 2026-11-28 16:40:06 | [MartinAlejandroOviedo.icons-bones](https://marketplace.visualstudio.com/items?itemName=MartinAlejandroOviedo.icons-bones) | Icons Bones | 1.0.0 | Tema de iconos outline para VS Code: trazos de hueso sin relleno, estilo Lucide… |
-| 2026-11-28 16:41:43 | [AlexandrLo.dark-2026-atom-syntax](https://marketplace.visualstudio.com/items?itemName=AlexandrLo.dark-2026-atom-syntax) | One Dark 2026 | 1.0.5 | Dark 2026 interface with Atom One Dark syntax colors. |
-| 2026-11-28 16:57:24 | [HeroZhou.zephyr-workspace-tools](https://marketplace.visualstudio.com/items?itemName=HeroZhou.zephyr-workspace-tools) | Zephyr Workspace Tools | 0.15.10 | 独立的 Zephyr west 工作区、镜像证据、构建和测试工具 |
-| 2026-11-28 17:06:57 | [sansecy.logcatlens](https://marketplace.visualstudio.com/items?itemName=sansecy.logcatlens) | LogLens for Android | 1.0.0 | Android logcat 查看器：多会话标签页、进程跟随、Android Studio 风格过滤语法 |
+| 2026-11-28 17:20:06 | [MaestroFusion360.cadcam-vscode](https://marketplace.visualstudio.com/items?itemName=MaestroFusion360.cadcam-vscode) | CAD/CAM Tools | 0.1.0 | Run MiniCAD and Easy G-Code Plot workflows from Visual Studio Code. |
+| 2026-11-28 17:25:21 | [MeherAli.kaali-pastel](https://marketplace.visualstudio.com/items?itemName=MeherAli.kaali-pastel) | Kaali: Pastel | 1.1.6 | A Developers Dream, inspired by Red-solitude's syntax highlighting palette but… |
+| 2026-11-28 17:25:36 | [MeherAli.kaali-vibrant](https://marketplace.visualstudio.com/items?itemName=MeherAli.kaali-vibrant) | Kaali: Vibrant | 1.1.6 | A Developers Dream, inspired by Red-solitude's syntax highlighting palette but… |
+| 2026-11-28 17:52:24 | [Castlemark.workbench-editor-bridge](https://marketplace.visualstudio.com/items?itemName=Castlemark.workbench-editor-bridge) | Workbench Editor Bridge | 0.1.0 | Pair a trusted local VS Code workspace with Workbench. |
+| 2026-11-28 17:57:10 | [mmo-data-tools.csv-json-key-guard](https://marketplace.visualstudio.com/items?itemName=mmo-data-tools.csv-json-key-guard) | CSV & JSON Key Guard | 0.1.0 | Audit composite keys and file structure in CSV, TSV, JSON and NDJSON. |
+| 2026-11-28 18:00:38 | [SoubhikDevTools.logicapp-workflow-builder](https://marketplace.visualstudio.com/items?itemName=SoubhikDevTools.logicapp-workflow-builder) | Logic App Workflow Builder (LLD → workf… | 0.3.1 | Build Azure Logic Apps Standard workflows from an LLD step by step. GitHub Copi… |
+| 2026-11-28 18:02:31 | [KabiRajBhatt.branch-context-kabirajbhatt](https://marketplace.visualstudio.com/items?itemName=KabiRajBhatt.branch-context-kabirajbhatt) | Branch Context (KabiRajBhatt) | 0.0.1 | Saves and restores your open tabs, cursor positions and notes for each git bran… |
+| 2026-11-28 18:06:38 | [rnt-rez.excalidraw-live-sync](https://marketplace.visualstudio.com/items?itemName=rnt-rez.excalidraw-live-sync) | Excalidraw Live Sync | 0.2.7 | Real-time Excalidraw canvas editor with external AI agent & disk sync |
 
 ## Data source
 
