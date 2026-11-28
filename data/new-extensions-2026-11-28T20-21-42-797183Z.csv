@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-11-28T19:31:14.117Z,cuj-dsa-lab.cuj-dsa-lab,cuj-dsa-lab,CUJ DSA Lab,0.0.1,DSA practical programs for Central University of Jharkhand students
+2026-11-28T19:53:49.19Z,AmmarBasha2011.apl-ammar,AmmarBasha2011,APL - لغة عمار البرمجية,1.2.0,تلوين واقتراحات للغة APL العربية (عمار)
+2026-11-28T20:02:51.22Z,MangoThemes.gta-6-theme-extended,MangoThemes,Gta VI Theme,0.3.0,"unofficial, fan-made vscode theme based on gta 6 color palette."
+2026-11-28T20:12:26.72Z,foxynoxy.vscode-mcp-bridge-diagnostics,foxynoxy,VS Code MCP Bridge Diagnostics,0.1.0,Exports read-only VS Code Problems diagnostics to a local VS Code MCP Bridge server.
+2026-11-28T20:14:34.803Z,HermesSilva.tootega-ssh,HermesSilva,Tootega SSH MCP,1.0.0,"SSH, SFTP and tunnels for AI agents (PuTTY + WinSCP level): key, certificate and password authentication, encrypted vault."

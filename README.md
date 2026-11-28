@@ -12,20 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 19:20 UTC
+## Latest list — 2026-11-28 20:21 UTC
 
-New extensions published between 2026-11-28 17:20 UTC and 2026-11-28 19:20 UTC.
+New extensions published between 2026-11-28 18:21 UTC and 2026-11-28 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-28T19-20-44-635427Z.csv)
+[Full CSV](data/new-extensions-2026-11-28T20-21-42-797183Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-28 18:15:51 | [MichaelBatista.screaming-goat](https://marketplace.visualstudio.com/items?itemName=MichaelBatista.screaming-goat) | Screaming Goat | 1.0.0 | Click the goat when coding gets stressful. It screams back. |
-| 2026-11-28 18:23:21 | [YeDawa.kollyx-lang](https://marketplace.visualstudio.com/items?itemName=YeDawa.kollyx-lang) | Kollyx (.klx) — Academic Build & Formal… | 0.1.0 | Syntax highlighting, embedded LaTeX injection, bracket matching, and snippets f… |
-| 2026-11-28 18:29:23 | [msolutions-hq.repotimecard](https://marketplace.visualstudio.com/items?itemName=msolutions-hq.repotimecard) | RepoTimecard — Local Coding Time & Git… | 1.0.0 | 100% local coding time tracker, automatic Git-commit worklog, 6/15m session rou… |
-| 2026-11-28 18:33:30 | [marianogarciagz.marianogarciagz-theme](https://marketplace.visualstudio.com/items?itemName=marianogarciagz.marianogarciagz-theme) | marianogarciagz Theme | 1.0.0 | A very colorful and eye-pleasing theme, which will enhance your coding hours. |
-| 2026-11-28 18:40:07 | [frehu.arbitrary-ui](https://marketplace.visualstudio.com/items?itemName=frehu.arbitrary-ui) | Arbitrary UI | 0.2.0 | Arbitrary input -> Reasonable output. Turns any data file you throw at it - JSO… |
-| 2026-11-28 19:00:31 | [GaaMSoft.calibros-vscode](https://marketplace.visualstudio.com/items?itemName=GaaMSoft.calibros-vscode) | CALIBROs | 1.0.0 | Professional Web Load Testing |
+| 2026-11-28 19:31:14 | [cuj-dsa-lab.cuj-dsa-lab](https://marketplace.visualstudio.com/items?itemName=cuj-dsa-lab.cuj-dsa-lab) | CUJ DSA Lab | 0.0.1 | DSA practical programs for Central University of Jharkhand students |
+| 2026-11-28 19:53:49 | [AmmarBasha2011.apl-ammar](https://marketplace.visualstudio.com/items?itemName=AmmarBasha2011.apl-ammar) | APL - لغة عمار البرمجية | 1.2.0 | تلوين واقتراحات للغة APL العربية (عمار) |
+| 2026-11-28 20:02:51 | [MangoThemes.gta-6-theme-extended](https://marketplace.visualstudio.com/items?itemName=MangoThemes.gta-6-theme-extended) | Gta VI Theme | 0.3.0 | unofficial, fan-made vscode theme based on gta 6 color palette. |
+| 2026-11-28 20:12:26 | [foxynoxy.vscode-mcp-bridge-diagnostics](https://marketplace.visualstudio.com/items?itemName=foxynoxy.vscode-mcp-bridge-diagnostics) | VS Code MCP Bridge Diagnostics | 0.1.0 | Exports read-only VS Code Problems diagnostics to a local VS Code MCP Bridge se… |
+| 2026-11-28 20:14:34 | [HermesSilva.tootega-ssh](https://marketplace.visualstudio.com/items?itemName=HermesSilva.tootega-ssh) | Tootega SSH MCP | 1.0.0 | SSH, SFTP and tunnels for AI agents (PuTTY + WinSCP level): key, certificate an… |
 
 ## Data source
 
