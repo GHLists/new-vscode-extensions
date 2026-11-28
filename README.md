@@ -12,18 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 21:20 UTC
+## Latest list — 2026-11-28 22:21 UTC
 
-New extensions published between 2026-11-28 19:20 UTC and 2026-11-28 21:20 UTC.
+New extensions published between 2026-11-28 20:21 UTC and 2026-11-28 22:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-28T21-20-06-817559Z.csv)
+[Full CSV](data/new-extensions-2026-11-28T22-21-22-953314Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-28 20:23:02 | [mertfurkandgn.zenith-neon](https://marketplace.visualstudio.com/items?itemName=mertfurkandgn.zenith-neon) | Zenith Neon | 1.0.4 | Neon cyber-zen dark theme: 15 distinct code colours, WCAG AAA contrast on every… |
-| 2026-11-28 20:27:23 | [james-mcgarr.antigravity-telemetry-exporter](https://marketplace.visualstudio.com/items?itemName=james-mcgarr.antigravity-telemetry-exporter) | Antigravity Telemetry Exporter | 0.1.1 | Read local Antigravity telemetry, monitor live quota in the status bar, and exp… |
-| 2026-11-28 20:34:51 | [Fabsgb.test-freshness](https://marketplace.visualstudio.com/items?itemName=Fabsgb.test-freshness) | Test Freshness | 0.1.0 | Shows whether Python, JavaScript, Go, or Rust test results are current for this… |
-| 2026-11-28 20:38:47 | [AndresJimenez.lucas-agents](https://marketplace.visualstudio.com/items?itemName=AndresJimenez.lucas-agents) | Lucas Agents | 0.1.1 | Chat con Claude Code y Codex en un mismo hilo. Squads, beats, herramientas y ho… |
+| 2026-11-28 21:28:55 | [MervanA.midnight-oasis](https://marketplace.visualstudio.com/items?itemName=MervanA.midnight-oasis) | Midnight Oasis | 1.0.0 | A calm desert-inspired color theme pair (Midnight Oasis dark & Burning Daylight… |
+| 2026-11-28 21:29:03 | [devtoolora.devtoolora](https://marketplace.visualstudio.com/items?itemName=devtoolora.devtoolora) | Dev Toolora: Local Developer Tools | 0.9.0 | 250+ developer tools that run 100% locally: JSON, YAML, JWT, Base64, hashes, UU… |
+| 2026-11-28 21:31:27 | [SophiaLabs.nomos-cli](https://marketplace.visualstudio.com/items?itemName=SophiaLabs.nomos-cli) | Nomos - AI Coding Guardrails & Codebase… | 4.36.1 | Zero-token Go execution substrate between any coding agent and Git: 2-second re… |
+| 2026-11-28 21:37:22 | [SudarshanGautam.epana-studio](https://marketplace.visualstudio.com/items?itemName=SudarshanGautam.epana-studio) | ePana Studio by Sudarshan Gautam — PDF,… | 1.0.0 | All-in-One PDF Annotator, Markdown Live Editor, Word (DOCX), Excel (XLSX/CSV) &… |
+| 2026-11-28 21:37:40 | [Wobblabs.wobblescript](https://marketplace.visualstudio.com/items?itemName=Wobblabs.wobblescript) | WobbleScript Essentials | 26.0.1 | WobbleScript language support, diagnostics, SDK tools, and project commands. |
 
 ## Data source
 

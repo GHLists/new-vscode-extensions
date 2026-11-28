@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-11-28T21:28:55.85Z,MervanA.midnight-oasis,MervanA,Midnight Oasis,1.0.0,"A calm desert-inspired color theme pair (Midnight Oasis dark & Burning Daylight light) for VS Code, Antigravity, and Windows Terminal."
+2026-11-28T21:29:03.567Z,devtoolora.devtoolora,devtoolora,Dev Toolora: Local Developer Tools,0.9.0,"250+ developer tools that run 100% locally: JSON, YAML, JWT, Base64, hashes, UUIDs, PDFs, images and more. No network, no telemetry."
+2026-11-28T21:31:27.583Z,SophiaLabs.nomos-cli,SophiaLabs,Nomos - AI Coding Guardrails & Codebase X-Ray,4.36.1,"Zero-token Go execution substrate between any coding agent and Git: 2-second read-only X-Ray, sub-15ms on-save AST radar, 42 polyglot quality gates, and stealth Branch Guard."
+2026-11-28T21:37:22.03Z,SudarshanGautam.epana-studio,SudarshanGautam,"ePana Studio by Sudarshan Gautam — PDF, Office & Markdown",1.0.0,"All-in-One PDF Annotator, Markdown Live Editor, Word (DOCX), Excel (XLSX/CSV) & HTML Multi-Viewport Viewer for VS Code."
+2026-11-28T21:37:40.373Z,Wobblabs.wobblescript,Wobblabs,WobbleScript Essentials,26.0.1,"WobbleScript language support, diagnostics, SDK tools, and project commands."
