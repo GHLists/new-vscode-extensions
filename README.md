@@ -12,22 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 18:20 UTC
+## Latest list — 2026-11-28 19:20 UTC
 
-New extensions published between 2026-11-28 16:20 UTC and 2026-11-28 18:20 UTC.
+New extensions published between 2026-11-28 17:20 UTC and 2026-11-28 19:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-28T18-20-22-747913Z.csv)
+[Full CSV](data/new-extensions-2026-11-28T19-20-44-635427Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-28 17:20:06 | [MaestroFusion360.cadcam-vscode](https://marketplace.visualstudio.com/items?itemName=MaestroFusion360.cadcam-vscode) | CAD/CAM Tools | 0.1.0 | Run MiniCAD and Easy G-Code Plot workflows from Visual Studio Code. |
-| 2026-11-28 17:25:21 | [MeherAli.kaali-pastel](https://marketplace.visualstudio.com/items?itemName=MeherAli.kaali-pastel) | Kaali: Pastel | 1.1.6 | A Developers Dream, inspired by Red-solitude's syntax highlighting palette but… |
-| 2026-11-28 17:25:36 | [MeherAli.kaali-vibrant](https://marketplace.visualstudio.com/items?itemName=MeherAli.kaali-vibrant) | Kaali: Vibrant | 1.1.6 | A Developers Dream, inspired by Red-solitude's syntax highlighting palette but… |
-| 2026-11-28 17:52:24 | [Castlemark.workbench-editor-bridge](https://marketplace.visualstudio.com/items?itemName=Castlemark.workbench-editor-bridge) | Workbench Editor Bridge | 0.1.0 | Pair a trusted local VS Code workspace with Workbench. |
-| 2026-11-28 17:57:10 | [mmo-data-tools.csv-json-key-guard](https://marketplace.visualstudio.com/items?itemName=mmo-data-tools.csv-json-key-guard) | CSV & JSON Key Guard | 0.1.0 | Audit composite keys and file structure in CSV, TSV, JSON and NDJSON. |
-| 2026-11-28 18:00:38 | [SoubhikDevTools.logicapp-workflow-builder](https://marketplace.visualstudio.com/items?itemName=SoubhikDevTools.logicapp-workflow-builder) | Logic App Workflow Builder (LLD → workf… | 0.3.1 | Build Azure Logic Apps Standard workflows from an LLD step by step. GitHub Copi… |
-| 2026-11-28 18:02:31 | [KabiRajBhatt.branch-context-kabirajbhatt](https://marketplace.visualstudio.com/items?itemName=KabiRajBhatt.branch-context-kabirajbhatt) | Branch Context (KabiRajBhatt) | 0.0.1 | Saves and restores your open tabs, cursor positions and notes for each git bran… |
-| 2026-11-28 18:06:38 | [rnt-rez.excalidraw-live-sync](https://marketplace.visualstudio.com/items?itemName=rnt-rez.excalidraw-live-sync) | Excalidraw Live Sync | 0.2.7 | Real-time Excalidraw canvas editor with external AI agent & disk sync |
+| 2026-11-28 18:15:51 | [MichaelBatista.screaming-goat](https://marketplace.visualstudio.com/items?itemName=MichaelBatista.screaming-goat) | Screaming Goat | 1.0.0 | Click the goat when coding gets stressful. It screams back. |
+| 2026-11-28 18:23:21 | [YeDawa.kollyx-lang](https://marketplace.visualstudio.com/items?itemName=YeDawa.kollyx-lang) | Kollyx (.klx) — Academic Build & Formal… | 0.1.0 | Syntax highlighting, embedded LaTeX injection, bracket matching, and snippets f… |
+| 2026-11-28 18:29:23 | [msolutions-hq.repotimecard](https://marketplace.visualstudio.com/items?itemName=msolutions-hq.repotimecard) | RepoTimecard — Local Coding Time & Git… | 1.0.0 | 100% local coding time tracker, automatic Git-commit worklog, 6/15m session rou… |
+| 2026-11-28 18:33:30 | [marianogarciagz.marianogarciagz-theme](https://marketplace.visualstudio.com/items?itemName=marianogarciagz.marianogarciagz-theme) | marianogarciagz Theme | 1.0.0 | A very colorful and eye-pleasing theme, which will enhance your coding hours. |
+| 2026-11-28 18:40:07 | [frehu.arbitrary-ui](https://marketplace.visualstudio.com/items?itemName=frehu.arbitrary-ui) | Arbitrary UI | 0.2.0 | Arbitrary input -> Reasonable output. Turns any data file you throw at it - JSO… |
+| 2026-11-28 19:00:31 | [GaaMSoft.calibros-vscode](https://marketplace.visualstudio.com/items?itemName=GaaMSoft.calibros-vscode) | CALIBROs | 1.0.0 | Professional Web Load Testing |
 
 ## Data source
 
