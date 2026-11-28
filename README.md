@@ -12,19 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 20:21 UTC
+## Latest list — 2026-11-28 21:20 UTC
 
-New extensions published between 2026-11-28 18:21 UTC and 2026-11-28 20:21 UTC.
+New extensions published between 2026-11-28 19:20 UTC and 2026-11-28 21:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-28T20-21-42-797183Z.csv)
+[Full CSV](data/new-extensions-2026-11-28T21-20-06-817559Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-28 19:31:14 | [cuj-dsa-lab.cuj-dsa-lab](https://marketplace.visualstudio.com/items?itemName=cuj-dsa-lab.cuj-dsa-lab) | CUJ DSA Lab | 0.0.1 | DSA practical programs for Central University of Jharkhand students |
-| 2026-11-28 19:53:49 | [AmmarBasha2011.apl-ammar](https://marketplace.visualstudio.com/items?itemName=AmmarBasha2011.apl-ammar) | APL - لغة عمار البرمجية | 1.2.0 | تلوين واقتراحات للغة APL العربية (عمار) |
-| 2026-11-28 20:02:51 | [MangoThemes.gta-6-theme-extended](https://marketplace.visualstudio.com/items?itemName=MangoThemes.gta-6-theme-extended) | Gta VI Theme | 0.3.0 | unofficial, fan-made vscode theme based on gta 6 color palette. |
-| 2026-11-28 20:12:26 | [foxynoxy.vscode-mcp-bridge-diagnostics](https://marketplace.visualstudio.com/items?itemName=foxynoxy.vscode-mcp-bridge-diagnostics) | VS Code MCP Bridge Diagnostics | 0.1.0 | Exports read-only VS Code Problems diagnostics to a local VS Code MCP Bridge se… |
-| 2026-11-28 20:14:34 | [HermesSilva.tootega-ssh](https://marketplace.visualstudio.com/items?itemName=HermesSilva.tootega-ssh) | Tootega SSH MCP | 1.0.0 | SSH, SFTP and tunnels for AI agents (PuTTY + WinSCP level): key, certificate an… |
+| 2026-11-28 20:23:02 | [mertfurkandgn.zenith-neon](https://marketplace.visualstudio.com/items?itemName=mertfurkandgn.zenith-neon) | Zenith Neon | 1.0.4 | Neon cyber-zen dark theme: 15 distinct code colours, WCAG AAA contrast on every… |
+| 2026-11-28 20:27:23 | [james-mcgarr.antigravity-telemetry-exporter](https://marketplace.visualstudio.com/items?itemName=james-mcgarr.antigravity-telemetry-exporter) | Antigravity Telemetry Exporter | 0.1.1 | Read local Antigravity telemetry, monitor live quota in the status bar, and exp… |
+| 2026-11-28 20:34:51 | [Fabsgb.test-freshness](https://marketplace.visualstudio.com/items?itemName=Fabsgb.test-freshness) | Test Freshness | 0.1.0 | Shows whether Python, JavaScript, Go, or Rust test results are current for this… |
+| 2026-11-28 20:38:47 | [AndresJimenez.lucas-agents](https://marketplace.visualstudio.com/items?itemName=AndresJimenez.lucas-agents) | Lucas Agents | 0.1.1 | Chat con Claude Code y Codex en un mismo hilo. Squads, beats, herramientas y ho… |
 
 ## Data source
 
