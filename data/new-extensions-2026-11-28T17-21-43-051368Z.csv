@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-11-28T16:17:57.69Z,RockstarLang.rockstar-syntax-highlighting,RockstarLang,Rockstar Syntax Highlighting,2.0.45,"Syntax highlighting for the Rockstar programming language, driven by the Rockstar 2 grammar"
+2026-11-28T16:20:34.67Z,devstash.stackfizz,devstash,Stackfizz,0.0.1,"Your local dev dashboard inside VS Code. Live Server with instant reload, QR phone preview and a port manager. Free and open source."
+2026-11-28T16:32:11.023Z,notsujansharma.corporate-network-doctor,notsujansharma,Corporate Network Doctor,0.1.0,"Fix ""unable to get local issuer certificate"" on networks that inspect TLS (Zscaler, Netskope, Cisco Umbrella, Palo Alto): find your company's root certificate and set it up for npm, pip, git, Node, Python, Java, Docker, cloud CLIs and VS Code, with previews and undo. Never turns certificate checks o"
+2026-11-28T16:34:13.483Z,micstn.semantic-canvas,micstn,Semantic Canvas,0.2.1,"A zoomable optical canvas for prose, tasks, and Markdown in VS Code where AI helps you abstract, merge, reframe, debate, arrange, and synthesize ideas."
+2026-11-28T16:40:06.24Z,MartinAlejandroOviedo.icons-bones,MartinAlejandroOviedo,Icons Bones,1.0.0,"Tema de iconos outline para VS Code: trazos de hueso sin relleno, estilo Lucide, con mas de 70 familias y una paleta de tinta y acentos"
+2026-11-28T16:41:43.183Z,AlexandrLo.dark-2026-atom-syntax,AlexandrLo,One Dark 2026,1.0.5,Dark 2026 interface with Atom One Dark syntax colors.
+2026-11-28T16:57:24.843Z,HeroZhou.zephyr-workspace-tools,HeroZhou,Zephyr Workspace Tools,0.15.10,独立的 Zephyr west 工作区、镜像证据、构建和测试工具
+2026-11-28T17:06:57.487Z,sansecy.logcatlens,sansecy,LogLens for Android,1.0.0,Android logcat 查看器：多会话标签页、进程跟随、Android Studio 风格过滤语法

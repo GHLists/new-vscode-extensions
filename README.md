@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 16:19 UTC
+## Latest list — 2026-11-28 17:21 UTC
 
-New extensions published between 2026-11-28 14:19 UTC and 2026-11-28 16:19 UTC.
+New extensions published between 2026-11-28 15:21 UTC and 2026-11-28 17:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-28T16-19-31-789912Z.csv)
+[Full CSV](data/new-extensions-2026-11-28T17-21-43-051368Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-28 15:20:17 | [anasouda.zakrne](https://marketplace.visualstudio.com/items?itemName=anasouda.zakrne) | ذكرني - Zakrne | 0.1.3 | ذكرني: أذكار بتنبيه مرئي وصوتي، ومواقيت الصلاة مع الأذان، داخل VS Code. خفيفة و… |
-| 2026-11-28 15:23:33 | [hizam.one-catppuccin-dark-pro](https://marketplace.visualstudio.com/items?itemName=hizam.one-catppuccin-dark-pro) | one-catppuccin-dark-pro | 1.2.1 | 🎨 A hybrid theme combining Catppuccin's UI (Mocha & Frappé) with One Dark Pro's… |
-| 2026-11-28 15:30:49 | [devShakib.ds-flightdeck](https://marketplace.visualstudio.com/items?itemName=devShakib.ds-flightdeck) | ds_flightdeck | 1.0.0 | A fighter-jet HUD at night: phosphor-green symbology on flight-deck black, ambe… |
-| 2026-11-28 15:48:48 | [santhoshkumar020.sanremes](https://marketplace.visualstudio.com/items?itemName=santhoshkumar020.sanremes) | SanRemes | 0.2.0 | Chat with your SanRemes bots from inside VS Code, over the local Bot API — file… |
-| 2026-11-28 15:51:17 | [AlanGeirnaert.dotclip](https://marketplace.visualstudio.com/items?itemName=AlanGeirnaert.dotclip) | Dotclip | 1.0.0 | Copy any value from your .env files in one click |
-| 2026-11-28 15:52:16 | [13522338271wc.job-scheduling-demo](https://marketplace.visualstudio.com/items?itemName=13522338271wc.job-scheduling-demo) | 作业调度演示 | 1.0.1 | 在 VS Code 右侧辅助侧栏中打开本地作业调度可视化页面 |
-| 2026-11-28 15:54:54 | [Anliuyu.classic-unity-csharp-dark](https://marketplace.visualstudio.com/items?itemName=Anliuyu.classic-unity-csharp-dark) | 经典暗色 · Unity C# | 1.1.2 | 受 Visual Studio 经典深色配色启发的 Unity C# 主题，支持语义高亮，并提供可选的新宋体与半宽空格设置。 |
-| 2026-11-28 16:03:14 | [ArcThemes.atom-material-theme-extended](https://marketplace.visualstudio.com/items?itemName=ArcThemes.atom-material-theme-extended) | Atom Material Theme Extended | 1.10.10 | Atom Material Theme - based on Atom-Material-Ui and Atom-Material-Syntax |
+| 2026-11-28 16:17:57 | [RockstarLang.rockstar-syntax-highlighting](https://marketplace.visualstudio.com/items?itemName=RockstarLang.rockstar-syntax-highlighting) | Rockstar Syntax Highlighting | 2.0.45 | Syntax highlighting for the Rockstar programming language, driven by the Rockst… |
+| 2026-11-28 16:20:34 | [devstash.stackfizz](https://marketplace.visualstudio.com/items?itemName=devstash.stackfizz) | Stackfizz | 0.0.1 | Your local dev dashboard inside VS Code. Live Server with instant reload, QR ph… |
+| 2026-11-28 16:32:11 | [notsujansharma.corporate-network-doctor](https://marketplace.visualstudio.com/items?itemName=notsujansharma.corporate-network-doctor) | Corporate Network Doctor | 0.1.0 | Fix "unable to get local issuer certificate" on networks that inspect TLS (Zsca… |
+| 2026-11-28 16:34:13 | [micstn.semantic-canvas](https://marketplace.visualstudio.com/items?itemName=micstn.semantic-canvas) | Semantic Canvas | 0.2.1 | A zoomable optical canvas for prose, tasks, and Markdown in VS Code where AI he… |
+| 2026-11-28 16:40:06 | [MartinAlejandroOviedo.icons-bones](https://marketplace.visualstudio.com/items?itemName=MartinAlejandroOviedo.icons-bones) | Icons Bones | 1.0.0 | Tema de iconos outline para VS Code: trazos de hueso sin relleno, estilo Lucide… |
+| 2026-11-28 16:41:43 | [AlexandrLo.dark-2026-atom-syntax](https://marketplace.visualstudio.com/items?itemName=AlexandrLo.dark-2026-atom-syntax) | One Dark 2026 | 1.0.5 | Dark 2026 interface with Atom One Dark syntax colors. |
+| 2026-11-28 16:57:24 | [HeroZhou.zephyr-workspace-tools](https://marketplace.visualstudio.com/items?itemName=HeroZhou.zephyr-workspace-tools) | Zephyr Workspace Tools | 0.15.10 | 独立的 Zephyr west 工作区、镜像证据、构建和测试工具 |
+| 2026-11-28 17:06:57 | [sansecy.logcatlens](https://marketplace.visualstudio.com/items?itemName=sansecy.logcatlens) | LogLens for Android | 1.0.0 | Android logcat 查看器：多会话标签页、进程跟随、Android Studio 风格过滤语法 |
 
 ## Data source
 
