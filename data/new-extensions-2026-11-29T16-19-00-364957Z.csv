@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T15:14:43.05Z,ilyesbk-lark.lark-license-check,ilyesbk-lark,LARK License Check,0.2.0,Checks requirements.txt for license incompatibilities between your Python dependencies and shows them in the editor and in a visual report.
+2026-11-29T15:19:16.593Z,easyatm.code-window-group-mgr,easyatm,Workspace Window Groups,0.1.26112908,"Save open VS Code workspaces as a named group, reopen missing windows, or close windows outside the group. Supports local folders, workspace files, WSL and Remote-SSH."
+2026-11-29T15:25:58.67Z,ericxu20266.taishen-vscode,ericxu20266,taishen,0.1.2,taishen AI coding agent in the VS Code sidebar. Connects to a locally installed taishen host over AHP.
+2026-11-29T15:40:01.067Z,foreachexists.facet-plans,foreachexists,Facet Plans,1.0.1,"Markdown planning files as interactive views: Gantt, WBS tree, mindmap, tasks, requirements"
+2026-11-29T15:43:42.607Z,agenticworks.agentic-works,agenticworks,Agentic Works,1.1.18,"Claude Code and Codex tabs, Teams, Jira & Confluence, pull requests and GitHub repos in one extension."
+2026-11-29T16:05:45.393Z,ZuoRenChen.vscode-kuai-kuai,ZuoRenChen,VS Code 乖乖 Kuai Kuai,1.0.0,VS Code extension of a 3D 乖乖 (Kuai Kuai) render

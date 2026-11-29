@@ -12,19 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 15:21 UTC
+## Latest list — 2026-11-29 16:19 UTC
 
-New extensions published between 2026-11-29 13:21 UTC and 2026-11-29 15:21 UTC.
+New extensions published between 2026-11-29 14:19 UTC and 2026-11-29 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T15-21-20-424972Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T16-19-00-364957Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 14:15:52 | [archflow-dev.archflow-diagrams](https://marketplace.visualstudio.com/items?itemName=archflow-dev.archflow-diagrams) | Archflow: Diagrams, Plans & Live Collab… | 0.2.0 | Architecture diagrams and Markdown implementation plans for VS Code and Cursor.… |
-| 2026-11-29 14:23:46 | [ebrain-lab.weaver](https://marketplace.visualstudio.com/items?itemName=ebrain-lab.weaver) | ebrAIn.lab Weaver | 0.1.27 | Repository-native requirements and task traceability for humans and AI agents. |
-| 2026-11-29 14:25:29 | [anitusecuritylabs.anitu-vscode](https://marketplace.visualstudio.com/items?itemName=anitusecuritylabs.anitu-vscode) | Anitu Super Security | 0.1.0 | Find, prove and fix security vulnerabilities in your code: Anitu findings inlin… |
-| 2026-11-29 14:40:33 | [fuuz.fuuz-vscode](https://marketplace.visualstudio.com/items?itemName=fuuz.fuuz-vscode) | Fuuz for VS Code | 2.0.2 | Open beta, free to use. Build Fuuz apps with your AI assistant: connect tenants… |
-| 2026-11-29 15:07:21 | [MetroSoft-Application.open-mind](https://marketplace.visualstudio.com/items?itemName=MetroSoft-Application.open-mind) | Open-Mind | 0.0.1 | A mind map editor for VS Code with XMind-style keyboard shortcuts, multiple lay… |
+| 2026-11-29 15:14:43 | [ilyesbk-lark.lark-license-check](https://marketplace.visualstudio.com/items?itemName=ilyesbk-lark.lark-license-check) | LARK License Check | 0.2.0 | Checks requirements.txt for license incompatibilities between your Python depen… |
+| 2026-11-29 15:19:16 | [easyatm.code-window-group-mgr](https://marketplace.visualstudio.com/items?itemName=easyatm.code-window-group-mgr) | Workspace Window Groups | 0.1.26112908 | Save open VS Code workspaces as a named group, reopen missing windows, or close… |
+| 2026-11-29 15:25:58 | [ericxu20266.taishen-vscode](https://marketplace.visualstudio.com/items?itemName=ericxu20266.taishen-vscode) | taishen | 0.1.2 | taishen AI coding agent in the VS Code sidebar. Connects to a locally installed… |
+| 2026-11-29 15:40:01 | [foreachexists.facet-plans](https://marketplace.visualstudio.com/items?itemName=foreachexists.facet-plans) | Facet Plans | 1.0.1 | Markdown planning files as interactive views: Gantt, WBS tree, mindmap, tasks,… |
+| 2026-11-29 15:43:42 | [agenticworks.agentic-works](https://marketplace.visualstudio.com/items?itemName=agenticworks.agentic-works) | Agentic Works | 1.1.18 | Claude Code and Codex tabs, Teams, Jira & Confluence, pull requests and GitHub… |
+| 2026-11-29 16:05:45 | [ZuoRenChen.vscode-kuai-kuai](https://marketplace.visualstudio.com/items?itemName=ZuoRenChen.vscode-kuai-kuai) | VS Code 乖乖 Kuai Kuai | 1.0.0 | VS Code extension of a 3D 乖乖 (Kuai Kuai) render |
 
 ## Data source
 
