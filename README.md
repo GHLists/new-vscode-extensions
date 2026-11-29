@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 16:19 UTC
+## Latest list — 2026-11-29 17:21 UTC
 
-New extensions published between 2026-11-29 14:19 UTC and 2026-11-29 16:19 UTC.
+New extensions published between 2026-11-29 15:21 UTC and 2026-11-29 17:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T16-19-00-364957Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T17-21-47-006251Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 15:14:43 | [ilyesbk-lark.lark-license-check](https://marketplace.visualstudio.com/items?itemName=ilyesbk-lark.lark-license-check) | LARK License Check | 0.2.0 | Checks requirements.txt for license incompatibilities between your Python depen… |
-| 2026-11-29 15:19:16 | [easyatm.code-window-group-mgr](https://marketplace.visualstudio.com/items?itemName=easyatm.code-window-group-mgr) | Workspace Window Groups | 0.1.26112908 | Save open VS Code workspaces as a named group, reopen missing windows, or close… |
-| 2026-11-29 15:25:58 | [ericxu20266.taishen-vscode](https://marketplace.visualstudio.com/items?itemName=ericxu20266.taishen-vscode) | taishen | 0.1.2 | taishen AI coding agent in the VS Code sidebar. Connects to a locally installed… |
-| 2026-11-29 15:40:01 | [foreachexists.facet-plans](https://marketplace.visualstudio.com/items?itemName=foreachexists.facet-plans) | Facet Plans | 1.0.1 | Markdown planning files as interactive views: Gantt, WBS tree, mindmap, tasks,… |
-| 2026-11-29 15:43:42 | [agenticworks.agentic-works](https://marketplace.visualstudio.com/items?itemName=agenticworks.agentic-works) | Agentic Works | 1.1.18 | Claude Code and Codex tabs, Teams, Jira & Confluence, pull requests and GitHub… |
-| 2026-11-29 16:05:45 | [ZuoRenChen.vscode-kuai-kuai](https://marketplace.visualstudio.com/items?itemName=ZuoRenChen.vscode-kuai-kuai) | VS Code 乖乖 Kuai Kuai | 1.0.0 | VS Code extension of a 3D 乖乖 (Kuai Kuai) render |
+| 2026-11-29 16:40:13 | [VULGA01.netbird-ssh](https://marketplace.visualstudio.com/items?itemName=VULGA01.netbird-ssh) | SSH for NetBird (unofficial) | 0.7.1 | Unofficial: browse your NetBird peers in the sidebar and open a Remote - SSH se… |
+| 2026-11-29 16:41:34 | [naomi233.comment-translate-free-pool](https://marketplace.visualstudio.com/items?itemName=naomi233.comment-translate-free-pool) | Comment Translate Free Pool | 0.1.0 | Free multi-channel translation pool (16 official keyless providers with smart r… |
+| 2026-11-29 16:44:23 | [oksianus-paulinus.claude-pastel-status](https://marketplace.visualstudio.com/items?itemName=oksianus-paulinus.claude-pastel-status) | Claude Pastel Status | 0.1.3 | Shows your Claude Code usage limits (5-hour and weekly) and Anthropic service s… |
+| 2026-11-29 17:03:34 | [AdityaPrasadPanda.gbviewer](https://marketplace.visualstudio.com/items?itemName=AdityaPrasadPanda.gbviewer) | GBViewer | 0.1.0 | Interactive SnapGene-style DNA map viewer and feature annotator for GenBank and… |
 
 ## Data source
 

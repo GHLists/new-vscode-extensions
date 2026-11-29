@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T16:40:13.96Z,VULGA01.netbird-ssh,VULGA01,SSH for NetBird (unofficial),0.7.1,Unofficial: browse your NetBird peers in the sidebar and open a Remote - SSH session in one click.
+2026-11-29T16:41:34.6Z,naomi233.comment-translate-free-pool,naomi233,Comment Translate Free Pool,0.1.0,Free multi-channel translation pool (16 official keyless providers with smart routing & failover) for comment-translate
+2026-11-29T16:44:23.207Z,oksianus-paulinus.claude-pastel-status,oksianus-paulinus,Claude Pastel Status,0.1.3,Shows your Claude Code usage limits (5-hour and weekly) and Anthropic service status in the VS Code status bar.
+2026-11-29T17:03:34.99Z,AdityaPrasadPanda.gbviewer,AdityaPrasadPanda,GBViewer,0.1.0,Interactive SnapGene-style DNA map viewer and feature annotator for GenBank and FASTA files in VS Code.
