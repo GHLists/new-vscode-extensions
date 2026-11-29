@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T14:15:52.243Z,archflow-dev.archflow-diagrams,archflow-dev,"Archflow: Diagrams, Plans & Live Collaboration",0.2.0,"Architecture diagrams and Markdown implementation plans for VS Code and Cursor. Generate with AI, collaborate live, and hand plans to your coding agent."
+2026-11-29T14:23:46.207Z,ebrain-lab.weaver,ebrain-lab,ebrAIn.lab Weaver,0.1.27,Repository-native requirements and task traceability for humans and AI agents.
+2026-11-29T14:25:29.6Z,anitusecuritylabs.anitu-vscode,anitusecuritylabs,Anitu Super Security,0.1.0,"Find, prove and fix security vulnerabilities in your code: Anitu findings inline, side-by-side fixes, tests and draft PRs without leaving VS Code."
+2026-11-29T14:40:33.07Z,fuuz.fuuz-vscode,fuuz,Fuuz for VS Code,2.0.2,"Open beta, free to use. Build Fuuz apps with your AI assistant: connect tenants over MCP, explore and query data, run specs with agents, test flows locally, and check screens in a real browser."
+2026-11-29T15:07:21.957Z,MetroSoft-Application.open-mind,MetroSoft-Application,Open-Mind,0.0.1,"A mind map editor for VS Code with XMind-style keyboard shortcuts, multiple layouts and themes, notes, and PNG/SVG export."
