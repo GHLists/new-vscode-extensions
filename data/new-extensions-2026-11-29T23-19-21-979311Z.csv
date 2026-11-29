@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T22:18:08.283Z,RoccoCaruso.markdown-viewer-plus,RoccoCaruso,"Markdown Viewer - Mermaid, MathJax, TOC & 30 Themes",1.2.0,"Fast, private and offline Markdown viewer: Mermaid diagrams, MathJax formulas, table of contents, 30 themes, syntax highlighting for about 300 languages, live update and scroll sync."
+2026-11-29T22:36:29.527Z,JJCookieLabs.lumino-syntax,JJCookieLabs,Lumino Language,2.1.1,"Language support, syntax checking and integrated execution for Lumino 2.1 (.lmno)"
+2026-11-29T22:45:15.687Z,Patu.Shadertoy-VSC,Patu,ShaderToy-VSCode,0.2.0,Edit Shadertoy shaders directly in VS Code with live browser preview and two-way sync
+2026-11-29T23:03:18.93Z,pouyashahrdami.tracedeck-vscode,pouyashahrdami,TraceDeck,0.1.1,"Zero-API-key codebase intelligence: Hover, CodeLens, interactive call-graph & flow inspector, and BYO-AI explanations for TypeScript, JavaScript, Python, and SQL without touching source files."
+2026-11-29T23:14:44.3Z,RoginFarrer.cli-lint,RoginFarrer,CLI Lint,0.1.0,Wire any command-line linter into VS Code diagnostics. Inspired by nvim-lint.

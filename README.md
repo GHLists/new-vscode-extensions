@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 22:21 UTC
+## Latest list — 2026-11-29 23:19 UTC
 
-New extensions published between 2026-11-29 20:21 UTC and 2026-11-29 22:21 UTC.
+New extensions published between 2026-11-29 21:19 UTC and 2026-11-29 23:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T22-21-29-685658Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T23-19-21-979311Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 21:20:43 | [pltc-ai.pltc](https://marketplace.visualstudio.com/items?itemName=pltc-ai.pltc) | PLTC — Psycho-Linguistic AI Prompt Comp… | 1.0.1 | Shrink AI prompts, docs and specs before you paste them into Copilot, Cursor, C… |
-| 2026-11-29 21:21:43 | [tongchai.noniva-project-switcher](https://marketplace.visualstudio.com/items?itemName=tongchai.noniva-project-switcher) | Noniva Project Switcher | 0.1.2 | Warm-dark matte bento dashboard for instant VS Code workspace switching. |
-| 2026-11-29 21:23:49 | [hidewak.telos](https://marketplace.visualstudio.com/items?itemName=hidewak.telos) | Telos | 0.1.0 | A personal front end for Claude Code. |
-| 2026-11-29 21:42:28 | [romyr05.framyr](https://marketplace.visualstudio.com/items?itemName=romyr05.framyr) | Framyr | 0.1.0 | Syntax highlighting and bracket support for the Framyr GUI-component language (… |
-| 2026-11-29 21:42:58 | [Ginnis.gta-iv-theme-extended3](https://marketplace.visualstudio.com/items?itemName=Ginnis.gta-iv-theme-extended3) | Gta-6 Theme 3 | 0.3.0 | unofficial, fan-made vscode theme based on gta 6 color palette. |
-| 2026-11-29 21:46:37 | [zeyutang.google-antigravity-patch](https://marketplace.visualstudio.com/items?itemName=zeyutang.google-antigravity-patch) | Google Antigravity Patch | 0.0.1 | Patch the Google Antigravity extension for VS Code with settings that change it… |
-| 2026-11-29 21:50:49 | [qgallouedec.hugging-agent](https://marketplace.visualstudio.com/items?itemName=qgallouedec.hugging-agent) | Hugging Agent | 0.2.0 | A coding agent for VS Code that runs on Hugging Face Inference Providers or any… |
-| 2026-11-29 22:05:45 | [Happel.agdalicious](https://marketplace.visualstudio.com/items?itemName=Happel.agdalicious) | agdalicious | 0.0.1 | Agda support backed by agdalicious-lsp |
+| 2026-11-29 22:18:08 | [RoccoCaruso.markdown-viewer-plus](https://marketplace.visualstudio.com/items?itemName=RoccoCaruso.markdown-viewer-plus) | Markdown Viewer - Mermaid, MathJax, TOC… | 1.2.0 | Fast, private and offline Markdown viewer: Mermaid diagrams, MathJax formulas,… |
+| 2026-11-29 22:36:29 | [JJCookieLabs.lumino-syntax](https://marketplace.visualstudio.com/items?itemName=JJCookieLabs.lumino-syntax) | Lumino Language | 2.1.1 | Language support, syntax checking and integrated execution for Lumino 2.1 (.lmn… |
+| 2026-11-29 22:45:15 | [Patu.Shadertoy-VSC](https://marketplace.visualstudio.com/items?itemName=Patu.Shadertoy-VSC) | ShaderToy-VSCode | 0.2.0 | Edit Shadertoy shaders directly in VS Code with live browser preview and two-wa… |
+| 2026-11-29 23:03:18 | [pouyashahrdami.tracedeck-vscode](https://marketplace.visualstudio.com/items?itemName=pouyashahrdami.tracedeck-vscode) | TraceDeck | 0.1.1 | Zero-API-key codebase intelligence: Hover, CodeLens, interactive call-graph & f… |
+| 2026-11-29 23:14:44 | [RoginFarrer.cli-lint](https://marketplace.visualstudio.com/items?itemName=RoginFarrer.cli-lint) | CLI Lint | 0.1.0 | Wire any command-line linter into VS Code diagnostics. Inspired by nvim-lint. |
 
 ## Data source
 
