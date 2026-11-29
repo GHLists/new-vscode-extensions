@@ -1,0 +1,2 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T00:46:44.763Z,yunzib.codeatlas-cpp,yunzib,CodeAtlas C++,0.1.40,"A build-free C/C++ code atlas for any tree: global search, jump, hover hints, completion, and diagnostics."
