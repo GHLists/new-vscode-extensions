@@ -12,23 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 18:20 UTC
+## Latest list — 2026-11-29 19:21 UTC
 
-New extensions published between 2026-11-29 16:20 UTC and 2026-11-29 18:20 UTC.
+New extensions published between 2026-11-29 17:21 UTC and 2026-11-29 19:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T18-20-52-24824Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T19-21-30-289903Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 17:21:57 | [BeagleRidgeLLC.checkmate](https://marketplace.visualstudio.com/items?itemName=BeagleRidgeLLC.checkmate) | Checkmate — Tasks & Meetings | 1.0.0 | Daily tasks and meeting notes in VS Code: checklists, due dates, Kanban, struct… |
-| 2026-11-29 17:30:01 | [repocanvas.repocanvas](https://marketplace.visualstudio.com/items?itemName=repocanvas.repocanvas) | RepoCanvas | 0.1.0 | In-IDE RepoCanvas project selector and launcher for VS Code, Cursor, Windsurf,… |
-| 2026-11-29 17:32:14 | [alienmind.strdltn](https://marketplace.visualstudio.com/items?itemName=alienmind.strdltn) | [str]dltn Live[code] | 0.6.0 | Your IDE is your DAW. Strudel live coding inside VS Code: an editor for .strude… |
-| 2026-11-29 17:44:03 | [Dosenfutter.openrouter-peek](https://marketplace.visualstudio.com/items?itemName=Dosenfutter.openrouter-peek) | OpenRouter Peek | 1.0.1 | OpenRouter usage and costs at a glance |
-| 2026-11-29 17:50:06 | [AdityaPrasadPanda.gb-viewer](https://marketplace.visualstudio.com/items?itemName=AdityaPrasadPanda.gb-viewer) | GB viewer | 0.1.0 | Interactive SnapGene-style DNA map viewer and feature annotator for GenBank and… |
-| 2026-11-29 17:52:00 | [DZRED-coderTeam.wind-language](https://marketplace.visualstudio.com/items?itemName=DZRED-coderTeam.wind-language) | Wind Language by DZRED | 0.5.0 | Syntax highlighting and live diagnostics for Wind (.wnd) |
-| 2026-11-29 18:04:00 | [usercao.css-tagged-templates](https://marketplace.visualstudio.com/items?itemName=usercao.css-tagged-templates) | CSS Tagged Templates | 0.1.1 | CSS syntax highlighting, folding, IntelliSense, and diagnostics for CSS-in-JS t… |
-| 2026-11-29 18:08:16 | [codityai.codity-agent](https://marketplace.visualstudio.com/items?itemName=codityai.codity-agent) | Codity Agent | 0.1.0 | Codity's coding agent in your editor: Auto model routing, Codity credits, team… |
-| 2026-11-29 18:13:33 | [0xlabs-space.letscontinue](https://marketplace.visualstudio.com/items?itemName=0xlabs-space.letscontinue) | LetsContinue | 0.0.1 | Continue your Cursor and VS Code AI chats on your other computers, end-to-end e… |
+| 2026-11-29 18:19:52 | [francois-de-klerk.proii-language-server](https://marketplace.visualstudio.com/items?itemName=francois-de-klerk.proii-language-server) | PRO/II Language Server | 1.0.1 | Language Server Protocol (LSP) implementation for PRO/II process simulation fil… |
+| 2026-11-29 18:23:44 | [InferNode.limbo](https://marketplace.visualstudio.com/items?itemName=InferNode.limbo) | Limbo Language (Inferno) | 0.1.1 | Limbo, the Inferno shell and mk for Inferno® and InferNode: highlighting, error… |
+| 2026-11-29 18:24:29 | [audio-tin.audio-tin-companion](https://marketplace.visualstudio.com/items?itemName=audio-tin.audio-tin-companion) | Companion (lite) | 0.1.0 | Audio player and explorer in a VS Code tab: click a file to play it with its wa… |
+| 2026-11-29 18:37:53 | [curly-message.curly-message-format](https://marketplace.visualstudio.com/items?itemName=curly-message.curly-message-format) | Curly Message Format | 0.1.0 | Colours the messages of the Curly Message Format: in a file of their own, in th… |
+| 2026-11-29 18:49:30 | [anysola.anysola-code](https://marketplace.visualstudio.com/items?itemName=anysola.anysola-code) | Anysola Code | 1.8.0 | Anysola Code, the coding agent, in VS Code. |
+| 2026-11-29 18:54:09 | [RayIci.vscode-skills-sh](https://marketplace.visualstudio.com/items?itemName=RayIci.vscode-skills-sh) | Skills Manager by RayIci | 0.1.0 | Discover and manage agent skills in VS Code with the Skills CLI. |
+| 2026-11-29 18:54:22 | [Ahadu.ahaducode](https://marketplace.visualstudio.com/items?itemName=Ahadu.ahaducode) | AhaduCode (አሃዱ) | 0.2.0 | Run, colour and edit Ahadu, the Amharic programming language — with the interpr… |
+| 2026-11-29 18:54:24 | [Takumy.kimi-code-messages-fixed](https://marketplace.visualstudio.com/items?itemName=Takumy.kimi-code-messages-fixed) | Kimi Code Messages Fixed | 0.9.3 | Unofficial Kimi Code build with message retry and mid-turn steering fixes |
+| 2026-11-29 19:02:04 | [ai-dev-assistant-hia.ai-dev-assistant-hia](https://marketplace.visualstudio.com/items?itemName=ai-dev-assistant-hia.ai-dev-assistant-hia) | AI DEV ASSISTANT — HIA | 0.1.15 | Hybrid Intelligence Architecture (HIA): Memória técnica inteligente e economia… |
+| 2026-11-29 19:06:24 | [StackAPI.secretshield-vscode](https://marketplace.visualstudio.com/items?itemName=StackAPI.secretshield-vscode) | SecretShield - Redact Secrets for AI | 0.1.3 | Detect and mask secrets locally before sharing code or prompts with an AI assis… |
+| 2026-11-29 19:06:34 | [optona.mydebug-static-values](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-static-values) | MyDebug Static Values | 0.1.0 | Find the static strings alive in your running Java application, by key or by va… |
+| 2026-11-29 19:16:10 | [chanyeonglee.spanish-night-theme](https://marketplace.visualstudio.com/items?itemName=chanyeonglee.spanish-night-theme) | Spanish Night & Day | 1.2.0 | Black/white + Spanish blue themes (dark & light) with Spanish orange accents, p… |
+| 2026-11-29 19:17:15 | [de-angelov.funkscript-vscode](https://marketplace.visualstudio.com/items?itemName=de-angelov.funkscript-vscode) | FunkScript | 0.1.0 | FunkScript language support with syntax highlighting, language server, diagnost… |
 
 ## Data source
 
