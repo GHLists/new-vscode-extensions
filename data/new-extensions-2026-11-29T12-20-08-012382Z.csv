@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T11:19:54.327Z,jayaswalprateek.atelier-auto-gutter,jayaswalprateek,Atelier Auto Gutter,0.1.1,Removes the empty gutter column next to your code and brings it back only while git change bars need it.
+2026-11-29T11:20:06.947Z,jayaswalprateek.atelier-panel-toggle,jayaswalprateek,Atelier Panel Toggle,0.1.0,"A single status bar button that shows and hides the bottom panel (Terminal, Problems, Output, Debug Console)."
+2026-11-29T11:23:57.143Z,codeneuron58.flaglens-flagsmith,codeneuron58,FlagLens for Flagsmith (Community),0.1.0,"Live Flagsmith flag states, typo warnings and one-click flag creation inside VS Code. Works with self-hosted Flagsmith and Flagsmith Cloud. Community extension, not affiliated with Flagsmith."
+2026-11-29T11:31:44.107Z,DMaskerChat.dmasker-guard,DMaskerChat,DMasker PII Guard,1.0.0,Deterministically masks PII before sending prompts or files to LLMs and rehydrates responses.
+2026-11-29T11:39:08.863Z,rollrook.runa,rollrook,Runa,0.1.1,"Runa playbooks in Visual Studio Code: highlighting, live checking with runa-cc, navigation and debugging with runa-gdb."
+2026-11-29T11:49:45.37Z,qwedos.tg-bridge,qwedos,Telegram-мост,0.1.0,"Управление вкладками Claude Code из Telegram: темы, промпты и разрешения в личном чате с ботом"
+2026-11-29T11:52:32.377Z,FeliceRosella.atlas-notte,FeliceRosella,Atlas Notte,1.2.0,"Tema scuro per VS Code: inchiostro blu, accento ambra, pensato per sessioni lunghe."
+2026-11-29T12:08:05.62Z,r33net.netscaler-syntax,r33net,NetScaler Syntax (ns.conf),2.0.1,"Syntax-Highlighting, Gliederung, Gehe zu Definition, Verwendungen, Umbenennen, Hilfe zu Befehlen und Parametern sowie Hinweise auf Fehler und Altlasten in NetScaler-Konfigurationen (ns.conf)."
+2026-11-29T12:09:03.46Z,hapme.tiny-model-explorer,hapme,Tiny Model Explorer,0.1.0,Inspect metadata in local SafeTensors checkpoints.

@@ -12,18 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 11:21 UTC
+## Latest list — 2026-11-29 12:20 UTC
 
-New extensions published between 2026-11-29 09:21 UTC and 2026-11-29 11:21 UTC.
+New extensions published between 2026-11-29 10:20 UTC and 2026-11-29 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T11-21-32-38725Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T12-20-08-012382Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 10:26:18 | [WokCloud.wokcloud](https://marketplace.visualstudio.com/items?itemName=WokCloud.wokcloud) | WokCloud | 0.3.4 | Consulta aplicações e publica os teus projetos WokCloud no Visual Studio Code. |
-| 2026-11-29 10:56:23 | [dotblaze.dotblaze-vscode](https://marketplace.visualstudio.com/items?itemName=dotblaze.dotblaze-vscode) | DotBlaze | 0.1.0 | DotBlaze Blade language support: HTML templates with C# expressions, snippets,… |
-| 2026-11-29 10:57:51 | [dekimiq.copilot-tool-toggle](https://marketplace.visualstudio.com/items?itemName=dekimiq.copilot-tool-toggle) | Copilot Tool Toggle | 0.1.0 | Switch Copilot Agent Host built-in tools with presets |
-| 2026-11-29 11:00:26 | [omegaPrime.drDoom](https://marketplace.visualstudio.com/items?itemName=omegaPrime.drDoom) | dr.doom | 0.0.1 | Quickly view and open my DSA C lab programs |
+| 2026-11-29 11:19:54 | [jayaswalprateek.atelier-auto-gutter](https://marketplace.visualstudio.com/items?itemName=jayaswalprateek.atelier-auto-gutter) | Atelier Auto Gutter | 0.1.1 | Removes the empty gutter column next to your code and brings it back only while… |
+| 2026-11-29 11:20:06 | [jayaswalprateek.atelier-panel-toggle](https://marketplace.visualstudio.com/items?itemName=jayaswalprateek.atelier-panel-toggle) | Atelier Panel Toggle | 0.1.0 | A single status bar button that shows and hides the bottom panel (Terminal, Pro… |
+| 2026-11-29 11:23:57 | [codeneuron58.flaglens-flagsmith](https://marketplace.visualstudio.com/items?itemName=codeneuron58.flaglens-flagsmith) | FlagLens for Flagsmith (Community) | 0.1.0 | Live Flagsmith flag states, typo warnings and one-click flag creation inside VS… |
+| 2026-11-29 11:31:44 | [DMaskerChat.dmasker-guard](https://marketplace.visualstudio.com/items?itemName=DMaskerChat.dmasker-guard) | DMasker PII Guard | 1.0.0 | Deterministically masks PII before sending prompts or files to LLMs and rehydra… |
+| 2026-11-29 11:39:08 | [rollrook.runa](https://marketplace.visualstudio.com/items?itemName=rollrook.runa) | Runa | 0.1.1 | Runa playbooks in Visual Studio Code: highlighting, live checking with runa-cc,… |
+| 2026-11-29 11:49:45 | [qwedos.tg-bridge](https://marketplace.visualstudio.com/items?itemName=qwedos.tg-bridge) | Telegram-мост | 0.1.0 | Управление вкладками Claude Code из Telegram: темы, промпты и разрешения в личн… |
+| 2026-11-29 11:52:32 | [FeliceRosella.atlas-notte](https://marketplace.visualstudio.com/items?itemName=FeliceRosella.atlas-notte) | Atlas Notte | 1.2.0 | Tema scuro per VS Code: inchiostro blu, accento ambra, pensato per sessioni lun… |
+| 2026-11-29 12:08:05 | [r33net.netscaler-syntax](https://marketplace.visualstudio.com/items?itemName=r33net.netscaler-syntax) | NetScaler Syntax (ns.conf) | 2.0.1 | Syntax-Highlighting, Gliederung, Gehe zu Definition, Verwendungen, Umbenennen,… |
+| 2026-11-29 12:09:03 | [hapme.tiny-model-explorer](https://marketplace.visualstudio.com/items?itemName=hapme.tiny-model-explorer) | Tiny Model Explorer | 0.1.0 | Inspect metadata in local SafeTensors checkpoints. |
 
 ## Data source
 
