@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T04:19:30.51Z,Ancoder.topchm,Ancoder,topchm · AI coding CLI workbench,0.1.61,"Open installed OMP, Claude Code, and Codex in project terminals, or enter the topchm workbench."
+2026-11-29T04:41:45.69Z,YinLin.latex-sync-follow,YinLin,LaTeX Live Preview,0.2.5,"Live LaTeX preview tab rendered while you type (no PDF build), with word-accurate source <-> preview navigation and on-demand PDF export through LaTeX Workshop."
+2026-11-29T04:54:37.56Z,yuki94null.header-for-mcfunction,yuki94null,HMF - Datapack Type Checker,0.33.0,Storage type checking and editor support for Minecraft Java Datapacks
+2026-11-29T04:55:07.7Z,lewisjohnvillamor.magic-glyphs,lewisjohnvillamor,Magic Glyphs: Animated Icons,1.0.0,"Search 10,100+ animated icons with sound and insert them as React or Vue components, HTML tags, or CLI commands for any platform."
+2026-11-29T04:58:26.463Z,ddavid050a.datapack-texter,ddavid050a,Datapack Texter,0.0.1,Edit the text components of Minecraft datapacks like a document.
+2026-11-29T05:10:22.213Z,ourcx.codewiz-agent-workbench,ourcx,CodeWiz Agent Workbench,0.0.1,在 VS Code 中让 Codex、Gemini 和 TraeX 协作，管理任务、产物和上下文。

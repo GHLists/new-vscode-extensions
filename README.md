@@ -12,17 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 04:21 UTC
+## Latest list — 2026-11-29 05:18 UTC
 
-New extensions published between 2026-11-29 02:21 UTC and 2026-11-29 04:21 UTC.
+New extensions published between 2026-11-29 03:18 UTC and 2026-11-29 05:18 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T04-21-10-085461Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T05-18-58-150161Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 03:36:44 | [xessa.xessaa](https://marketplace.visualstudio.com/items?itemName=xessa.xessaa) | Xessa CSS | 0.1.3 | Xessa language support for VS Code: syntax highlighting, diagnostics, completio… |
-| 2026-11-29 03:41:01 | [thekallum.embed-ui-preview](https://marketplace.visualstudio.com/items?itemName=thekallum.embed-ui-preview) | Live UI Preview for Embeds | 0.1.0 | Live preview em tempo real de Embeds, Components V2 e anexos direto no VS Code. |
-| 2026-11-29 03:42:13 | [PatuXenium.shadertoy-vscode](https://marketplace.visualstudio.com/items?itemName=PatuXenium.shadertoy-vscode) | ShaderToy VSCode | 0.2.0 | Edit Shadertoy shaders directly in VS Code with live browser preview and two-wa… |
+| 2026-11-29 04:19:30 | [Ancoder.topchm](https://marketplace.visualstudio.com/items?itemName=Ancoder.topchm) | topchm · AI coding CLI workbench | 0.1.61 | Open installed OMP, Claude Code, and Codex in project terminals, or enter the t… |
+| 2026-11-29 04:41:45 | [YinLin.latex-sync-follow](https://marketplace.visualstudio.com/items?itemName=YinLin.latex-sync-follow) | LaTeX Live Preview | 0.2.5 | Live LaTeX preview tab rendered while you type (no PDF build), with word-accura… |
+| 2026-11-29 04:54:37 | [yuki94null.header-for-mcfunction](https://marketplace.visualstudio.com/items?itemName=yuki94null.header-for-mcfunction) | HMF - Datapack Type Checker | 0.33.0 | Storage type checking and editor support for Minecraft Java Datapacks |
+| 2026-11-29 04:55:07 | [lewisjohnvillamor.magic-glyphs](https://marketplace.visualstudio.com/items?itemName=lewisjohnvillamor.magic-glyphs) | Magic Glyphs: Animated Icons | 1.0.0 | Search 10,100+ animated icons with sound and insert them as React or Vue compon… |
+| 2026-11-29 04:58:26 | [ddavid050a.datapack-texter](https://marketplace.visualstudio.com/items?itemName=ddavid050a.datapack-texter) | Datapack Texter | 0.0.1 | Edit the text components of Minecraft datapacks like a document. |
+| 2026-11-29 05:10:22 | [ourcx.codewiz-agent-workbench](https://marketplace.visualstudio.com/items?itemName=ourcx.codewiz-agent-workbench) | CodeWiz Agent Workbench | 0.0.1 | 在 VS Code 中让 Codex、Gemini 和 TraeX 协作，管理任务、产物和上下文。 |
 
 ## Data source
 
