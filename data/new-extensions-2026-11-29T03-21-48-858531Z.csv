@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T02:15:30.89Z,witazhang.project-map,witazhang,Project Map — Agent Workspace Explorer,0.1.0,"Explore your workspace's Skills, agents, tools and MCP connections, with source evidence. Local analysis, no API key."
+2026-11-29T02:23:58.057Z,slopdam.slopdam,slopdam,slopdam,0.1.0,"Find and fix AI-style traces in log messages: em dashes and the Korean ㅡ, emoji, markdown, curly quotes, separators, chatty openers."
+2026-11-29T02:40:08.653Z,dmt2103.tokenswap-for-claude-code,dmt2103,TokenSwap for Claude Code,0.4.0,"Switch the Claude Code account in VS Code with one click, using long-lived tokens from claude setup-token, and see each account's plan usage."
+2026-11-29T02:49:26.777Z,Oxeon.oxeon,Oxeon,Oxeon,0.0.2,"Language support for Oxeon, the Rust-like scripting language for modding Bevy games"
+2026-11-29T03:11:47.313Z,arvx47.herdr-workspaces,arvx47,Herdr Workspaces,0.4.0,"Your Herdr agents and spaces in one VS Code window: files, git, diffs and all your extensions next to the agents, with Claude Code, Codex and Kiro usage in one place. No extra Herdr plugins or windows."
