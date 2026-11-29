@@ -12,23 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 12:20 UTC
+## Latest list — 2026-11-29 13:19 UTC
 
-New extensions published between 2026-11-29 10:20 UTC and 2026-11-29 12:20 UTC.
+New extensions published between 2026-11-29 11:19 UTC and 2026-11-29 13:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T12-20-08-012382Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T13-19-36-701593Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 11:19:54 | [jayaswalprateek.atelier-auto-gutter](https://marketplace.visualstudio.com/items?itemName=jayaswalprateek.atelier-auto-gutter) | Atelier Auto Gutter | 0.1.1 | Removes the empty gutter column next to your code and brings it back only while… |
-| 2026-11-29 11:20:06 | [jayaswalprateek.atelier-panel-toggle](https://marketplace.visualstudio.com/items?itemName=jayaswalprateek.atelier-panel-toggle) | Atelier Panel Toggle | 0.1.0 | A single status bar button that shows and hides the bottom panel (Terminal, Pro… |
-| 2026-11-29 11:23:57 | [codeneuron58.flaglens-flagsmith](https://marketplace.visualstudio.com/items?itemName=codeneuron58.flaglens-flagsmith) | FlagLens for Flagsmith (Community) | 0.1.0 | Live Flagsmith flag states, typo warnings and one-click flag creation inside VS… |
-| 2026-11-29 11:31:44 | [DMaskerChat.dmasker-guard](https://marketplace.visualstudio.com/items?itemName=DMaskerChat.dmasker-guard) | DMasker PII Guard | 1.0.0 | Deterministically masks PII before sending prompts or files to LLMs and rehydra… |
-| 2026-11-29 11:39:08 | [rollrook.runa](https://marketplace.visualstudio.com/items?itemName=rollrook.runa) | Runa | 0.1.1 | Runa playbooks in Visual Studio Code: highlighting, live checking with runa-cc,… |
-| 2026-11-29 11:49:45 | [qwedos.tg-bridge](https://marketplace.visualstudio.com/items?itemName=qwedos.tg-bridge) | Telegram-мост | 0.1.0 | Управление вкладками Claude Code из Telegram: темы, промпты и разрешения в личн… |
-| 2026-11-29 11:52:32 | [FeliceRosella.atlas-notte](https://marketplace.visualstudio.com/items?itemName=FeliceRosella.atlas-notte) | Atlas Notte | 1.2.0 | Tema scuro per VS Code: inchiostro blu, accento ambra, pensato per sessioni lun… |
-| 2026-11-29 12:08:05 | [r33net.netscaler-syntax](https://marketplace.visualstudio.com/items?itemName=r33net.netscaler-syntax) | NetScaler Syntax (ns.conf) | 2.0.1 | Syntax-Highlighting, Gliederung, Gehe zu Definition, Verwendungen, Umbenennen,… |
-| 2026-11-29 12:09:03 | [hapme.tiny-model-explorer](https://marketplace.visualstudio.com/items?itemName=hapme.tiny-model-explorer) | Tiny Model Explorer | 0.1.0 | Inspect metadata in local SafeTensors checkpoints. |
+| 2026-11-29 12:21:45 | [walkies.walkies](https://marketplace.visualstudio.com/items?itemName=walkies.walkies) | Walkies | 0.14.1 | Lets a coding agent walk you through a Change inside VS Code. |
+| 2026-11-29 12:33:09 | [RahulChaube.blyx-warbler](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-warbler) | Blyx Warbler | 0.1.0 | Flag sustained clipping while reporting the energy of an audio frame. |
+| 2026-11-29 12:33:13 | [RahulChaube.blyx-waxwing](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-waxwing) | Blyx Waxwing | 0.1.0 | Check the depth and weighted resolver cost of an expanded GraphQL field plan. |
+| 2026-11-29 12:33:18 | [RahulChaube.blyx-weaver](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-weaver) | Blyx Weaver | 0.1.0 | Lay out equal-width tiles on small or large viewports, distribute leftover pixe… |
+| 2026-11-29 12:33:23 | [RahulChaube.blyx-wren](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-wren) | Blyx Wren | 0.1.0 | Run named checks and skips, compare floating-point measurements, and report a T… |
+| 2026-11-29 12:36:12 | [musingzone.antigravity-vscode-bridge](https://marketplace.visualstudio.com/items?itemName=musingzone.antigravity-vscode-bridge) | Antigravity Gemini Agent for VS Code &… | 0.4.1 | Google Antigravity CLI (agy) integration for VS Code: delegate tasks to the Gem… |
+| 2026-11-29 12:49:19 | [vitalyayoo.taillight](https://marketplace.visualstudio.com/items?itemName=vitalyayoo.taillight) | Taillight: Log Tail & Highlight | 0.3.2 | Live follow-tail for log files plus easy highlight rules: paste text, pick colo… |
+| 2026-11-29 13:08:50 | [shafyworks.handsoff](https://marketplace.visualstudio.com/items?itemName=shafyworks.handsoff) | Hands:Off — agent approvals on your wat… | 0.3.0 | Approve or deny your coding agent's permission prompts from your Wear OS watch.… |
 
 ## Data source
 

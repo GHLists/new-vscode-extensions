@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T12:21:45.95Z,walkies.walkies,walkies,Walkies,0.14.1,Lets a coding agent walk you through a Change inside VS Code.
+2026-11-29T12:33:09.317Z,RahulChaube.blyx-warbler,RahulChaube,Blyx Warbler,0.1.0,Flag sustained clipping while reporting the energy of an audio frame.
+2026-11-29T12:33:13.9Z,RahulChaube.blyx-waxwing,RahulChaube,Blyx Waxwing,0.1.0,Check the depth and weighted resolver cost of an expanded GraphQL field plan.
+2026-11-29T12:33:18.633Z,RahulChaube.blyx-weaver,RahulChaube,Blyx Weaver,0.1.0,"Lay out equal-width tiles on small or large viewports, distribute leftover pixels and map pointer coordinates back to an item."
+2026-11-29T12:33:23.29Z,RahulChaube.blyx-wren,RahulChaube,Blyx Wren,0.1.0,"Run named checks and skips, compare floating-point measurements, and report a TAP 13 stream and a process exit status for CI."
+2026-11-29T12:36:12.3Z,musingzone.antigravity-vscode-bridge,musingzone,Antigravity Gemini Agent for VS Code & Copilot,0.4.1,"Google Antigravity CLI (agy) integration for VS Code: delegate tasks to the Gemini agent with /gemini in Chat or Copilot CLI, follow them live, and review every file change with Keep or Undo. Unofficial."
+2026-11-29T12:49:19.623Z,vitalyayoo.taillight,vitalyayoo,Taillight: Log Tail & Highlight,0.3.2,"Live follow-tail for log files plus easy highlight rules: paste text, pick colors, no regex needed."
+2026-11-29T13:08:50.497Z,shafyworks.handsoff,shafyworks,Hands:Off — agent approvals on your watch,0.3.0,"Approve or deny your coding agent's permission prompts from your Wear OS watch. Connects Claude Code, Codex, Cursor and Antigravity in one click."
