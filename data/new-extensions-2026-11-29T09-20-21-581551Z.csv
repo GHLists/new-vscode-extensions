@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T08:15:53.587Z,tir-lang.tir-vscode,tir-lang,TIR,0.5.2,"TIR quant strategy language: syntax highlighting, IntelliSense, step debugging & one-click backtesting with equity curve"
+2026-11-29T08:40:29.87Z,mtafakori1993.explainix,mtafakori1993,Explainix — AI Code Tutor,1.1.0,"AI-powered code tutor: explains selected code with educational comments in Persian (فارسی) or English, without ever changing your code."
+2026-11-29T08:48:05.737Z,onnietools.docu-preview,onnietools,Docu Preview,0.1.0,"Transform structured documentation and JSON payloads inside source code comments into interactive, searchable Swagger/Postman-style previews within VS Code."
+2026-11-29T09:13:33.34Z,Vertexonm.most-language,Vertexonm,Most Programming Language & .makr,1.0.0,"Full VS Code language support for Most (.most) and .makr build manifests: syntax highlighting, IntelliSense, snippets, and one-click mostc build/run commands."
