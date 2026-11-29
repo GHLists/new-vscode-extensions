@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T17:21:57.69Z,BeagleRidgeLLC.checkmate,BeagleRidgeLLC,Checkmate — Tasks & Meetings,1.0.0,"Daily tasks and meeting notes in VS Code: checklists, due dates, Kanban, structured meetings, and Git-friendly JSON files."
+2026-11-29T17:30:01.68Z,repocanvas.repocanvas,repocanvas,RepoCanvas,0.1.0,"In-IDE RepoCanvas project selector and launcher for VS Code, Cursor, Windsurf, and VSCodium."
+2026-11-29T17:32:14.753Z,alienmind.strdltn,alienmind,[str]dltn Live[code],0.6.0,"Your IDE is your DAW. Strudel live coding inside VS Code: an editor for .strudel files with sound, visuals, samples and a snippet library"
+2026-11-29T17:44:03.017Z,Dosenfutter.openrouter-peek,Dosenfutter,OpenRouter Peek,1.0.1,OpenRouter usage and costs at a glance
+2026-11-29T17:50:06.32Z,AdityaPrasadPanda.gb-viewer,AdityaPrasadPanda,GB viewer,0.1.0,Interactive SnapGene-style DNA map viewer and feature annotator for GenBank and FASTA files in VS Code.
+2026-11-29T17:52:00.837Z,DZRED-coderTeam.wind-language,DZRED-coderTeam,Wind Language by DZRED,0.5.0,Syntax highlighting and live diagnostics for Wind (.wnd)
+2026-11-29T18:04:00.66Z,usercao.css-tagged-templates,usercao,CSS Tagged Templates,0.1.1,"CSS syntax highlighting, folding, IntelliSense, and diagnostics for CSS-in-JS tagged templates."
+2026-11-29T18:08:16.523Z,codityai.codity-agent,codityai,Codity Agent,0.1.0,"Codity's coding agent in your editor: Auto model routing, Codity credits, team memory and team policy, with native diff review."
+2026-11-29T18:13:33.593Z,0xlabs-space.letscontinue,0xlabs-space,LetsContinue,0.0.1,"Continue your Cursor and VS Code AI chats on your other computers, end-to-end encrypted."
