@@ -12,18 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:20 UTC
+## Latest list — 2026-11-29 10:20 UTC
 
-New extensions published between 2026-11-29 07:20 UTC and 2026-11-29 09:20 UTC.
+New extensions published between 2026-11-29 08:20 UTC and 2026-11-29 10:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T09-20-21-581551Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T10-20-09-434574Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 08:15:53 | [tir-lang.tir-vscode](https://marketplace.visualstudio.com/items?itemName=tir-lang.tir-vscode) | TIR | 0.5.2 | TIR quant strategy language: syntax highlighting, IntelliSense, step debugging… |
-| 2026-11-29 08:40:29 | [mtafakori1993.explainix](https://marketplace.visualstudio.com/items?itemName=mtafakori1993.explainix) | Explainix — AI Code Tutor | 1.1.0 | AI-powered code tutor: explains selected code with educational comments in Pers… |
-| 2026-11-29 08:48:05 | [onnietools.docu-preview](https://marketplace.visualstudio.com/items?itemName=onnietools.docu-preview) | Docu Preview | 0.1.0 | Transform structured documentation and JSON payloads inside source code comment… |
-| 2026-11-29 09:13:33 | [Vertexonm.most-language](https://marketplace.visualstudio.com/items?itemName=Vertexonm.most-language) | Most Programming Language & .makr | 1.0.0 | Full VS Code language support for Most (.most) and .makr build manifests: synta… |
+| 2026-11-29 09:25:50 | [treeyh.inline-toolkit](https://marketplace.visualstudio.com/items?itemName=treeyh.inline-toolkit) | Inline Toolkit | 0.1.0 | 100% offline, ultra-lightweight VS Code inline toolkit & devtools for developer… |
+| 2026-11-29 09:58:08 | [onratlgn.datawright](https://marketplace.visualstudio.com/items?itemName=onratlgn.datawright) | DataWright | 0.1.0 | A database workbench for VS Code: PostgreSQL and SQLite connections, a table vi… |
+| 2026-11-29 10:09:47 | [ddavid050a.item-componenter](https://marketplace.visualstudio.com/items?itemName=ddavid050a.item-componenter) | Item ComponentER | 0.0.1 | Minecraft 데이터 팩의 아이템 컴포넌트를 폼으로 편집하고, 필수 값·의존 관계·버전을 자동으로 검사합니다. |
+| 2026-11-29 10:13:15 | [RealVisualStudio.realapitester](https://marketplace.visualstudio.com/items?itemName=RealVisualStudio.realapitester) | Real API Tester | 1.0.1 | Real API Tester is a Visual Studio Code extension that helps you run and test A… |
 
 ## Data source
 
