@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 05:18 UTC
+## Latest list — 2026-11-29 06:19 UTC
 
-New extensions published between 2026-11-29 03:18 UTC and 2026-11-29 05:18 UTC.
+New extensions published between 2026-11-29 04:19 UTC and 2026-11-29 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T05-18-58-150161Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T06-19-31-844336Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 04:19:30 | [Ancoder.topchm](https://marketplace.visualstudio.com/items?itemName=Ancoder.topchm) | topchm · AI coding CLI workbench | 0.1.61 | Open installed OMP, Claude Code, and Codex in project terminals, or enter the t… |
-| 2026-11-29 04:41:45 | [YinLin.latex-sync-follow](https://marketplace.visualstudio.com/items?itemName=YinLin.latex-sync-follow) | LaTeX Live Preview | 0.2.5 | Live LaTeX preview tab rendered while you type (no PDF build), with word-accura… |
-| 2026-11-29 04:54:37 | [yuki94null.header-for-mcfunction](https://marketplace.visualstudio.com/items?itemName=yuki94null.header-for-mcfunction) | HMF - Datapack Type Checker | 0.33.0 | Storage type checking and editor support for Minecraft Java Datapacks |
-| 2026-11-29 04:55:07 | [lewisjohnvillamor.magic-glyphs](https://marketplace.visualstudio.com/items?itemName=lewisjohnvillamor.magic-glyphs) | Magic Glyphs: Animated Icons | 1.0.0 | Search 10,100+ animated icons with sound and insert them as React or Vue compon… |
-| 2026-11-29 04:58:26 | [ddavid050a.datapack-texter](https://marketplace.visualstudio.com/items?itemName=ddavid050a.datapack-texter) | Datapack Texter | 0.0.1 | Edit the text components of Minecraft datapacks like a document. |
-| 2026-11-29 05:10:22 | [ourcx.codewiz-agent-workbench](https://marketplace.visualstudio.com/items?itemName=ourcx.codewiz-agent-workbench) | CodeWiz Agent Workbench | 0.0.1 | 在 VS Code 中让 Codex、Gemini 和 TraeX 协作，管理任务、产物和上下文。 |
+| 2026-11-29 05:40:54 | [KabiRajBhatt.kcode-voice-writer](https://marketplace.visualstudio.com/items?itemName=KabiRajBhatt.kcode-voice-writer) | KCode Voice Writer | 0.1.0 | Speak in English, Nepali or Doteli to write, edit and navigate source code. |
+| 2026-11-29 05:41:12 | [PhaneendraPaluri.flow-isa-language-support](https://marketplace.visualstudio.com/items?itemName=PhaneendraPaluri.flow-isa-language-support) | FLOW ISA — Instruction Stream Generator | 0.1.0 | Syntax highlighting, completions, and diagnostics for FLOW .flow and .rules scr… |
+| 2026-11-29 05:47:12 | [ofocollective.ofo-aios](https://marketplace.visualstudio.com/items?itemName=ofocollective.ofo-aios) | OFO AIOS | 0.1.0 | Builds your AI operating system on your own computer and keeps OFO's skills up… |
+| 2026-11-29 05:49:04 | [kuntamallikraj.devdeck-start-page](https://marketplace.visualstudio.com/items?itemName=kuntamallikraj.devdeck-start-page) | DevDeck: Project Start Page & Progress | 1.0.0 | A start page that asks what you're working on (Learning, Personal, Startup…) an… |
+| 2026-11-29 06:00:49 | [khevingm.glowpath-explorer](https://marketplace.visualstudio.com/items?itemName=khevingm.glowpath-explorer) | Glowpath: Neon File Explorer | 1.0.0 | An animated neon file explorer: see where every file lives and how it connects.… |
+| 2026-11-29 06:09:38 | [yehuaijing.trae-config-sync](https://marketplace.visualstudio.com/items?itemName=yehuaijing.trae-config-sync) | Trae Config Sync | 0.1.0 | 一键导出/导入 Trae、VS Code 系的配置、技能、记忆、扩展与插件清单。One-click export/import of Trae & VS Co… |
 
 ## Data source
 
