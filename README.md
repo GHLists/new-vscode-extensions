@@ -12,27 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 19:21 UTC
+## Latest list — 2026-11-29 20:19 UTC
 
-New extensions published between 2026-11-29 17:21 UTC and 2026-11-29 19:21 UTC.
+New extensions published between 2026-11-29 18:19 UTC and 2026-11-29 20:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T19-21-30-289903Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T20-19-46-836739Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 18:19:52 | [francois-de-klerk.proii-language-server](https://marketplace.visualstudio.com/items?itemName=francois-de-klerk.proii-language-server) | PRO/II Language Server | 1.0.1 | Language Server Protocol (LSP) implementation for PRO/II process simulation fil… |
-| 2026-11-29 18:23:44 | [InferNode.limbo](https://marketplace.visualstudio.com/items?itemName=InferNode.limbo) | Limbo Language (Inferno) | 0.1.1 | Limbo, the Inferno shell and mk for Inferno® and InferNode: highlighting, error… |
-| 2026-11-29 18:24:29 | [audio-tin.audio-tin-companion](https://marketplace.visualstudio.com/items?itemName=audio-tin.audio-tin-companion) | Companion (lite) | 0.1.0 | Audio player and explorer in a VS Code tab: click a file to play it with its wa… |
-| 2026-11-29 18:37:53 | [curly-message.curly-message-format](https://marketplace.visualstudio.com/items?itemName=curly-message.curly-message-format) | Curly Message Format | 0.1.0 | Colours the messages of the Curly Message Format: in a file of their own, in th… |
-| 2026-11-29 18:49:30 | [anysola.anysola-code](https://marketplace.visualstudio.com/items?itemName=anysola.anysola-code) | Anysola Code | 1.8.0 | Anysola Code, the coding agent, in VS Code. |
-| 2026-11-29 18:54:09 | [RayIci.vscode-skills-sh](https://marketplace.visualstudio.com/items?itemName=RayIci.vscode-skills-sh) | Skills Manager by RayIci | 0.1.0 | Discover and manage agent skills in VS Code with the Skills CLI. |
-| 2026-11-29 18:54:22 | [Ahadu.ahaducode](https://marketplace.visualstudio.com/items?itemName=Ahadu.ahaducode) | AhaduCode (አሃዱ) | 0.2.0 | Run, colour and edit Ahadu, the Amharic programming language — with the interpr… |
-| 2026-11-29 18:54:24 | [Takumy.kimi-code-messages-fixed](https://marketplace.visualstudio.com/items?itemName=Takumy.kimi-code-messages-fixed) | Kimi Code Messages Fixed | 0.9.3 | Unofficial Kimi Code build with message retry and mid-turn steering fixes |
-| 2026-11-29 19:02:04 | [ai-dev-assistant-hia.ai-dev-assistant-hia](https://marketplace.visualstudio.com/items?itemName=ai-dev-assistant-hia.ai-dev-assistant-hia) | AI DEV ASSISTANT — HIA | 0.1.15 | Hybrid Intelligence Architecture (HIA): Memória técnica inteligente e economia… |
-| 2026-11-29 19:06:24 | [StackAPI.secretshield-vscode](https://marketplace.visualstudio.com/items?itemName=StackAPI.secretshield-vscode) | SecretShield - Redact Secrets for AI | 0.1.3 | Detect and mask secrets locally before sharing code or prompts with an AI assis… |
-| 2026-11-29 19:06:34 | [optona.mydebug-static-values](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-static-values) | MyDebug Static Values | 0.1.0 | Find the static strings alive in your running Java application, by key or by va… |
-| 2026-11-29 19:16:10 | [chanyeonglee.spanish-night-theme](https://marketplace.visualstudio.com/items?itemName=chanyeonglee.spanish-night-theme) | Spanish Night & Day | 1.2.0 | Black/white + Spanish blue themes (dark & light) with Spanish orange accents, p… |
-| 2026-11-29 19:17:15 | [de-angelov.funkscript-vscode](https://marketplace.visualstudio.com/items?itemName=de-angelov.funkscript-vscode) | FunkScript | 0.1.0 | FunkScript language support with syntax highlighting, language server, diagnost… |
+| 2026-11-29 19:21:39 | [karazuri.karazuri](https://marketplace.visualstudio.com/items?itemName=karazuri.karazuri) | karazuri | 0.1.0 | A readable color theme with dark, darker and mid-light variants, based on Kanag… |
+| 2026-11-29 19:35:41 | [chanyeonglee.spanish-icons](https://marketplace.visualstudio.com/items?itemName=chanyeonglee.spanish-icons) | Spanish Icons | 1.0.0 | Flat, outline-free file icons in Spanish blue and orange for scientific computi… |
+| 2026-11-29 19:37:11 | [slamamba.penumbra-theme](https://marketplace.visualstudio.com/items?itemName=slamamba.penumbra-theme) | Penumbra Theme | 0.1.1 | A dark theme for reading code, where every colour has one meaning. |
+| 2026-11-29 19:39:20 | [logoraz.vsclide](https://marketplace.visualstudio.com/items?itemName=logoraz.vsclide) | :VSCLIDE | 0.3.1 | A full-powered Common Lisp IDE for VS Code. |
+| 2026-11-29 19:44:09 | [KabiRajBhatt.graphlabk](https://marketplace.visualstudio.com/items?itemName=KabiRajBhatt.graphlabk) | GraphLab | 1.1.1 | Graph Theory Visualizer |
+| 2026-11-29 19:46:05 | [ownit.ownit](https://marketplace.visualstudio.com/items?itemName=ownit.ownit) | OwnIt: Understand AI-Written Code | 0.1.1 | Understand every AI change before it's yours. Claude Code builds in small commi… |
+| 2026-11-29 19:55:41 | [optona.mydebug-service-stream](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-service-stream) | MyDebug Service Stream | 0.1.0 | See the incoming and outgoing web service calls of your Java application and se… |
+| 2026-11-29 19:58:44 | [yb.cadlens](https://marketplace.visualstudio.com/items?itemName=yb.cadlens) | CadLens | 0.1.3 | View STEP and STL 3D models directly in VS Code: model tree, section planes, ex… |
+| 2026-11-29 19:59:44 | [CakeSliceAI.systemsdesign-vscode](https://marketplace.visualstudio.com/items?itemName=CakeSliceAI.systemsdesign-vscode) | systemsdesign.io | 0.0.7 | Sign in to systemsdesign.io and browse, open and save your cake files from VS C… |
+| 2026-11-29 20:00:22 | [AkhilJinu.candy-language-support](https://marketplace.visualstudio.com/items?itemName=AkhilJinu.candy-language-support) | Candy Language Support (Caartzee Themes) | 1.2.1 | Official syntax highlighting, embedded schema JSON/CSS/JS grammar, snippets, li… |
 
 ## Data source
 
