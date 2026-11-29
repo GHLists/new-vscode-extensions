@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T01:17:51.313Z,coletronix.mbot2-upload,coletronix,mBot2 Upload,0.2.1,One-click upload of the open MicroPython file to a Makeblock mBot2 / CyberPi over Bluetooth. Nothing else to install.
+2026-11-29T01:29:05.41Z,tuanminhit.glassit-mac,tuanminhit,GlassIt Mac,0.1.1,Independent macOS port of the GlassIt workflow. Whole-window transparency with reversible app patch.
+2026-11-29T01:49:44Z,circuittwin.circuittwin-board,circuittwin,CircuitTwin Board,0.1.0,"Simulate firmware, import KiCad/Altium boards, run fault matrices, connect MCP servers, and debug virtual silicon from VS Code, Cursor, and Code Composer Studio 20+."

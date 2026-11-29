@@ -12,15 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 01:20 UTC
+## Latest list — 2026-11-29 02:19 UTC
 
-New extensions published between 2026-11-28 23:20 UTC and 2026-11-29 01:20 UTC.
+New extensions published between 2026-11-29 00:19 UTC and 2026-11-29 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T01-20-15-155723Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T02-19-44-479606Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 00:46:44 | [yunzib.codeatlas-cpp](https://marketplace.visualstudio.com/items?itemName=yunzib.codeatlas-cpp) | CodeAtlas C++ | 0.1.40 | A build-free C/C++ code atlas for any tree: global search, jump, hover hints, c… |
+| 2026-11-29 01:17:51 | [coletronix.mbot2-upload](https://marketplace.visualstudio.com/items?itemName=coletronix.mbot2-upload) | mBot2 Upload | 0.2.1 | One-click upload of the open MicroPython file to a Makeblock mBot2 / CyberPi ov… |
+| 2026-11-29 01:29:05 | [tuanminhit.glassit-mac](https://marketplace.visualstudio.com/items?itemName=tuanminhit.glassit-mac) | GlassIt Mac | 0.1.1 | Independent macOS port of the GlassIt workflow. Whole-window transparency with… |
+| 2026-11-29 01:49:44 | [circuittwin.circuittwin-board](https://marketplace.visualstudio.com/items?itemName=circuittwin.circuittwin-board) | CircuitTwin Board | 0.1.0 | Simulate firmware, import KiCad/Altium boards, run fault matrices, connect MCP… |
 
 ## Data source
 
