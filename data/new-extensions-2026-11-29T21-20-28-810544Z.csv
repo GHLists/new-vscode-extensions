@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T20:12:28.223Z,armotusitio.vivativo,armotusitio,Vivativo,0.1.1,"Android development companion: start your project, use your emulator and see what is happening, from one panel. Nothing runs without your approval."
+2026-11-29T20:29:34.95Z,iyedhammami.brdx-theme,iyedhammami,brdx,1.0.0,"A simple, minimal dark theme."
+2026-11-29T20:30:36.177Z,theviderlab.projects-monitor,theviderlab,Projects Monitor,0.1.0,See the state of every Claude Code session across all your VS Code windows.
+2026-11-29T20:38:21.967Z,aniku-dev.goonlang-syntax,aniku-dev,Goonlang Syntax Highlighting,1.0.2,syntax support for goonlang
+2026-11-29T20:38:33.533Z,stackscout.mark-my-code,stackscout,Mark My Code,0.1.9,"Personal code highlights and notes, stored locally by repository and branch."
+2026-11-29T20:49:09.213Z,k-wrk.orbita-lang,k-wrk,Orbita (TypeLua & Luax),0.1.0,"Syntax highlighting, language configuration, snippets, and ob.toml schema for Orbita (.tyl, .luax, .tylx)."
+2026-11-29T21:09:24.807Z,optona.mydebug-config-management,optona,MyDebug Config Management,0.2.0,"Pick an environment and an instance from a config repository, fill {{KEY}} placeholders from a PAM vault or manual values, preview and write the result to a target folder."
+2026-11-29T21:09:33.343Z,gmiddleton.its-complicated-dbt,gmiddleton,It's Complicated for dbt,0.1.0,"Interactive dbt lineage graph (DAG) for the whole project, focused on the model you are editing. Works with single dbt projects and multi-root workspaces."
+2026-11-29T21:16:15.63Z,nlebedevinc.moss-rose,nlebedevinc,Moss Rose,0.2.0,Rosé Pine's syntax colors on a calm black or white canvas.

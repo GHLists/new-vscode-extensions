@@ -12,24 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 20:19 UTC
+## Latest list — 2026-11-29 21:20 UTC
 
-New extensions published between 2026-11-29 18:19 UTC and 2026-11-29 20:19 UTC.
+New extensions published between 2026-11-29 19:20 UTC and 2026-11-29 21:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T20-19-46-836739Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T21-20-28-810544Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 19:21:39 | [karazuri.karazuri](https://marketplace.visualstudio.com/items?itemName=karazuri.karazuri) | karazuri | 0.1.0 | A readable color theme with dark, darker and mid-light variants, based on Kanag… |
-| 2026-11-29 19:35:41 | [chanyeonglee.spanish-icons](https://marketplace.visualstudio.com/items?itemName=chanyeonglee.spanish-icons) | Spanish Icons | 1.0.0 | Flat, outline-free file icons in Spanish blue and orange for scientific computi… |
-| 2026-11-29 19:37:11 | [slamamba.penumbra-theme](https://marketplace.visualstudio.com/items?itemName=slamamba.penumbra-theme) | Penumbra Theme | 0.1.1 | A dark theme for reading code, where every colour has one meaning. |
-| 2026-11-29 19:39:20 | [logoraz.vsclide](https://marketplace.visualstudio.com/items?itemName=logoraz.vsclide) | :VSCLIDE | 0.3.1 | A full-powered Common Lisp IDE for VS Code. |
-| 2026-11-29 19:44:09 | [KabiRajBhatt.graphlabk](https://marketplace.visualstudio.com/items?itemName=KabiRajBhatt.graphlabk) | GraphLab | 1.1.1 | Graph Theory Visualizer |
-| 2026-11-29 19:46:05 | [ownit.ownit](https://marketplace.visualstudio.com/items?itemName=ownit.ownit) | OwnIt: Understand AI-Written Code | 0.1.1 | Understand every AI change before it's yours. Claude Code builds in small commi… |
-| 2026-11-29 19:55:41 | [optona.mydebug-service-stream](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-service-stream) | MyDebug Service Stream | 0.1.0 | See the incoming and outgoing web service calls of your Java application and se… |
-| 2026-11-29 19:58:44 | [yb.cadlens](https://marketplace.visualstudio.com/items?itemName=yb.cadlens) | CadLens | 0.1.3 | View STEP and STL 3D models directly in VS Code: model tree, section planes, ex… |
-| 2026-11-29 19:59:44 | [CakeSliceAI.systemsdesign-vscode](https://marketplace.visualstudio.com/items?itemName=CakeSliceAI.systemsdesign-vscode) | systemsdesign.io | 0.0.7 | Sign in to systemsdesign.io and browse, open and save your cake files from VS C… |
-| 2026-11-29 20:00:22 | [AkhilJinu.candy-language-support](https://marketplace.visualstudio.com/items?itemName=AkhilJinu.candy-language-support) | Candy Language Support (Caartzee Themes) | 1.2.1 | Official syntax highlighting, embedded schema JSON/CSS/JS grammar, snippets, li… |
+| 2026-11-29 20:12:28 | [armotusitio.vivativo](https://marketplace.visualstudio.com/items?itemName=armotusitio.vivativo) | Vivativo | 0.1.1 | Android development companion: start your project, use your emulator and see wh… |
+| 2026-11-29 20:29:34 | [iyedhammami.brdx-theme](https://marketplace.visualstudio.com/items?itemName=iyedhammami.brdx-theme) | brdx | 1.0.0 | A simple, minimal dark theme. |
+| 2026-11-29 20:30:36 | [theviderlab.projects-monitor](https://marketplace.visualstudio.com/items?itemName=theviderlab.projects-monitor) | Projects Monitor | 0.1.0 | See the state of every Claude Code session across all your VS Code windows. |
+| 2026-11-29 20:38:21 | [aniku-dev.goonlang-syntax](https://marketplace.visualstudio.com/items?itemName=aniku-dev.goonlang-syntax) | Goonlang Syntax Highlighting | 1.0.2 | syntax support for goonlang |
+| 2026-11-29 20:38:33 | [stackscout.mark-my-code](https://marketplace.visualstudio.com/items?itemName=stackscout.mark-my-code) | Mark My Code | 0.1.9 | Personal code highlights and notes, stored locally by repository and branch. |
+| 2026-11-29 20:49:09 | [k-wrk.orbita-lang](https://marketplace.visualstudio.com/items?itemName=k-wrk.orbita-lang) | Orbita (TypeLua & Luax) | 0.1.0 | Syntax highlighting, language configuration, snippets, and ob.toml schema for O… |
+| 2026-11-29 21:09:24 | [optona.mydebug-config-management](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-config-management) | MyDebug Config Management | 0.2.0 | Pick an environment and an instance from a config repository, fill {{KEY}} plac… |
+| 2026-11-29 21:09:33 | [gmiddleton.its-complicated-dbt](https://marketplace.visualstudio.com/items?itemName=gmiddleton.its-complicated-dbt) | It's Complicated for dbt | 0.1.0 | Interactive dbt lineage graph (DAG) for the whole project, focused on the model… |
+| 2026-11-29 21:16:15 | [nlebedevinc.moss-rose](https://marketplace.visualstudio.com/items?itemName=nlebedevinc.moss-rose) | Moss Rose | 0.2.0 | Rosé Pine's syntax colors on a calm black or white canvas. |
 
 ## Data source
 
