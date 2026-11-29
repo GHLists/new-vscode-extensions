@@ -12,23 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 21:20 UTC
+## Latest list — 2026-11-29 22:21 UTC
 
-New extensions published between 2026-11-29 19:20 UTC and 2026-11-29 21:20 UTC.
+New extensions published between 2026-11-29 20:21 UTC and 2026-11-29 22:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T21-20-28-810544Z.csv)
+[Full CSV](data/new-extensions-2026-11-29T22-21-29-685658Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 20:12:28 | [armotusitio.vivativo](https://marketplace.visualstudio.com/items?itemName=armotusitio.vivativo) | Vivativo | 0.1.1 | Android development companion: start your project, use your emulator and see wh… |
-| 2026-11-29 20:29:34 | [iyedhammami.brdx-theme](https://marketplace.visualstudio.com/items?itemName=iyedhammami.brdx-theme) | brdx | 1.0.0 | A simple, minimal dark theme. |
-| 2026-11-29 20:30:36 | [theviderlab.projects-monitor](https://marketplace.visualstudio.com/items?itemName=theviderlab.projects-monitor) | Projects Monitor | 0.1.0 | See the state of every Claude Code session across all your VS Code windows. |
-| 2026-11-29 20:38:21 | [aniku-dev.goonlang-syntax](https://marketplace.visualstudio.com/items?itemName=aniku-dev.goonlang-syntax) | Goonlang Syntax Highlighting | 1.0.2 | syntax support for goonlang |
-| 2026-11-29 20:38:33 | [stackscout.mark-my-code](https://marketplace.visualstudio.com/items?itemName=stackscout.mark-my-code) | Mark My Code | 0.1.9 | Personal code highlights and notes, stored locally by repository and branch. |
-| 2026-11-29 20:49:09 | [k-wrk.orbita-lang](https://marketplace.visualstudio.com/items?itemName=k-wrk.orbita-lang) | Orbita (TypeLua & Luax) | 0.1.0 | Syntax highlighting, language configuration, snippets, and ob.toml schema for O… |
-| 2026-11-29 21:09:24 | [optona.mydebug-config-management](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-config-management) | MyDebug Config Management | 0.2.0 | Pick an environment and an instance from a config repository, fill {{KEY}} plac… |
-| 2026-11-29 21:09:33 | [gmiddleton.its-complicated-dbt](https://marketplace.visualstudio.com/items?itemName=gmiddleton.its-complicated-dbt) | It's Complicated for dbt | 0.1.0 | Interactive dbt lineage graph (DAG) for the whole project, focused on the model… |
-| 2026-11-29 21:16:15 | [nlebedevinc.moss-rose](https://marketplace.visualstudio.com/items?itemName=nlebedevinc.moss-rose) | Moss Rose | 0.2.0 | Rosé Pine's syntax colors on a calm black or white canvas. |
+| 2026-11-29 21:20:43 | [pltc-ai.pltc](https://marketplace.visualstudio.com/items?itemName=pltc-ai.pltc) | PLTC — Psycho-Linguistic AI Prompt Comp… | 1.0.1 | Shrink AI prompts, docs and specs before you paste them into Copilot, Cursor, C… |
+| 2026-11-29 21:21:43 | [tongchai.noniva-project-switcher](https://marketplace.visualstudio.com/items?itemName=tongchai.noniva-project-switcher) | Noniva Project Switcher | 0.1.2 | Warm-dark matte bento dashboard for instant VS Code workspace switching. |
+| 2026-11-29 21:23:49 | [hidewak.telos](https://marketplace.visualstudio.com/items?itemName=hidewak.telos) | Telos | 0.1.0 | A personal front end for Claude Code. |
+| 2026-11-29 21:42:28 | [romyr05.framyr](https://marketplace.visualstudio.com/items?itemName=romyr05.framyr) | Framyr | 0.1.0 | Syntax highlighting and bracket support for the Framyr GUI-component language (… |
+| 2026-11-29 21:42:58 | [Ginnis.gta-iv-theme-extended3](https://marketplace.visualstudio.com/items?itemName=Ginnis.gta-iv-theme-extended3) | Gta-6 Theme 3 | 0.3.0 | unofficial, fan-made vscode theme based on gta 6 color palette. |
+| 2026-11-29 21:46:37 | [zeyutang.google-antigravity-patch](https://marketplace.visualstudio.com/items?itemName=zeyutang.google-antigravity-patch) | Google Antigravity Patch | 0.0.1 | Patch the Google Antigravity extension for VS Code with settings that change it… |
+| 2026-11-29 21:50:49 | [qgallouedec.hugging-agent](https://marketplace.visualstudio.com/items?itemName=qgallouedec.hugging-agent) | Hugging Agent | 0.2.0 | A coding agent for VS Code that runs on Hugging Face Inference Providers or any… |
+| 2026-11-29 22:05:45 | [Happel.agdalicious](https://marketplace.visualstudio.com/items?itemName=Happel.agdalicious) | agdalicious | 0.0.1 | Agda support backed by agdalicious-lsp |
 
 ## Data source
 

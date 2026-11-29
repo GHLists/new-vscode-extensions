@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-11-29T21:20:43.757Z,pltc-ai.pltc,pltc-ai,PLTC — Psycho-Linguistic AI Prompt Compressor,1.0.1,"Shrink AI prompts, docs and specs before you paste them into Copilot, Cursor, Cline or ChatGPT. MP3-style psychoacoustic masking removes filler words in under a millisecond, fully offline."
+2026-11-29T21:21:43.633Z,tongchai.noniva-project-switcher,tongchai,Noniva Project Switcher,0.1.2,Warm-dark matte bento dashboard for instant VS Code workspace switching.
+2026-11-29T21:23:49.887Z,hidewak.telos,hidewak,Telos,0.1.0,A personal front end for Claude Code.
+2026-11-29T21:42:28.83Z,romyr05.framyr,romyr05,Framyr,0.1.0,Syntax highlighting and bracket support for the Framyr GUI-component language (.fmyr).
+2026-11-29T21:42:58.697Z,Ginnis.gta-iv-theme-extended3,Ginnis,Gta-6 Theme 3,0.3.0,"unofficial, fan-made vscode theme based on gta 6 color palette."
+2026-11-29T21:46:37.393Z,zeyutang.google-antigravity-patch,zeyutang,Google Antigravity Patch,0.0.1,"Patch the Google Antigravity extension for VS Code with settings that change its native behavior, such as moving its interface to a tab in the secondary side bar."
+2026-11-29T21:50:49.127Z,qgallouedec.hugging-agent,qgallouedec,Hugging Agent,0.2.0,"A coding agent for VS Code that runs on Hugging Face Inference Providers or any OpenAI-compatible server, and picks up your Claude Code setup and sessions."
+2026-11-29T22:05:45.243Z,Happel.agdalicious,Happel,agdalicious,0.0.1,Agda support backed by agdalicious-lsp
