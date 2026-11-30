@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T16:19:36.08Z,PolyTestPolySearch.PolyAAPolyTestSearch,PolyTestPolySearch,PolyAA Poly Search Ranking Test,0.0.1,PolyAA Poly Search Ranking Test.
+2026-11-30T16:20:18.063Z,WTEN.rtl-toggle-for-claude-code,WTEN,RTL Toggle for Claude Code,0.1.0,"Adds a one-click right-to-left (Arabic, Hebrew, Persian, Urdu) toggle button inside the Claude Code chat. Open source, no dependencies, no network."
+2026-11-30T16:25:56.44Z,HawkScan.hawkscan-runner,HawkScan,HawkScan Runner,1.0.1,Run StackHawk DAST scans against any service with one click
+2026-11-30T16:28:54.673Z,Byte42.fantastico-harness,Byte42,Fantastico Harness,0.5.0,"FANTASTICO agents that work on the open folder: chat, commands and file changes with your permission, a diff of every change."
+2026-11-30T16:32:48.393Z,PolyTestPolySearch.PolyPolyTestSearchPolyAA,PolyTestPolySearch,Poly A0Search Ranking Test PolyAA,0.0.1,Poly A0Search Ranking Test PolyAA.
+2026-11-30T16:40:05.74Z,85235852.flux-search,85235852,Flux Search,0.6.3,"Terminal-style folder search in a bottom panel, using the editor’s existing ripgrep."
+2026-11-30T16:40:07.46Z,levalex01.vscodium-android-studio,levalex01,Android Studio for VSCODIUM,0.8.2,"Complete Kotlin & Android Studio development suite inside VSCODIUM IDE: Gradle Build & Run, Devices & AVD Manager, Logcat, Device File Explorer, Kotlin LSP, JDWP Debugger, XML & Jetpack Compose UI Preview, SDK Manager, and Project Wizards."
+2026-11-30T16:43:01.533Z,Scevenate.vscode-hexeditor-hdb,Scevenate,Hex Editor with Markers,1.11.1,Hex editor with basic markers and debug database
+2026-11-30T16:46:50.533Z,pltc-ai.pltc-compressor,pltc-ai,PLTC — AI Prompt & Token Compressor,1.0.1,Compress AI prompts by ~30% in <0.5ms using MP3 psychoacoustic physics with 95.34% semantic retention.
+2026-11-30T16:51:19.793Z,OmairSaad.vellum,OmairSaad,Vellum Document Viewer,1.0.0,"View and annotate PDFs, and preview DOCX, Markdown, CSV, JSON, HTML, logs and images in VS Code. Includes PDF merge, split, OCR and document comparison. Runs locally."
+2026-11-30T16:53:21.53Z,sh-u-x-in.urdf-view,sh-u-x-in,Robot Model Preview,0.0.1,"Fast, read-only preview of URDF, SDF and standalone meshes, with on-demand rendering and geometry caching."
+2026-11-30T16:54:53.57Z,alexander-demin.easy-lang,alexander-demin,Easy,0.1.1,"Syntax highlighting, compile errors as you type, hover and go to definition for Easy, the teaching language of Wetherell's 'Etudes for Programmers' (1978)."
+2026-11-30T16:56:36.113Z,embedded-react.embedded-react-debug,embedded-react,Embedded React,0.26.0,"Debug an embedded-react app in its own source: breakpoints, stepping and state, on a board through a debug probe or in the simulator with no board."
+2026-11-30T16:59:43.27Z,HMCTS.hmcts-builds,HMCTS,HMCTS Builds,0.1.25,"Watch HMCTS CFT Jenkins pipelines by team, get alerts when your pull request builds finish, and investigate failures with Claude."
+2026-11-30T17:00:43.887Z,whyiq.whyiq,whyiq,WhyIQ - AI Visibility & 50-Visitor CRO,1.3.0,"Inspect weekly AI Radar visibility across 5 AI engines, 50-visitor landing page CRO audits, Honesty Gate fixes, and 1-click rollback right in your IDE."
