@@ -12,18 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 12:21 UTC
+## Latest list — 2026-11-30 13:20 UTC
 
-New extensions published between 2026-11-30 10:21 UTC and 2026-11-30 12:21 UTC.
+New extensions published between 2026-11-30 11:20 UTC and 2026-11-30 13:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T12-21-27-459896Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T13-20-14-684537Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 11:17:03 | [teilorbarcelos.git-stage-inverter](https://marketplace.visualstudio.com/items?itemName=teilorbarcelos.git-stage-inverter) | Git Stage Inverter | 0.4.0 | Invert staged and unstaged Git changes in one click, with per-file and per-hunk… |
-| 2026-11-30 11:34:29 | [dadi-tongtu.docfixer-pro](https://marketplace.visualstudio.com/items?itemName=dadi-tongtu.docfixer-pro) | docfixer pro | 1.1.0 | 工艺文档结构唯一入口：活动栏一棵树承载章节 / 格式问题 / 悬置段 / 本地批注，节点上直接改结构、一键修复、跳转。所有工艺文档统一按完整格式标准校验，不区… |
-| 2026-11-30 11:49:06 | [nihatcanco.couch-remote](https://marketplace.visualstudio.com/items?itemName=nihatcanco.couch-remote) | Couch Remote | 0.1.0 | Control Run & Debug and Source Control from your phone or another device: start… |
-| 2026-11-30 12:06:11 | [knockdata.objectexplorer](https://marketplace.visualstudio.com/items?itemName=knockdata.objectexplorer) | ObjectExplorer | 1.0.0 | Open CAD drawings, circuit boards, 3D models, databases, archives and over a th… |
+| 2026-11-30 12:01:45 | [local-ardis.topsystem-ardis-mco-tools](https://marketplace.visualstudio.com/items?itemName=local-ardis.topsystem-ardis-mco-tools) | TopSystem ARDIS MCO Tools | 0.2.12 | Syntax highlighting, IntelliSense and diagnostics for ARDIS Optimizer (.MCO) ma… |
+| 2026-11-30 12:16:50 | [SteveCreations.hdlblock](https://marketplace.visualstudio.com/items?itemName=SteveCreations.hdlblock) | HDLBlock | 0.7.18 | Edit ASCII/Unicode box diagrams embedded in SystemVerilog comments, in place: b… |
+| 2026-11-30 12:17:29 | [vmop-vdf.vdf-miniapp-studio](https://marketplace.visualstudio.com/items?itemName=vmop-vdf.vdf-miniapp-studio) | VDF Mini App Studio | 1.0.0 | VS Code Extension hỗ trợ phát triển mini app trên nền tảng vMOP: tạo, build, ph… |
+| 2026-11-30 12:27:12 | [MohamedHakeem.canmap-dbc](https://marketplace.visualstudio.com/items?itemName=MohamedHakeem.canmap-dbc) | CanMap — CAN DBC Syntax & Analyzer | 0.1.0 | Syntax highlighting, outline symbols, hover docs, bit-layout visualizer, and C… |
+| 2026-11-30 12:27:29 | [MohamedHakeem.stackmap-su](https://marketplace.visualstudio.com/items?itemName=MohamedHakeem.stackmap-su) | StackMap — GCC Stack Usage Analyzer | 0.1.0 | Analyze GCC -fstack-usage (.su) files: rank functions by stack bytes, flag dyna… |
+| 2026-11-30 12:27:40 | [MohamedHakeem.svdmap-svd](https://marketplace.visualstudio.com/items?itemName=MohamedHakeem.svdmap-svd) | SvdMap — CMSIS-SVD Peripheral Viewer | 0.1.0 | Browse MCU peripherals, register offsets, reset values, and bitfields from CMSI… |
+| 2026-11-30 12:29:29 | [MohamedHakeem.embeddedmap-pack](https://marketplace.visualstudio.com/items?itemName=MohamedHakeem.embeddedmap-pack) | EmbeddedMap Pack — Firmware & Bus Suite | 0.1.0 | One-click Extension Pack bundling HexMap, LinkMap, MemMap, ElfMap, LinMap, CanM… |
+| 2026-11-30 12:35:13 | [aslocate.aslocate-vscode](https://marketplace.visualstudio.com/items?itemName=aslocate.aslocate-vscode) | ASLocate | 1.0.4 | ASLocate 升级桥：使用已有更新源配置，自动安装经过签名验证的内部版本并重载窗口。 |
+| 2026-11-30 12:38:50 | [ahm.ahmdev-language](https://marketplace.visualstudio.com/items?itemName=ahm.ahmdev-language) | AHMDev Language Support | 1.0.2 | Persian and English language support for AHMDev .AHMDev source files: syntax hi… |
+| 2026-11-30 12:45:54 | [laxshmate.laxshmate-magicsearch](https://marketplace.visualstudio.com/items?itemName=laxshmate.laxshmate-magicsearch) | MagicSearch | 1.0.0 | Search for several words at once, each highlighted in its own color, with regex… |
+| 2026-11-30 12:53:03 | [ShipStatic.ship-vscode](https://marketplace.visualstudio.com/items?itemName=ShipStatic.ship-vscode) | Ship | 1.0.17 | Deploy static websites, landing pages, and prototypes instantly from chat or th… |
+| 2026-11-30 13:07:27 | [via-web-toolkit.jupyter-notebook-via](https://marketplace.visualstudio.com/items?itemName=via-web-toolkit.jupyter-notebook-via) | Jupyter Notebook VIA | 0.0.1 | Offline Python snippets and practice examples for Jupyter Notebook and machine… |
 
 ## Data source
 
