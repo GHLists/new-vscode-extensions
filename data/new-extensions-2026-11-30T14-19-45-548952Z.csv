@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T13:40:08.797Z,chrab.scixref,chrab,SciX reference search,0.1.0,Find the paper of a selected citation such as 'Rab et al. (2020)' in SciX (NASA ADS)
+2026-11-30T13:42:09.167Z,muzicreations.how-much-longer,muzicreations,How Much Longer? for Claude Code,1.0.0,"See how long Claude Code will take on your prompt: a live road trip with an arrival time, ""time added"" notices, alerts when it needs you, and mini-games while you wait."
+2026-11-30T13:45:49.51Z,starstwinkle.chinese-but-microsoft,starstwinkle,Chinese But Microsoft (微软中文) Language Pack for Visual Studio Code,1.0.2,Language pack extension for Microsoft-style Chinese (zh-ms)
+2026-11-30T13:46:47.957Z,oak-db.oakdb,oak-db,OakDB,0.1.0,"OakDB's language: highlighting from its language server, for .oak files"
