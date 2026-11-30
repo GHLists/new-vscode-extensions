@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T01:27:09.57Z,aberrantengineering.aberration-theme,aberrantengineering,Aberration Theme,1.0.0,"Dark and light themes in the Aberrant Engineering palette: green-tinted cream, amber, orange and red, on calm blue-grey or cream backgrounds."
+2026-11-30T01:32:53.993Z,Brun0-V.open-nexys,Brun0-V,Open Nexys,0.5.1,"Build, check and program Digilent Nexys 2 (Spartan-3E) FPGA designs from VS Code: ISE or fully open-source backend, USB programming, Platform Flash, IP cores."
+2026-11-30T01:39:35.683Z,stag-lang.stag-lang,stag-lang,Stag Programming Language,0.1.0,"Syntax highlighting and Language Server (autocomplete, live diagnostics, hover, go-to-definition, formatting) for Stag (.stag)."
