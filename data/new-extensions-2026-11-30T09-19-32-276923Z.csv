@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T08:23:50.387Z,excubitor.vhdl-vxs,excubitor,VHDL Vivado XSim Simulation,1.3.0,"VS Code extension to compile, program and simulate AMD Vivado projects and to generate testbenches for vhdl entities. Vivado port of VHDL-QQS."
+2026-11-30T08:31:48.647Z,Lynxia.lynxia-bridge,Lynxia,Lynxia Bridge,1.1.2,"Lynxia SQLS-Datenbanken in VS Code: Anmeldung, Datenbank-Seite, Autovervollständigung, SQL-Terminal und Debugger."
+2026-11-30T08:42:22.37Z,DaryoushAlipourtirotir.django-toolkit,DaryoushAlipourtirotir,Django Toolkit,1.2.0,"Django from zero to production: project wizard, CRUD, login, uploads and REST API scaffolding, one-click manage.py commands, project doctor, explorer and 134 snippets."
+2026-11-30T08:51:04.47Z,leszekczajka.ibmi-ifs-git,leszekczajka,IFS Git for IBM i,0.3.0,Git Source Control for repositories cloned in the IFS on IBM i - runs git in PASE over the Code for IBM i SSH connection.
+2026-11-30T08:57:42.707Z,jaeseong09.nanuk-vscode,jaeseong09,Nanuk,0.1.0,Nanuk 스키마 파일의 문법 강조와 파일 아이콘을 제공합니다.
+2026-11-30T09:00:20.33Z,JiangXY98.markdown-editor-redirect,JiangXY98,Markdown Editor Redirect,0.1.2,Redirect newly opened Markdown text tabs to VS Code's built-in Markdown Editor.
+2026-11-30T09:03:29.973Z,gitflow-graph.gitflow-graph,gitflow-graph,GitFlow Graph,0.1.0,A visual Git workspace for VS Code.
+2026-11-30T09:10:52.477Z,GaetanoPaterno.slashdeck,GaetanoPaterno,SlashDeck,0.1.3,"Find the Claude Code slash commands of your project, your team's plugins and Claude Code itself: search them by what you want to do, see what they are for, copy or run them."

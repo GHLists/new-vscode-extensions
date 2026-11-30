@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 08:20 UTC
+## Latest list — 2026-11-30 09:19 UTC
 
-New extensions published between 2026-11-30 06:20 UTC and 2026-11-30 08:20 UTC.
+New extensions published between 2026-11-30 07:19 UTC and 2026-11-30 09:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T08-20-40-182081Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T09-19-32-276923Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 07:18:45 | [DeepakKN.90s-theme](https://marketplace.visualstudio.com/items?itemName=DeepakKN.90s-theme) | 90s Theme | 1.0.0 | Two original 1990s-inspired VS Code themes: a nostalgic light theme (90s Beige… |
-| 2026-11-30 07:21:24 | [hari-pry.pry-mcp](https://marketplace.visualstudio.com/items?itemName=hari-pry.pry-mcp) | Pry — browser MCP | 0.1.1 | Attach to the browser you are already signed into: inspect, intercept and repla… |
-| 2026-11-30 07:29:58 | [ph1p.yuhwa-vscode](https://marketplace.visualstudio.com/items?itemName=ph1p.yuhwa-vscode) | yuhwa | 1.0.0 | yuhwa diagrams in VS Code: highlighting, diagnostics, completion, hover, rename… |
-| 2026-11-30 07:32:20 | [paulbtw.agent-skill-insights](https://marketplace.visualstudio.com/items?itemName=paulbtw.agent-skill-insights) | Agent Skill Insights | 0.5.0 | Browse installed agent skills, estimate context tokens, and track skill invocat… |
-| 2026-11-30 07:32:27 | [afiskaai.afiskaai-code](https://marketplace.visualstudio.com/items?itemName=afiskaai.afiskaai-code) | AfiskaAI Code | 0.3.31 | AI software engineering agent by AfiskaAI for VS Code with Plan & Act workflows… |
-| 2026-11-30 07:44:48 | [wangboy91.droid-sidebar](https://marketplace.visualstudio.com/items?itemName=wangboy91.droid-sidebar) | Droid Sidebar | 0.1.1 | Codex-style native sidebar chat UI for Factory Droid CLI (unofficial). |
-| 2026-11-30 07:44:53 | [rajeshshrestha.tex-pdf-split](https://marketplace.visualstudio.com/items?itemName=rajeshshrestha.tex-pdf-split) | TeXLeaf – Overleaf Sync for VS Code | 0.5.4 | Edit LaTeX beside its PDF, jump between source and preview, and sync your proje… |
-| 2026-11-30 07:49:05 | [hussainak.siliconize-studio](https://marketplace.visualstudio.com/items?itemName=hussainak.siliconize-studio) | Siliconize Studio | 0.1.0 | Put trained ML models and Python functions on an FPGA: convert, check the hardw… |
-| 2026-11-30 07:56:28 | [yoshida-kd.refolio](https://marketplace.visualstudio.com/items?itemName=yoshida-kd.refolio) | Refolio | 0.1.0 | Turn scans of bound books into clean, searchable PDFs, without changing a glyph. |
-| 2026-11-30 08:07:40 | [webpascal.webpascal3](https://marketplace.visualstudio.com/items?itemName=webpascal.webpascal3) | WebPascal 3 | 0.0.1 | WebPascal 3 语法高亮、代码提示与开发辅助 |
+| 2026-11-30 08:23:50 | [excubitor.vhdl-vxs](https://marketplace.visualstudio.com/items?itemName=excubitor.vhdl-vxs) | VHDL Vivado XSim Simulation | 1.3.0 | VS Code extension to compile, program and simulate AMD Vivado projects and to g… |
+| 2026-11-30 08:31:48 | [Lynxia.lynxia-bridge](https://marketplace.visualstudio.com/items?itemName=Lynxia.lynxia-bridge) | Lynxia Bridge | 1.1.2 | Lynxia SQLS-Datenbanken in VS Code: Anmeldung, Datenbank-Seite, Autovervollstän… |
+| 2026-11-30 08:42:22 | [DaryoushAlipourtirotir.django-toolkit](https://marketplace.visualstudio.com/items?itemName=DaryoushAlipourtirotir.django-toolkit) | Django Toolkit | 1.2.0 | Django from zero to production: project wizard, CRUD, login, uploads and REST A… |
+| 2026-11-30 08:51:04 | [leszekczajka.ibmi-ifs-git](https://marketplace.visualstudio.com/items?itemName=leszekczajka.ibmi-ifs-git) | IFS Git for IBM i | 0.3.0 | Git Source Control for repositories cloned in the IFS on IBM i - runs git in PA… |
+| 2026-11-30 08:57:42 | [jaeseong09.nanuk-vscode](https://marketplace.visualstudio.com/items?itemName=jaeseong09.nanuk-vscode) | Nanuk | 0.1.0 | Nanuk 스키마 파일의 문법 강조와 파일 아이콘을 제공합니다. |
+| 2026-11-30 09:00:20 | [JiangXY98.markdown-editor-redirect](https://marketplace.visualstudio.com/items?itemName=JiangXY98.markdown-editor-redirect) | Markdown Editor Redirect | 0.1.2 | Redirect newly opened Markdown text tabs to VS Code's built-in Markdown Editor. |
+| 2026-11-30 09:03:29 | [gitflow-graph.gitflow-graph](https://marketplace.visualstudio.com/items?itemName=gitflow-graph.gitflow-graph) | GitFlow Graph | 0.1.0 | A visual Git workspace for VS Code. |
+| 2026-11-30 09:10:52 | [GaetanoPaterno.slashdeck](https://marketplace.visualstudio.com/items?itemName=GaetanoPaterno.slashdeck) | SlashDeck | 0.1.3 | Find the Claude Code slash commands of your project, your team's plugins and Cl… |
 
 ## Data source
 
