@@ -12,26 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 11:21 UTC
+## Latest list — 2026-11-30 12:21 UTC
 
-New extensions published between 2026-11-30 09:21 UTC and 2026-11-30 11:21 UTC.
+New extensions published between 2026-11-30 10:21 UTC and 2026-11-30 12:21 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T11-21-44-177903Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T12-21-27-459896Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 10:20:22 | [adam-wiacek-ch.studio-uml](https://marketplace.visualstudio.com/items?itemName=adam-wiacek-ch.studio-uml) | Studio UML | 0.0.1 | Visualize UML diagram files (.dfState, .dfPackage, .dfSequence, .dfClass) in VS… |
-| 2026-11-30 10:26:27 | [starstwinkle.st-code-screenshot](https://marketplace.visualstudio.com/items?itemName=starstwinkle.st-code-screenshot) | VsCode Code Screenshot | 1.1.15 | 把选中的代码一键生成漂亮的图片：中文界面，可复制到剪贴板或保存为 PNG / SVG。重点修复了同类插件复制、保存时偶发卡死以及「复制出来是源代码文本而不是图… |
-| 2026-11-30 10:31:20 | [ShunsukeF.chizu-mcp](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.chizu-mcp) | Chizu MCP - Codebase Map & Impact Traci… | 0.1.0 | Give Copilot Chat a compact codebase map, symbol ranges, bounded source reads,… |
-| 2026-11-30 10:35:34 | [ThaiCuongNguyen.aif-runner-node](https://marketplace.visualstudio.com/items?itemName=ThaiCuongNguyen.aif-runner-node) | AIF Runner Node | 0.14.2 | AIF Runner Network node: joins the network and runs AIF workflows headless whil… |
-| 2026-11-30 10:42:08 | [krislux.quick-sftp](https://marketplace.visualstudio.com/items?itemName=krislux.quick-sftp) | Quick SFTP | 2.0.0 | SFTP/FTP sync |
-| 2026-11-30 10:44:51 | [TarekTaamali.d365-form-scripts](https://marketplace.visualstudio.com/items?itemName=TarekTaamali.d365-form-scripts) | Form Scripts for Dynamics 365 | 0.1.3 | Set up Dynamics 365 / Power Apps form script projects (autocomplete, lint, form… |
-| 2026-11-30 10:51:33 | [streamlens.streamlens](https://marketplace.visualstudio.com/items?itemName=streamlens.streamlens) | StreamLens | 1.0.0 | Open source Kafka UI for VS Code — cluster management, topic browser, consumer… |
-| 2026-11-30 10:54:23 | [zZihan.evir](https://marketplace.visualstudio.com/items?itemName=zZihan.evir) | Evir — local-first AI agent (bring your… | 0.1.0 | A clean, local-first AI agent and assistant for VS Code. Ask about code or let… |
-| 2026-11-30 11:01:38 | [ConcreteWander.markdown-lecture](https://marketplace.visualstudio.com/items?itemName=ConcreteWander.markdown-lecture) | Markdown 讲义工具 | 0.6.4 | Markdown 讲义：题目子模块、折叠、分页、逐步展示和例题习题全文汇总。保留原生编辑器和 AI 补全。 |
-| 2026-11-30 11:09:28 | [mahorobalab.metatext-editor](https://marketplace.visualstudio.com/items?itemName=mahorobalab.metatext-editor) | MetaText Editor - CSV / TSV / JSONL / L… | 1.0.0 | Fast Text (CSV...) Grid-View editor & viewer (100k+ rows, 60fps) for CSV, TSV,… |
-| 2026-11-30 11:09:39 | [xt2357.clipfile-ssh](https://marketplace.visualstudio.com/items?itemName=xt2357.clipfile-ssh) | ClipFile SSH | 0.1.0 | Paste local files, folders and screenshots into a Remote-SSH workspace and inse… |
-| 2026-11-30 11:10:15 | [Devson1024.propdev](https://marketplace.visualstudio.com/items?itemName=Devson1024.propdev) | PropDev | 0.1.0 | View Windows-inspired filesystem properties for files and folders in the Explor… |
+| 2026-11-30 11:17:03 | [teilorbarcelos.git-stage-inverter](https://marketplace.visualstudio.com/items?itemName=teilorbarcelos.git-stage-inverter) | Git Stage Inverter | 0.4.0 | Invert staged and unstaged Git changes in one click, with per-file and per-hunk… |
+| 2026-11-30 11:34:29 | [dadi-tongtu.docfixer-pro](https://marketplace.visualstudio.com/items?itemName=dadi-tongtu.docfixer-pro) | docfixer pro | 1.1.0 | 工艺文档结构唯一入口：活动栏一棵树承载章节 / 格式问题 / 悬置段 / 本地批注，节点上直接改结构、一键修复、跳转。所有工艺文档统一按完整格式标准校验，不区… |
+| 2026-11-30 11:49:06 | [nihatcanco.couch-remote](https://marketplace.visualstudio.com/items?itemName=nihatcanco.couch-remote) | Couch Remote | 0.1.0 | Control Run & Debug and Source Control from your phone or another device: start… |
+| 2026-11-30 12:06:11 | [knockdata.objectexplorer](https://marketplace.visualstudio.com/items?itemName=knockdata.objectexplorer) | ObjectExplorer | 1.0.0 | Open CAD drawings, circuit boards, 3D models, databases, archives and over a th… |
 
 ## Data source
 

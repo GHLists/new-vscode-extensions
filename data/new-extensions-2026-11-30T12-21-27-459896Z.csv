@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T11:17:03.973Z,teilorbarcelos.git-stage-inverter,teilorbarcelos,Git Stage Inverter,0.4.0,"Invert staged and unstaged Git changes in one click, with per-file and per-hunk conflict resolution."
+2026-11-30T11:34:29.087Z,dadi-tongtu.docfixer-pro,dadi-tongtu,docfixer pro,1.1.0,工艺文档结构唯一入口：活动栏一棵树承载章节 / 格式问题 / 悬置段 / 本地批注，节点上直接改结构、一键修复、跳转。所有工艺文档统一按完整格式标准校验，不区分是否重构。仅对 YAML 头含合规 id/producer 的工艺文档校验与写入；其它 Markdown 只读，仅可查看结构与添加本地批注。已含全部标题编辑能力。
+2026-11-30T11:49:06.123Z,nihatcanco.couch-remote,nihatcanco,Couch Remote,0.1.0,"Control Run & Debug and Source Control from your phone or another device: start and step through debug sessions, review diffs, commit and push."
+2026-11-30T12:06:11.027Z,knockdata.objectexplorer,knockdata,ObjectExplorer,1.0.0,"Open CAD drawings, circuit boards, 3D models, databases, archives and over a thousand other formats inside VS Code."
