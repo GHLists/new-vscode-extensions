@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T10:20:22.19Z,adam-wiacek-ch.studio-uml,adam-wiacek-ch,Studio UML,0.0.1,"Visualize UML diagram files (.dfState, .dfPackage, .dfSequence, .dfClass) in VS Code with live preview, syntax highlighting, bidirectional navigation, and export. Supports the TogetherSolo project format."
+2026-11-30T10:26:27.513Z,starstwinkle.st-code-screenshot,starstwinkle,VsCode Code Screenshot,1.1.15,把选中的代码一键生成漂亮的图片：中文界面，可复制到剪贴板或保存为 PNG / SVG。重点修复了同类插件复制、保存时偶发卡死以及「复制出来是源代码文本而不是图片」的问题。
+2026-11-30T10:31:20.72Z,ShunsukeF.chizu-mcp,ShunsukeF,Chizu MCP - Codebase Map & Impact Tracing,0.1.0,"Give Copilot Chat a compact codebase map, symbol ranges, bounded source reads, and VS Code language-server caller trees before it edits your project."
+2026-11-30T10:35:34.77Z,ThaiCuongNguyen.aif-runner-node,ThaiCuongNguyen,AIF Runner Node,0.14.2,AIF Runner Network node: joins the network and runs AIF workflows headless while the seat is idle.
+2026-11-30T10:42:08.073Z,krislux.quick-sftp,krislux,Quick SFTP,2.0.0,SFTP/FTP sync
+2026-11-30T10:44:51.967Z,TarekTaamali.d365-form-scripts,TarekTaamali,Form Scripts for Dynamics 365,0.1.3,"Set up Dynamics 365 / Power Apps form script projects (autocomplete, lint, format on save), create starter form scripts, and use snippets."
+2026-11-30T10:51:33.57Z,streamlens.streamlens,streamlens,StreamLens,1.0.0,"Open source Kafka UI for VS Code — cluster management, topic browser, consumer groups, producer/consumer, schema registry and more."
+2026-11-30T10:54:23.393Z,zZihan.evir,zZihan,Evir — local-first AI agent (bring your own model),0.1.0,"A clean, local-first AI agent and assistant for VS Code. Ask about code or let Agent edit files and run commands in a trusted workspace — with any model: OpenAI, Anthropic, Gemini, OpenAI-compatible APIs or Ollama. Keys stay in SecretStorage; nothing goes through a middleman."
+2026-11-30T11:01:38.45Z,ConcreteWander.markdown-lecture,ConcreteWander,Markdown 讲义工具,0.6.4,Markdown 讲义：题目子模块、折叠、分页、逐步展示和例题习题全文汇总。保留原生编辑器和 AI 补全。
+2026-11-30T11:09:28.837Z,mahorobalab.metatext-editor,mahorobalab,MetaText Editor - CSV / TSV / JSONL / Log,1.0.0,"Fast Text (CSV...) Grid-View editor & viewer (100k+ rows, 60fps) for CSV, TSV, JSONL/NDJSON & logs with Git-friendly .metatext.jsonc styling, Shadow Git snapshots & .metatext.zip bundles."
+2026-11-30T11:09:39.633Z,xt2357.clipfile-ssh,xt2357,ClipFile SSH,0.1.0,"Paste local files, folders and screenshots into a Remote-SSH workspace and insert their paths in your editor or terminal."
+2026-11-30T11:10:15.227Z,Devson1024.propdev,Devson1024,PropDev,0.1.0,View Windows-inspired filesystem properties for files and folders in the Explorer.
