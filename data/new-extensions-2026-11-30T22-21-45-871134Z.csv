@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T21:16:16.143Z,tailcove.tailcove,tailcove,Tailcove,0.1.0,Production errors next to the code that raised them
+2026-11-30T21:38:41.917Z,SteveCreations.hdlwave,SteveCreations,HDLWave,0.1.12,Create and edit Unicode timing diagrams embedded in SystemVerilog comments.
+2026-11-30T21:47:14.033Z,SnippetCINE.cine-snippet-www,SnippetCINE,Cine Snippet WWW,0.0.1,"Snippets WWW (Spring Boot, Java, Thymeleaf) cho bài tập và thi giữa kỳ."
+2026-11-30T21:47:26.657Z,SnippetCINE.cine-snippet-ptgdud,SnippetCINE,Cine Snippet PTGDUD,0.0.1,"Snippets PTGDUD (React, React Router, Context) cho bài tập và thi giữa kỳ."
+2026-11-30T21:49:16.617Z,SnippetCINE.cine-snippet-htcnw,SnippetCINE,Cine Snippet HTCNW,0.0.1,"Snippets HTCNW (HTML, Bootstrap, jQuery) cho bài tập và thi giữa kỳ."
+2026-11-30T21:49:24.98Z,SnippetCINE.cine-snippet-cnm,SnippetCINE,Cine Snippet CNM,0.0.1,"Snippets CNM (Express, EJS, Multer, MongoDB) cho bài tập và thi giữa kỳ."
+2026-11-30T21:53:31.59Z,SteveCreations.hdltable,SteveCreations,HDLTable,0.0.2,"Create and edit Unicode tables in source comments, Markdown fences, and plain text."
+2026-11-30T21:57:05.097Z,dual-input.dualinput-profiles,dual-input,Dual Input Profiles,0.2.0,"Write Dual Input's aircraft profiles, with the profile builder's errors as you type, and each profile you save built into Dual Input's local folder for a test session."
+2026-11-30T22:01:09.773Z,Saropa.saropa-translate,Saropa,Saropa Translate,0.2.1,"Check, translate and review the translation files of the open project with a local model, keeping placeholders, plurals and markup intact."
+2026-11-30T22:08:54.63Z,BenyVK.fati,BenyVK,Fati,0.6.0,Syntax highlighting and snippets for the Fati web language (<?fati ... ?>)
+2026-11-30T22:13:03.973Z,DanielTaich.lemlib-auton-visualizer,DanielTaich,LemLib Auton Visualizer,0.2.0,"Plots the LemLib autonomous routines in your auton.cpp on a VEX field in a sidebar, in the style of path.jerry.io, with headings, timing and everything that happens between motions."
+2026-11-30T22:16:29.243Z,lilianmilan.gato-dancando,lilianmilan,Gato Dançando,0.0.1,Um gato aparece dançando para comemorar quando o seu build termina com sucesso.
