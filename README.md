@@ -12,25 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 04:18 UTC
+## Latest list — 2026-11-30 05:19 UTC
 
-New extensions published between 2026-11-30 02:18 UTC and 2026-11-30 04:18 UTC.
+New extensions published between 2026-11-30 03:19 UTC and 2026-11-30 05:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T04-18-58-634646Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T05-19-28-432338Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 03:18:19 | [usio0108.ai-agent-inspector](https://marketplace.visualstudio.com/items?itemName=usio0108.ai-agent-inspector) | AI Agent Inspector | 0.1.0 | Monitor local Codex and Claude Code sessions, context, quotas, subagents, and b… |
-| 2026-11-30 03:22:34 | [FlowSight.flowsight](https://marketplace.visualstudio.com/items?itemName=FlowSight.flowsight) | FlowSight — C/C++ Live Call & Callback… | 0.1.1 | Source Insight-style cursor-driven call graph, zero-build MCU/Linux/C++ implici… |
-| 2026-11-30 03:25:14 | [ShunsukeF.shitatame](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.shitatame) | Shitatame - Drift-Driven Basic Design S… | 0.1.0 | Detect specification drift from C#, TypeScript Zod, and SQL DDL, patch only aff… |
-| 2026-11-30 03:37:10 | [via-web-toolkit.via-web-toolkit](https://marketplace.visualstudio.com/items?itemName=via-web-toolkit.via-web-toolkit) | VIA Web Toolkit | 0.0.3 | Vietnamese annotated web practice templates |
-| 2026-11-30 03:37:29 | [ShunsukeF.yubisashi](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.yubisashi) | Yubisashi - Boundary Value & Zod Test S… | 0.1.0 | Point to exact TypeScript and Zod boundaries, inspect N-1, N, and N+1 expectati… |
-| 2026-11-30 03:37:55 | [sugomi-dev.prunr](https://marketplace.visualstudio.com/items?itemName=sugomi-dev.prunr) | prunr | 0.7.1 | Unused files, exports, types and dependencies in your Node.js project, as diagn… |
-| 2026-11-30 03:38:23 | [tock-im.tock-notebook](https://marketplace.visualstudio.com/items?itemName=tock-im.tock-notebook) | Tock 笔记本 | 0.1.1 | 在 VS Code 中打开 Tock 私人笔记本，编辑 Markdown 并保存到云端。 |
-| 2026-11-30 03:41:45 | [iliketocode2.owui-agent](https://marketplace.visualstudio.com/items?itemName=iliketocode2.owui-agent) | OWUI Agent | 0.4.0 | Autonomous coding agent that talks only to your self-hosted Open WebUI. |
-| 2026-11-30 03:49:29 | [linkbunny.linkbunny-exchange](https://marketplace.visualstudio.com/items?itemName=linkbunny.linkbunny-exchange) | LinkBunny Exchange MCP Server | 1.0.0 | Adds LinkBunny's local MCP server so Copilot agent mode can run contextual nofo… |
-| 2026-11-30 03:55:29 | [Crossly.crossly](https://marketplace.visualstudio.com/items?itemName=Crossly.crossly) | Crossly | 0.1.0 | Crossly automation recipes in VS Code: schema validation, "did you mean" diagno… |
-| 2026-11-30 03:58:07 | [rellik92j.open-in-office](https://marketplace.visualstudio.com/items?itemName=rellik92j.open-in-office) | Open in Office | 1.0.0 | Adds Open in Word, Open in Excel and Open in PowerPoint to the right-click menu… |
+| 2026-11-30 04:14:26 | [leeclza.framework-quick-setup](https://marketplace.visualstudio.com/items?itemName=leeclza.framework-quick-setup) | Framework Quick Setup | 0.3.0 | Create HTML/CSS/JS, Laravel, React, Vue, Next.js, Nuxt, Angular, SvelteKit, Exp… |
+| 2026-11-30 04:20:04 | [ShionMaker.env-sibling](https://marketplace.visualstudio.com/items?itemName=ShionMaker.env-sibling) | Env Sibling | 0.1.0 | See matching values, differing values, and missing template keys in the dotenv… |
+| 2026-11-30 04:20:49 | [via-web-toolkit.via-js-helper](https://marketplace.visualstudio.com/items?itemName=via-web-toolkit.via-js-helper) | VIA Boostrap 5 | 0.0.1 | Simple JavaScript regex snippets and Vietnamese quick reference. |
+| 2026-11-30 04:24:45 | [mpower-codeworks.dark-ice-lines](https://marketplace.visualstudio.com/items?itemName=mpower-codeworks.dark-ice-lines) | Dark Ice Lines for VS Code | 0.1.2 | Dark Ice Lines is a free, dark high-contrast VS Code color theme with a deep mi… |
+| 2026-11-30 05:03:36 | [r-spring.wyarden-monitor-3d](https://marketplace.visualstudio.com/items?itemName=r-spring.wyarden-monitor-3d) | Wyarden 3D Monitor | 0.5.4 | Watch live Claude Code, Codex, Grok Build and Antigravity activity across your… |
 
 ## Data source
 
