@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T06:20:37.93Z,AniruddhaDhibar.ani-syntaxslash,AniruddhaDhibar,AniSyntaxslash,1.2.0,"Self-contained AI coding specialists, Thompson Sampling RL router, workspace TF-IDF retriever, and AST security auditor inside VS Code."
+2026-11-30T06:25:23.97Z,ShunsukeF.shintoghi,ShunsukeF,Shintoghi - Structural Hallucination Guard,0.1.0,Detect structurally inconsistent AI-generated code by comparing each saved file with sibling files in the same folder.
+2026-11-30T06:37:56.19Z,MarliRukmana.omni-coder,MarliRukmana,Omni Coder,0.3.0,"Full agentic AI coding assistant — chat, tools, terminal, browser, MCP, checkpoints. Works with any OpenAI-compatible API."
+2026-11-30T06:45:22.41Z,fishtype.fish-type,fishtype,Fish Type,1.0.1,Type into the status bar without touching your code. Save with finish/boss keys. Custom hotkeys & save folder. Chinese IME supported.
+2026-11-30T06:56:19.997Z,CodeWithBrain.branch-explainer,CodeWithBrain,Branch Explainer,0.7.2,"See what your branch changed compared with the main branch, get every change explained in simple words by your local Claude Code, and track how much of it you understand."
+2026-11-30T07:05:03.397Z,bitno.bitno-spring-boot,bitno,Language Server for Spring Boot by Bitno,2026.11.66,"A private, fast Spring Boot configuration language server for VS Code"
+2026-11-30T07:05:16.547Z,bitno.bitno-spring-boot-pack,bitno,Bitno Pack for Spring Boot,2026.11.66,"Bitno's language servers for Spring Boot projects in one install: Spring Boot, Java, Gradle and Maven."
