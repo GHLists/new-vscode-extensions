@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T07:18:45.44Z,DeepakKN.90s-theme,DeepakKN,90s Theme,1.0.0,"Two original 1990s-inspired VS Code themes: a nostalgic light theme (90s Beige Theme) and a dark theme (90s Classic Macintosh Theme), both featuring vintage desktop aesthetics and balanced syntax highlighting."
+2026-11-30T07:21:24.34Z,hari-pry.pry-mcp,hari-pry,Pry — browser MCP,0.1.1,"Attach to the browser you are already signed into: inspect, intercept and replay network, cookies, storage and WebSockets. No extension in the browser, no bundled browser."
+2026-11-30T07:29:58.517Z,ph1p.yuhwa-vscode,ph1p,yuhwa,1.0.0,"yuhwa diagrams in VS Code: highlighting, diagnostics, completion, hover, rename and formatting."
+2026-11-30T07:32:20.94Z,paulbtw.agent-skill-insights,paulbtw,Agent Skill Insights,0.5.0,"Browse installed agent skills, estimate context tokens, and track skill invocations by project."
+2026-11-30T07:32:27.58Z,afiskaai.afiskaai-code,afiskaai,AfiskaAI Code,0.3.31,"AI software engineering agent by AfiskaAI for VS Code with Plan & Act workflows, Elara coding model, Remote Coding (ai.afiska.com/code), MCP tools, and checkpoints."
+2026-11-30T07:44:48.36Z,wangboy91.droid-sidebar,wangboy91,Droid Sidebar,0.1.1,Codex-style native sidebar chat UI for Factory Droid CLI (unofficial).
+2026-11-30T07:44:53.9Z,rajeshshrestha.tex-pdf-split,rajeshshrestha,TeXLeaf – Overleaf Sync for VS Code,0.5.4,"Edit LaTeX beside its PDF, jump between source and preview, and sync your project with Overleaf and GitHub."
+2026-11-30T07:49:05.233Z,hussainak.siliconize-studio,hussainak,Siliconize Studio,0.1.0,"Put trained ML models and Python functions on an FPGA: convert, check the hardware against the Python, see it as a schematic, and load it onto a board."
+2026-11-30T07:56:28.22Z,yoshida-kd.refolio,yoshida-kd,Refolio,0.1.0,"Turn scans of bound books into clean, searchable PDFs, without changing a glyph."
+2026-11-30T08:07:40.497Z,webpascal.webpascal3,webpascal,WebPascal 3,0.0.1,WebPascal 3 语法高亮、代码提示与开发辅助

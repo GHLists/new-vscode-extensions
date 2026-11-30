@@ -12,21 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 07:19 UTC
+## Latest list — 2026-11-30 08:20 UTC
 
-New extensions published between 2026-11-30 05:19 UTC and 2026-11-30 07:19 UTC.
+New extensions published between 2026-11-30 06:20 UTC and 2026-11-30 08:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T07-19-45-145327Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T08-20-40-182081Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 06:20:37 | [AniruddhaDhibar.ani-syntaxslash](https://marketplace.visualstudio.com/items?itemName=AniruddhaDhibar.ani-syntaxslash) | AniSyntaxslash | 1.2.0 | Self-contained AI coding specialists, Thompson Sampling RL router, workspace TF… |
-| 2026-11-30 06:25:23 | [ShunsukeF.shintoghi](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.shintoghi) | Shintoghi - Structural Hallucination Gu… | 0.1.0 | Detect structurally inconsistent AI-generated code by comparing each saved file… |
-| 2026-11-30 06:37:56 | [MarliRukmana.omni-coder](https://marketplace.visualstudio.com/items?itemName=MarliRukmana.omni-coder) | Omni Coder | 0.3.0 | Full agentic AI coding assistant — chat, tools, terminal, browser, MCP, checkpo… |
-| 2026-11-30 06:45:22 | [fishtype.fish-type](https://marketplace.visualstudio.com/items?itemName=fishtype.fish-type) | Fish Type | 1.0.1 | Type into the status bar without touching your code. Save with finish/boss keys… |
-| 2026-11-30 06:56:19 | [CodeWithBrain.branch-explainer](https://marketplace.visualstudio.com/items?itemName=CodeWithBrain.branch-explainer) | Branch Explainer | 0.7.2 | See what your branch changed compared with the main branch, get every change ex… |
-| 2026-11-30 07:05:03 | [bitno.bitno-spring-boot](https://marketplace.visualstudio.com/items?itemName=bitno.bitno-spring-boot) | Language Server for Spring Boot by Bitno | 2026.11.66 | A private, fast Spring Boot configuration language server for VS Code |
-| 2026-11-30 07:05:16 | [bitno.bitno-spring-boot-pack](https://marketplace.visualstudio.com/items?itemName=bitno.bitno-spring-boot-pack) | Bitno Pack for Spring Boot | 2026.11.66 | Bitno's language servers for Spring Boot projects in one install: Spring Boot,… |
+| 2026-11-30 07:18:45 | [DeepakKN.90s-theme](https://marketplace.visualstudio.com/items?itemName=DeepakKN.90s-theme) | 90s Theme | 1.0.0 | Two original 1990s-inspired VS Code themes: a nostalgic light theme (90s Beige… |
+| 2026-11-30 07:21:24 | [hari-pry.pry-mcp](https://marketplace.visualstudio.com/items?itemName=hari-pry.pry-mcp) | Pry — browser MCP | 0.1.1 | Attach to the browser you are already signed into: inspect, intercept and repla… |
+| 2026-11-30 07:29:58 | [ph1p.yuhwa-vscode](https://marketplace.visualstudio.com/items?itemName=ph1p.yuhwa-vscode) | yuhwa | 1.0.0 | yuhwa diagrams in VS Code: highlighting, diagnostics, completion, hover, rename… |
+| 2026-11-30 07:32:20 | [paulbtw.agent-skill-insights](https://marketplace.visualstudio.com/items?itemName=paulbtw.agent-skill-insights) | Agent Skill Insights | 0.5.0 | Browse installed agent skills, estimate context tokens, and track skill invocat… |
+| 2026-11-30 07:32:27 | [afiskaai.afiskaai-code](https://marketplace.visualstudio.com/items?itemName=afiskaai.afiskaai-code) | AfiskaAI Code | 0.3.31 | AI software engineering agent by AfiskaAI for VS Code with Plan & Act workflows… |
+| 2026-11-30 07:44:48 | [wangboy91.droid-sidebar](https://marketplace.visualstudio.com/items?itemName=wangboy91.droid-sidebar) | Droid Sidebar | 0.1.1 | Codex-style native sidebar chat UI for Factory Droid CLI (unofficial). |
+| 2026-11-30 07:44:53 | [rajeshshrestha.tex-pdf-split](https://marketplace.visualstudio.com/items?itemName=rajeshshrestha.tex-pdf-split) | TeXLeaf – Overleaf Sync for VS Code | 0.5.4 | Edit LaTeX beside its PDF, jump between source and preview, and sync your proje… |
+| 2026-11-30 07:49:05 | [hussainak.siliconize-studio](https://marketplace.visualstudio.com/items?itemName=hussainak.siliconize-studio) | Siliconize Studio | 0.1.0 | Put trained ML models and Python functions on an FPGA: convert, check the hardw… |
+| 2026-11-30 07:56:28 | [yoshida-kd.refolio](https://marketplace.visualstudio.com/items?itemName=yoshida-kd.refolio) | Refolio | 0.1.0 | Turn scans of bound books into clean, searchable PDFs, without changing a glyph. |
+| 2026-11-30 08:07:40 | [webpascal.webpascal3](https://marketplace.visualstudio.com/items?itemName=webpascal.webpascal3) | WebPascal 3 | 0.0.1 | WebPascal 3 语法高亮、代码提示与开发辅助 |
 
 ## Data source
 
