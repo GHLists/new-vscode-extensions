@@ -12,19 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 00:20 UTC
+## Latest list — 2026-11-30 01:19 UTC
 
-New extensions published between 2026-11-29 22:20 UTC and 2026-11-30 00:20 UTC.
+New extensions published between 2026-11-29 23:19 UTC and 2026-11-30 01:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T00-20-14-903073Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T01-19-41-12349Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 23:15:13 | [thisnamespace.retro-ledger](https://marketplace.visualstudio.com/items?itemName=thisnamespace.retro-ledger) | Retro Ledger | 0.1.0 | See which rules your coding agent's retros added, whether they helped, and what… |
-| 2026-11-29 23:27:32 | [webpascal.webpascal](https://marketplace.visualstudio.com/items?itemName=webpascal.webpascal) | WebPascal 5 | 0.0.3 | WebPascal 5 语法高亮、代码提示与开发辅助 |
-| 2026-11-29 23:33:44 | [MuizZer07.bio-steward](https://marketplace.visualstudio.com/items?itemName=MuizZer07.bio-steward) | Bio-STEWARD | 1.0.2 | See the Bio-STEWARD check verdict, results and rule explanations of a computati… |
-| 2026-11-29 23:58:08 | [aurorawarp.readaloud-vscode](https://marketplace.visualstudio.com/items?itemName=aurorawarp.readaloud-vscode) | Readout: Smart Spoken Summaries for Cla… | 0.2.2 | Hear a short, smart summary of every Claude Code reply in a local voice. Choose… |
-| 2026-11-30 00:11:12 | [vini-cio.claude-agent-viewer](https://marketplace.visualstudio.com/items?itemName=vini-cio.claude-agent-viewer) | Claude Agent Viewer | 0.3.0 | Watch Claude Code work, live: each agent is an animated robot, tool calls pop o… |
+| 2026-11-30 00:25:11 | [RhinoLang.rhino-lang](https://marketplace.visualstudio.com/items?itemName=RhinoLang.rhino-lang) | Rhino Language | 1.0.0 | Syntax highlighting for the Rhino programming language |
+| 2026-11-30 00:28:40 | [SolomonSeif.seiftex](https://marketplace.visualstudio.com/items?itemName=SolomonSeif.seiftex) | SEIFTeX | 0.0.1 | Swift Editing and Integration For .TeX |
+| 2026-11-30 00:43:09 | [YogendraBundela.codetidy](https://marketplace.visualstudio.com/items?itemName=YogendraBundela.codetidy) | CodeTidy AI | 0.1.1 | Comment, format and lint your code with AI: Claude, a VS Code built-in model, o… |
+| 2026-11-30 00:49:58 | [paroppadiyan.quillspec](https://marketplace.visualstudio.com/items?itemName=paroppadiyan.quillspec) | Quillspec — OpenAPI Studio & Local API… | 0.0.1 | Private OpenAPI editor and visualizer. Edit, map and compare API specs inside V… |
+| 2026-11-30 00:58:13 | [cacherefresh.ai-paladin](https://marketplace.visualstudio.com/items?itemName=cacherefresh.ai-paladin) | ℂacheℝefresh's AI-Paladin | 0.4.0 | Chat with your on-prem AI-Paladin router from the VS Code side bar, review the… |
+| 2026-11-30 01:11:21 | [MohammedMujahid.codebrain-chat](https://marketplace.visualstudio.com/items?itemName=MohammedMujahid.codebrain-chat) | Codebrain — Understand Your Code | 0.1.0 | Ask questions about your project in plain English, right inside VS Code. |
+| 2026-11-30 01:13:33 | [lynicis.ferrite-theme](https://marketplace.visualstudio.com/items?itemName=lynicis.ferrite-theme) | Ferrite | 0.1.0 | A neutral grey-on-black theme with color reserved for meaning. Dark and light v… |
 
 ## Data source
 
