@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T03:18:19.947Z,usio0108.ai-agent-inspector,usio0108,AI Agent Inspector,0.1.0,"Monitor local Codex and Claude Code sessions, context, quotas, subagents, and background tasks in VS Code."
+2026-11-30T03:22:34.563Z,FlowSight.flowsight,FlowSight,FlowSight — C/C++ Live Call & Callback Lens,0.1.1,"Source Insight-style cursor-driven call graph, zero-build MCU/Linux/C++ implicit callback stitching, worst-case stack (WCS) analysis, and porting boundary extractor."
+2026-11-30T03:25:14.98Z,ShunsukeF.shitatame,ShunsukeF,Shitatame - Drift-Driven Basic Design Sync,0.1.0,"Detect specification drift from C#, TypeScript Zod, and SQL DDL, patch only affected basic-design documents, and export a complete bundle on demand."
+2026-11-30T03:37:10.757Z,via-web-toolkit.via-web-toolkit,via-web-toolkit,VIA Web Toolkit,0.0.3,Vietnamese annotated web practice templates
+2026-11-30T03:37:29.183Z,ShunsukeF.yubisashi,ShunsukeF,Yubisashi - Boundary Value & Zod Test Sniper,0.1.0,"Point to exact TypeScript and Zod boundaries, inspect N-1, N, and N+1 expectations, and copy focused Vitest boundary scaffolds without guessing values."
+2026-11-30T03:37:55.39Z,sugomi-dev.prunr,sugomi-dev,prunr,0.7.1,"Unused files, exports, types and dependencies in your Node.js project, as diagnostics with quick fixes. CommonJS, ES modules and TypeScript."
+2026-11-30T03:38:23.647Z,tock-im.tock-notebook,tock-im,Tock 笔记本,0.1.1,在 VS Code 中打开 Tock 私人笔记本，编辑 Markdown 并保存到云端。
+2026-11-30T03:41:45.93Z,iliketocode2.owui-agent,iliketocode2,OWUI Agent,0.4.0,Autonomous coding agent that talks only to your self-hosted Open WebUI.
+2026-11-30T03:49:29.263Z,linkbunny.linkbunny-exchange,linkbunny,LinkBunny Exchange MCP Server,1.0.0,"Adds LinkBunny's local MCP server so Copilot agent mode can run contextual nofollow link exchanges for sites you control, one approved action at a time."
+2026-11-30T03:55:29.083Z,Crossly.crossly,Crossly,Crossly,0.1.0,"Crossly automation recipes in VS Code: schema validation, ""did you mean"" diagnostics, hover docs for every trigger, condition and action, and snippets."
+2026-11-30T03:58:07.103Z,rellik92j.open-in-office,rellik92j,Open in Office,1.0.0,"Adds Open in Word, Open in Excel and Open in PowerPoint to the right-click menus for Office files in the Explorer and on editor tabs."
