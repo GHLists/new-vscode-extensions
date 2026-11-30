@@ -12,22 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 09:19 UTC
+## Latest list — 2026-11-30 10:19 UTC
 
-New extensions published between 2026-11-30 07:19 UTC and 2026-11-30 09:19 UTC.
+New extensions published between 2026-11-30 08:19 UTC and 2026-11-30 10:19 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T09-19-32-276923Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T10-19-42-656733Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 08:23:50 | [excubitor.vhdl-vxs](https://marketplace.visualstudio.com/items?itemName=excubitor.vhdl-vxs) | VHDL Vivado XSim Simulation | 1.3.0 | VS Code extension to compile, program and simulate AMD Vivado projects and to g… |
-| 2026-11-30 08:31:48 | [Lynxia.lynxia-bridge](https://marketplace.visualstudio.com/items?itemName=Lynxia.lynxia-bridge) | Lynxia Bridge | 1.1.2 | Lynxia SQLS-Datenbanken in VS Code: Anmeldung, Datenbank-Seite, Autovervollstän… |
-| 2026-11-30 08:42:22 | [DaryoushAlipourtirotir.django-toolkit](https://marketplace.visualstudio.com/items?itemName=DaryoushAlipourtirotir.django-toolkit) | Django Toolkit | 1.2.0 | Django from zero to production: project wizard, CRUD, login, uploads and REST A… |
-| 2026-11-30 08:51:04 | [leszekczajka.ibmi-ifs-git](https://marketplace.visualstudio.com/items?itemName=leszekczajka.ibmi-ifs-git) | IFS Git for IBM i | 0.3.0 | Git Source Control for repositories cloned in the IFS on IBM i - runs git in PA… |
-| 2026-11-30 08:57:42 | [jaeseong09.nanuk-vscode](https://marketplace.visualstudio.com/items?itemName=jaeseong09.nanuk-vscode) | Nanuk | 0.1.0 | Nanuk 스키마 파일의 문법 강조와 파일 아이콘을 제공합니다. |
-| 2026-11-30 09:00:20 | [JiangXY98.markdown-editor-redirect](https://marketplace.visualstudio.com/items?itemName=JiangXY98.markdown-editor-redirect) | Markdown Editor Redirect | 0.1.2 | Redirect newly opened Markdown text tabs to VS Code's built-in Markdown Editor. |
-| 2026-11-30 09:03:29 | [gitflow-graph.gitflow-graph](https://marketplace.visualstudio.com/items?itemName=gitflow-graph.gitflow-graph) | GitFlow Graph | 0.1.0 | A visual Git workspace for VS Code. |
-| 2026-11-30 09:10:52 | [GaetanoPaterno.slashdeck](https://marketplace.visualstudio.com/items?itemName=GaetanoPaterno.slashdeck) | SlashDeck | 0.1.3 | Find the Claude Code slash commands of your project, your team's plugins and Cl… |
+| 2026-11-30 09:19:01 | [jayaswalprateek.atelier-file-label](https://marketplace.visualstudio.com/items?itemName=jayaswalprateek.atelier-file-label) | Atelier File Label | 0.1.0 | Status bar items for layouts without tabs or a title bar: the active editor's n… |
+| 2026-11-30 09:23:31 | [twos.vscode-opencode-chat](https://marketplace.visualstudio.com/items?itemName=twos.vscode-opencode-chat) | OpenCode Local Chat | 1.0.0 | Chat interface for a local OpenCode server (opencode serve) with streaming, ses… |
+| 2026-11-30 09:31:29 | [aria-tech.c-infinity](https://marketplace.visualstudio.com/items?itemName=aria-tech.c-infinity) | C Infinity | 0.2.1 | C Infinity language support with compiler diagnostics and native Windows x64 bu… |
+| 2026-11-30 09:31:36 | [devenvmanager.cann-resource-monitor](https://marketplace.visualstudio.com/items?itemName=devenvmanager.cann-resource-monitor) | CANN Resource Monitor | 0.0.2 | Displays current CPU usage, memory/disk consumption |
+| 2026-11-30 09:41:07 | [ai-commit-assistant.git-commit-assistant-ai](https://marketplace.visualstudio.com/items?itemName=ai-commit-assistant.git-commit-assistant-ai) | AI 提交助手 | 0.0.1 | 根据 Git 变更，用你配置的 OpenAI 兼容接口生成 commit message，并直接填入 Source Control 的提交输入框。 |
+| 2026-11-30 09:54:58 | [zZihan.statusbar-novel-reader](https://marketplace.visualstudio.com/items?itemName=zZihan.statusbar-novel-reader) | Novel Reader — read novels in the statu… | 0.6.1 | A quiet, stealthy novel reader for VS Code: a tiny status bar item becomes one… |
 
 ## Data source
 

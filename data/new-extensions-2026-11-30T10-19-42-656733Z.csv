@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T09:19:01.153Z,jayaswalprateek.atelier-file-label,jayaswalprateek,Atelier File Label,0.1.0,"Status bar items for layouts without tabs or a title bar: the active editor's name with the git colors and badges a tab shows, lines added and removed since the last commit, and the workspace name."
+2026-11-30T09:23:31.947Z,twos.vscode-opencode-chat,twos,OpenCode Local Chat,1.0.0,"Chat interface for a local OpenCode server (opencode serve) with streaming, sessions, context attachments and permission approval."
+2026-11-30T09:31:29.783Z,aria-tech.c-infinity,aria-tech,C Infinity,0.2.1,C Infinity language support with compiler diagnostics and native Windows x64 builds.
+2026-11-30T09:31:36.953Z,devenvmanager.cann-resource-monitor,devenvmanager,CANN Resource Monitor,0.0.2,"Displays current CPU usage, memory/disk consumption"
+2026-11-30T09:41:07.387Z,ai-commit-assistant.git-commit-assistant-ai,ai-commit-assistant,AI 提交助手,0.0.1,根据 Git 变更，用你配置的 OpenAI 兼容接口生成 commit message，并直接填入 Source Control 的提交输入框。
+2026-11-30T09:54:58.45Z,zZihan.statusbar-novel-reader,zZihan,Novel Reader — read novels in the status bar,0.6.1,"A quiet, stealthy novel reader for VS Code: a tiny status bar item becomes one line of text, ↑↓ to turn pages, auto-hides when idle. Disguised reader window, online book sources, AI assistant, reading stats."
