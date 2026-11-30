@@ -12,19 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 23:19 UTC
+## Latest list — 2026-11-30 00:20 UTC
 
-New extensions published between 2026-11-29 21:19 UTC and 2026-11-29 23:19 UTC.
+New extensions published between 2026-11-29 22:20 UTC and 2026-11-30 00:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-29T23-19-21-979311Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T00-20-14-903073Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-29 22:18:08 | [RoccoCaruso.markdown-viewer-plus](https://marketplace.visualstudio.com/items?itemName=RoccoCaruso.markdown-viewer-plus) | Markdown Viewer - Mermaid, MathJax, TOC… | 1.2.0 | Fast, private and offline Markdown viewer: Mermaid diagrams, MathJax formulas,… |
-| 2026-11-29 22:36:29 | [JJCookieLabs.lumino-syntax](https://marketplace.visualstudio.com/items?itemName=JJCookieLabs.lumino-syntax) | Lumino Language | 2.1.1 | Language support, syntax checking and integrated execution for Lumino 2.1 (.lmn… |
-| 2026-11-29 22:45:15 | [Patu.Shadertoy-VSC](https://marketplace.visualstudio.com/items?itemName=Patu.Shadertoy-VSC) | ShaderToy-VSCode | 0.2.0 | Edit Shadertoy shaders directly in VS Code with live browser preview and two-wa… |
-| 2026-11-29 23:03:18 | [pouyashahrdami.tracedeck-vscode](https://marketplace.visualstudio.com/items?itemName=pouyashahrdami.tracedeck-vscode) | TraceDeck | 0.1.1 | Zero-API-key codebase intelligence: Hover, CodeLens, interactive call-graph & f… |
-| 2026-11-29 23:14:44 | [RoginFarrer.cli-lint](https://marketplace.visualstudio.com/items?itemName=RoginFarrer.cli-lint) | CLI Lint | 0.1.0 | Wire any command-line linter into VS Code diagnostics. Inspired by nvim-lint. |
+| 2026-11-29 23:15:13 | [thisnamespace.retro-ledger](https://marketplace.visualstudio.com/items?itemName=thisnamespace.retro-ledger) | Retro Ledger | 0.1.0 | See which rules your coding agent's retros added, whether they helped, and what… |
+| 2026-11-29 23:27:32 | [webpascal.webpascal](https://marketplace.visualstudio.com/items?itemName=webpascal.webpascal) | WebPascal 5 | 0.0.3 | WebPascal 5 语法高亮、代码提示与开发辅助 |
+| 2026-11-29 23:33:44 | [MuizZer07.bio-steward](https://marketplace.visualstudio.com/items?itemName=MuizZer07.bio-steward) | Bio-STEWARD | 1.0.2 | See the Bio-STEWARD check verdict, results and rule explanations of a computati… |
+| 2026-11-29 23:58:08 | [aurorawarp.readaloud-vscode](https://marketplace.visualstudio.com/items?itemName=aurorawarp.readaloud-vscode) | Readout: Smart Spoken Summaries for Cla… | 0.2.2 | Hear a short, smart summary of every Claude Code reply in a local voice. Choose… |
+| 2026-11-30 00:11:12 | [vini-cio.claude-agent-viewer](https://marketplace.visualstudio.com/items?itemName=vini-cio.claude-agent-viewer) | Claude Agent Viewer | 0.3.0 | Watch Claude Code work, live: each agent is an animated robot, tool calls pop o… |
 
 ## Data source
 
