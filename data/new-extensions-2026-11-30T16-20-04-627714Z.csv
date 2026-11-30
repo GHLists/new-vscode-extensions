@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T15:24:59.783Z,meyverick.pi-sidekick,meyverick,Pi Sidekick,0.2.0,Session and extension sidebar for the pi coding agent
+2026-11-30T15:29:03.987Z,repoguard-nudge.repoguard-nudge,repoguard-nudge,RepoGuard-Nudge,0.1.0,Contenção por padrão de repositórios externos com liberação informada por análise estática.
+2026-11-30T15:29:31.4Z,embedded-tools.embedded-map-viewer,embedded-tools,Embedded Map Viewer,0.1.0,"Offline, zero-dependency visual analyzer for ARMCC/ARMCLANG and GNU LD firmware map files: whole-chip flash map, page heatmap, treemap, icicle, charts, diff and source navigation."
+2026-11-30T15:33:49.7Z,rvben.teams-companion,rvben,Teams Companion,0.1.6,"Read Microsoft Teams chats, find conversations, and reply from a VS Code editor tab."
+2026-11-30T15:35:17.467Z,uzankhan.axiom-language,uzankhan,Axiom Language Support,0.1.0,AI-native programming language syntax highlighting and snippets for Axiom (.ax)
+2026-11-30T15:44:37.48Z,irsooti.opencode-models,irsooti,OpenCode Models,0.3.0,"Use every model you configured in OpenCode (providers, plugins, stored keys) from VS Code chat, with streaming, tool calling and context-window usage."
+2026-11-30T15:49:20.163Z,j-lootens.patisserie,j-lootens,Patisserie,0.0.16,Manage Pi sessions
+2026-11-30T15:52:39.623Z,wzy-777.friendly-explorer,wzy-777,Friendly Image Explorer,1.2.3,"Improve image browsing experience, especially for remote development."
+2026-11-30T15:55:39.247Z,arjmath.remmy-vscode,arjmath,Remmy — Your Code's Living Memory,0.1.0,"Highlight @rmy[type:id] code comments linked to rich .remmy/ context docs (decisions, warnings, external dependencies, deprecated, TODOs, investigations)."
+2026-11-30T16:03:26.63Z,PolyTestPolySearch.PolyTestSearch,PolyTestPolySearch,Poly Search Ranking Test,0.0.1,Poly Search Ranking Test.
+2026-11-30T16:06:33.967Z,nowak-development.endpoint-dark,nowak-development,Endpoint Dark,0.4.0,"A dark theme with cool graphite surfaces and a single warm ember accent, plus matching file icons and product icons. Broad syntax highlighting for web, systems languages, scripts and config formats."
+2026-11-30T16:08:03.123Z,noirmoon.git-progress,noirmoon,Git Progress,0.2.0,"Commit, push and pull with live progress: percent, transfer rate, ETA, current hook, and streamed git output."

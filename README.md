@@ -12,28 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 15:21 UTC
+## Latest list — 2026-11-30 16:20 UTC
 
-New extensions published between 2026-11-30 13:21 UTC and 2026-11-30 15:21 UTC.
+New extensions published between 2026-11-30 14:20 UTC and 2026-11-30 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T15-21-49-087247Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T16-20-04-627714Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 14:17:25 | [jerichojademadolid.code-ng-kadiliman](https://marketplace.visualstudio.com/items?itemName=jerichojademadolid.code-ng-kadiliman) | Code ng Kadiliman | 0.2.0 | A Philippine mythology-inspired arcade shooter that runs inside Visual Studio C… |
-| 2026-11-30 14:18:34 | [Cognix.volar-code](https://marketplace.visualstudio.com/items?itemName=Cognix.volar-code) | Volar Code | 0.1.0 | Volar's coding agent: it reads, writes and fixes the code in your project, bill… |
-| 2026-11-30 14:22:09 | [ranvier.ranvier-fsharp](https://marketplace.visualstudio.com/items?itemName=ranvier.ranvier-fsharp) | Ranvier for F# | 0.1.0 | The Ranvier reactive graph of your F# code, drawn and searchable: an interactiv… |
-| 2026-11-30 14:25:13 | [DeepakKN.vivid-and-prism](https://marketplace.visualstudio.com/items?itemName=DeepakKN.vivid-and-prism) | Beige & Prism Themes | 1.0.2 | Two contrast-crafted VS Code themes: 90s Beige (warm retro light) and Prism Dar… |
-| 2026-11-30 14:27:39 | [veltrix-engine.veltrix-jvscript](https://marketplace.visualstudio.com/items?itemName=veltrix-engine.veltrix-jvscript) | Veltrix JVScript | 1.0.0 | Syntax highlighting, completions, diagnostics, formatting, and snippets for Vel… |
-| 2026-11-30 14:28:01 | [FlorianHunecke.tenslate](https://marketplace.visualstudio.com/items?itemName=FlorianHunecke.tenslate) | TenSlate | 0.1.11 | Draw tensor networks, contract indices, and connect equations and experiment re… |
-| 2026-11-30 14:29:36 | [mohamedmagdy.review-handoff](https://marketplace.visualstudio.com/items?itemName=mohamedmagdy.review-handoff) | Review Handoff | 0.4.0 | Review code like a pull request, right in VS Code, then copy every comment with… |
-| 2026-11-30 14:32:45 | [knowlesy.vscode-filedetails](https://marketplace.visualstudio.com/items?itemName=knowlesy.vscode-filedetails) | File Details | 0.2.2 | Finder-style 'Get Info' details for the selected file, in a Details panel along… |
-| 2026-11-30 14:41:51 | [Mommy-Of-Light.python-smart-docstrings](https://marketplace.visualstudio.com/items?itemName=Mommy-Of-Light.python-smart-docstrings) | Python Smart Docstrings | 1.0.3 | Automatically generates function and class docstrings |
-| 2026-11-30 14:41:54 | [zeter.dioxus-css-peek](https://marketplace.visualstudio.com/items?itemName=zeter.dioxus-css-peek) | Dioxus CSS Peek | 0.1.0 | Peek, go to definition, hover preview, and autocomplete CSS/SCSS/Less selectors… |
-| 2026-11-30 14:43:53 | [Godrix.keymaker](https://marketplace.visualstudio.com/items?itemName=Godrix.keymaker) | Keymaker — Agent Change Graph | 0.1.0 | Visualize the files and code points an AI agent changed in your project, and ho… |
-| 2026-11-30 14:49:29 | [employee-agents.employee-agents-ide](https://marketplace.visualstudio.com/items?itemName=employee-agents.employee-agents-ide) | Employee Agents | 0.1.0 | Collaborate with your Employee Agents AI teammates directly inside Visual Studi… |
-| 2026-11-30 15:03:22 | [smith89k.claude-away-connector](https://marketplace.visualstudio.com/items?itemName=smith89k.claude-away-connector) | Claude Away Connector | 1.0.0 | Give each VS Code or Antigravity window its own Claude account, see your Claude… |
-| 2026-11-30 15:04:28 | [localtools-studio.localtools-datasheet](https://marketplace.visualstudio.com/items?itemName=localtools-studio.localtools-datasheet) | LocalTools DataSheet — CSV & JSON Table… | 1.0.0 | 100% offline CSV, TSV & JSON interactive table viewer with search, sorting, ded… |
+| 2026-11-30 15:24:59 | [meyverick.pi-sidekick](https://marketplace.visualstudio.com/items?itemName=meyverick.pi-sidekick) | Pi Sidekick | 0.2.0 | Session and extension sidebar for the pi coding agent |
+| 2026-11-30 15:29:03 | [repoguard-nudge.repoguard-nudge](https://marketplace.visualstudio.com/items?itemName=repoguard-nudge.repoguard-nudge) | RepoGuard-Nudge | 0.1.0 | Contenção por padrão de repositórios externos com liberação informada por análi… |
+| 2026-11-30 15:29:31 | [embedded-tools.embedded-map-viewer](https://marketplace.visualstudio.com/items?itemName=embedded-tools.embedded-map-viewer) | Embedded Map Viewer | 0.1.0 | Offline, zero-dependency visual analyzer for ARMCC/ARMCLANG and GNU LD firmware… |
+| 2026-11-30 15:33:49 | [rvben.teams-companion](https://marketplace.visualstudio.com/items?itemName=rvben.teams-companion) | Teams Companion | 0.1.6 | Read Microsoft Teams chats, find conversations, and reply from a VS Code editor… |
+| 2026-11-30 15:35:17 | [uzankhan.axiom-language](https://marketplace.visualstudio.com/items?itemName=uzankhan.axiom-language) | Axiom Language Support | 0.1.0 | AI-native programming language syntax highlighting and snippets for Axiom (.ax) |
+| 2026-11-30 15:44:37 | [irsooti.opencode-models](https://marketplace.visualstudio.com/items?itemName=irsooti.opencode-models) | OpenCode Models | 0.3.0 | Use every model you configured in OpenCode (providers, plugins, stored keys) fr… |
+| 2026-11-30 15:49:20 | [j-lootens.patisserie](https://marketplace.visualstudio.com/items?itemName=j-lootens.patisserie) | Patisserie | 0.0.16 | Manage Pi sessions |
+| 2026-11-30 15:52:39 | [wzy-777.friendly-explorer](https://marketplace.visualstudio.com/items?itemName=wzy-777.friendly-explorer) | Friendly Image Explorer | 1.2.3 | Improve image browsing experience, especially for remote development. |
+| 2026-11-30 15:55:39 | [arjmath.remmy-vscode](https://marketplace.visualstudio.com/items?itemName=arjmath.remmy-vscode) | Remmy — Your Code's Living Memory | 0.1.0 | Highlight @rmy[type:id] code comments linked to rich .remmy/ context docs (deci… |
+| 2026-11-30 16:03:26 | [PolyTestPolySearch.PolyTestSearch](https://marketplace.visualstudio.com/items?itemName=PolyTestPolySearch.PolyTestSearch) | Poly Search Ranking Test | 0.0.1 | Poly Search Ranking Test. |
+| 2026-11-30 16:06:33 | [nowak-development.endpoint-dark](https://marketplace.visualstudio.com/items?itemName=nowak-development.endpoint-dark) | Endpoint Dark | 0.4.0 | A dark theme with cool graphite surfaces and a single warm ember accent, plus m… |
+| 2026-11-30 16:08:03 | [noirmoon.git-progress](https://marketplace.visualstudio.com/items?itemName=noirmoon.git-progress) | Git Progress | 0.2.0 | Commit, push and pull with live progress: percent, transfer rate, ETA, current… |
 
 ## Data source
 
