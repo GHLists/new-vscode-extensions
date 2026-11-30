@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T05:28:56.253Z,milanKatira.querydig,milanKatira,querydig: N+1 & Slow Query Finder,0.1.1,"Find N+1, unbounded and index-hostile database queries as you type. Prisma, Drizzle, Supabase, Mongoose, Django, SQLAlchemy, Rails, Laravel, Spring Data, GORM and raw SQL in JS/TS, Python, Go, Java, Ruby and PHP."
+2026-11-30T05:54:49.007Z,amalkali.scopediff,amalkali,ScopeDiff,1.0.0,Verify workspace changes against an approved file scope with the ScopeDiff CLI.
+2026-11-30T05:57:13.63Z,pixelforge-studio.snapcode-studio,pixelforge-studio,SnapCode Studio — Code Screenshots,0.2.0,"Turn selected code into beautiful, theme-accurate screenshots. One shortcut, straight to your clipboard."
+2026-11-30T05:57:45.647Z,icebear-py.quotapool,icebear-py,QuotaPool,0.11.0,"Out of Claude Code usage? Borrow a teammate's. QuotaPool lets someone share part of their Claude Code limit with you from VS Code: Claude works on a sandboxed copy of your project on their machine, and its changes land in yours."
+2026-11-30T06:13:56.583Z,meaoox.deploypilot,meaoox,DeployPilot — SFTP/FTP Deployment,0.3.12,"A smooth SFTP/FTP deployment cockpit for VS Code: push, pull, sync and compare files, auto-deploy on save, browse and edit remote files, with live progress and parallel transfers."

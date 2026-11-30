@@ -12,19 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 05:19 UTC
+## Latest list — 2026-11-30 06:20 UTC
 
-New extensions published between 2026-11-30 03:19 UTC and 2026-11-30 05:19 UTC.
+New extensions published between 2026-11-30 04:20 UTC and 2026-11-30 06:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T05-19-28-432338Z.csv)
+[Full CSV](data/new-extensions-2026-11-30T06-20-55-692055Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 04:14:26 | [leeclza.framework-quick-setup](https://marketplace.visualstudio.com/items?itemName=leeclza.framework-quick-setup) | Framework Quick Setup | 0.3.0 | Create HTML/CSS/JS, Laravel, React, Vue, Next.js, Nuxt, Angular, SvelteKit, Exp… |
-| 2026-11-30 04:20:04 | [ShionMaker.env-sibling](https://marketplace.visualstudio.com/items?itemName=ShionMaker.env-sibling) | Env Sibling | 0.1.0 | See matching values, differing values, and missing template keys in the dotenv… |
-| 2026-11-30 04:20:49 | [via-web-toolkit.via-js-helper](https://marketplace.visualstudio.com/items?itemName=via-web-toolkit.via-js-helper) | VIA Boostrap 5 | 0.0.1 | Simple JavaScript regex snippets and Vietnamese quick reference. |
-| 2026-11-30 04:24:45 | [mpower-codeworks.dark-ice-lines](https://marketplace.visualstudio.com/items?itemName=mpower-codeworks.dark-ice-lines) | Dark Ice Lines for VS Code | 0.1.2 | Dark Ice Lines is a free, dark high-contrast VS Code color theme with a deep mi… |
-| 2026-11-30 05:03:36 | [r-spring.wyarden-monitor-3d](https://marketplace.visualstudio.com/items?itemName=r-spring.wyarden-monitor-3d) | Wyarden 3D Monitor | 0.5.4 | Watch live Claude Code, Codex, Grok Build and Antigravity activity across your… |
+| 2026-11-30 05:28:56 | [milanKatira.querydig](https://marketplace.visualstudio.com/items?itemName=milanKatira.querydig) | querydig: N+1 & Slow Query Finder | 0.1.1 | Find N+1, unbounded and index-hostile database queries as you type. Prisma, Dri… |
+| 2026-11-30 05:54:49 | [amalkali.scopediff](https://marketplace.visualstudio.com/items?itemName=amalkali.scopediff) | ScopeDiff | 1.0.0 | Verify workspace changes against an approved file scope with the ScopeDiff CLI. |
+| 2026-11-30 05:57:13 | [pixelforge-studio.snapcode-studio](https://marketplace.visualstudio.com/items?itemName=pixelforge-studio.snapcode-studio) | SnapCode Studio — Code Screenshots | 0.2.0 | Turn selected code into beautiful, theme-accurate screenshots. One shortcut, st… |
+| 2026-11-30 05:57:45 | [icebear-py.quotapool](https://marketplace.visualstudio.com/items?itemName=icebear-py.quotapool) | QuotaPool | 0.11.0 | Out of Claude Code usage? Borrow a teammate's. QuotaPool lets someone share par… |
+| 2026-11-30 06:13:56 | [meaoox.deploypilot](https://marketplace.visualstudio.com/items?itemName=meaoox.deploypilot) | DeployPilot — SFTP/FTP Deployment | 0.3.12 | A smooth SFTP/FTP deployment cockpit for VS Code: push, pull, sync and compare… |
 
 ## Data source
 
