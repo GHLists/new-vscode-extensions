@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T14:17:25.63Z,jerichojademadolid.code-ng-kadiliman,jerichojademadolid,Code ng Kadiliman,0.2.0,A Philippine mythology-inspired arcade shooter that runs inside Visual Studio Code.
+2026-11-30T14:18:34.893Z,Cognix.volar-code,Cognix,Volar Code,0.1.0,"Volar's coding agent: it reads, writes and fixes the code in your project, billed to your company's Volar credit."
+2026-11-30T14:22:09.933Z,ranvier.ranvier-fsharp,ranvier,Ranvier for F#,0.1.0,"The Ranvier reactive graph of your F# code, drawn and searchable: an interactive graph view, a tree, hazard navigation and hint controls, over Ionide and ranvierautocomplete."
+2026-11-30T14:25:13.353Z,DeepakKN.vivid-and-prism,DeepakKN,Beige & Prism Themes,1.0.2,Two contrast-crafted VS Code themes: 90s Beige (warm retro light) and Prism Dark (vibrant high-contrast dark) designed to reduce eye strain day and night.
+2026-11-30T14:27:39.877Z,veltrix-engine.veltrix-jvscript,veltrix-engine,Veltrix JVScript,1.0.0,"Syntax highlighting, completions, diagnostics, formatting, and snippets for Veltrix JVScript."
+2026-11-30T14:28:01.683Z,FlorianHunecke.tenslate,FlorianHunecke,TenSlate,0.1.11,"Draw tensor networks, contract indices, and connect equations and experiment results on a grid-aligned research board."
+2026-11-30T14:29:36.067Z,mohamedmagdy.review-handoff,mohamedmagdy,Review Handoff,0.4.0,"Review code like a pull request, right in VS Code, then copy every comment with its code to hand to your AI coding agent."
+2026-11-30T14:32:45.093Z,knowlesy.vscode-filedetails,knowlesy,File Details,0.2.2,"Finder-style 'Get Info' details for the selected file, in a Details panel alongside Timeline and Outline."
+2026-11-30T14:41:51.117Z,Mommy-Of-Light.python-smart-docstrings,Mommy-Of-Light,Python Smart Docstrings,1.0.3,Automatically generates function and class docstrings
+2026-11-30T14:41:54.707Z,zeter.dioxus-css-peek,zeter,Dioxus CSS Peek,0.1.0,"Peek, go to definition, hover preview, and autocomplete CSS/SCSS/Less selectors and variables from Dioxus rsx! macros in Rust."
+2026-11-30T14:43:53.907Z,Godrix.keymaker,Godrix,Keymaker — Agent Change Graph,0.1.0,"Visualize the files and code points an AI agent changed in your project, and how they connect."
+2026-11-30T14:49:29.79Z,employee-agents.employee-agents-ide,employee-agents,Employee Agents,0.1.0,Collaborate with your Employee Agents AI teammates directly inside Visual Studio Code and Antigravity IDE.
+2026-11-30T15:03:22.673Z,smith89k.claude-away-connector,smith89k,Claude Away Connector,1.0.0,"Give each VS Code or Antigravity window its own Claude account, see your Claude Code usage, and connect Claude Away. Not affiliated with Anthropic."
+2026-11-30T15:04:28.74Z,localtools-studio.localtools-datasheet,localtools-studio,LocalTools DataSheet — CSV & JSON Table Viewer + Excel (.xlsx) Export,1.0.0,"100% offline CSV, TSV & JSON interactive table viewer with search, sorting, deduplication, and 1-click native Excel (.xlsx) & date-safe CSV export. Zero telemetry."
