@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T18:14:03.37Z,ImmaSirMillion.script-beacon,ImmaSirMillion,ScriptBeacon,0.1.1,Detect and run package.json scripts from a VS Code sidebar.
+2026-12-01T18:16:41.513Z,hexhad.sidecast,hexhad,Sidecast — Devices Beside Your Code,0.1.1,"Live iOS simulators and Android emulators in a VS Code panel. Tap, type, press hardware buttons and drive iOS and Android side by side with mirrored input, logs and React Native dev tools."
+2026-12-01T18:31:26.44Z,darkness2207.exact-paste,darkness2207,Exact Paste,1.3.2,"Precise clipboard insertion with granular undo, adjustable speed, and resumable sessions."
+2026-12-01T18:35:21.217Z,fperiat.cheat-code,fperiat,Cheat Code,0.1.2,Syntax highlighting and language support for Cheat markup.
+2026-12-01T18:56:47.707Z,open-coding-society.ocs-intelligence,open-coding-society,OCS Intelligence,0.2.0,Use OCS Intelligence models in VS Code chat and Copilot Agent mode.
+2026-12-01T19:15:22.9Z,axyon-lang.vscode-axyon,axyon-lang,AXYON Language,0.1.0,Language support for the AXYON programming language

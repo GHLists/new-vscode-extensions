@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:20 UTC
+## Latest list — 2026-12-01 19:20 UTC
 
-New extensions published between 2026-12-01 16:20 UTC and 2026-12-01 18:20 UTC.
+New extensions published between 2026-12-01 17:20 UTC and 2026-12-01 19:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T18-20-16-143491Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T19-20-16-350281Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 17:14:46 | [PhamVanHinh.cafemenu-code-starter](https://marketplace.visualstudio.com/items?itemName=PhamVanHinh.cafemenu-code-starter) | CafeMenu Code Starter | 0.1.0 | Offers React Native TypeScript starter code for CafeMenu files. |
-| 2026-12-01 17:16:00 | [fumoctl.sidemu](https://marketplace.visualstudio.com/items?itemName=fumoctl.sidemu) | Sidemu | 0.2.0 | Run and mirror Android emulators, iOS simulators, and mobile devices in the VSC… |
-| 2026-12-01 17:18:19 | [bluemerant.proglang-ufr-theme](https://marketplace.visualstudio.com/items?itemName=bluemerant.proglang-ufr-theme) | ProgLang UFR Theme | 0.1.1 | Uni Freiburg colourschemes for VS Code: Uni Dark, Uni Light, Uni Very Dark and… |
-| 2026-12-01 17:28:05 | [metaphore.samarkand-vscode-theme](https://marketplace.visualstudio.com/items?itemName=metaphore.samarkand-vscode-theme) | Samarkand | 0.1.1 | Turquoise domes, lapis nights and sun-warmed sand: a dark and a light theme in… |
-| 2026-12-01 17:31:26 | [OriSouc.system-tts-reader](https://marketplace.visualstudio.com/items?itemName=OriSouc.system-tts-reader) | System TTS Reader | 0.1.7 | Read assistant responses and Markdown files aloud with the computer's system te… |
-| 2026-12-01 17:46:34 | [jayaswalprateek.atelier-run](https://marketplace.visualstudio.com/items?itemName=jayaswalprateek.atelier-run) | Atelier Run | 0.1.0 | Two status bar buttons that run the current C++, Python, JS/TS, Go or Java file… |
-| 2026-12-01 17:48:36 | [BOT-HARI-01.llmbridge](https://marketplace.visualstudio.com/items?itemName=BOT-HARI-01.llmbridge) | LLMBridge | 0.1.0 | Turn your VS Code workspace into a remote MCP server so browser-based AI (Claud… |
-| 2026-12-01 17:59:18 | [sabore-team.sabore-themes](https://marketplace.visualstudio.com/items?itemName=sabore-team.sabore-themes) | Sabore Themes | 0.2.0 | Three dark themes and culinary product icons inspired by Sabore: Sabore, Emeral… |
-| 2026-12-01 18:00:45 | [thecrystalize.palate](https://marketplace.visualstudio.com/items?itemName=thecrystalize.palate) | Palate | 0.1.0 | Checks code against the SPICE, SWEETS, and SALTY engineering principles, routes… |
+| 2026-12-01 18:14:03 | [ImmaSirMillion.script-beacon](https://marketplace.visualstudio.com/items?itemName=ImmaSirMillion.script-beacon) | ScriptBeacon | 0.1.1 | Detect and run package.json scripts from a VS Code sidebar. |
+| 2026-12-01 18:16:41 | [hexhad.sidecast](https://marketplace.visualstudio.com/items?itemName=hexhad.sidecast) | Sidecast — Devices Beside Your Code | 0.1.1 | Live iOS simulators and Android emulators in a VS Code panel. Tap, type, press… |
+| 2026-12-01 18:31:26 | [darkness2207.exact-paste](https://marketplace.visualstudio.com/items?itemName=darkness2207.exact-paste) | Exact Paste | 1.3.2 | Precise clipboard insertion with granular undo, adjustable speed, and resumable… |
+| 2026-12-01 18:35:21 | [fperiat.cheat-code](https://marketplace.visualstudio.com/items?itemName=fperiat.cheat-code) | Cheat Code | 0.1.2 | Syntax highlighting and language support for Cheat markup. |
+| 2026-12-01 18:56:47 | [open-coding-society.ocs-intelligence](https://marketplace.visualstudio.com/items?itemName=open-coding-society.ocs-intelligence) | OCS Intelligence | 0.2.0 | Use OCS Intelligence models in VS Code chat and Copilot Agent mode. |
+| 2026-12-01 19:15:22 | [axyon-lang.vscode-axyon](https://marketplace.visualstudio.com/items?itemName=axyon-lang.vscode-axyon) | AXYON Language | 0.1.0 | Language support for the AXYON programming language |
 
 ## Data source
 
