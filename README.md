@@ -12,16 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 23:21 UTC
+## Latest list — 2026-12-01 00:20 UTC
 
-New extensions published between 2026-11-30 21:21 UTC and 2026-11-30 23:21 UTC.
+New extensions published between 2026-11-30 22:20 UTC and 2026-12-01 00:20 UTC.
 
-[Full CSV](data/new-extensions-2026-11-30T23-21-24-359105Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T00-20-15-358617Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 22:25:32 | [JulesROGUE.instructor-vscode](https://marketplace.visualstudio.com/items?itemName=JulesROGUE.instructor-vscode) | Instructor | 0.1.2 | Run, preview, install and publish Instructor AI tasks (INSTRUCTOR.md) from VS C… |
-| 2026-11-30 22:55:03 | [Cihanak1.repodna-vscode](https://marketplace.visualstudio.com/items?itemName=Cihanak1.repodna-vscode) | RepoDNA | 1.0.1 | Local-first repository architecture, deep code quality, live monitoring, and AI… |
+| 2026-11-30 23:14:42 | [simonvanlierde.jsonvet](https://marketplace.visualstudio.com/items?itemName=simonvanlierde.jsonvet) | jsonvet | 4.1.0 | Problems, safe fixes and formatting for JSON, JSONC, JWCC, JSON5 and JSON Lines… |
+| 2026-11-30 23:26:10 | [TorkAI.tork-code](https://marketplace.visualstudio.com/items?itemName=TorkAI.tork-code) | Tork Code | 0.1.0 | Tork Code: an autonomous coding agent in your editor. It reads and edits files,… |
+| 2026-11-30 23:27:23 | [yaghoobian-lab.py5-sketch-runner](https://marketplace.visualstudio.com/items?itemName=yaghoobian-lab.py5-sketch-runner) | py5 Sketch Runner | 0.1.0 | Run py5 (Processing for Python) sketches in imported or module mode with one cl… |
+| 2026-11-30 23:39:01 | [dripgrep.dripdb](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripdb) | DripDB — Database Connections for DripG… | 0.1.0 | Manage MySQL and PostgreSQL connections securely and search/browse live databas… |
+| 2026-11-30 23:39:18 | [dripgrep.dripview](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripview) | DripView — DuckDB & Data Viewer | 0.1.0 | Browse and query DuckDB, SQLite, Excel (XLSX), Parquet, Arrow/Feather, CSV, TSV… |
+| 2026-11-30 23:45:12 | [Hurtip.hurtip-language](https://marketplace.visualstudio.com/items?itemName=Hurtip.hurtip-language) | Hurtip | 0.2.1 | Official language support for Hurtip, featuring syntax highlighting, language c… |
+| 2026-12-01 00:10:21 | [dripgrep.dripgrep](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripgrep) | DripGrep — Data Search | 0.1.0 | Fast regex and schema search across Parquet, Arrow/Feather, and structured data… |
 
 ## Data source
 

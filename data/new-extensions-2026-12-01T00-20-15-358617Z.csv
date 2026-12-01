@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-11-30T23:14:42.3Z,simonvanlierde.jsonvet,simonvanlierde,jsonvet,4.1.0,"Problems, safe fixes and formatting for JSON, JSONC, JWCC, JSON5 and JSON Lines, from the jsonvet language server."
+2026-11-30T23:26:10.01Z,TorkAI.tork-code,TorkAI,Tork Code,0.1.0,"Tork Code: an autonomous coding agent in your editor. It reads and edits files, runs commands and tests, and works with the browser, with your approval at every step."
+2026-11-30T23:27:23.757Z,yaghoobian-lab.py5-sketch-runner,yaghoobian-lab,py5 Sketch Runner,0.1.0,"Run py5 (Processing for Python) sketches in imported or module mode with one click, without red squiggles under rect, size and mouse_x."
+2026-11-30T23:39:01.35Z,dripgrep.dripdb,dripgrep,DripDB — Database Connections for DripGrep & DripView,0.1.0,Manage MySQL and PostgreSQL connections securely and search/browse live databases inside DripGrep and DripView
+2026-11-30T23:39:18.143Z,dripgrep.dripview,dripgrep,DripView — DuckDB & Data Viewer,0.1.0,"Browse and query DuckDB, SQLite, Excel (XLSX), Parquet, Arrow/Feather, CSV, TSV, and JSON files directly inside VS Code"
+2026-11-30T23:45:12.617Z,Hurtip.hurtip-language,Hurtip,Hurtip,0.2.1,"Official language support for Hurtip, featuring syntax highlighting, language configuration and custom file icons."
+2026-12-01T00:10:21.96Z,dripgrep.dripgrep,dripgrep,DripGrep — Data Search,0.1.0,"Fast regex and schema search across Parquet, Arrow/Feather, and structured data files, powered by dripgrep"
