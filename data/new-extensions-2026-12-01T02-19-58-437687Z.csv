@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T01:04:46.717Z,zahmed.zhat,zahmed,Zhat,0.2.0,"A coding agent in a VS Code terminal tab, built on pi. Early build: includes a capability probe for locked-down machines."
+2026-12-01T01:27:33.643Z,armotusitio.contractivo,armotusitio,Contractivo,0.1.2,Local-first API and business contract intelligence.
+2026-12-01T01:43:40.81Z,chalvinvalentino.ai-work-auditor,chalvinvalentino,AI Work Auditor,0.4.2,Tinjau batas tugas Claude Code dan pantau perubahan file di VS Code.
+2026-12-01T01:56:07.873Z,JasonJin2006.uni-mbse,JasonJin2006,UNI MBSE,0.2.9,"Native VS Code MBSE integration with Explorer Model Tree, UNI center canvas & properties workspace, parametric verification, and built-in SysML v2 / KerML backend."
+2026-12-01T02:03:07.35Z,tmk.moonbit-thrift,tmk,MoonBit Thrift,0.0.0,Thrift language support powered by a MoonBit parser.
