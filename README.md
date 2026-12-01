@@ -12,17 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 04:22 UTC
+## Latest list — 2026-12-01 05:22 UTC
 
-New extensions published between 2026-12-01 02:22 UTC and 2026-12-01 04:22 UTC.
+New extensions published between 2026-12-01 03:22 UTC and 2026-12-01 05:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T04-22-31-673455Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T05-22-00-639612Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 03:29:10 | [greenoceanplanet.json-table-viewer-simple](https://marketplace.visualstudio.com/items?itemName=greenoceanplanet.json-table-viewer-simple) | JSON Table Viewer Simple | 0.2.1 | View JSON files as sortable, filterable, drill-down tables. |
-| 2026-12-01 03:34:58 | [eval8.eval8](https://marketplace.visualstudio.com/items?itemName=eval8.eval8) | Eval8 | 0.1.1 | Chat with Eval8 (chat.eval8.ai) from the VS Code sidebar. |
-| 2026-12-01 03:56:50 | [cosmicethics.vim-normal-cursor-fix](https://marketplace.visualstudio.com/items?itemName=cosmicethics.vim-normal-cursor-fix) | Vim Normal Cursor Fix | 0.0.8 | Fix VSCodeVim normal-mode `h`/`l`/`w`/`b`/`e`/`$`/`j`/`k` mappings, so block cu… |
+| 2026-12-01 04:35:53 | [tex-jump-tools.tex-jump-pdf-viewer](https://marketplace.visualstudio.com/items?itemName=tex-jump-tools.tex-jump-pdf-viewer) | TeX Jump PDF Viewer | 0.1.0 | A PDF reader for TeX with double-click SyncTeX navigation, an auto-hiding toolb… |
+| 2026-12-01 04:45:14 | [LegionJhin.nephrite-themes](https://marketplace.visualstudio.com/items?itemName=LegionJhin.nephrite-themes) | Nephrite Themes | 0.0.1 | A nephrite-jade color theme pack for VS Code: a deep Nephrite Night and a clean… |
+| 2026-12-01 05:06:20 | [gauravcodes.mantri](https://marketplace.visualstudio.com/items?itemName=gauravcodes.mantri) | Mantri for Claude Code | 0.14.0 | The only multi-agent workflow you need, and it works the way you do. Build a Cl… |
 
 ## Data source
 

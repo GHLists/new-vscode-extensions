@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T04:35:53.91Z,tex-jump-tools.tex-jump-pdf-viewer,tex-jump-tools,TeX Jump PDF Viewer,0.1.0,"A PDF reader for TeX with double-click SyncTeX navigation, an auto-hiding toolbar, and MuPDF rendering."
+2026-12-01T04:45:14.01Z,LegionJhin.nephrite-themes,LegionJhin,Nephrite Themes,0.0.1,"A nephrite-jade color theme pack for VS Code: a deep Nephrite Night and a clean Nephrite Day, built on a three-layer include chain."
+2026-12-01T05:06:20.78Z,gauravcodes.mantri,gauravcodes,Mantri for Claude Code,0.14.0,"The only multi-agent workflow you need, and it works the way you do. Build a Claude Code team per workspace, give each folder an owner, and run them from one board."
