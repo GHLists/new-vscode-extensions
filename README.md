@@ -12,20 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 06:22 UTC
+## Latest list — 2026-12-01 07:20 UTC
 
-New extensions published between 2026-12-01 04:22 UTC and 2026-12-01 06:22 UTC.
+New extensions published between 2026-12-01 05:20 UTC and 2026-12-01 07:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T06-22-28-329316Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T07-20-10-576356Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 05:16:57 | [ShunsukeF.fastmd](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.fastmd) | Fastmd - Fast Visual Markdown Editor | 0.1.0 | Edit Markdown visually with blocks, tables, code, and Mermaid while keeping the… |
-| 2026-12-01 05:23:19 | [owencorpening.oat-cheatsheets](https://marketplace.visualstudio.com/items?itemName=owencorpening.oat-cheatsheets) | OAT Cheatsheets | 0.2.0 | Keep your own Markdown and HTML cheatsheets open in the secondary sidebar while… |
-| 2026-12-01 05:40:23 | [zangico.simple-md-to-pdf](https://marketplace.visualstudio.com/items?itemName=zangico.simple-md-to-pdf) | Simple MD to PDF | 1.0.0 | Save a Markdown file as a PDF next to it, images included |
-| 2026-12-01 05:43:15 | [InkfishLabs.inklets](https://marketplace.visualstudio.com/items?itemName=InkfishLabs.inklets) | Inklets | 0.3.2 | A plotting-first catalogue for browsing and inserting the OctoPy API. |
-| 2026-12-01 05:56:34 | [har-notes.chat-notes](https://marketplace.visualstudio.com/items?itemName=har-notes.chat-notes) | Chat Notes | 0.2.0 | Local text and novel reader disguised as an AI coding assistant terminal. |
-| 2026-12-01 06:14:03 | [ShanmukhaSrinivasa.glassmorph](https://marketplace.visualstudio.com/items?itemName=ShanmukhaSrinivasa.glassmorph) | Glassmorph | 0.3.2 | Frosted, refractive glassmorphism for the whole VS Code workbench, with wallpap… |
+| 2026-12-01 06:24:29 | [PrimeX-06.tift-vscode](https://marketplace.visualstudio.com/items?itemName=PrimeX-06.tift-vscode) | tift | 0.1.0 | Native LaTeX, BibTeX, and TeX source formatting powered by tift. |
+| 2026-12-01 06:29:10 | [zdityz.trace-python-visualizer](https://marketplace.visualstudio.com/items?itemName=zdityz.trace-python-visualizer) | Trace: Code Execution Visualizer | 1.1.3 | Trace Python program execution in VS Code. Step through runtime state, inspect… |
+| 2026-12-01 06:38:13 | [fperiat.cheat-language-support](https://marketplace.visualstudio.com/items?itemName=fperiat.cheat-language-support) | Cheat Language Support | 0.1.0 | Syntax highlighting and language support for Cheat markup. |
+| 2026-12-01 06:47:17 | [GreenRooms.everything-counts](https://marketplace.visualstudio.com/items?itemName=GreenRooms.everything-counts) | Everything Counts | 0.3.1 | Counts lines, words, characters and LLM tokens across your whole repository, sk… |
+| 2026-12-01 06:52:21 | [Niranjan-test.sample-hello-extension](https://marketplace.visualstudio.com/items?itemName=Niranjan-test.sample-hello-extension) | Niranjan Sample Hello | 0.0.1 | A sample VS Code extension used to test publishing to the Visual Studio Marketp… |
 
 ## Data source
 
