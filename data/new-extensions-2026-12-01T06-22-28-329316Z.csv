@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T05:16:57.497Z,ShunsukeF.fastmd,ShunsukeF,Fastmd - Fast Visual Markdown Editor,0.1.0,"Edit Markdown visually with blocks, tables, code, and Mermaid while keeping the file as Markdown."
+2026-12-01T05:23:19.607Z,owencorpening.oat-cheatsheets,owencorpening,OAT Cheatsheets,0.2.0,Keep your own Markdown and HTML cheatsheets open in the secondary sidebar while you code.
+2026-12-01T05:40:23.9Z,zangico.simple-md-to-pdf,zangico,Simple MD to PDF,1.0.0,"Save a Markdown file as a PDF next to it, images included"
+2026-12-01T05:43:15.89Z,InkfishLabs.inklets,InkfishLabs,Inklets,0.3.2,A plotting-first catalogue for browsing and inserting the OctoPy API.
+2026-12-01T05:56:34.82Z,har-notes.chat-notes,har-notes,Chat Notes,0.2.0,Local text and novel reader disguised as an AI coding assistant terminal.
+2026-12-01T06:14:03.713Z,ShanmukhaSrinivasa.glassmorph,ShanmukhaSrinivasa,Glassmorph,0.3.2,"Frosted, refractive glassmorphism for the whole VS Code workbench, with wallpaper support. Self-contained: no Custom CSS loader needed."

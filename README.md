@@ -12,17 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 05:22 UTC
+## Latest list — 2026-12-01 06:22 UTC
 
-New extensions published between 2026-12-01 03:22 UTC and 2026-12-01 05:22 UTC.
+New extensions published between 2026-12-01 04:22 UTC and 2026-12-01 06:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T05-22-00-639612Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T06-22-28-329316Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 04:35:53 | [tex-jump-tools.tex-jump-pdf-viewer](https://marketplace.visualstudio.com/items?itemName=tex-jump-tools.tex-jump-pdf-viewer) | TeX Jump PDF Viewer | 0.1.0 | A PDF reader for TeX with double-click SyncTeX navigation, an auto-hiding toolb… |
-| 2026-12-01 04:45:14 | [LegionJhin.nephrite-themes](https://marketplace.visualstudio.com/items?itemName=LegionJhin.nephrite-themes) | Nephrite Themes | 0.0.1 | A nephrite-jade color theme pack for VS Code: a deep Nephrite Night and a clean… |
-| 2026-12-01 05:06:20 | [gauravcodes.mantri](https://marketplace.visualstudio.com/items?itemName=gauravcodes.mantri) | Mantri for Claude Code | 0.14.0 | The only multi-agent workflow you need, and it works the way you do. Build a Cl… |
+| 2026-12-01 05:16:57 | [ShunsukeF.fastmd](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.fastmd) | Fastmd - Fast Visual Markdown Editor | 0.1.0 | Edit Markdown visually with blocks, tables, code, and Mermaid while keeping the… |
+| 2026-12-01 05:23:19 | [owencorpening.oat-cheatsheets](https://marketplace.visualstudio.com/items?itemName=owencorpening.oat-cheatsheets) | OAT Cheatsheets | 0.2.0 | Keep your own Markdown and HTML cheatsheets open in the secondary sidebar while… |
+| 2026-12-01 05:40:23 | [zangico.simple-md-to-pdf](https://marketplace.visualstudio.com/items?itemName=zangico.simple-md-to-pdf) | Simple MD to PDF | 1.0.0 | Save a Markdown file as a PDF next to it, images included |
+| 2026-12-01 05:43:15 | [InkfishLabs.inklets](https://marketplace.visualstudio.com/items?itemName=InkfishLabs.inklets) | Inklets | 0.3.2 | A plotting-first catalogue for browsing and inserting the OctoPy API. |
+| 2026-12-01 05:56:34 | [har-notes.chat-notes](https://marketplace.visualstudio.com/items?itemName=har-notes.chat-notes) | Chat Notes | 0.2.0 | Local text and novel reader disguised as an AI coding assistant terminal. |
+| 2026-12-01 06:14:03 | [ShanmukhaSrinivasa.glassmorph](https://marketplace.visualstudio.com/items?itemName=ShanmukhaSrinivasa.glassmorph) | Glassmorph | 0.3.2 | Frosted, refractive glassmorphism for the whole VS Code workbench, with wallpap… |
 
 ## Data source
 
