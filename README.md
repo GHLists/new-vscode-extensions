@@ -12,17 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 03:19 UTC
+## Latest list — 2026-12-01 04:22 UTC
 
-New extensions published between 2026-12-01 01:19 UTC and 2026-12-01 03:19 UTC.
+New extensions published between 2026-12-01 02:22 UTC and 2026-12-01 04:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T03-19-42-345618Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T04-22-31-673455Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 02:13:26 | [pritompurkayasta.awake](https://marketplace.visualstudio.com/items?itemName=pritompurkayasta.awake) | Code Awake | 0.1.0 | One shared toggle to keep your computer awake. Let the screen lock; let your wo… |
-| 2026-12-01 02:43:19 | [candorbees.jsonbee](https://marketplace.visualstudio.com/items?itemName=candorbees.jsonbee) | JSONBee | 0.3.0 | Open any JSON, JSON Lines, CSV or Excel file as a dashboard with charts, tables… |
-| 2026-12-01 02:47:00 | [CareyChan06.cmsis-config-wizard](https://marketplace.visualstudio.com/items?itemName=CareyChan06.cmsis-config-wizard) | CMSIS Configuration Wizard | 0.1.12 | Read and edit Keil/CMSIS Configuration Wizard annotations without touching the… |
+| 2026-12-01 03:29:10 | [greenoceanplanet.json-table-viewer-simple](https://marketplace.visualstudio.com/items?itemName=greenoceanplanet.json-table-viewer-simple) | JSON Table Viewer Simple | 0.2.1 | View JSON files as sortable, filterable, drill-down tables. |
+| 2026-12-01 03:34:58 | [eval8.eval8](https://marketplace.visualstudio.com/items?itemName=eval8.eval8) | Eval8 | 0.1.1 | Chat with Eval8 (chat.eval8.ai) from the VS Code sidebar. |
+| 2026-12-01 03:56:50 | [cosmicethics.vim-normal-cursor-fix](https://marketplace.visualstudio.com/items?itemName=cosmicethics.vim-normal-cursor-fix) | Vim Normal Cursor Fix | 0.0.8 | Fix VSCodeVim normal-mode `h`/`l`/`w`/`b`/`e`/`$`/`j`/`k` mappings, so block cu… |
 
 ## Data source
 

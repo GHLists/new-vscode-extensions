@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T03:29:10.767Z,greenoceanplanet.json-table-viewer-simple,greenoceanplanet,JSON Table Viewer Simple,0.2.1,"View JSON files as sortable, filterable, drill-down tables."
+2026-12-01T03:34:58.717Z,eval8.eval8,eval8,Eval8,0.1.1,Chat with Eval8 (chat.eval8.ai) from the VS Code sidebar.
+2026-12-01T03:56:50.913Z,cosmicethics.vim-normal-cursor-fix,cosmicethics,Vim Normal Cursor Fix,0.0.8,"Fix VSCodeVim normal-mode `h`/`l`/`w`/`b`/`e`/`$`/`j`/`k` mappings, so block cursors are corrected around inlay hints."
