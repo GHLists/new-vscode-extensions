@@ -12,23 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 13:21 UTC
+## Latest list — 2026-12-01 14:20 UTC
 
-New extensions published between 2026-12-01 11:21 UTC and 2026-12-01 13:21 UTC.
+New extensions published between 2026-12-01 12:20 UTC and 2026-12-01 14:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T13-21-39-156604Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T14-20-12-610206Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 12:20:02 | [kavalon.path-link](https://marketplace.visualstudio.com/items?itemName=kavalon.path-link) | Path Link | 0.3.0 | Turn file path strings in source code into clickable links. Ships with a __inli… |
-| 2026-12-01 12:29:33 | [mfaisalkhatri.explora-manual-testing](https://marketplace.visualstudio.com/items?itemName=mfaisalkhatri.explora-manual-testing) | Explora - Exploratory Testing Assistant | 0.1.0 | A session-centric tool that assists in manual exploratory testing |
-| 2026-12-01 12:32:53 | [LarytiandrazaeSalomon.promptbox-library](https://marketplace.visualstudio.com/items?itemName=LarytiandrazaeSalomon.promptbox-library) | PromptBox: AI Prompt Library | 0.1.0 | A prompt library for AI assistants (Claude Code, Cursor, Copilot) in your VS Co… |
-| 2026-12-01 12:43:25 | [OWASPCRS.regexp-assemble-syntax](https://marketplace.visualstudio.com/items?itemName=OWASPCRS.regexp-assemble-syntax) | RegExp-Assemble Syntax | 0.2.0 | Syntax highlighting for RegExp-Assemble files |
-| 2026-12-01 12:45:11 | [CameronBell.vscode-http-highlight](https://marketplace.visualstudio.com/items?itemName=CameronBell.vscode-http-highlight) | HTTP Syntax Highlighter | 0.2.1 | Syntax highlighting for .http and .rest request files |
-| 2026-12-01 12:59:24 | [p2-i-innovation.p2i-studio](https://marketplace.visualstudio.com/items?itemName=p2-i-innovation.p2i-studio) | p2-i Studio | 0.2.2 | Read and extend ZIA skills, MILO workflows, APIs and MCP servers of p2-i OS fro… |
-| 2026-12-01 13:08:19 | [nocturne-city.lunar-moon-theme](https://marketplace.visualstudio.com/items?itemName=nocturne-city.lunar-moon-theme) | Lunar Moon Theme | 0.2.0 | Three special lunar-themed themes for VS Code. |
-| 2026-12-01 13:11:45 | [Yazwh0.bitmagic-x16prog8](https://marketplace.visualstudio.com/items?itemName=Yazwh0.bitmagic-x16prog8) | BitMagic X16 Prog8 | 0.1.0 | Debug Prog8 programs on the Commander X16: breakpoints on Prog8 lines, stepping… |
-| 2026-12-01 13:16:56 | [VidurSharma.beforeagent](https://marketplace.visualstudio.com/items?itemName=VidurSharma.beforeagent) | BeforeAgent | 0.1.1 | Save a local checkpoint before an AI edit and roll back when needed. |
+| 2026-12-01 13:14:03 | [keta1930.keta-mermaid-preview](https://marketplace.visualstudio.com/items?itemName=keta1930.keta-mermaid-preview) | Mermaid Preview (Keta) | 0.1.0 | 在 VS Code 的 Markdown 预览中显示 Mermaid 图。 |
+| 2026-12-01 13:36:12 | [first-american.hawkscan-fa](https://marketplace.visualstudio.com/items?itemName=first-american.hawkscan-fa) | FA HawkScan Runner | 1.0.4 | Run StackHawk DAST scans against any service with one click |
+| 2026-12-01 13:45:09 | [gancongjin8888.timeline-history](https://marketplace.visualstudio.com/items?itemName=gancongjin8888.timeline-history) | Timeline 时间线（增量历史） | 1.1.0 | 每次保存自动记录一个历史快照，侧边栏「时间线」视图可随时对比任意两版并一键恢复。底层用行级增量（patch）存储，只保存改动过的部分；历史绑定相对路径，文件夹… |
+| 2026-12-01 13:46:40 | [kourgeorge.symcc](https://marketplace.visualstudio.com/items?itemName=kourgeorge.symcc) | symcc | 0.6.9 | Lead a team of coding agents from one chat: the symcc board and its lead, in VS… |
+| 2026-12-01 14:00:07 | [slidedeck.slidedeck](https://marketplace.visualstudio.com/items?itemName=slidedeck.slidedeck) | SlideDeck | 1.0.18 | A DSL for creating reveal.js slides from extended markdown |
+| 2026-12-01 14:00:55 | [nar-ran.speakmd](https://marketplace.visualstudio.com/items?itemName=nar-ran.speakmd) | SpeakMD - Markdown TTS Reader | 0.1.0 | Visual Markdown reader and text-to-speech player with syntax cleaning, live hig… |
+| 2026-12-01 14:02:07 | [priemskiyyy.effect-ui-tsx-vscode](https://marketplace.visualstudio.com/items?itemName=priemskiyyy.effect-ui-tsx-vscode) | effect-ui-tsx | 0.1.0 | effect-ui-tsx-check in VS Code: each handler checked against its own feature, a… |
+| 2026-12-01 14:08:27 | [HimsaraEdirisinghe.devtrack-daily-task-tracker](https://marketplace.visualstudio.com/items?itemName=HimsaraEdirisinghe.devtrack-daily-task-tracker) | DevTrack – Daily Task Tracker | 0.1.2 | Simple daily task tracker for developers: plan tasks, record actual time spent,… |
 
 ## Data source
 

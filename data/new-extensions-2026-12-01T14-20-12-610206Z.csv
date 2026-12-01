@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T13:14:03.907Z,keta1930.keta-mermaid-preview,keta1930,Mermaid Preview (Keta),0.1.0,在 VS Code 的 Markdown 预览中显示 Mermaid 图。
+2026-12-01T13:36:12.98Z,first-american.hawkscan-fa,first-american,FA HawkScan Runner,1.0.4,Run StackHawk DAST scans against any service with one click
+2026-12-01T13:45:09.81Z,gancongjin8888.timeline-history,gancongjin8888,Timeline 时间线（增量历史）,1.1.0,每次保存自动记录一个历史快照，侧边栏「时间线」视图可随时对比任意两版并一键恢复。底层用行级增量（patch）存储，只保存改动过的部分；历史绑定相对路径，文件夹整体拷走后依然可用。
+2026-12-01T13:46:40.33Z,kourgeorge.symcc,kourgeorge,symcc,0.6.9,"Lead a team of coding agents from one chat: the symcc board and its lead, in VS Code and Cursor. Runs the symcc you install with Claude Code, Copilot CLI or OpenCode."
+2026-12-01T14:00:07.273Z,slidedeck.slidedeck,slidedeck,SlideDeck,1.0.18,A DSL for creating reveal.js slides from extended markdown
+2026-12-01T14:00:55.637Z,nar-ran.speakmd,nar-ran,SpeakMD - Markdown TTS Reader,0.1.0,"Visual Markdown reader and text-to-speech player with syntax cleaning, live highlighting, and offline native or Edge neural voices."
+2026-12-01T14:02:07.303Z,priemskiyyy.effect-ui-tsx-vscode,priemskiyyy,effect-ui-tsx,0.1.0,"effect-ui-tsx-check in VS Code: each handler checked against its own feature, and what a view requires inferred through JSX."
+2026-12-01T14:08:27.87Z,HimsaraEdirisinghe.devtrack-daily-task-tracker,HimsaraEdirisinghe,DevTrack – Daily Task Tracker,0.1.2,"Simple daily task tracker for developers: plan tasks, record actual time spent, and export Excel reports."
