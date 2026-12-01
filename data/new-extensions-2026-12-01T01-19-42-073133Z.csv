@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T00:18:48.827Z,techflowasia.mittr-coder,techflowasia,Mittr Coder,0.11.3,Mittr Assistant for Developer
+2026-12-01T00:26:11.847Z,tmidorikawa.windbg-vscode-nightly,tmidorikawa,WinDBG for VS Code - Nightly,0.1.0,"Nightly preview of WinDBG for VS Code with on-demand HTTP Range MSF symbol resolution for multi-gigabyte PDBs, read-only crash dump analysis, and experimental TTD inspection on macOS and Windows."
+2026-12-01T00:36:47.39Z,dripgrep.drip-suite,dripgrep,"Drip Suite — Data Search, Viewer & Live DBs",0.1.0,"All-in-one extension pack installing DripGrep (Data Search), DripView (DuckDB/Parquet/Arrow/SQLite/Excel viewer + @dripview AI), and DripDB (MySQL & PostgreSQL)"
+2026-12-01T00:48:33.637Z,MariSchn.prereview,MariSchn,Prereview,0.1.0,"Review your coding agent's changes like a GitHub pull request, locally in your editor."
+2026-12-01T00:53:59.343Z,DLVR8R.knowtice,DLVR8R,Knowtice – Project Notes & Knowledge Base,1.0.0,"Your knowledge, reachable and searchable from everywhere: rich-text notes for every project or global, your own types and states, files of any kind, PDF and AI-ready copies. Local or synced, never committed."

@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 00:20 UTC
+## Latest list — 2026-12-01 01:19 UTC
 
-New extensions published between 2026-11-30 22:20 UTC and 2026-12-01 00:20 UTC.
+New extensions published between 2026-11-30 23:19 UTC and 2026-12-01 01:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T00-20-15-358617Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T01-19-42-073133Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-11-30 23:14:42 | [simonvanlierde.jsonvet](https://marketplace.visualstudio.com/items?itemName=simonvanlierde.jsonvet) | jsonvet | 4.1.0 | Problems, safe fixes and formatting for JSON, JSONC, JWCC, JSON5 and JSON Lines… |
-| 2026-11-30 23:26:10 | [TorkAI.tork-code](https://marketplace.visualstudio.com/items?itemName=TorkAI.tork-code) | Tork Code | 0.1.0 | Tork Code: an autonomous coding agent in your editor. It reads and edits files,… |
-| 2026-11-30 23:27:23 | [yaghoobian-lab.py5-sketch-runner](https://marketplace.visualstudio.com/items?itemName=yaghoobian-lab.py5-sketch-runner) | py5 Sketch Runner | 0.1.0 | Run py5 (Processing for Python) sketches in imported or module mode with one cl… |
-| 2026-11-30 23:39:01 | [dripgrep.dripdb](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripdb) | DripDB — Database Connections for DripG… | 0.1.0 | Manage MySQL and PostgreSQL connections securely and search/browse live databas… |
-| 2026-11-30 23:39:18 | [dripgrep.dripview](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripview) | DripView — DuckDB & Data Viewer | 0.1.0 | Browse and query DuckDB, SQLite, Excel (XLSX), Parquet, Arrow/Feather, CSV, TSV… |
-| 2026-11-30 23:45:12 | [Hurtip.hurtip-language](https://marketplace.visualstudio.com/items?itemName=Hurtip.hurtip-language) | Hurtip | 0.2.1 | Official language support for Hurtip, featuring syntax highlighting, language c… |
-| 2026-12-01 00:10:21 | [dripgrep.dripgrep](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripgrep) | DripGrep — Data Search | 0.1.0 | Fast regex and schema search across Parquet, Arrow/Feather, and structured data… |
+| 2026-12-01 00:18:48 | [techflowasia.mittr-coder](https://marketplace.visualstudio.com/items?itemName=techflowasia.mittr-coder) | Mittr Coder | 0.11.3 | Mittr Assistant for Developer |
+| 2026-12-01 00:26:11 | [tmidorikawa.windbg-vscode-nightly](https://marketplace.visualstudio.com/items?itemName=tmidorikawa.windbg-vscode-nightly) | WinDBG for VS Code - Nightly | 0.1.0 | Nightly preview of WinDBG for VS Code with on-demand HTTP Range MSF symbol reso… |
+| 2026-12-01 00:36:47 | [dripgrep.drip-suite](https://marketplace.visualstudio.com/items?itemName=dripgrep.drip-suite) | Drip Suite — Data Search, Viewer & Live… | 0.1.0 | All-in-one extension pack installing DripGrep (Data Search), DripView (DuckDB/P… |
+| 2026-12-01 00:48:33 | [MariSchn.prereview](https://marketplace.visualstudio.com/items?itemName=MariSchn.prereview) | Prereview | 0.1.0 | Review your coding agent's changes like a GitHub pull request, locally in your… |
+| 2026-12-01 00:53:59 | [DLVR8R.knowtice](https://marketplace.visualstudio.com/items?itemName=DLVR8R.knowtice) | Knowtice – Project Notes & Knowledge Ba… | 1.0.0 | Your knowledge, reachable and searchable from everywhere: rich-text notes for e… |
 
 ## Data source
 
