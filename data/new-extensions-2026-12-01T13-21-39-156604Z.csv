@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T12:20:02.607Z,kavalon.path-link,kavalon,Path Link,0.3.0,"Turn file path strings in source code into clickable links. Ships with a __inline() rule in pathLink.rules; edit it, add more, or delete it."
+2026-12-01T12:29:33.387Z,mfaisalkhatri.explora-manual-testing,mfaisalkhatri,Explora - Exploratory Testing Assistant,0.1.0,A session-centric tool that assists in manual exploratory testing
+2026-12-01T12:32:53.113Z,LarytiandrazaeSalomon.promptbox-library,LarytiandrazaeSalomon,PromptBox: AI Prompt Library,0.1.0,"A prompt library for AI assistants (Claude Code, Cursor, Copilot) in your VS Code sidebar."
+2026-12-01T12:43:25.727Z,OWASPCRS.regexp-assemble-syntax,OWASPCRS,RegExp-Assemble Syntax,0.2.0,Syntax highlighting for RegExp-Assemble files
+2026-12-01T12:45:11.04Z,CameronBell.vscode-http-highlight,CameronBell,HTTP Syntax Highlighter,0.2.1,Syntax highlighting for .http and .rest request files
+2026-12-01T12:59:24.803Z,p2-i-innovation.p2i-studio,p2-i-innovation,p2-i Studio,0.2.2,"Read and extend ZIA skills, MILO workflows, APIs and MCP servers of p2-i OS from VS Code, as yourself, with diff and confirm."
+2026-12-01T13:08:19.733Z,nocturne-city.lunar-moon-theme,nocturne-city,Lunar Moon Theme,0.2.0,Three special lunar-themed themes for VS Code.
+2026-12-01T13:11:45.897Z,Yazwh0.bitmagic-x16prog8,Yazwh0,BitMagic X16 Prog8,0.1.0,"Debug Prog8 programs on the Commander X16: breakpoints on Prog8 lines, stepping, the call stack, and variables with their real types. Built on the BitMagic X16 debugger."
+2026-12-01T13:16:56.537Z,VidurSharma.beforeagent,VidurSharma,BeforeAgent,0.1.1,Save a local checkpoint before an AI edit and roll back when needed.
