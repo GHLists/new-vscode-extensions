@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T09:11:19.347Z,plagiarismcheckerx.plagiarism-checker-x-mcp,plagiarismcheckerx,Plagiarism Checker X MCP Server,1.0.0,Check text for plagiarism and AI-generated writing from GitHub Copilot Chat with your Plagiarism Checker X account.
+2026-12-01T09:33:49.1Z,ZlatkoBratkovic.duplicate-line,ZlatkoBratkovic,Duplicate Line (Ctrl+D) & Duplicate File/Folder,0.2.0,"Duplicate the current line or selection with Ctrl+D, and duplicate files/folders from the Explorer."
+2026-12-01T09:38:53.5Z,DavidMoll.env-blocks,DavidMoll,Env Blocks,0.1.1,Switch between blocks in .env files (e.g. databases) by commenting them in/out.
+2026-12-01T09:54:21.783Z,ShunsukeF.mem-presser,ShunsukeF,MemPresser - VS Code Working Set Optimizer,0.1.0,Monitor and compress VS Code working set memory on Windows with a lightweight native helper.
+2026-12-01T10:14:10.223Z,RvdW.unrealscript,RvdW,UnrealScript Language Server,1.0.0,"UnrealScript (UE3/UDK) language support: fast workspace index, diagnostics from more than 100 lint and compiler checks, navigation, completion, refactorings, crash triage, and a built-in MCP server that gives chat agents the same code understanding."
