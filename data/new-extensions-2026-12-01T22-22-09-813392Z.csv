@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T21:24:09.803Z,MRX.mrx-claude-code,MRX,MRX Claude Code,3.10.1,"Cursor-like inline diff review for any AI CLI agent's file edits, right inside VS Code"
+2026-12-01T21:32:28.95Z,eshanized.m31a-ide-companion,eshanized,M31A Agent Bridge for VS Code,0.2.1,"Connect VS Code to the M31A CLI with live editor context sync, interactive inline diff reviews, LSP diagnostics, and one-click terminal launch."
+2026-12-01T21:33:55.033Z,thor-asgard-dev.svn-tree-plus,thor-asgard-dev,SVN Tree Plus,1.0.0,SVN source control and history viewer for Visual Studio Code.
+2026-12-01T21:37:31.483Z,houssam-ouatmani.java-graph,houssam-ouatmani,Java Graph,1.0.0,Explore Java class and interface relationships as UML diagrams.
+2026-12-01T21:37:45.627Z,rolando-s-solutions.remote-openapi-explorer,rolando-s-solutions,Remote OpenAPI Explorer,0.1.2,"Load local or remote OpenAPI 3.0/3.1 definitions, browse endpoints, configure servers & auth, and execute requests."
+2026-12-01T21:40:24.237Z,mainframe-games.mainframe-engine-extension,mainframe-games,Mainframe Engine Extension,0.2.1,"Mainframe engine tools: preview RmlUi UI and scenes exactly as the engine renders them, an instant RML/RCSS draft preview, and icons + JSON highlighting for .mfscene, .mfres and .mfproj files."
+2026-12-01T21:41:17.69Z,ThongvanAlexis.python-tests-zero-conf,ThongvanAlexis,"Python Tests, Zero Conf (PyCharm style)",0.1.1,"Finds and runs the pytest and unittest tests of every folder of the workspace, like PyCharm: no setting to write, no file written in the projects."
+2026-12-01T21:47:02.253Z,l1asis.breezy,l1asis,Breezy,0.1.0,"A light, airy Monokai-inspired color theme."
+2026-12-01T21:51:09.647Z,kaptenamv.silent-owl,kaptenamv,Silent Owl,0.0.2,Silent file watcher that speaks only when code has errors.
+2026-12-01T21:53:38.767Z,Anandtripathiii.cloud-keepalive-mcp,Anandtripathiii,CloudKeepAlive MCP,1.0.2,"Keep Render, Fly.io, Glitch, Koyeb, Railway & Vercel deployments awake directly from VS Code — built by Anand Tripathi."
+2026-12-01T21:54:55.753Z,Kansei.kansei,Kansei,Kansei,0.1.0,"Your Kansei sessions and terminals in VS Code, shared with each device you pair with Kansei"
+2026-12-01T22:00:48.04Z,ThongvanAlexis.annotate-blame,ThongvanAlexis,Annotate with Git Blame (PyCharm style),0.1.0,"Right click, Annotate with Git Blame: authors and dates in a margin left of the code, like PyCharm. Nothing else."
