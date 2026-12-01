@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T11:23:17.8Z,TECHURASOLUTIONS-47-218-843-858.techura-discord-presence,TECHURASOLUTIONS-47-218-843-858,Techura Discord Presence,1.0.0,Advanced Discord Rich Presence integration for Visual Studio Code by Techura Group.
+2026-12-01T11:24:33.387Z,hantsaniala.backlog-explorer,hantsaniala,Backlog Explorer,0.1.0,"Parse and display the contents of a .backlog folder — tasks, epics, and sprints — in a sidebar tree with a rich detail view."
+2026-12-01T11:33:07.28Z,codingguydynamite.private-ai,codingguydynamite,Private AI,0.4.4,"Syncs coding-agent skills, instructions, and settings through a private Git repository."
+2026-12-01T11:37:13.543Z,lshisi.idea-habits,lshisi,IDEA Habits,1.0.0,"Keep your IntelliJ IDEA habits in VS Code: Commit tool window with changelists, Git Log with branch tree and graph, Maven tool window, IDEA-style layout and project switching."
+2026-12-01T11:52:44.24Z,zeromarketingdev.podspec-to-spm,zeromarketingdev,Podspec to SPM,1.0.0,Convert CocoaPods .podspec projects to Swift Package Manager (Package.swift). Works fully offline.
+2026-12-01T12:02:03.8Z,AlperEkmekci.claude-agent-lens,AlperEkmekci,Claude Agent Lens,0.1.0,"Read-only, local monitor for Claude Code CLI sessions, subagents, tool activity and Git worktrees."
+2026-12-01T12:07:41.94Z,taleex.Halide,taleex,Halide,0.0.1,personal taste
+2026-12-01T12:08:38.13Z,IMAMx39.compass-symfony,IMAMx39,Compass for Symfony,0.1.0,"Unofficial Symfony support: completion, go to definition, references, CodeLens and diagnostics for routes, Twig, services, translations, Doctrine, forms, security, assets and events."
