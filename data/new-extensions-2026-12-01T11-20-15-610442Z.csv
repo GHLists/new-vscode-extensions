@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T10:17:05.213Z,JetBrains.datagrip-server,JetBrains,DataGrip,0.0.184,DataGrip-powered code engine
+2026-12-01T10:19:17.42Z,Goldfishjysswmq.signature-refactor,Goldfishjysswmq,Signature Refactor — Visual Function Signature Editor,0.3.0,"Pop up a compact card over a function prototype to rename the function, its return type and parameters, drag parameter groups to reorder them, then apply the change to the function body and every call site in the current file."
+2026-12-01T10:23:30.067Z,ai-liangliang.git-workbench-ws,ai-liangliang,Git 工作台,0.5.6,仿 WebStorm 操作界面风格的 Git 工具窗口：分支树、提交图、文件历史与内嵌对比，常用分支/提交操作，自动跟随当前仓库。
+2026-12-01T10:24:14.677Z,JonasTebben.codewharf,JonasTebben,CodeWharf,0.2.0,"All your local projects in one VS Code tab: nested groups, favorites, git status, one-click pull and open."
+2026-12-01T10:24:25.203Z,JonasTebben.gitwright,JonasTebben,Gitwright,0.1.1,"Git log with a commit graph and history editing by mouse: drag a commit onto another to squash or fix it up, reword, reorder and drop commits, with one-click undo."
+2026-12-01T10:27:06.923Z,RubyRyna.olena,RubyRyna,Olena,0.5.0,Light and dark color themes with a lilac undertone.
+2026-12-01T10:40:38.443Z,edenai.eden-ai,edenai,Eden AI,0.1.0,"Around 1,000 models from 80+ providers in GitHub Copilot Chat, behind one Eden AI key. Pick the models you want, and choose the global host or the European one."
+2026-12-01T10:41:14.963Z,ProemionGmbH.canlink-workbench,ProemionGmbH,Proemion CANlink Workbench,1.0.0,"Configure Proemion CANlink devices as Python scripts: compile them to the device binary, convert legacy DOD files, download to a device over CAN, with IntelliSense for every device register - no Python installation required."
+2026-12-01T11:00:21.207Z,pasteveil.pasteveil-vscode,pasteveil,Pasteveil,0.1.97,"Stops registered secrets reaching AI tools from your editor, terminal, Claude Code and Codex. Zero-knowledge: only keyed fingerprints are ever compared."
+2026-12-01T11:03:11.78Z,Doryforos.convene,Doryforos,Convene,0.9.4,"Your convene chats in VS Code: a sealed group chat, over the terminal client's convene serve."
+2026-12-01T11:06:26.813Z,singularity-robotics.usesubway,singularity-robotics,The Subway,0.1.7,"Connect your AI coding agents across editors: Subway's HUD, threads and workers inside your editor."
