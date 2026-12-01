@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T22:18:37.87Z,chrab.lamda,chrab,LAMDA files,0.2.0,"Outline, folding, highlighting and pylamda checks for LAMDA molecular data files"
+2026-12-01T22:26:38.18Z,botezgleb.mova-js,botezgleb,UJS — JavaScript українською,0.3.0,"Підсвітка синтаксису та сніпети для UJS — JavaScript українською мовою (.ujs, .ujsx)"
+2026-12-01T22:35:24.613Z,dudko-dev.dudko-agent,dudko-dev,Agent by dudko.dev,0.0.1,"An agent inside VS Code that works on your project with you: bring your own key, any provider, a transparent plan; every change shown in a diff and every command asked first."
+2026-12-01T22:35:36.847Z,clamy54.gologo,clamy54,GoLogo,0.1.2,"GoLogo language support: syntax highlighting, Run button that opens a GoLogo window, Stop, upper case."
+2026-12-01T22:41:05.057Z,clumsyboss.awaydesk,clumsyboss,Awaydesk: Remote AI Hub,0.2.0,"Use your Claude Code chats on your PC from your phone, tablet or laptop. Windows, free, no sign-up. Not affiliated with Anthropic."
+2026-12-01T22:46:12.907Z,no-pixie.nopixie-theme-meadowland,no-pixie,NoPixie Meadowland,0.2.0,"A calm, green-on-green theme for VS Code, in dark and light"
+2026-12-01T22:49:47.497Z,ThongvanAlexis.search-everywhere-pycharm-style,ThongvanAlexis,Search Everywhere (PyCharm style),0.1.0,"Shift Shift: search files, classes, symbols, commands and text in one popup, ranked like PyCharm."
+2026-12-01T22:53:58.3Z,evious.local-voice-agent,evious,Voice Agent Local,0.4.2,"Dictate into the chat and read answers aloud, locally, with piper and whisper.cpp."

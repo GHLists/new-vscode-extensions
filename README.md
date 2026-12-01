@@ -12,26 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 22:22 UTC
+## Latest list — 2026-12-01 23:20 UTC
 
-New extensions published between 2026-12-01 20:22 UTC and 2026-12-01 22:22 UTC.
+New extensions published between 2026-12-01 21:20 UTC and 2026-12-01 23:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T22-22-09-813392Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T23-20-30-784123Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 21:24:09 | [MRX.mrx-claude-code](https://marketplace.visualstudio.com/items?itemName=MRX.mrx-claude-code) | MRX Claude Code | 3.10.1 | Cursor-like inline diff review for any AI CLI agent's file edits, right inside… |
-| 2026-12-01 21:32:28 | [eshanized.m31a-ide-companion](https://marketplace.visualstudio.com/items?itemName=eshanized.m31a-ide-companion) | M31A Agent Bridge for VS Code | 0.2.1 | Connect VS Code to the M31A CLI with live editor context sync, interactive inli… |
-| 2026-12-01 21:33:55 | [thor-asgard-dev.svn-tree-plus](https://marketplace.visualstudio.com/items?itemName=thor-asgard-dev.svn-tree-plus) | SVN Tree Plus | 1.0.0 | SVN source control and history viewer for Visual Studio Code. |
-| 2026-12-01 21:37:31 | [houssam-ouatmani.java-graph](https://marketplace.visualstudio.com/items?itemName=houssam-ouatmani.java-graph) | Java Graph | 1.0.0 | Explore Java class and interface relationships as UML diagrams. |
-| 2026-12-01 21:37:45 | [rolando-s-solutions.remote-openapi-explorer](https://marketplace.visualstudio.com/items?itemName=rolando-s-solutions.remote-openapi-explorer) | Remote OpenAPI Explorer | 0.1.2 | Load local or remote OpenAPI 3.0/3.1 definitions, browse endpoints, configure s… |
-| 2026-12-01 21:40:24 | [mainframe-games.mainframe-engine-extension](https://marketplace.visualstudio.com/items?itemName=mainframe-games.mainframe-engine-extension) | Mainframe Engine Extension | 0.2.1 | Mainframe engine tools: preview RmlUi UI and scenes exactly as the engine rende… |
-| 2026-12-01 21:41:17 | [ThongvanAlexis.python-tests-zero-conf](https://marketplace.visualstudio.com/items?itemName=ThongvanAlexis.python-tests-zero-conf) | Python Tests, Zero Conf (PyCharm style) | 0.1.1 | Finds and runs the pytest and unittest tests of every folder of the workspace,… |
-| 2026-12-01 21:47:02 | [l1asis.breezy](https://marketplace.visualstudio.com/items?itemName=l1asis.breezy) | Breezy | 0.1.0 | A light, airy Monokai-inspired color theme. |
-| 2026-12-01 21:51:09 | [kaptenamv.silent-owl](https://marketplace.visualstudio.com/items?itemName=kaptenamv.silent-owl) | Silent Owl | 0.0.2 | Silent file watcher that speaks only when code has errors. |
-| 2026-12-01 21:53:38 | [Anandtripathiii.cloud-keepalive-mcp](https://marketplace.visualstudio.com/items?itemName=Anandtripathiii.cloud-keepalive-mcp) | CloudKeepAlive MCP | 1.0.2 | Keep Render, Fly.io, Glitch, Koyeb, Railway & Vercel deployments awake directly… |
-| 2026-12-01 21:54:55 | [Kansei.kansei](https://marketplace.visualstudio.com/items?itemName=Kansei.kansei) | Kansei | 0.1.0 | Your Kansei sessions and terminals in VS Code, shared with each device you pair… |
-| 2026-12-01 22:00:48 | [ThongvanAlexis.annotate-blame](https://marketplace.visualstudio.com/items?itemName=ThongvanAlexis.annotate-blame) | Annotate with Git Blame (PyCharm style) | 0.1.0 | Right click, Annotate with Git Blame: authors and dates in a margin left of the… |
+| 2026-12-01 22:18:37 | [chrab.lamda](https://marketplace.visualstudio.com/items?itemName=chrab.lamda) | LAMDA files | 0.2.0 | Outline, folding, highlighting and pylamda checks for LAMDA molecular data files |
+| 2026-12-01 22:26:38 | [botezgleb.mova-js](https://marketplace.visualstudio.com/items?itemName=botezgleb.mova-js) | UJS — JavaScript українською | 0.3.0 | Підсвітка синтаксису та сніпети для UJS — JavaScript українською мовою (.ujs, .… |
+| 2026-12-01 22:35:24 | [dudko-dev.dudko-agent](https://marketplace.visualstudio.com/items?itemName=dudko-dev.dudko-agent) | Agent by dudko.dev | 0.0.1 | An agent inside VS Code that works on your project with you: bring your own key… |
+| 2026-12-01 22:35:36 | [clamy54.gologo](https://marketplace.visualstudio.com/items?itemName=clamy54.gologo) | GoLogo | 0.1.2 | GoLogo language support: syntax highlighting, Run button that opens a GoLogo wi… |
+| 2026-12-01 22:41:05 | [clumsyboss.awaydesk](https://marketplace.visualstudio.com/items?itemName=clumsyboss.awaydesk) | Awaydesk: Remote AI Hub | 0.2.0 | Use your Claude Code chats on your PC from your phone, tablet or laptop. Window… |
+| 2026-12-01 22:46:12 | [no-pixie.nopixie-theme-meadowland](https://marketplace.visualstudio.com/items?itemName=no-pixie.nopixie-theme-meadowland) | NoPixie Meadowland | 0.2.0 | A calm, green-on-green theme for VS Code, in dark and light |
+| 2026-12-01 22:49:47 | [ThongvanAlexis.search-everywhere-pycharm-style](https://marketplace.visualstudio.com/items?itemName=ThongvanAlexis.search-everywhere-pycharm-style) | Search Everywhere (PyCharm style) | 0.1.0 | Shift Shift: search files, classes, symbols, commands and text in one popup, ra… |
+| 2026-12-01 22:53:58 | [evious.local-voice-agent](https://marketplace.visualstudio.com/items?itemName=evious.local-voice-agent) | Voice Agent Local | 0.4.2 | Dictate into the chat and read answers aloud, locally, with piper and whisper.c… |
 
 ## Data source
 
