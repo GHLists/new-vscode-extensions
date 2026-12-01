@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T08:12:34.01Z,AADML.aadml-code,AADML,AADML Code,1.1.1,A coding agent in VS Code that runs on your computer. Paid from your AADML balance.
+2026-12-01T08:17:35.327Z,cnoctave.fortran77-table-style-ui,cnoctave,FORTRAN 77 固定格式表格,1.0.0,把编辑区显示为 FORTRAN 77 的 80 列固定格式表格（带列号表头），并对列格式错误着色提示。
+2026-12-01T08:18:54.823Z,cnoctave.font-size-controller,cnoctave,字体大小控制器（大字版）,1.0.0,自由调节VSCode编辑区字号，支持预设档位和快速切换
+2026-12-01T08:34:10.62Z,WispTooling.wisp-pde,WispTooling,Wisp PDE,0.1.2,"An opinionated personal development environment: minimal UI, Catppuccin, tmux-style layout keys and Wisp modal editing."
+2026-12-01T08:35:09.707Z,envarchitex.envarchitex,envarchitex,EnvArchitex,1.0.0,AST-based detection of environment variables in JS/TS/Python/Rust/PHP/Go/Ruby/Java/C#/C++ with type inference and configurable auto-sync.
+2026-12-01T08:40:16.49Z,xuzhigui.claude-add-selection,xuzhigui,Claude Add Selection,0.0.3,Adds an editor context menu item that inserts the current selection into the Claude Code chat input as an @-mention reference.
+2026-12-01T08:50:43.22Z,NetsuitePartner.netsuite-partner,NetsuitePartner,NetSuite-Partner,1.0.5,"One-click SuiteCloud project creation, browser auth, validation, and deployment."
+2026-12-01T08:56:12.643Z,gezhanling.caret-color,gezhanling,caret-color,0.0.2,根据当前输入法自动切换编辑器光标颜色
+2026-12-01T09:04:23.5Z,MartinSzerment.claude-accounts-shared-memory,MartinSzerment,Claude Accounts with Shared Memory,1.0.0,"Switch between several Claude subscriptions (e.g. Max and Team) in the Claude Code extension with one click, without signing in again."
+2026-12-01T09:10:11.647Z,Appsavio.claude-review-deploy,Appsavio,Salesforce Review & Deploy for Claude Code,0.1.0,"Reviews Salesforce Apex, LWC, Aura and Visualforce with Claude Code before you deploy, blocks deploys until findings are fixed, and reports any rule overrides."
