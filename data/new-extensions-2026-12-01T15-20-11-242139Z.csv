@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T14:15:43.14Z,YuSuBH.weaver-code-graph,YuSuBH,Weaver - Code base in Graph,0.1.0,Interactive architecture and file dependency graph for JavaScript and TypeScript projects
+2026-12-01T14:15:52.15Z,Aisu.allyward,Aisu,Allyward – WCAG 2.2 Accessibility Checker,1.0.0,"Check HTML, React, Vue, Svelte, Angular and Astro code against WCAG 2.2 AA while you type, with optional AI Review. No telemetry, no account."
+2026-12-01T14:21:27.387Z,RedNinja35.intrexx-code-extension,RedNinja35,Intrexx Code Extension,0.1.0,"Intrexx-Vorlagen und Applikationsstrukturen (Applikationen, Datengruppen, Datenfelder) direkt in VS Code einfügen."
+2026-12-01T14:34:41.447Z,klee-contrib.codoc-klee,klee-contrib,Codoc Klee,0.1.0,"Composants Confluence en Markdown pour codoc : snippets, menu contextuel, autocomplétion et survol"
+2026-12-01T14:42:07.12Z,OlyoshaOlyosha.ai-patch-apply,OlyoshaOlyosha,AI Patch Apply,1.2.1,"Apply AI code changes from your chat — paste a reply with BEFORE/AFTER blocks, review each edit in a native diff, accept or reject. Works with ChatGPT, Claude, Gemini and any other chat."
+2026-12-01T14:49:00.023Z,sealcorp.markdown-wiremark,sealcorp,Wiremark Markdown Preview (Unofficial),0.1.1,Render ```wireframe and ```wiremark blocks (wiremark) in VS Code's built-in Markdown preview
+2026-12-01T14:55:41.28Z,federicoproce.al-id-sentinel,federicoproce,AL ID Sentinel,1.0.0,"Collision-free AL object IDs for Business Central teams and AI agents (GitHub Copilot, Claude Code, Codex). The registry lives in your own Git repository: no server, no configuration."
+2026-12-01T15:12:51.997Z,HwangT.llmchat-ht,HwangT,LLMChat Studio,1.2.1,Chat in VS Code with FreeLLMAPI and automatic desktop runtime updates.

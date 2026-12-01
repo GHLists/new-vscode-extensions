@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 14:20 UTC
+## Latest list — 2026-12-01 15:20 UTC
 
-New extensions published between 2026-12-01 12:20 UTC and 2026-12-01 14:20 UTC.
+New extensions published between 2026-12-01 13:20 UTC and 2026-12-01 15:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T14-20-12-610206Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T15-20-11-242139Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 13:14:03 | [keta1930.keta-mermaid-preview](https://marketplace.visualstudio.com/items?itemName=keta1930.keta-mermaid-preview) | Mermaid Preview (Keta) | 0.1.0 | 在 VS Code 的 Markdown 预览中显示 Mermaid 图。 |
-| 2026-12-01 13:36:12 | [first-american.hawkscan-fa](https://marketplace.visualstudio.com/items?itemName=first-american.hawkscan-fa) | FA HawkScan Runner | 1.0.4 | Run StackHawk DAST scans against any service with one click |
-| 2026-12-01 13:45:09 | [gancongjin8888.timeline-history](https://marketplace.visualstudio.com/items?itemName=gancongjin8888.timeline-history) | Timeline 时间线（增量历史） | 1.1.0 | 每次保存自动记录一个历史快照，侧边栏「时间线」视图可随时对比任意两版并一键恢复。底层用行级增量（patch）存储，只保存改动过的部分；历史绑定相对路径，文件夹… |
-| 2026-12-01 13:46:40 | [kourgeorge.symcc](https://marketplace.visualstudio.com/items?itemName=kourgeorge.symcc) | symcc | 0.6.9 | Lead a team of coding agents from one chat: the symcc board and its lead, in VS… |
-| 2026-12-01 14:00:07 | [slidedeck.slidedeck](https://marketplace.visualstudio.com/items?itemName=slidedeck.slidedeck) | SlideDeck | 1.0.18 | A DSL for creating reveal.js slides from extended markdown |
-| 2026-12-01 14:00:55 | [nar-ran.speakmd](https://marketplace.visualstudio.com/items?itemName=nar-ran.speakmd) | SpeakMD - Markdown TTS Reader | 0.1.0 | Visual Markdown reader and text-to-speech player with syntax cleaning, live hig… |
-| 2026-12-01 14:02:07 | [priemskiyyy.effect-ui-tsx-vscode](https://marketplace.visualstudio.com/items?itemName=priemskiyyy.effect-ui-tsx-vscode) | effect-ui-tsx | 0.1.0 | effect-ui-tsx-check in VS Code: each handler checked against its own feature, a… |
-| 2026-12-01 14:08:27 | [HimsaraEdirisinghe.devtrack-daily-task-tracker](https://marketplace.visualstudio.com/items?itemName=HimsaraEdirisinghe.devtrack-daily-task-tracker) | DevTrack – Daily Task Tracker | 0.1.2 | Simple daily task tracker for developers: plan tasks, record actual time spent,… |
+| 2026-12-01 14:15:43 | [YuSuBH.weaver-code-graph](https://marketplace.visualstudio.com/items?itemName=YuSuBH.weaver-code-graph) | Weaver - Code base in Graph | 0.1.0 | Interactive architecture and file dependency graph for JavaScript and TypeScrip… |
+| 2026-12-01 14:15:52 | [Aisu.allyward](https://marketplace.visualstudio.com/items?itemName=Aisu.allyward) | Allyward – WCAG 2.2 Accessibility Check… | 1.0.0 | Check HTML, React, Vue, Svelte, Angular and Astro code against WCAG 2.2 AA whil… |
+| 2026-12-01 14:21:27 | [RedNinja35.intrexx-code-extension](https://marketplace.visualstudio.com/items?itemName=RedNinja35.intrexx-code-extension) | Intrexx Code Extension | 0.1.0 | Intrexx-Vorlagen und Applikationsstrukturen (Applikationen, Datengruppen, Daten… |
+| 2026-12-01 14:34:41 | [klee-contrib.codoc-klee](https://marketplace.visualstudio.com/items?itemName=klee-contrib.codoc-klee) | Codoc Klee | 0.1.0 | Composants Confluence en Markdown pour codoc : snippets, menu contextuel, autoc… |
+| 2026-12-01 14:42:07 | [OlyoshaOlyosha.ai-patch-apply](https://marketplace.visualstudio.com/items?itemName=OlyoshaOlyosha.ai-patch-apply) | AI Patch Apply | 1.2.1 | Apply AI code changes from your chat — paste a reply with BEFORE/AFTER blocks,… |
+| 2026-12-01 14:49:00 | [sealcorp.markdown-wiremark](https://marketplace.visualstudio.com/items?itemName=sealcorp.markdown-wiremark) | Wiremark Markdown Preview (Unofficial) | 0.1.1 | Render ```wireframe and ```wiremark blocks (wiremark) in VS Code's built-in Mar… |
+| 2026-12-01 14:55:41 | [federicoproce.al-id-sentinel](https://marketplace.visualstudio.com/items?itemName=federicoproce.al-id-sentinel) | AL ID Sentinel | 1.0.0 | Collision-free AL object IDs for Business Central teams and AI agents (GitHub C… |
+| 2026-12-01 15:12:51 | [HwangT.llmchat-ht](https://marketplace.visualstudio.com/items?itemName=HwangT.llmchat-ht) | LLMChat Studio | 1.2.1 | Chat in VS Code with FreeLLMAPI and automatic desktop runtime updates. |
 
 ## Data source
 
