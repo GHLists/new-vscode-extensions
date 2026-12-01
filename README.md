@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 02:19 UTC
+## Latest list — 2026-12-01 03:19 UTC
 
-New extensions published between 2026-12-01 00:19 UTC and 2026-12-01 02:19 UTC.
+New extensions published between 2026-12-01 01:19 UTC and 2026-12-01 03:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T02-19-58-437687Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T03-19-42-345618Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 01:04:46 | [zahmed.zhat](https://marketplace.visualstudio.com/items?itemName=zahmed.zhat) | Zhat | 0.2.0 | A coding agent in a VS Code terminal tab, built on pi. Early build: includes a… |
-| 2026-12-01 01:27:33 | [armotusitio.contractivo](https://marketplace.visualstudio.com/items?itemName=armotusitio.contractivo) | Contractivo | 0.1.2 | Local-first API and business contract intelligence. |
-| 2026-12-01 01:43:40 | [chalvinvalentino.ai-work-auditor](https://marketplace.visualstudio.com/items?itemName=chalvinvalentino.ai-work-auditor) | AI Work Auditor | 0.4.2 | Tinjau batas tugas Claude Code dan pantau perubahan file di VS Code. |
-| 2026-12-01 01:56:07 | [JasonJin2006.uni-mbse](https://marketplace.visualstudio.com/items?itemName=JasonJin2006.uni-mbse) | UNI MBSE | 0.2.9 | Native VS Code MBSE integration with Explorer Model Tree, UNI center canvas & p… |
-| 2026-12-01 02:03:07 | [tmk.moonbit-thrift](https://marketplace.visualstudio.com/items?itemName=tmk.moonbit-thrift) | MoonBit Thrift | 0.0.0 | Thrift language support powered by a MoonBit parser. |
+| 2026-12-01 02:13:26 | [pritompurkayasta.awake](https://marketplace.visualstudio.com/items?itemName=pritompurkayasta.awake) | Code Awake | 0.1.0 | One shared toggle to keep your computer awake. Let the screen lock; let your wo… |
+| 2026-12-01 02:43:19 | [candorbees.jsonbee](https://marketplace.visualstudio.com/items?itemName=candorbees.jsonbee) | JSONBee | 0.3.0 | Open any JSON, JSON Lines, CSV or Excel file as a dashboard with charts, tables… |
+| 2026-12-01 02:47:00 | [CareyChan06.cmsis-config-wizard](https://marketplace.visualstudio.com/items?itemName=CareyChan06.cmsis-config-wizard) | CMSIS Configuration Wizard | 0.1.12 | Read and edit Keil/CMSIS Configuration Wizard annotations without touching the… |
 
 ## Data source
 
