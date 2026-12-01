@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T16:16:49.23Z,ntltechnologies.agent-buffer-shield,ntltechnologies,AgentBufferShield,0.1.0,Protect unsaved VS Code work from conflicting Muse Code file writes.
+2026-12-01T16:17:09.83Z,emilbinoy.cmdrivo,emilbinoy,Cmdrivo,0.1.0,Discover and run project scripts directly from VS Code
+2026-12-01T16:17:18.15Z,optona.mydebug-port-killer,optona,MyDebug Port Killer,0.1.0,See which process is listening on which port and kill it without leaving the editor.
+2026-12-01T16:23:20.923Z,tay-pup.pawplay,tay-pup,Pawplay,1.0.0,"Record your coding and replay it at up to 250x for videos, or have any file typed out like a real person wrote it: hopping around, fixing typos, using autocomplete."
+2026-12-01T16:35:57.687Z,optona.mydebug-multi-server-ai,optona,MyDebug Multi Server AI,0.1.0,"Run several Tomcat servers side by side, one per repository and git branch, and let your AI agent start and inspect them through MCP."
+2026-12-01T16:47:36.063Z,YogeshSalunke.appium-live-scanner,YogeshSalunke,Appium Live Locator Scanner,1.0.18,Scan live Appium sessions and generate Java-style locators directly in VS Code — with secure credential storage.
+2026-12-01T17:05:57.257Z,SergioMorillasCarmona.vault-notes,SergioMorillasCarmona,Vault Notes,0.1.1,"Browse, link-graph and curate Markdown notes for Obsidian-style Markdown vaults, right inside VS Code."
+2026-12-01T17:06:36.95Z,oxy.bloom-vscode,oxy,Bloom Language,0.1.0,"Bloom, the language by Oxy: .bloom syntax highlighting, snippets, and diagnostics, hover, go-to-definition, references, completion and formatting from the Bloom language server."
+2026-12-01T17:10:50.97Z,xswt.cappulune,xswt,Cappulune,0.0.1,Warm coffee-inspired color themes.

@@ -12,29 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 16:20 UTC
+## Latest list — 2026-12-01 17:20 UTC
 
-New extensions published between 2026-12-01 14:20 UTC and 2026-12-01 16:20 UTC.
+New extensions published between 2026-12-01 15:20 UTC and 2026-12-01 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-01T16-20-13-261212Z.csv)
+[Full CSV](data/new-extensions-2026-12-01T17-20-30-170403Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 15:18:55 | [Saipatil26.aura-console-janitor](https://marketplace.visualstudio.com/items?itemName=Saipatil26.aura-console-janitor) | Aura Console Janitor | 1.4.2 | Removes console.log and tidies whitespace in Salesforce Aura files on save or o… |
-| 2026-12-01 15:20:20 | [ndvis.octant](https://marketplace.visualstudio.com/items?itemName=ndvis.octant) | Octant | 0.6.0 | View NetCDF, HDF5, GRIB, GeoTIFF, MATLAB v7.3 and Zarr datasets with Octant, lo… |
-| 2026-12-01 15:22:10 | [jeffnyman.hexicon](https://marketplace.visualstudio.com/items?itemName=jeffnyman.hexicon) | Hexicon | 0.1.0 | Write, build, and play Hexicon games in VS Code: its language and its English,… |
-| 2026-12-01 15:27:41 | [murph.murph](https://marketplace.visualstudio.com/items?itemName=murph.murph) | Murph beta | 0.1.0 | Tickets, specs, code and review in VS Code. Build it yourself or hand it to Mur… |
-| 2026-12-01 15:30:38 | [disjukr.vscode-omgidl](https://marketplace.visualstudio.com/items?itemName=disjukr.vscode-omgidl) | OMG IDL for VS Code | 0.1.0 | Syntax highlighting, diagnostics, completion and go to definition for OMG Inter… |
-| 2026-12-01 15:30:45 | [hsandmann.inkseal](https://marketplace.visualstudio.com/items?itemName=hsandmann.inkseal) | Inkseal — PDF Viewer, Editor & Signer | 0.1.0 | View, annotate, review and sign PDFs without leaving VS Code: highlights, comme… |
-| 2026-12-01 15:50:43 | [revoockv.double-click-from-ide](https://marketplace.visualstudio.com/items?itemName=revoockv.double-click-from-ide) | Double Click from IDE | 0.1.1 | Double-click a file in the VS Code sidebar file tree to open it right away in t… |
-| 2026-12-01 15:51:51 | [juener.cdiff](https://marketplace.visualstudio.com/items?itemName=juener.cdiff) | cdiff: Review Claude Code Edits | 0.1.0 | Review the changes Claude Code makes: inline green and red lines, with accept a… |
-| 2026-12-01 15:53:58 | [tomlcompanion.toml-companion](https://marketplace.visualstudio.com/items?itemName=tomlcompanion.toml-companion) | TOML Companion | 0.0.1 | Detects TOML files and recommends TOML language support (syntax highlighting, v… |
-| 2026-12-01 15:55:06 | [netascode.nac](https://marketplace.visualstudio.com/items?itemName=netascode.nac) | Network as Code | 0.1.0 | Network as Code data files and templates in VS Code: the nac-validate checks of… |
-| 2026-12-01 15:55:43 | [synari.synari-vscode](https://marketplace.visualstudio.com/items?itemName=synari.synari-vscode) | synari for VS Code | 0.6.1 | Keep your coding agents working from any device with the laptop closed. Syncs y… |
-| 2026-12-01 15:58:18 | [BroLore.sml-syntax](https://marketplace.visualstudio.com/items?itemName=BroLore.sml-syntax) | Standard ML Syntax | 0.1.0 | Syntax highlighting for Standard ML (SML '97) |
-| 2026-12-01 16:00:17 | [DaviReimannRossini.ds-guard](https://marketplace.visualstudio.com/items?itemName=DaviReimannRossini.ds-guard) | DS Guard · Conformidade de Design System | 0.11.1 | Audita a conformidade de projetos Vue e React com o seu design system: componen… |
-| 2026-12-01 16:00:27 | [borjagil.ibmi-rdi-colors](https://marketplace.visualstudio.com/items?itemName=borjagil.ibmi-rdi-colors) | IBM i: RDi Colors | 1.0.0 | Dark Modern RDi color theme: colors DDS (PF, LF, DSPF, PRTF), RPGLE/SQLRPGLE (f… |
-| 2026-12-01 16:13:38 | [alfredoperez.liverun](https://marketplace.visualstudio.com/items?itemName=alfredoperez.liverun) | LiveRun: TypeScript playground with inl… | 0.2.0 | Runs your TypeScript file as you type and shows values inline: top-level expres… |
+| 2026-12-01 16:16:49 | [ntltechnologies.agent-buffer-shield](https://marketplace.visualstudio.com/items?itemName=ntltechnologies.agent-buffer-shield) | AgentBufferShield | 0.1.0 | Protect unsaved VS Code work from conflicting Muse Code file writes. |
+| 2026-12-01 16:17:09 | [emilbinoy.cmdrivo](https://marketplace.visualstudio.com/items?itemName=emilbinoy.cmdrivo) | Cmdrivo | 0.1.0 | Discover and run project scripts directly from VS Code |
+| 2026-12-01 16:17:18 | [optona.mydebug-port-killer](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-port-killer) | MyDebug Port Killer | 0.1.0 | See which process is listening on which port and kill it without leaving the ed… |
+| 2026-12-01 16:23:20 | [tay-pup.pawplay](https://marketplace.visualstudio.com/items?itemName=tay-pup.pawplay) | Pawplay | 1.0.0 | Record your coding and replay it at up to 250x for videos, or have any file typ… |
+| 2026-12-01 16:35:57 | [optona.mydebug-multi-server-ai](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-multi-server-ai) | MyDebug Multi Server AI | 0.1.0 | Run several Tomcat servers side by side, one per repository and git branch, and… |
+| 2026-12-01 16:47:36 | [YogeshSalunke.appium-live-scanner](https://marketplace.visualstudio.com/items?itemName=YogeshSalunke.appium-live-scanner) | Appium Live Locator Scanner | 1.0.18 | Scan live Appium sessions and generate Java-style locators directly in VS Code… |
+| 2026-12-01 17:05:57 | [SergioMorillasCarmona.vault-notes](https://marketplace.visualstudio.com/items?itemName=SergioMorillasCarmona.vault-notes) | Vault Notes | 0.1.1 | Browse, link-graph and curate Markdown notes for Obsidian-style Markdown vaults… |
+| 2026-12-01 17:06:36 | [oxy.bloom-vscode](https://marketplace.visualstudio.com/items?itemName=oxy.bloom-vscode) | Bloom Language | 0.1.0 | Bloom, the language by Oxy: .bloom syntax highlighting, snippets, and diagnosti… |
+| 2026-12-01 17:10:50 | [xswt.cappulune](https://marketplace.visualstudio.com/items?itemName=xswt.cappulune) | Cappulune | 0.0.1 | Warm coffee-inspired color themes. |
 
 ## Data source
 
