@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T07:16:38.047Z,Dingyunjie.erb-block-lens,Dingyunjie,ERB Block Lens,0.0.1,Cool Java and warm Ruby region tints for Java ERB templates.
+2026-12-01T07:22:46.217Z,owent.markdown-chart-preview,owent,Markdown Chart Preview,0.1.0,"Render charts, diagrams, and referenced code offline in VS Code's built-in Markdown preview."
+2026-12-01T07:23:08.513Z,TATAROSE.kernel-struct-graph,TATAROSE,Kernel Struct Graph,0.11.0,"Explore C structs and Linux kernel layouts with interactive type maps, source navigation, persistent indexes, and image export."
+2026-12-01T07:24:54.747Z,devstash.stackfizz-utilities,devstash,Stackfizz Minify & Format,0.2.0,"One-click formatter and minifier for 25+ languages: JavaScript, TypeScript, CSS, SCSS, HTML, PHP (even mixed with HTML), Blade, Angular, Vue, Svelte, Python, Go, SQL and more. Minify JS, CSS, HTML, PHP, SCSS, Less and SVG. No config files, nothing else to install, fully offline."
+2026-12-01T07:25:08.477Z,khChen.pi-bridge,khChen,Pi Bridge,0.0.1,在 VS Code 侧边栏里使用 pi coding agent：看得见的工具调用、可中断的对话、不撒谎的能力边界。
+2026-12-01T07:28:12.707Z,KrcRobotics.horse-farm,KrcRobotics,Horse Farm,0.1.0,"Bring a little horse farm into your VS Code! Adopt horses, feed them carrots, watch them jump obstacles, and customize their environment."
+2026-12-01T07:30:28.433Z,Accidev.acciblur,Accidev,AcciBlur,0.1.0,"Acrylic and Mica window blur for VS Code on Windows 11, plus a color theme per project."
+2026-12-01T07:30:42.563Z,Odincodeai.odincode,Odincodeai,Odincode,1.0.2,Odincode.ai in VS Code and Cursor: the AI coding assistant with data in Denmark. Powered by Odincore.ai.
+2026-12-01T07:33:04.613Z,Techvision.ai-flow-vscode,Techvision,慧为智能 AI Flow,2.5.3,慧为智能-嵌入式 AI 工作台 VS Code 客户端
+2026-12-01T07:44:02.46Z,Teradyne.igxl-vscode,Teradyne,IG-XL VSCode,0.1.2,"IG-XL VSCode is a Visual Studio Code extension that enables debugging of IG-XL test programs directly from VS Code. It provides a modern debugging experience with support for launching and attaching to debug sessions, managing breakpoints, inspecting variables, and controlling program execution."
+2026-12-01T07:49:09.53Z,devstash.stackfizz-theme,devstash,Stackfizz Theme,0.1.1,"A calm, modern Night and Day theme with 25 presets (glass, aurora, bento, warm, retro, colour-blind safe, high contrast) that you tune without editing JSON: your own colours, depth, glow and tint, with a built-in contrast check."
+2026-12-01T07:55:28.833Z,wangjiahao111.weread-moyu,wangjiahao111,微信读书 · 状态栏摸鱼,0.2.1,在 VS Code 侧边栏看书架、在状态栏读正文。支持整本缓存、多格式导出（md/txt/html/epub/json）与本地 txt/md 阅读。
+2026-12-01T07:56:42.44Z,hirosugu415.git-recent-glow,hirosugu415,Git Recent Glow,0.1.0,"Make recently changed files glow in the Explorer. Files fade to gray as they age, and folders take the average color of what is inside."
+2026-12-01T07:59:16.783Z,KEYES-AI.gitdb,KEYES-AI,GitDB for VS Code,0.9.0,"GitDB FileSystemProvider — browse, edit, and commit code in GitDB repos. Your repository is never cloned to disk; unsaved edits live in VS Code's local session backup."
