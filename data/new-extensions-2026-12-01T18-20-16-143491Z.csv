@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T17:14:46.99Z,PhamVanHinh.cafemenu-code-starter,PhamVanHinh,CafeMenu Code Starter,0.1.0,Offers React Native TypeScript starter code for CafeMenu files.
+2026-12-01T17:16:00.107Z,fumoctl.sidemu,fumoctl,Sidemu,0.2.0,"Run and mirror Android emulators, iOS simulators, and mobile devices in the VSCodium / VS Code sidebar with a bundled MCP server and Nix flake support."
+2026-12-01T17:18:19.777Z,bluemerant.proglang-ufr-theme,bluemerant,ProgLang UFR Theme,0.1.1,"Uni Freiburg colourschemes for VS Code: Uni Dark, Uni Light, Uni Very Dark and Uni Very Light."
+2026-12-01T17:28:05.663Z,metaphore.samarkand-vscode-theme,metaphore,Samarkand,0.1.1,"Turquoise domes, lapis nights and sun-warmed sand: a dark and a light theme in the colors of Persian tilework."
+2026-12-01T17:31:26.023Z,OriSouc.system-tts-reader,OriSouc,System TTS Reader,0.1.7,Read assistant responses and Markdown files aloud with the computer's system text-to-speech voice.
+2026-12-01T17:46:34.73Z,jayaswalprateek.atelier-run,jayaswalprateek,Atelier Run,0.1.0,"Two status bar buttons that run the current C++, Python, JS/TS, Go or Java file in a full-screen kitty window and finish with a detailed execution report."
+2026-12-01T17:48:36.873Z,BOT-HARI-01.llmbridge,BOT-HARI-01,LLMBridge,0.1.0,"Turn your VS Code workspace into a remote MCP server so browser-based AI (Claude, ChatGPT, Gemini) can safely read/edit your local code. Local-first, open source."
+2026-12-01T17:59:18.703Z,sabore-team.sabore-themes,sabore-team,Sabore Themes,0.2.0,"Three dark themes and culinary product icons inspired by Sabore: Sabore, Emerald Florest, and Rosewood."
+2026-12-01T18:00:45.617Z,thecrystalize.palate,thecrystalize,Palate,0.1.0,"Checks code against the SPICE, SWEETS, and SALTY engineering principles, routes changes to the sections that apply, and installs the principle documents."
