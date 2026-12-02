@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-01T23:14:27.157Z,phuc-apps.config-sieve,phuc-apps,Config Sieve,1.0.0,Preview redacted JSON for sharing while keeping the original unchanged. Optional Pro audit reports and presets.
+2026-12-01T23:23:52.3Z,Softiom.softiom-query-hub,Softiom,Softiom Query Hub,1.0.0,"Multi-database SQL client: run and explore queries from VS Code with a live schema tree, autocomplete, parameters and results grid. Oracle (Cloud/Fusion, Database, EBS), PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, QAD/OpenEdge and more."
+2026-12-01T23:32:05.12Z,wizardtowerlabs.tokenauts,wizardtowerlabs,Tokenauts,1.0.0,"Watch your Claude Code and Codex agents at work as little astronauts on a moon base: tasks, progress, time left and tokens."
+2026-12-01T23:39:06.463Z,sehejjain.p4-workbench,sehejjain,P4 Workbench,0.6.0,"Trace a line, compare revisions, and review Perforce workspaces in VS Code."
+2026-12-02T00:09:10.827Z,TadeasDitte.dbml-for-laravel,TadeasDitte,DBML for Laravel,1.0.1,Generate a DBML schema file from your Laravel migrations.
+2026-12-02T00:09:13.963Z,JorgeVaras.vsc-visual-mermaid,JorgeVaras,Visual Mermaid,1.0.0,Visually edit Mermaid diagrams in Markdown files.
+2026-12-02T00:15:07.847Z,YonasValentinMougaardKristensen.focus-workspace,YonasValentinMougaardKristensen,Focus Workspace,0.1.0,"Keep one goal and one next step in view, see what changed and what was really checked, and pick up where you left off."
