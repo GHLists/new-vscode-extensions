@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T08:20:46.057Z,wangxdmm.wangxdmm-code-trail,wangxdmm,CodeTrail by wangxdmm,1.0.0,"Trace selected code and file history, find matching text versions, and explore branch graphs, inline blame, and commit statistics."
+2026-12-02T08:23:22.2Z,lukachen.go-rw-references,lukachen,Go Read/Write References,0.3.1,"Find All References for Go, grouped into Write / Read / Declaration. gopls semantics with a syntax fallback. 按写入、读取、声明分组展示 Go 引用。"
+2026-12-02T08:36:11.387Z,jj-graph-studio.jj-graph-studio,jj-graph-studio,JJ Graph Studio,1.0.0,Jujutsu history graph and Source Control mini graph
+2026-12-02T08:48:46.333Z,AripraInfotech.mergeguard-branch-review,AripraInfotech,MergeGuard,0.0.1,Inspect branch history and preview Git merges inside VS Code.
+2026-12-02T08:57:10.677Z,HetaoOJ.vscode-hetao,HetaoOJ,核桃OJ,0.0.9,在 VSCode 内完成核桃 OJ 比赛答题、自测和提交
+2026-12-02T08:58:46.973Z,VisualizerPro.visualizer-vscode,VisualizerPro,Visualizer — Algorithms & Playground,0.2.0,LeetCode visualizations and a code playground using the shared Visualizer React components.
+2026-12-02T09:14:55.953Z,BoongaBonga.arduint,BoongaBonga,Arduint,0.0.1,Language support and executing features for the Arduino interpreter language. A language to make Arduino accesible to all without having to program using blocks. (We're not babies)

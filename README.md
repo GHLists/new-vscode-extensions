@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 08:21 UTC
+## Latest list — 2026-12-02 09:22 UTC
 
-New extensions published between 2026-12-02 06:21 UTC and 2026-12-02 08:21 UTC.
+New extensions published between 2026-12-02 07:22 UTC and 2026-12-02 09:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T08-21-18-141593Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T09-22-03-632382Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 07:13:21 | [ShunsukeF.doc-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.doc-xray) | DOC-X-RAY | 0.1.0 | Read-only structural scanner for Markdown and DOCX documents, with CLI, MCP, an… |
-| 2026-12-02 07:17:37 | [adarshvishal.obsidian-dev-theme](https://marketplace.visualstudio.com/items?itemName=adarshvishal.obsidian-dev-theme) | Obsidian — Developer Theme Collection | 0.1.0 | An independent open-source dark, midnight, and light color theme collection wit… |
-| 2026-12-02 07:26:01 | [Sharadox.sharadox-white-color-theme-visual-studio-code](https://marketplace.visualstudio.com/items?itemName=Sharadox.sharadox-white-color-theme-visual-studio-code) | Sharadox White · Minimalist Light Theme… | 1.0.1 | Minimalist light color theme. Simple. Minimal. Clean. |
-| 2026-12-02 07:30:38 | [nakita628.honoman](https://marketplace.visualstudio.com/items?itemName=nakita628.honoman) | Honoman | 0.0.2 | Unofficial: not a Hono project. Run the `hono request` code blocks of a Markdow… |
-| 2026-12-02 07:40:52 | [altivola.codex-for-vscode](https://marketplace.visualstudio.com/items?itemName=altivola.codex-for-vscode) | Codex for VS Code by Altivola | 0.1.1 | A local Codex client with a session sidebar and editor tabs. |
-| 2026-12-02 07:53:50 | [MYFSillyBa.hpm-assistant](https://marketplace.visualstudio.com/items?itemName=MYFSillyBa.hpm-assistant) | HPM助手 | 0.5.0 | 配置 HPM SDK 工程，并在 VS Code 内编译、烧录和调试。 |
-| 2026-12-02 08:03:28 | [YuankuanZhang.agent-notify-for-vscode](https://marketplace.visualstudio.com/items?itemName=YuankuanZhang.agent-notify-for-vscode) | Agent Notify for VS Code | 1.0.0 | Windows toast notifications when Claude Code finishes a task, needs approval, o… |
-| 2026-12-02 08:09:53 | [adito.adito-for-copilot](https://marketplace.visualstudio.com/items?itemName=adito.adito-for-copilot) | ADITO for Copilot | 0.1.0 | Use the self-hosted models of the ADITO AI Runtime (adito-code, adito-llm, adit… |
-| 2026-12-02 08:14:23 | [adarshvishal.repo-contributor-readiness](https://marketplace.visualstudio.com/items?itemName=adarshvishal.repo-contributor-readiness) | RepoReady (Contributor Readiness) | 0.1.0 | Local-first VS Code extension that audits repositories for open-source contribu… |
+| 2026-12-02 08:20:46 | [wangxdmm.wangxdmm-code-trail](https://marketplace.visualstudio.com/items?itemName=wangxdmm.wangxdmm-code-trail) | CodeTrail by wangxdmm | 1.0.0 | Trace selected code and file history, find matching text versions, and explore… |
+| 2026-12-02 08:23:22 | [lukachen.go-rw-references](https://marketplace.visualstudio.com/items?itemName=lukachen.go-rw-references) | Go Read/Write References | 0.3.1 | Find All References for Go, grouped into Write / Read / Declaration. gopls sema… |
+| 2026-12-02 08:36:11 | [jj-graph-studio.jj-graph-studio](https://marketplace.visualstudio.com/items?itemName=jj-graph-studio.jj-graph-studio) | JJ Graph Studio | 1.0.0 | Jujutsu history graph and Source Control mini graph |
+| 2026-12-02 08:48:46 | [AripraInfotech.mergeguard-branch-review](https://marketplace.visualstudio.com/items?itemName=AripraInfotech.mergeguard-branch-review) | MergeGuard | 0.0.1 | Inspect branch history and preview Git merges inside VS Code. |
+| 2026-12-02 08:57:10 | [HetaoOJ.vscode-hetao](https://marketplace.visualstudio.com/items?itemName=HetaoOJ.vscode-hetao) | 核桃OJ | 0.0.9 | 在 VSCode 内完成核桃 OJ 比赛答题、自测和提交 |
+| 2026-12-02 08:58:46 | [VisualizerPro.visualizer-vscode](https://marketplace.visualstudio.com/items?itemName=VisualizerPro.visualizer-vscode) | Visualizer — Algorithms & Playground | 0.2.0 | LeetCode visualizations and a code playground using the shared Visualizer React… |
+| 2026-12-02 09:14:55 | [BoongaBonga.arduint](https://marketplace.visualstudio.com/items?itemName=BoongaBonga.arduint) | Arduint | 0.0.1 | Language support and executing features for the Arduino interpreter language. A… |
 
 ## Data source
 
