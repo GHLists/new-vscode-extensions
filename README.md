@@ -12,25 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 10:20 UTC
+## Latest list — 2026-12-02 11:22 UTC
 
-New extensions published between 2026-12-02 08:20 UTC and 2026-12-02 10:20 UTC.
+New extensions published between 2026-12-02 09:22 UTC and 2026-12-02 11:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T10-20-06-999586Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T11-22-10-355624Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 09:21:53 | [cl1107.worktree-sidebar](https://marketplace.visualstudio.com/items?itemName=cl1107.worktree-sidebar) | Worktrees | 0.4.0 | Browse and manage local Git worktrees in one VS Code window. |
-| 2026-12-02 09:22:45 | [Cuteribs.vs-exp-nuget](https://marketplace.visualstudio.com/items?itemName=Cuteribs.vs-exp-nuget) | VS Experience for NuGet | 0.1.0 | Visual Studio style NuGet Package Manager for VS Code (Browse / Installed / Det… |
-| 2026-12-02 09:22:47 | [Cuteribs.vs-exp-dotnet](https://marketplace.visualstudio.com/items?itemName=Cuteribs.vs-exp-dotnet) | VS Experience for .NET | 0.1.0 | Visual Studio 2026 style .NET project commands for VS Code: Run, Build, Pack, T… |
-| 2026-12-02 09:31:07 | [Tadashi.hdl-language-support](https://marketplace.visualstudio.com/items?itemName=Tadashi.hdl-language-support) | Verilog/VHDL Support | 0.1.3 | Verilog/VHDL support for VS Code |
-| 2026-12-02 09:32:31 | [openasapp.oaa-vscode-extension](https://marketplace.visualstudio.com/items?itemName=openasapp.oaa-vscode-extension) | OAA - Open as App | 1.0.0 | Build, edit, and publish workbook-driven apps in VS Code: browse your apps, loa… |
-| 2026-12-02 09:34:35 | [SridharanSelvaraj.sheet-bridge-local](https://marketplace.visualstudio.com/items?itemName=SridharanSelvaraj.sheet-bridge-local) | Sheet Bridge Local | 0.1.0 | Move local CSV and Excel data into Google Sheets using clipboard batches. |
-| 2026-12-02 09:38:18 | [baliyan-abhinav.voice-prompt-ai](https://marketplace.visualstudio.com/items?itemName=baliyan-abhinav.voice-prompt-ai) | Voice Prompt AI | 0.4.5 | Portable Hindi/Hinglish/English Voice & AI Chat assistant (STT + Direct AI + TT… |
-| 2026-12-02 09:41:08 | [ColaQAQ1024.model-bridge](https://marketplace.visualstudio.com/items?itemName=ColaQAQ1024.model-bridge) | Model Bridge — 多协议模型网关 | 0.4.2 | 把 OpenAI / Ollama / Anthropic / Gemini 等兼容接口接入 GitHub Copilot Chat：多种协议、多服务商、可视… |
-| 2026-12-02 09:57:16 | [koutakagatsume.md-pages-viewer](https://marketplace.visualstudio.com/items?itemName=koutakagatsume.md-pages-viewer) | md-pages-viewer: Markdown Preview with… | 0.1.0 | Preview the open Markdown file beside the editor, with a table of contents and… |
-| 2026-12-02 09:59:53 | [UniverseCitiz3n.psadt-winget-builder](https://marketplace.visualstudio.com/items?itemName=UniverseCitiz3n.psadt-winget-builder) | PSADT WinGet Builder | 0.2.4 | Build version-pinned PSAppDeployToolkit deployment packages from WinGet using y… |
-| 2026-12-02 10:01:14 | [ivor911.ihung-remote-ssh-reveal-explorer](https://marketplace.visualstudio.com/items?itemName=ivor911.ihung-remote-ssh-reveal-explorer) | Remote-SSH Reveal in File Explorer (ihu… | 1.2.6 | Open Windows File Explorer from Remote-SSH. Directories open inside the folder;… |
+| 2026-12-02 10:15:29 | [claimdiff.claimdiff-vscode](https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode) | AI Code Review & Diff Summary · ClaimDi… | 0.1.0 | Review what your AI agent changed: click each claimed feature to see its diff,… |
+| 2026-12-02 10:17:43 | [suntao-china.etf-fund-query](https://marketplace.visualstudio.com/items?itemName=suntao-china.etf-fund-query) | ETF 投研查询 | 0.2.3 | 在 VS Code 查询 ETF、基金和指数。需要自备华泰数据服务 API Key 和可访问的网关。 |
+| 2026-12-02 10:30:56 | [ojapp.ojapp-blogkit-preview](https://marketplace.visualstudio.com/items?itemName=ojapp.ojapp-blogkit-preview) | OJapp Blog Kit Preview | 0.2.1 | Blog Kit live preview and article authoring tools |
+| 2026-12-02 10:38:48 | [neotec.neotec-stm-monitor](https://marketplace.visualstudio.com/items?itemName=neotec.neotec-stm-monitor) | NEOTEC STM Monitor | 0.3.0 | Live embedded memory inspection over native ST-LINK V3 USB or OpenOCD. |
+| 2026-12-02 10:47:19 | [millgpt.millgpt](https://marketplace.visualstudio.com/items?itemName=millgpt.millgpt) | MillGPT | 0.1.1 | Chat with every MillGPT model in VS Code, paid from your MillGPT mills. |
+| 2026-12-02 11:01:55 | [raghavendrags.shoresnip-vscode](https://marketplace.visualstudio.com/items?itemName=raghavendrags.shoresnip-vscode) | ShoreSnip: Zero-GIS Shoreline Extractor | 0.1.0 | Extract sub-pixel confidence-scored shorelines from Sentinel-1 SAR and Sentinel… |
+| 2026-12-02 11:02:54 | [SimonDosda.ottr](https://marketplace.visualstudio.com/items?itemName=SimonDosda.ottr) | OTTR | 0.5.0 | Databases. Made delightful. A PostgreSQL client to browse schemas, explore and… |
+| 2026-12-02 11:06:33 | [Abstergo.iso-reader](https://marketplace.visualstudio.com/items?itemName=Abstergo.iso-reader) | ISO Reader | 1.0.0 | Decode ISO identifiers, dates, coordinates, and Unicode in the editor. |
+| 2026-12-02 11:14:16 | [jest-test-team.configguard](https://marketplace.visualstudio.com/items?itemName=jest-test-team.configguard) | ConfigGuard | 0.1.0 | Find, explain, fix and verify secrets in Docker Compose, Dockerfiles, .env and… |
 
 ## Data source
 

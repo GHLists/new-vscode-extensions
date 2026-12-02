@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T10:15:29.473Z,claimdiff.claimdiff-vscode,claimdiff,AI Code Review & Diff Summary · ClaimDiff,0.1.0,"Review what your AI agent changed: click each claimed feature to see its diff, and get warned when the summary and the code don't match. Works with Cursor, Claude Code, DeepSeek."
+2026-12-02T10:17:43.687Z,suntao-china.etf-fund-query,suntao-china,ETF 投研查询,0.2.3,在 VS Code 查询 ETF、基金和指数。需要自备华泰数据服务 API Key 和可访问的网关。
+2026-12-02T10:30:56.007Z,ojapp.ojapp-blogkit-preview,ojapp,OJapp Blog Kit Preview,0.2.1,Blog Kit live preview and article authoring tools
+2026-12-02T10:38:48.613Z,neotec.neotec-stm-monitor,neotec,NEOTEC STM Monitor,0.3.0,Live embedded memory inspection over native ST-LINK V3 USB or OpenOCD.
+2026-12-02T10:47:19.023Z,millgpt.millgpt,millgpt,MillGPT,0.1.1,"Chat with every MillGPT model in VS Code, paid from your MillGPT mills."
+2026-12-02T11:01:55.937Z,raghavendrags.shoresnip-vscode,raghavendrags,ShoreSnip: Zero-GIS Shoreline Extractor,0.1.0,Extract sub-pixel confidence-scored shorelines from Sentinel-1 SAR and Sentinel-2 optical imagery directly inside VS Code without external GIS software.
+2026-12-02T11:02:54.873Z,SimonDosda.ottr,SimonDosda,OTTR,0.5.0,"Databases. Made delightful. A PostgreSQL client to browse schemas, explore and edit table data."
+2026-12-02T11:06:33.31Z,Abstergo.iso-reader,Abstergo,ISO Reader,1.0.0,"Decode ISO identifiers, dates, coordinates, and Unicode in the editor."
+2026-12-02T11:14:16.94Z,jest-test-team.configguard,jest-test-team,ConfigGuard,0.1.0,"Find, explain, fix and verify secrets in Docker Compose, Dockerfiles, .env and CI configuration — local-first, evidence-driven."
