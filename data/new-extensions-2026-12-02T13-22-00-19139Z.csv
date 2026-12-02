@@ -1,0 +1,19 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T12:04:00.81Z,Qualor.qualor-vscode,Qualor,Qualor,0.18.0,"Code quality issues and leaked secrets as you type, security issues when you save, and your Qualor server's issues in the files you open."
+2026-12-02T12:13:52.31Z,Impeltech.syncontext,Impeltech,SynContext — Sync & Backup Projects and Claude Code,0.4.6,"Sync, back up and share whole project folders — files, .git and Claude Code conversations and memory — across your computers, with version history in the cloud."
+2026-12-02T12:22:08.447Z,dirac808.paper-reader,dirac808,Paper Reader,1.6.2,"A VS Code research paper reader with PDF viewing, Codex context actions, MinerU extraction, and AI translation."
+2026-12-02T12:24:00.18Z,devtools-community.safe-quit,devtools-community,Safe Quit – Confirmation avant de quitter,1.0.1,"Demande une confirmation avant Ctrl+Q / Cmd+Q, la fermeture de fenêtre ou de dossier. Fini les fermetures accidentelles de VS Code !"
+2026-12-02T12:27:07.01Z,sudoli.sudo-droid,sudoli,Sudo Droid,0.1.11,"Unofficial Codex-style chat for the Factory Droid CLI: parallel multi-session chats, project collections, inline approvals, diffs and file mentions."
+2026-12-02T12:27:31.047Z,wangboy91.git-jetstyle,wangboy91,Git-JetStyle,0.2.4,"Clean, JetBrains-style Git workflow for VS Code: branch tree popup, checkbox commit panel, cross-branch diff with << apply, and 3-way merge editor."
+2026-12-02T12:27:57.347Z,gitam.redline-inline-review,gitam,Redline Inline Review,1.0.25,"Review what Claude writes, line by line, in your editor: accept, reject, undo, ask, per session and worktree."
+2026-12-02T12:38:46.32Z,orfila-antoine.agent-mods,orfila-antoine,Agent Mods — Copilot & Claude Code,0.3.0,"Prompt rewrites, three next prompts, a read-only Verify scout, a turn countdown and new-session wipes around GitHub Copilot Chat and Claude Code. A port of claude-mods."
+2026-12-02T12:39:46.953Z,Deva.autopush,Deva,AutoPush,0.1.0,Intelligent GitHub automation for VS Code
+2026-12-02T12:42:36.043Z,vanatallin.opencode-chat-ui,vanatallin,OpenCode Companion,0.0.5,A chat interface for OpenCode with model selection capabilities
+2026-12-02T12:55:41.41Z,MartinAlejandroOviedo.crud-assistant,MartinAlejandroOviedo,CRUD Assistant,1.0.0,"Extensión de VS Code para probar APIs REST con SQLite: gestión de servidores, CRUD completo de users/items, logs en tiempo real, dashboard con métricas"
+2026-12-02T12:59:31.097Z,teitelberg.aantje-dev,teitelberg,aantje-dev,0.3.1,"Explorer and SQL editor for DuckLake catalogs (DuckDB, SQLite, PostgreSQL, DuckDB + Quack). The explorer is read-only; the SQL editor runs any SQL."
+2026-12-02T13:01:03.897Z,BrokkeSkold52.theme-cobalt7,BrokkeSkold52,Cobalt7 Theme Extended,2.5.0,🔥 Official theme by Wes Bos.
+2026-12-02T13:05:12.977Z,SergioSoldado.git-line-tint,SergioSoldado,Git Line Tint,0.1.0,"Tints editor lines by git state: one colour and marker for unstaged (working tree) changes, another for staged changes. Colour-blind friendly."
+2026-12-02T13:05:20.387Z,igor-voronin.mcpl-vscode-viewer,igor-voronin,MCPL Viewer,0.1.0,Read-only MCPL 3.0 table viewer for Visual Studio Code
+2026-12-02T13:09:23.91Z,ShunsukeF.pipe-xray,ShunsukeF,PIPE-X-RAY,0.1.0,"Read-only GitHub Actions workflow scanner with CLI, MCP, and VS Code diagnostics."
+2026-12-02T13:12:00.723Z,RystadEnergy.spql,RystadEnergy,Spektra,0.3.0,"Highlighting, completion, hover and diagnostics for SPQL queries, with optional Spektra API-aware completion of data sources, fields and units, running queries, and SPQL tools for agent mode."
+2026-12-02T13:13:37.867Z,mirkesx.md-converter-live-preview,mirkesx,md-converter Live Preview,0.6.0,"Live preview of a whole multi-file Markdown specification, rendered by md-converter while you edit its files, optionally compared with another Git version."
