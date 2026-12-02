@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T06:22:56.547Z,pakornuyanun.cicd-monitor,pakornuyanun,CI/CD Monitor,0.4.1,"Monitor GitLab, GitHub Actions, and Jenkins in VS Code."
+2026-12-02T06:27:50.957Z,LocalHostAI.localhost-ai,LocalHostAI,LocalHost AI,0.2.0,"Use local models from Ollama, LM Studio, or any OpenAI-compatible server directly in VS Code. Everything stays on localhost, with no telemetry."
+2026-12-02T06:31:44.61Z,ShunsukeF.sheet-xray,ShunsukeF,SHEET-X-RAY,0.1.0,"Read-only structural scanner for XLSX and CSV files, with CLI, MCP, and VS Code diagnostics."
+2026-12-02T06:33:00.343Z,asjnaang.baic,asjnaang,Build AI Context (baic),0.1.0,Build AI Context (baic). Search baic or build-ai-context. The CLI and PyPI package stay build-ai-context. Export a workspace into AI-readable text bundles without Python.
+2026-12-02T06:41:23.867Z,junyezhang.remote-clipboard-bridge-agent,junyezhang,Remote Clipboard Bridge Agent,0.1.0,Remote workspace companion for Remote Clipboard Bridge. Exposes local clipboard images & text to remote terminals via built-in xclip/xsel/wl-paste shims over VS Code IPC.
+2026-12-02T06:47:24.357Z,junyezhang.remote-clipboard-bridge,junyezhang,Remote Clipboard Bridge,0.1.0,"Paste local clipboard images & text natively (Ctrl+V) into Remote-SSH, Dev Containers, WSL, and Codespaces terminals via VS Code IPC — zero SSH tunnels, zero remote setup."
+2026-12-02T06:48:52.347Z,Sharadox.sharadox-black-color-theme-visual-studio-code,Sharadox,Sharadox Black · Minimalist Dark Theme for Visual Studio Code,1.0.0,Minimalist dark color theme. Simple. Minimal. Clean.
+2026-12-02T06:58:28.37Z,tooljet.tooljet,tooljet,ToolJet,0.2.0,"Open ToolJet Code mode apps from the browser, run a live preview, check and publish from VS Code, Cursor and Windsurf."
+2026-12-02T07:14:16.767Z,BugBlaster.bug-blaster,BugBlaster,Bug Blaster,0.2.1,"A soulslike bullet-hell for your IDE: roll, parry, level up at checkpoints and slay 6 bosses. Play it in the sidebar while your agent codes."
