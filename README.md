@@ -12,24 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 14:22 UTC
+## Latest list — 2026-12-02 15:19 UTC
 
-New extensions published between 2026-12-02 12:22 UTC and 2026-12-02 14:22 UTC.
+New extensions published between 2026-12-02 13:19 UTC and 2026-12-02 15:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T14-22-01-46252Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T15-19-16-405263Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 13:31:39 | [AlbertoVelandia.red-dragon](https://marketplace.visualstudio.com/items?itemName=AlbertoVelandia.red-dragon) | Red Dragon | 0.0.1 | VSCode Theme inspired by Monkeytype's theme Red Dragon |
-| 2026-12-02 13:38:44 | [LastLamp-feng.call-path-explorer](https://marketplace.visualstudio.com/items?itemName=LastLamp-feng.call-path-explorer) | Call Path Explorer | 0.3.1 | Explore incoming and outgoing C/C++ calls using VS Code call hierarchy provider… |
-| 2026-12-02 13:39:16 | [team-yonguk.ty-session-manager](https://marketplace.visualstudio.com/items?itemName=team-yonguk.ty-session-manager) | TY Agent Session Manager | 1.0.0 |  |
-| 2026-12-02 13:41:47 | [prometheux.prometheux](https://marketplace.visualstudio.com/items?itemName=prometheux.prometheux) | Prometheux | 0.2.1 | Build, run and explore Prometheux ontologies and Vadalog concepts from VS Code. |
-| 2026-12-02 13:44:20 | [rurouni-akira-kenshin-yuki.olden-era-map-inspector](https://marketplace.visualstudio.com/items?itemName=rurouni-akira-kenshin-yuki.olden-era-map-inspector) | Olden Era Map Inspector | 0.8.0 | Inspect, search, and edit placements on Heroes of Might & Magic: Olden Era maps. |
-| 2026-12-02 13:54:12 | [minecraft-deck.minecraft-deck](https://marketplace.visualstudio.com/items?itemName=minecraft-deck.minecraft-deck) | Minecraft Deck | 0.1.0 | Preview: play Horizon (MineSect) inside a VS Code editor area: the game window… |
-| 2026-12-02 14:02:18 | [bratan-corp.clap-compiler](https://marketplace.visualstudio.com/items?itemName=bratan-corp.clap-compiler) | CLAP Compiler | 0.2.0 | Run CLAP C/C++ builds, tests, coverage, dependency inspection, and toolchain co… |
-| 2026-12-02 14:12:41 | [stubhead.stubhead-sps](https://marketplace.visualstudio.com/items?itemName=stubhead.stubhead-sps) | Stubhead — SPSS Syntax (.sps) | 0.3.0 | Syntax highlighting and one-key execution for SPSS .sps syntax files, CTABLES,… |
-| 2026-12-02 14:13:16 | [gira-c1se74.gira-git-analysis](https://marketplace.visualstudio.com/items?itemName=gira-c1se74.gira-git-analysis) | GIRA — Defect Intelligence | 0.4.1 | Git and Python analysis with a local backend and VS Code dashboard |
-| 2026-12-02 14:13:54 | [rafael-paz.jupiter-theme](https://marketplace.visualstudio.com/items?itemName=rafael-paz.jupiter-theme) | Jupiter Telecom | 1.0.2 | Tema com as cores da Jupiter Telecom: variantes Escuro, Café e Claro com o lara… |
+| 2026-12-02 14:43:35 | [taleex.hushit](https://marketplace.visualstudio.com/items?itemName=taleex.hushit) | Hushit | 0.0.1 | Hushit: dark theme |
+| 2026-12-02 14:44:29 | [2026-12-0001.utilidades-js](https://marketplace.visualstudio.com/items?itemName=2026-12-0001.utilidades-js) | utilidades-js-intelliSense | 1.0.0 | Uma extensão para autocompletar comandos do utilidades-js |
+| 2026-12-02 14:46:27 | [ericslandry.contextarium](https://marketplace.visualstudio.com/items?itemName=ericslandry.contextarium) | Contextarium Canvas | 0.1.0 | A living planetarium for your GitHub Copilot sessions: an infinite, zoomable HT… |
+| 2026-12-02 14:55:48 | [krowten.sourcebeam-vscode](https://marketplace.visualstudio.com/items?itemName=krowten.sourcebeam-vscode) | Sourcebeam: Live Code Sharing | 0.1.5 | Live code sharing without the screen share: broadcast your project to a read-on… |
+| 2026-12-02 15:03:14 | [AvinashShinde.coldfusion-ultimate-theme-suite](https://marketplace.visualstudio.com/items?itemName=AvinashShinde.coldfusion-ultimate-theme-suite) | ColdFusion Ultimate Theme Suite (18 The… | 3.0.0 | Massive fully offline VS Code theme suite for ColdFusion (CFML), HTML, CSS, and… |
+| 2026-12-02 15:09:12 | [phusy2001.whylimit](https://marketplace.visualstudio.com/items?itemName=phusy2001.whylimit) | WhyLimit | 1.2.1 | Unofficial usage insights for Claude Code: what is contributing to your limits… |
 
 ## Data source
 
