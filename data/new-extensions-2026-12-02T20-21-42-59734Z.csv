@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T19:19:12.893Z,artemvoronov.pdf-git-diff,artemvoronov,Visual Git Diff — Images & PDFs,0.5.2,"Pixel-level git diff for figures, plots, images and PDFs: see exactly which pixels changed against HEAD, the index or any ref, as a highlight, side by side or overlay. PDFs are rasterised with poppler on the machine where the repo lives."
+2026-12-02T19:19:53.96Z,nanjarapalli.gitcanopy,nanjarapalli,gitcanopy,0.9.4,"Git history, branch map, line-by-line staging, merge preview and conflict resolution."
+2026-12-02T19:23:50.683Z,draculaview.draculaview,draculaview,DraculaView,0.2.3,Dracula
+2026-12-02T19:25:51.543Z,R1Hardware.r1-hardware-engine,R1Hardware,R1 Hardware Engine,0.6.1,"Free, open-source hardware-fit prediction for local LLMs — tells you before you load a model whether it'll run, and can actually gate execution for real via Ollama."
+2026-12-02T19:42:23.03Z,yazmani.workflow-trail,yazmani,Workflow Trail for Claude Code,0.6.3,"Follow a Claude Code workflow run as a readable trail: phases, agents, every tool call, and results without raw JSON. Unofficial community tool."
+2026-12-02T19:52:41.447Z,Canopy.agentcanopy,Canopy,AgentCanopy,0.1.11,"AI coding agents in standard VS Code: Ask, Plan and Agent modes with reviewable changes"
+2026-12-02T20:03:39.7Z,cojkica-Dev.github-trending-radar,cojkica-Dev,GitHub Trending Radar,0.2.1,Discover trending GitHub repositories without leaving VS Code.
+2026-12-02T20:11:08.517Z,dallasgere.poimandres-custom-theme,dallasgere,Poimandres Custom,1.0.0,"Official Poimandres VS Code syntax and editor colors with toned-down whites, muted sidebar, harmonized git colors, and a white cursor."
