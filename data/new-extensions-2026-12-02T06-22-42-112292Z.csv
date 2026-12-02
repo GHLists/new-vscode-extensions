@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T05:28:15.59Z,The-Pequod.c-memory-visualizer,The-Pequod,C Memory Visualizer,0.1.0,"Visualize the memory layout of C variables, inspect heap allocations, and follow pointers as you debug."
+2026-12-02T05:34:24.41Z,local-reading.comment-epub,local-reading,行间读 · EPUB,1.4.0,把 EPUB 展开为代码注释。右键选书，方向键翻页，Esc 收起；下次打开，接着上次的位置读。
+2026-12-02T06:08:04.22Z,LCYing.BUAA-CO-VerilogSyntax,LCYing,BUAA-CO-VerilogSyntax,1.3.2,Windows x64 离线 Verilog 检查、补全、格式化及拓展指令改动标记，内置 Icarus。
+2026-12-02T06:08:13.32Z,Ayfri.lithe,Ayfri,Lithe,0.1.0,"Errors, completion, definitions, descriptions and colors for .lithe components."
+2026-12-02T06:12:11.463Z,SoftjawDesign.nc-ops,SoftjawDesign,SoftJaw G Code Editor,0.7.3,"Bookmarks for every operation in a posted CNC / G-code program with a predicted run time, color-coded G-code, a 3D toolpath view you can play, and a front end for NC Check (crashes, gouges, rapids through material, air cutting by line)."
+2026-12-02T06:12:26.007Z,individual-app-developers-cmck.continuum-engine,individual-app-developers-cmck,Continuum Engine - Zero-Trust FinOps Token Router,1.0.2,Cut LLM runaway token costs by up to 82% at the edge. Zero-Trust FinOps routing middleware & BYOD state controller for Gemini / Vertex AI.
+2026-12-02T06:14:18.51Z,LxStudio.conflictmate-lx,LxStudio,ConflictMate — Git Conflict AI Assistant,1.0.0,"Resolve Git merge conflicts faster: structured conflict view, one-click ours/theirs/both, AI suggestions with your own key, and an MCP server entry for AI agents."
+2026-12-02T06:14:27.5Z,LxStudio.regexforge-lx,LxStudio,RegexForge — Regex Workbench,1.0.0,"A local, key-free regex playground with real-time match highlighting, group view, replacement preview, flavor conversion, AI explain/generate with your own key, and an MCP server entry for AI agents."
+2026-12-02T06:15:42.19Z,jievince.better-git-diff,jievince,Better Git Diff,0.1.0,Compare current Git branch changes against a base branch or recent commit in a clean diff tree.
