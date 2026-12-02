@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T21:50:45.597Z,OlegDzhuraev.obsidian-dark-modern,OlegDzhuraev,Obsidian + Dark Modern,1.1.4,A modern dark theme with Obsidian colors and muted green accents.
+2026-12-02T22:23:05.857Z,charmland.hyper-vscode,charmland,Charm Hyper,0.0.1,Charm Hyper model provider for VS Code Chat and Agent mode.
+2026-12-02T22:50:50.983Z,thyrakles.weiche,thyrakles,WEICHE,0.1.0,"WEICHE, die Sprache für Tafel-Programme von bahnhoftafel.de: Syntaxfarben, Dateisymbol, Snippets und Hilfe beim Überfahren."
+2026-12-02T22:52:16.213Z,MohamedHakeem.compiledb,MohamedHakeem,CompileDB,0.1.0,"Generate compile_commands.json for embedded projects — Keil .uvprojx, IAR .ewp, PlatformIO, STM32CubeIDE/e2studio .cproject, Makefile, CMake — so clangd gets real compile flags, with multi-config switching and a projects panel."
+2026-12-02T22:57:31.587Z,bahonavi.insights-for-gitlab,bahonavi,Insights for GitLab,2026.4.0,"GitLab issue analytics in VS Code: local SQLite sync or an Insights for GitLab server, with a status bar freshness indicator and an issue tree."
+2026-12-02T23:01:04.81Z,SinaGhanbarii.gproms-gpl-language,SinaGhanbarii,gPROMS GPL Language Support,1.0.0,"Syntax highlighting, code snippets, hover documentation and real-time error checking for gPROMS ModelBuilder."
