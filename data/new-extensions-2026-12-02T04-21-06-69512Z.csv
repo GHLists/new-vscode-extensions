@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T03:13:38.17Z,mairon-lang.mairon-language,mairon-lang,Mairon,0.1.2,Mairon syntax highlighting
+2026-12-02T03:17:30.45Z,jagjitsingh.claude-autocomplete,jagjitsingh,Claude Autocomplete (Unofficial),0.1.3,"Automatic inline code suggestions from Claude, using your Claude Code login (Claude Pro/Max). Community project, not affiliated with Anthropic."
+2026-12-02T03:36:20.31Z,no-pixie.nopixie-icon-theme-meadowland,no-pixie,No Pixie Meadowland Icon Theme,2.1.1,A minimal icon theme for VS Code
+2026-12-02T03:51:20.067Z,markstroke.markstroke,markstroke,Markstroke,0.1.0,"Product UI design canvas inside Cursor — live preview, page states, prototypes, and Agent MCP editing"
+2026-12-02T03:55:35.2Z,KrishPatell.krish-language,KrishPatell,Krish Language,0.1.0,Language support and live preview for .krish documents.
+2026-12-02T04:02:48.36Z,ShunsukeF.slidex-ray,ShunsukeF,SLIDEX-RAY,0.1.0,"AI-oriented structural scanner for PowerPoint PPTX files, with CLI, MCP, and VS Code diagnostics."
+2026-12-02T04:07:37.34Z,devSparkle.beetrees,devSparkle,BeeTrees: Behavior Tree Editor,0.1.0,Visual behavior tree editor for Roblox projects that use Rojo. Based on the BTrees Studio plugin by tyridge77 and defaultio. The trees run with BehaviorTreeCreator and BehaviorTree5.
+2026-12-02T04:16:35.833Z,steelreed.steelreed,steelreed,SteelReed – Java Interview Practice,0.1.0,"Practise Java backend interview exercises from steelreed.com inside VS Code: read the task, write Main.java, run the examples and submit for grading."
