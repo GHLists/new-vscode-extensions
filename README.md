@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 16:20 UTC
+## Latest list — 2026-12-02 17:22 UTC
 
-New extensions published between 2026-12-02 14:20 UTC and 2026-12-02 16:20 UTC.
+New extensions published between 2026-12-02 15:22 UTC and 2026-12-02 17:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T16-20-15-220094Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T17-22-23-295567Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 15:16:51 | [a2c-studios-india.agent-ping-pro](https://marketplace.visualstudio.com/items?itemName=a2c-studios-india.agent-ping-pro) | AgentPing | 0.1.0 | Never leave your AI agent waiting. Local desktop notifications and custom sound… |
-| 2026-12-02 15:20:28 | [stacksaga.stacksaga-vscode](https://marketplace.visualstudio.com/items?itemName=stacksaga.stacksaga-vscode) | StackSaga — Dev Tools | 1.0.2 | StackSaga Saga Orchestration Explorer, Interactive Flow Diagram Visualizer, Val… |
-| 2026-12-02 15:23:16 | [fknejdcwnfi.verilog-companion](https://marketplace.visualstudio.com/items?itemName=fknejdcwnfi.verilog-companion) | Verilog Companion | 1.2.1 | Verilog/SystemVerilog companion for mshr-h.veriloghdl: workspace module index,… |
-| 2026-12-02 15:27:33 | [recas4.insomnia-color-theme](https://marketplace.visualstudio.com/items?itemName=recas4.insomnia-color-theme) | Insomnia | 0.2.1 | A dark monochrome theme with blue accents |
-| 2026-12-02 15:37:06 | [costantinoai.panelist-editor](https://marketplace.visualstudio.com/items?itemName=costantinoai.panelist-editor) | panelist | 0.1.0 | Lay out multi-panel matplotlib figures on a canvas: move, resize and align pane… |
-| 2026-12-02 15:55:31 | [brynhildr.logi-vscode](https://marketplace.visualstudio.com/items?itemName=brynhildr.logi-vscode) | Logi | 0.1.0 | Logitech device battery in the status bar |
-| 2026-12-02 15:57:41 | [Apporto.cotutor-vscode-plugin](https://marketplace.visualstudio.com/items?itemName=Apporto.cotutor-vscode-plugin) | CoTutor Assistant | 1.0.0 | CoTutor AI assistant for code review, feedback, and learning — integrated into… |
-| 2026-12-02 15:59:21 | [MarwanTawansy.sap-abap-easy-tools](https://marketplace.visualstudio.com/items?itemName=MarwanTawansy.sap-abap-easy-tools) | SAP ABAP Easy Tools | 1.5.2 | Silent auto log on and Find ABAP objects in all systems |
-| 2026-12-02 16:05:31 | [impworks.twin-pane-commander](https://marketplace.visualstudio.com/items?itemName=impworks.twin-pane-commander) | Twin Pane Commander | 0.2.0 | Keyboard-driven two-pane file manager in an editor tab (Far Manager / Norton Co… |
-| 2026-12-02 16:06:31 | [PhamVanHinh.cafemenu-grid](https://marketplace.visualstudio.com/items?itemName=PhamVanHinh.cafemenu-grid) | cafemenu-grid | 0.1.0 | Inserts CafeMenu project files into matching empty files. |
+| 2026-12-02 16:39:37 | [MichalMarsalek.flum-lang](https://marketplace.visualstudio.com/items?itemName=MichalMarsalek.flum-lang) | Flum Language Support (experimental) | 0.0.1 | Basic syntax highlighting for the Flum programming language. |
+| 2026-12-02 16:43:06 | [olley.transloco-helper](https://marketplace.visualstudio.com/items?itemName=olley.transloco-helper) | Transloco Helper | 0.2.0 | Angular Transloco integration featuring translation preview, navigation and san… |
+| 2026-12-02 16:44:01 | [rafayethrafi.changed-references](https://marketplace.visualstudio.com/items?itemName=rafayethrafi.changed-references) | Changed References | 0.3.0 | Marks unchanged lines that use a function, class, constant or schema that chang… |
+| 2026-12-02 16:51:51 | [nanjarapalli.git-canopy](https://marketplace.visualstudio.com/items?itemName=nanjarapalli.git-canopy) | git-canopy | 0.9.1 | Git history, branch map, line-by-line staging, merge preview and conflict resol… |
+| 2026-12-02 16:53:04 | [ternary-club.terry](https://marketplace.visualstudio.com/items?itemName=ternary-club.terry) | Ternary Club | 1.0.0 | TERRY and TRUMAN language support for Visual Studio Code: highlighting, diagnos… |
+| 2026-12-02 16:53:28 | [AvinashShinde.cfml-intellisense-pro](https://marketplace.visualstudio.com/items?itemName=AvinashShinde.cfml-intellisense-pro) | CFML IntelliSense Pro | 0.0.2 | Next-generation VS Code extension for ColdFusion (CFML) with AI-inspired produc… |
+| 2026-12-02 17:12:43 | [jaytankdev.statelock](https://marketplace.visualstudio.com/items?itemName=jaytankdev.statelock) | StateLock: Terraform State Backend Lock… | 0.1.0 | Finds Terraform and OpenTofu state backends that silently risk clobbered, unloc… |
+| 2026-12-02 17:14:52 | [ZyoraLabs.niral-di](https://marketplace.visualstudio.com/items?itemName=ZyoraLabs.niral-di) | Niral DI | 0.1.0 | A coding agent in your sidebar, running on a model you choose. Reads your proje… |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T16:39:37.717Z,MichalMarsalek.flum-lang,MichalMarsalek,Flum Language Support (experimental),0.0.1,Basic syntax highlighting for the Flum programming language.
+2026-12-02T16:43:06.523Z,olley.transloco-helper,olley,Transloco Helper,0.2.0,"Angular Transloco integration featuring translation preview, navigation and sanitization"
+2026-12-02T16:44:01.897Z,rafayethrafi.changed-references,rafayethrafi,Changed References,0.3.0,"Marks unchanged lines that use a function, class, constant or schema that changed in your uncommitted work."
+2026-12-02T16:51:51.523Z,nanjarapalli.git-canopy,nanjarapalli,git-canopy,0.9.1,"Git history, branch map, line-by-line staging, merge preview and conflict resolution."
+2026-12-02T16:53:04.577Z,ternary-club.terry,ternary-club,Ternary Club,1.0.0,"TERRY and TRUMAN language support for Visual Studio Code: highlighting, diagnostics from terryc and truman, and build and run commands."
+2026-12-02T16:53:28.747Z,AvinashShinde.cfml-intellisense-pro,AvinashShinde,CFML IntelliSense Pro,0.0.2,Next-generation VS Code extension for ColdFusion (CFML) with AI-inspired productivity features.
+2026-12-02T17:12:43.213Z,jaytankdev.statelock,jaytankdev,StateLock: Terraform State Backend Locking and Collision Checker,0.1.0,"Finds Terraform and OpenTofu state backends that silently risk clobbered, unlocked or exposed state: two root modules or environments writing the same S3/GCS/Azure state, S3 without use_lockfile, deprecated DynamoDB locking, hardcoded backend credentials (masked), CI applying with local state, commi"
+2026-12-02T17:14:52.013Z,ZyoraLabs.niral-di,ZyoraLabs,Niral DI,0.1.0,"A coding agent in your sidebar, running on a model you choose. Reads your project, edits it, verifies its own work, and asks before every change. Plus language support for Niral and NiralScript."
