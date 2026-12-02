@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T09:21:53.037Z,cl1107.worktree-sidebar,cl1107,Worktrees,0.4.0,Browse and manage local Git worktrees in one VS Code window.
+2026-12-02T09:22:45.283Z,Cuteribs.vs-exp-nuget,Cuteribs,VS Experience for NuGet,0.1.0,Visual Studio style NuGet Package Manager for VS Code (Browse / Installed / Details / README).
+2026-12-02T09:22:47.387Z,Cuteribs.vs-exp-dotnet,Cuteribs,VS Experience for .NET,0.1.0,"Visual Studio 2026 style .NET project commands for VS Code: Run, Build, Pack, Test, User Secrets, NuGet."
+2026-12-02T09:31:07.9Z,Tadashi.hdl-language-support,Tadashi,Verilog/VHDL Support,0.1.3,Verilog/VHDL support for VS Code
+2026-12-02T09:32:31.273Z,openasapp.oaa-vscode-extension,openasapp,OAA - Open as App,1.0.0,"Build, edit, and publish workbook-driven apps in VS Code: browse your apps, load them to disk, and edit their Excel and XAML files."
+2026-12-02T09:34:35.27Z,SridharanSelvaraj.sheet-bridge-local,SridharanSelvaraj,Sheet Bridge Local,0.1.0,Move local CSV and Excel data into Google Sheets using clipboard batches.
+2026-12-02T09:38:18.42Z,baliyan-abhinav.voice-prompt-ai,baliyan-abhinav,Voice Prompt AI,0.4.5,"Portable Hindi/Hinglish/English Voice & AI Chat assistant (STT + Direct AI + TTS) inside Anti-Gravity, VS Code, Kiro, Cursor, and Desktop"
+2026-12-02T09:41:08.923Z,ColaQAQ1024.model-bridge,ColaQAQ1024,Model Bridge — 多协议模型网关,0.4.2,把 OpenAI / Ollama / Anthropic / Gemini 等兼容接口接入 GitHub Copilot Chat：多种协议、多服务商、可视化配置。
+2026-12-02T09:57:16.87Z,koutakagatsume.md-pages-viewer,koutakagatsume,md-pages-viewer: Markdown Preview with Table of Contents,0.1.0,"Preview the open Markdown file beside the editor, with a table of contents and Mermaid and draw.io diagrams. Built on md-pages-viewer."
+2026-12-02T09:59:53.283Z,UniverseCitiz3n.psadt-winget-builder,UniverseCitiz3n,PSADT WinGet Builder,0.2.4,Build version-pinned PSAppDeployToolkit deployment packages from WinGet using your own trusted template.
+2026-12-02T10:01:14.413Z,ivor911.ihung-remote-ssh-reveal-explorer,ivor911,Remote-SSH Reveal in File Explorer (ihung),1.2.6,Open Windows File Explorer from Remote-SSH. Directories open inside the folder; files are selected with explorer /select.
