@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T17:18:09.483Z,AlexSell.vaporwave-vscode,AlexSell,Vaporwave '95,1.0.0,"A dusky Vaporwave colour theme, dark and light, with an optional neon glow. ＶＡＰＯＲＷＡＶＥドリーム"
+2026-12-02T17:35:01.457Z,nandhu-44.git-tm,nandhu-44,Git Time Machine — Git Graph & History,2.1.1,"Interactive Git commit graph, syntax-highlighted diffs, blame, reflog recovery, insights, time travel, and opt-in safe history editing."
+2026-12-02T17:39:44.883Z,Djangohelper.django-helper,Djangohelper,Django Helper,0.0.1,"Django project navigation, completion, hover information, diagnostics and snippets."
+2026-12-02T17:48:46.407Z,RyuzV.dev-error-sound,RyuzV,Error Sound FX,0.1.0,"Plays customizable error sounds whenever errors occur in your terminal, debugger, or code."
+2026-12-02T17:52:54.65Z,Long-term-memory-structure.ltms-reader,Long-term-memory-structure,LTMS Reader,0.0.1,"A map of your Claude Code sessions in VS Code, with exact search, search by meaning and the records behind each turn. Reads your Claude Code transcripts on your own machine and keeps copies there; the optional map downloads a 586 MB model from huggingface.co once; nothing else leaves your machine."

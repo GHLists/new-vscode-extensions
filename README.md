@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 17:22 UTC
+## Latest list — 2026-12-02 18:20 UTC
 
-New extensions published between 2026-12-02 15:22 UTC and 2026-12-02 17:22 UTC.
+New extensions published between 2026-12-02 16:20 UTC and 2026-12-02 18:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T17-22-23-295567Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T18-20-08-939804Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 16:39:37 | [MichalMarsalek.flum-lang](https://marketplace.visualstudio.com/items?itemName=MichalMarsalek.flum-lang) | Flum Language Support (experimental) | 0.0.1 | Basic syntax highlighting for the Flum programming language. |
-| 2026-12-02 16:43:06 | [olley.transloco-helper](https://marketplace.visualstudio.com/items?itemName=olley.transloco-helper) | Transloco Helper | 0.2.0 | Angular Transloco integration featuring translation preview, navigation and san… |
-| 2026-12-02 16:44:01 | [rafayethrafi.changed-references](https://marketplace.visualstudio.com/items?itemName=rafayethrafi.changed-references) | Changed References | 0.3.0 | Marks unchanged lines that use a function, class, constant or schema that chang… |
-| 2026-12-02 16:51:51 | [nanjarapalli.git-canopy](https://marketplace.visualstudio.com/items?itemName=nanjarapalli.git-canopy) | git-canopy | 0.9.1 | Git history, branch map, line-by-line staging, merge preview and conflict resol… |
-| 2026-12-02 16:53:04 | [ternary-club.terry](https://marketplace.visualstudio.com/items?itemName=ternary-club.terry) | Ternary Club | 1.0.0 | TERRY and TRUMAN language support for Visual Studio Code: highlighting, diagnos… |
-| 2026-12-02 16:53:28 | [AvinashShinde.cfml-intellisense-pro](https://marketplace.visualstudio.com/items?itemName=AvinashShinde.cfml-intellisense-pro) | CFML IntelliSense Pro | 0.0.2 | Next-generation VS Code extension for ColdFusion (CFML) with AI-inspired produc… |
-| 2026-12-02 17:12:43 | [jaytankdev.statelock](https://marketplace.visualstudio.com/items?itemName=jaytankdev.statelock) | StateLock: Terraform State Backend Lock… | 0.1.0 | Finds Terraform and OpenTofu state backends that silently risk clobbered, unloc… |
-| 2026-12-02 17:14:52 | [ZyoraLabs.niral-di](https://marketplace.visualstudio.com/items?itemName=ZyoraLabs.niral-di) | Niral DI | 0.1.0 | A coding agent in your sidebar, running on a model you choose. Reads your proje… |
+| 2026-12-02 17:18:09 | [AlexSell.vaporwave-vscode](https://marketplace.visualstudio.com/items?itemName=AlexSell.vaporwave-vscode) | Vaporwave '95 | 1.0.0 | A dusky Vaporwave colour theme, dark and light, with an optional neon glow. ＶＡＰ… |
+| 2026-12-02 17:35:01 | [nandhu-44.git-tm](https://marketplace.visualstudio.com/items?itemName=nandhu-44.git-tm) | Git Time Machine — Git Graph & History | 2.1.1 | Interactive Git commit graph, syntax-highlighted diffs, blame, reflog recovery,… |
+| 2026-12-02 17:39:44 | [Djangohelper.django-helper](https://marketplace.visualstudio.com/items?itemName=Djangohelper.django-helper) | Django Helper | 0.0.1 | Django project navigation, completion, hover information, diagnostics and snipp… |
+| 2026-12-02 17:48:46 | [RyuzV.dev-error-sound](https://marketplace.visualstudio.com/items?itemName=RyuzV.dev-error-sound) | Error Sound FX | 0.1.0 | Plays customizable error sounds whenever errors occur in your terminal, debugge… |
+| 2026-12-02 17:52:54 | [Long-term-memory-structure.ltms-reader](https://marketplace.visualstudio.com/items?itemName=Long-term-memory-structure.ltms-reader) | LTMS Reader | 0.0.1 | A map of your Claude Code sessions in VS Code, with exact search, search by mea… |
 
 ## Data source
 
