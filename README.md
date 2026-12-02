@@ -12,25 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 02:20 UTC
+## Latest list — 2026-12-02 03:21 UTC
 
-New extensions published between 2026-12-02 00:20 UTC and 2026-12-02 02:20 UTC.
+New extensions published between 2026-12-02 01:21 UTC and 2026-12-02 03:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T02-20-52-959079Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T03-21-53-387908Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 01:26:16 | [allworldit.omp-pilot](https://marketplace.visualstudio.com/items?itemName=allworldit.omp-pilot) | OMP Pilot | 0.1.0 | Run Oh-My-Pi in VS Code. Chat with your agent, queue tasks, and review diffs. S… |
-| 2026-12-02 01:26:17 | [PulseControl.aio-bridge](https://marketplace.visualstudio.com/items?itemName=PulseControl.aio-bridge) | AIO Bridge – Dual-Pane File Manager for… | 0.1.123 | Dual-pane explorer for local files, SFTP, HashiCorp Vault, Kubernetes, AWS Clou… |
-| 2026-12-02 01:27:39 | [uoftasic.uoft-asic-workbench](https://marketplace.visualstudio.com/items?itemName=uoftasic.uoft-asic-workbench) | UofT ASIC Workbench | 0.2.2 | All-in-one open-source analog and digital ASIC design IDE for VS Code: embedded… |
-| 2026-12-02 01:40:53 | [ElenderGoisGallas.portugues-puro-language-server](https://marketplace.visualstudio.com/items?itemName=ElenderGoisGallas.portugues-puro-language-server) | portugues-puro-language-server | 1.0.0 | Servidor de Linguagem Português Puro |
-| 2026-12-02 01:44:49 | [via-web-toolkit.scikit-learnvia](https://marketplace.visualstudio.com/items?itemName=via-web-toolkit.scikit-learnvia) | scikit-learnvia | 0.0.1 | Python and Jupyter Notebook snippets for practicing scikit-learn with IUH261, B… |
-| 2026-12-02 01:54:04 | [hoasama.crying-cat](https://marketplace.visualstudio.com/items?itemName=hoasama.crying-cat) | Crying Cat | 0.0.1 | An animated pixel cat in your sidebar. |
-| 2026-12-02 01:55:57 | [pylibs.scikit-learn](https://marketplace.visualstudio.com/items?itemName=pylibs.scikit-learn) | scikit-learn | 0.0.1 | Provides a collection of code snippets for the scikit-learn library in Python.… |
-| 2026-12-02 01:59:26 | [kamilee.auto-node-env](https://marketplace.visualstudio.com/items?itemName=kamilee.auto-node-env) | Auto Node Env | 0.1.1 | 为每个前端项目独立配置 Node 版本：终端、npm 脚本与调试自动使用项目指定的 Node（支持 nvm-windows / nvm-sh）。 |
-| 2026-12-02 02:00:46 | [sbkcodetracker.sbk-codetracker](https://marketplace.visualstudio.com/items?itemName=sbkcodetracker.sbk-codetracker) | SBK CodeTracker | 0.1.0 | Automatic coding-time tracking — projects, languages, edits, commits, debugging… |
-| 2026-12-02 02:03:40 | [venture5m.envguard-studio](https://marketplace.visualstudio.com/items?itemName=venture5m.envguard-studio) | EnvGuard Studio — Local .env Drift & Se… | 0.1.0 | Catch missing .env variables, accidental secret leaks in .env.example, and unde… |
-| 2026-12-02 02:06:29 | [arjunswaj.haskell-test-runner](https://marketplace.visualstudio.com/items?itemName=arjunswaj.haskell-test-runner) | Haskell Test Runner | 1.0.0 | Run and watch Haskell Cabal test suites (Hspec, Tasty, and custom runners) in t… |
+| 2026-12-02 02:07:46 | [CodingHUBAssistant.coding-hub-assistant](https://marketplace.visualstudio.com/items?itemName=CodingHUBAssistant.coding-hub-assistant) | Coding HUB Assistant | 1.0.0 | AI coding assistant with multiple engines, code context, Agents, Skills, MCP to… |
+| 2026-12-02 02:23:20 | [LoganLeatherman.blocks-ai](https://marketplace.visualstudio.com/items?itemName=LoganLeatherman.blocks-ai) | BLOCKS.AI | 1.0.0 | Drag-and-drop code blocks that write real code, a live page preview you can typ… |
+| 2026-12-02 02:35:52 | [pylibs.scikit--learn](https://marketplace.visualstudio.com/items?itemName=pylibs.scikit--learn) | scikit--learn | 0.0.1 | Provides a collection of code snippets for the scikit-learn library in Python.… |
+| 2026-12-02 02:37:35 | [xdevjr.xdevjr-opencode-chat](https://marketplace.visualstudio.com/items?itemName=xdevjr.xdevjr-opencode-chat) | OpenCode Chat by xDevJr | 0.12.0 | Chat do OpenCode no estilo GitHub Copilot, com sessões, ferramentas, permissões… |
+| 2026-12-02 02:41:41 | [muzaisimao.prompts-manager](https://marketplace.visualstudio.com/items?itemName=muzaisimao.prompts-manager) | Prompts Manager | 0.1.1 | 以 Notebook 的方式管理 PROMPT.md 中的 AI 提示词 |
+| 2026-12-02 02:48:32 | [junyezhang.remote-file-opener](https://marketplace.visualstudio.com/items?itemName=junyezhang.remote-file-opener) | Remote File URI Opener | 0.1.1 | Open remote OSC 8 file:/// terminal hyperlinks directly in the active VS Code R… |
+| 2026-12-02 02:52:30 | [phuc-apps.locale-proof](https://marketplace.visualstudio.com/items?itemName=phuc-apps.locale-proof) | i18n Translation QA — Locale Proof | 1.0.0 | Compare JSON locale catalogs locally. Find missing, extra, empty, type and ICU… |
+| 2026-12-02 02:53:49 | [phuc-apps.env-matrix](https://marketplace.visualstudio.com/items?itemName=phuc-apps.env-matrix) | .env Environment Checker — Env Matrix | 1.0.0 | Compare dotenv files without exposing values. Optional Pro multi-environment co… |
+| 2026-12-02 02:56:35 | [phuc-apps.migration-guardrail](https://marketplace.visualstudio.com/items?itemName=phuc-apps.migration-guardrail) | PostgreSQL Migration Review — Migration… | 1.0.0 | Review PostgreSQL migrations locally for destructive and potentially blocking c… |
+| 2026-12-02 02:56:56 | [phuc-apps.api-change-ledger](https://marketplace.visualstudio.com/items?itemName=phuc-apps.api-change-ledger) | OpenAPI Breaking Changes — API Change L… | 1.0.0 | Review two OpenAPI files locally for release-impacting changes. Optional Pro ad… |
+| 2026-12-02 03:06:04 | [MartinAlejandroOviedo.vscode-server-ui](https://marketplace.visualstudio.com/items?itemName=MartinAlejandroOviedo.vscode-server-ui) | VSCode Server UI | 0.1.0 | Interfaz gráfica para controlar un servidor Node.js desde VS Code: estado, logs… |
+| 2026-12-02 03:07:23 | [diegodev.leetcode-workbench](https://marketplace.visualstudio.com/items?itemName=diegodev.leetcode-workbench) | LeetCode Workbench | 0.6.0 | Resuelve, prueba y envia problemas de LeetCode desde VS Code, con runner local… |
+| 2026-12-02 03:13:28 | [jason-whittle.cerner-ccl-language-support](https://marketplace.visualstudio.com/items?itemName=jason-whittle.cerner-ccl-language-support) | Cerner CCL Language Support | 0.0.7 | Syntax highlighting, hover docs, function search, snippets, and table column au… |
+| 2026-12-02 03:15:04 | [pr-g.git-diff-panel](https://marketplace.visualstudio.com/items?itemName=pr-g.git-diff-panel) | Git Diff Panel (vdiff) | 0.7.0 | Open terminal-driven Git diffs in VS Code's native multi-file Changes editor, w… |
 
 ## Data source
 
