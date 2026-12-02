@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T00:15:03.183Z,YonasValentinMougaardKristensen.review-map,YonasValentinMougaardKristensen,Review Map,0.1.0,"Review AI-written stacked pull requests: an overview of the whole stack, steps that open the code at the right lines, AI findings you see only after reading, and progress that survives interruptions."
+2026-12-02T00:17:03.047Z,vinigomes.structcraft,vinigomes,StructCraft,0.1.0,"Estrutura e arquitetura do código no editor: ciclos e violações de camadas como avisos, e a matriz de dependências num painel."
+2026-12-02T00:20:01.5Z,planetaryutilities.kotar,planetaryutilities,Kotar SysML Editor,1.2.8,"Write and validate SysML v2 and KerML models in VS Code, powered by OpenSysML sysml-toolkit."
+2026-12-02T00:59:13.53Z,BlueDrink9.magit-lsp,BlueDrink9,magit-lsp,0.2.0,Magit-style Git views rendered by the magit-lsp language server
+2026-12-02T01:08:45.44Z,MoYi.codex-quota-bar,MoYi,Codex 额度状态栏,0.3.2,在 VS Code 右下角直接显示 Codex 各额度窗口的已用比例和本地重置时间。

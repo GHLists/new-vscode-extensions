@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 00:21 UTC
+## Latest list — 2026-12-02 01:19 UTC
 
-New extensions published between 2026-12-01 22:21 UTC and 2026-12-02 00:21 UTC.
+New extensions published between 2026-12-01 23:19 UTC and 2026-12-02 01:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T00-21-39-502195Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T01-19-38-874076Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-01 23:14:27 | [phuc-apps.config-sieve](https://marketplace.visualstudio.com/items?itemName=phuc-apps.config-sieve) | Config Sieve | 1.0.0 | Preview redacted JSON for sharing while keeping the original unchanged. Optiona… |
-| 2026-12-01 23:23:52 | [Softiom.softiom-query-hub](https://marketplace.visualstudio.com/items?itemName=Softiom.softiom-query-hub) | Softiom Query Hub | 1.0.0 | Multi-database SQL client: run and explore queries from VS Code with a live sch… |
-| 2026-12-01 23:32:05 | [wizardtowerlabs.tokenauts](https://marketplace.visualstudio.com/items?itemName=wizardtowerlabs.tokenauts) | Tokenauts | 1.0.0 | Watch your Claude Code and Codex agents at work as little astronauts on a moon… |
-| 2026-12-01 23:39:06 | [sehejjain.p4-workbench](https://marketplace.visualstudio.com/items?itemName=sehejjain.p4-workbench) | P4 Workbench | 0.6.0 | Trace a line, compare revisions, and review Perforce workspaces in VS Code. |
-| 2026-12-02 00:09:10 | [TadeasDitte.dbml-for-laravel](https://marketplace.visualstudio.com/items?itemName=TadeasDitte.dbml-for-laravel) | DBML for Laravel | 1.0.1 | Generate a DBML schema file from your Laravel migrations. |
-| 2026-12-02 00:09:13 | [JorgeVaras.vsc-visual-mermaid](https://marketplace.visualstudio.com/items?itemName=JorgeVaras.vsc-visual-mermaid) | Visual Mermaid | 1.0.0 | Visually edit Mermaid diagrams in Markdown files. |
-| 2026-12-02 00:15:07 | [YonasValentinMougaardKristensen.focus-workspace](https://marketplace.visualstudio.com/items?itemName=YonasValentinMougaardKristensen.focus-workspace) | Focus Workspace | 0.1.0 | Keep one goal and one next step in view, see what changed and what was really c… |
+| 2026-12-02 00:15:03 | [YonasValentinMougaardKristensen.review-map](https://marketplace.visualstudio.com/items?itemName=YonasValentinMougaardKristensen.review-map) | Review Map | 0.1.0 | Review AI-written stacked pull requests: an overview of the whole stack, steps… |
+| 2026-12-02 00:17:03 | [vinigomes.structcraft](https://marketplace.visualstudio.com/items?itemName=vinigomes.structcraft) | StructCraft | 0.1.0 | Estrutura e arquitetura do código no editor: ciclos e violações de camadas como… |
+| 2026-12-02 00:20:01 | [planetaryutilities.kotar](https://marketplace.visualstudio.com/items?itemName=planetaryutilities.kotar) | Kotar SysML Editor | 1.2.8 | Write and validate SysML v2 and KerML models in VS Code, powered by OpenSysML s… |
+| 2026-12-02 00:59:13 | [BlueDrink9.magit-lsp](https://marketplace.visualstudio.com/items?itemName=BlueDrink9.magit-lsp) | magit-lsp | 0.2.0 | Magit-style Git views rendered by the magit-lsp language server |
+| 2026-12-02 01:08:45 | [MoYi.codex-quota-bar](https://marketplace.visualstudio.com/items?itemName=MoYi.codex-quota-bar) | Codex 额度状态栏 | 0.3.2 | 在 VS Code 右下角直接显示 Codex 各额度窗口的已用比例和本地重置时间。 |
 
 ## Data source
 
