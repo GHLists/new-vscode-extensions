@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T11:24:00.677Z,mimiq.mimiq,mimiq,Mimiq,0.1.0,"Mimiq typed configuration files (.mmq): checking against the schema of your Rust types, completion, hover, go to definition."
+2026-12-02T11:34:04.253Z,fieldbench.fieldbench,fieldbench,"Fieldbench — DBC, STL & Bus Script",0.2.1,"Syntax highlighting, snippets, live DBC schema linting (FB001–FB015), STL assertion runner, and Vector CAPL transpiler for Fieldbench."
+2026-12-02T11:56:56.88Z,LAB2026Developer.lab2026,LAB2026Developer,LAB2026 - OOPS Lab,0.0.1,A collection of useful programming lab practicals and code examples for students.
+2026-12-02T11:59:07.197Z,early-josh.joshmetrics,early-josh,JoshMetrics,0.1.0,Consolidates GitHub Copilot and Claude Code usage metrics across all your projects and exports them to Excel with one click.
+2026-12-02T11:59:17.033Z,cranes41.lit-scoped-elements,cranes41,Lit Scoped Elements,1.2.0,"Navigation, inspections, and completion for Lit components using Open WC scoped elements, and their events."
+2026-12-02T12:05:38.627Z,EmreY.flutter-architect,EmreY,Flutter Architect,1.0.0,"Build your Flutter architecture your way. Scaffold Clean, Feature-First or custom architectures with Cubit, Bloc, GetIt, Riverpod, GoRouter and more."
+2026-12-02T12:07:12.55Z,Tadashi.mercurial-hg,Tadashi,Mercurial(Hg) integration,0.1.1,Mercurial source control integration for VS Code

@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 11:22 UTC
+## Latest list — 2026-12-02 12:19 UTC
 
-New extensions published between 2026-12-02 09:22 UTC and 2026-12-02 11:22 UTC.
+New extensions published between 2026-12-02 10:19 UTC and 2026-12-02 12:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T11-22-10-355624Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T12-19-13-198064Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 10:15:29 | [claimdiff.claimdiff-vscode](https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode) | AI Code Review & Diff Summary · ClaimDi… | 0.1.0 | Review what your AI agent changed: click each claimed feature to see its diff,… |
-| 2026-12-02 10:17:43 | [suntao-china.etf-fund-query](https://marketplace.visualstudio.com/items?itemName=suntao-china.etf-fund-query) | ETF 投研查询 | 0.2.3 | 在 VS Code 查询 ETF、基金和指数。需要自备华泰数据服务 API Key 和可访问的网关。 |
-| 2026-12-02 10:30:56 | [ojapp.ojapp-blogkit-preview](https://marketplace.visualstudio.com/items?itemName=ojapp.ojapp-blogkit-preview) | OJapp Blog Kit Preview | 0.2.1 | Blog Kit live preview and article authoring tools |
-| 2026-12-02 10:38:48 | [neotec.neotec-stm-monitor](https://marketplace.visualstudio.com/items?itemName=neotec.neotec-stm-monitor) | NEOTEC STM Monitor | 0.3.0 | Live embedded memory inspection over native ST-LINK V3 USB or OpenOCD. |
-| 2026-12-02 10:47:19 | [millgpt.millgpt](https://marketplace.visualstudio.com/items?itemName=millgpt.millgpt) | MillGPT | 0.1.1 | Chat with every MillGPT model in VS Code, paid from your MillGPT mills. |
-| 2026-12-02 11:01:55 | [raghavendrags.shoresnip-vscode](https://marketplace.visualstudio.com/items?itemName=raghavendrags.shoresnip-vscode) | ShoreSnip: Zero-GIS Shoreline Extractor | 0.1.0 | Extract sub-pixel confidence-scored shorelines from Sentinel-1 SAR and Sentinel… |
-| 2026-12-02 11:02:54 | [SimonDosda.ottr](https://marketplace.visualstudio.com/items?itemName=SimonDosda.ottr) | OTTR | 0.5.0 | Databases. Made delightful. A PostgreSQL client to browse schemas, explore and… |
-| 2026-12-02 11:06:33 | [Abstergo.iso-reader](https://marketplace.visualstudio.com/items?itemName=Abstergo.iso-reader) | ISO Reader | 1.0.0 | Decode ISO identifiers, dates, coordinates, and Unicode in the editor. |
-| 2026-12-02 11:14:16 | [jest-test-team.configguard](https://marketplace.visualstudio.com/items?itemName=jest-test-team.configguard) | ConfigGuard | 0.1.0 | Find, explain, fix and verify secrets in Docker Compose, Dockerfiles, .env and… |
+| 2026-12-02 11:24:00 | [mimiq.mimiq](https://marketplace.visualstudio.com/items?itemName=mimiq.mimiq) | Mimiq | 0.1.0 | Mimiq typed configuration files (.mmq): checking against the schema of your Rus… |
+| 2026-12-02 11:34:04 | [fieldbench.fieldbench](https://marketplace.visualstudio.com/items?itemName=fieldbench.fieldbench) | Fieldbench — DBC, STL & Bus Script | 0.2.1 | Syntax highlighting, snippets, live DBC schema linting (FB001–FB015), STL asser… |
+| 2026-12-02 11:56:56 | [LAB2026Developer.lab2026](https://marketplace.visualstudio.com/items?itemName=LAB2026Developer.lab2026) | LAB2026 - OOPS Lab | 0.0.1 | A collection of useful programming lab practicals and code examples for student… |
+| 2026-12-02 11:59:07 | [early-josh.joshmetrics](https://marketplace.visualstudio.com/items?itemName=early-josh.joshmetrics) | JoshMetrics | 0.1.0 | Consolidates GitHub Copilot and Claude Code usage metrics across all your proje… |
+| 2026-12-02 11:59:17 | [cranes41.lit-scoped-elements](https://marketplace.visualstudio.com/items?itemName=cranes41.lit-scoped-elements) | Lit Scoped Elements | 1.2.0 | Navigation, inspections, and completion for Lit components using Open WC scoped… |
+| 2026-12-02 12:05:38 | [EmreY.flutter-architect](https://marketplace.visualstudio.com/items?itemName=EmreY.flutter-architect) | Flutter Architect | 1.0.0 | Build your Flutter architecture your way. Scaffold Clean, Feature-First or cust… |
+| 2026-12-02 12:07:12 | [Tadashi.mercurial-hg](https://marketplace.visualstudio.com/items?itemName=Tadashi.mercurial-hg) | Mercurial(Hg) integration | 0.1.1 | Mercurial source control integration for VS Code |
 
 ## Data source
 
