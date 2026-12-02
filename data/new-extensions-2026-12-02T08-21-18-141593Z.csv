@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T07:13:21.067Z,ShunsukeF.doc-xray,ShunsukeF,DOC-X-RAY,0.1.0,"Read-only structural scanner for Markdown and DOCX documents, with CLI, MCP, and VS Code diagnostics."
+2026-12-02T07:17:37.447Z,adarshvishal.obsidian-dev-theme,adarshvishal,Obsidian — Developer Theme Collection,0.1.0,"An independent open-source dark, midnight, and light color theme collection with original SVG file icons and developer snippets."
+2026-12-02T07:26:01.54Z,Sharadox.sharadox-white-color-theme-visual-studio-code,Sharadox,Sharadox White · Minimalist Light Theme for Visual Studio Code,1.0.1,Minimalist light color theme. Simple. Minimal. Clean.
+2026-12-02T07:30:38.71Z,nakita628.honoman,nakita628,Honoman,0.0.2,"Unofficial: not a Hono project. Run the `hono request` code blocks of a Markdown file from the editor and the preview, and read the response in a side panel."
+2026-12-02T07:40:52.427Z,altivola.codex-for-vscode,altivola,Codex for VS Code by Altivola,0.1.1,A local Codex client with a session sidebar and editor tabs.
+2026-12-02T07:53:50.98Z,MYFSillyBa.hpm-assistant,MYFSillyBa,HPM助手,0.5.0,配置 HPM SDK 工程，并在 VS Code 内编译、烧录和调试。
+2026-12-02T08:03:28.787Z,YuankuanZhang.agent-notify-for-vscode,YuankuanZhang,Agent Notify for VS Code,1.0.0,"Windows toast notifications when Claude Code finishes a task, needs approval, or asks a question. Works locally and over Remote-SSH."
+2026-12-02T08:09:53.503Z,adito.adito-for-copilot,adito,ADITO for Copilot,0.1.0,"Use the self-hosted models of the ADITO AI Runtime (adito-code, adito-llm, adito-llm-mini, adito-llm-max) in VS Code Copilot Chat."
+2026-12-02T08:14:23.983Z,adarshvishal.repo-contributor-readiness,adarshvishal,RepoReady (Contributor Readiness),0.1.0,Local-first VS Code extension that audits repositories for open-source contributor readiness and safely previews/generates starter documentation and community templates.

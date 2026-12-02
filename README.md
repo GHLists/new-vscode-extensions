@@ -12,23 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 07:19 UTC
+## Latest list — 2026-12-02 08:21 UTC
 
-New extensions published between 2026-12-02 05:19 UTC and 2026-12-02 07:19 UTC.
+New extensions published between 2026-12-02 06:21 UTC and 2026-12-02 08:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T07-19-51-387192Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T08-21-18-141593Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 06:22:56 | [pakornuyanun.cicd-monitor](https://marketplace.visualstudio.com/items?itemName=pakornuyanun.cicd-monitor) | CI/CD Monitor | 0.4.1 | Monitor GitLab, GitHub Actions, and Jenkins in VS Code. |
-| 2026-12-02 06:27:50 | [LocalHostAI.localhost-ai](https://marketplace.visualstudio.com/items?itemName=LocalHostAI.localhost-ai) | LocalHost AI | 0.2.0 | Use local models from Ollama, LM Studio, or any OpenAI-compatible server direct… |
-| 2026-12-02 06:31:44 | [ShunsukeF.sheet-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.sheet-xray) | SHEET-X-RAY | 0.1.0 | Read-only structural scanner for XLSX and CSV files, with CLI, MCP, and VS Code… |
-| 2026-12-02 06:33:00 | [asjnaang.baic](https://marketplace.visualstudio.com/items?itemName=asjnaang.baic) | Build AI Context (baic) | 0.1.0 | Build AI Context (baic). Search baic or build-ai-context. The CLI and PyPI pack… |
-| 2026-12-02 06:41:23 | [junyezhang.remote-clipboard-bridge-agent](https://marketplace.visualstudio.com/items?itemName=junyezhang.remote-clipboard-bridge-agent) | Remote Clipboard Bridge Agent | 0.1.0 | Remote workspace companion for Remote Clipboard Bridge. Exposes local clipboard… |
-| 2026-12-02 06:47:24 | [junyezhang.remote-clipboard-bridge](https://marketplace.visualstudio.com/items?itemName=junyezhang.remote-clipboard-bridge) | Remote Clipboard Bridge | 0.1.0 | Paste local clipboard images & text natively (Ctrl+V) into Remote-SSH, Dev Cont… |
-| 2026-12-02 06:48:52 | [Sharadox.sharadox-black-color-theme-visual-studio-code](https://marketplace.visualstudio.com/items?itemName=Sharadox.sharadox-black-color-theme-visual-studio-code) | Sharadox Black · Minimalist Dark Theme… | 1.0.0 | Minimalist dark color theme. Simple. Minimal. Clean. |
-| 2026-12-02 06:58:28 | [tooljet.tooljet](https://marketplace.visualstudio.com/items?itemName=tooljet.tooljet) | ToolJet | 0.2.0 | Open ToolJet Code mode apps from the browser, run a live preview, check and pub… |
-| 2026-12-02 07:14:16 | [BugBlaster.bug-blaster](https://marketplace.visualstudio.com/items?itemName=BugBlaster.bug-blaster) | Bug Blaster | 0.2.1 | A soulslike bullet-hell for your IDE: roll, parry, level up at checkpoints and… |
+| 2026-12-02 07:13:21 | [ShunsukeF.doc-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.doc-xray) | DOC-X-RAY | 0.1.0 | Read-only structural scanner for Markdown and DOCX documents, with CLI, MCP, an… |
+| 2026-12-02 07:17:37 | [adarshvishal.obsidian-dev-theme](https://marketplace.visualstudio.com/items?itemName=adarshvishal.obsidian-dev-theme) | Obsidian — Developer Theme Collection | 0.1.0 | An independent open-source dark, midnight, and light color theme collection wit… |
+| 2026-12-02 07:26:01 | [Sharadox.sharadox-white-color-theme-visual-studio-code](https://marketplace.visualstudio.com/items?itemName=Sharadox.sharadox-white-color-theme-visual-studio-code) | Sharadox White · Minimalist Light Theme… | 1.0.1 | Minimalist light color theme. Simple. Minimal. Clean. |
+| 2026-12-02 07:30:38 | [nakita628.honoman](https://marketplace.visualstudio.com/items?itemName=nakita628.honoman) | Honoman | 0.0.2 | Unofficial: not a Hono project. Run the `hono request` code blocks of a Markdow… |
+| 2026-12-02 07:40:52 | [altivola.codex-for-vscode](https://marketplace.visualstudio.com/items?itemName=altivola.codex-for-vscode) | Codex for VS Code by Altivola | 0.1.1 | A local Codex client with a session sidebar and editor tabs. |
+| 2026-12-02 07:53:50 | [MYFSillyBa.hpm-assistant](https://marketplace.visualstudio.com/items?itemName=MYFSillyBa.hpm-assistant) | HPM助手 | 0.5.0 | 配置 HPM SDK 工程，并在 VS Code 内编译、烧录和调试。 |
+| 2026-12-02 08:03:28 | [YuankuanZhang.agent-notify-for-vscode](https://marketplace.visualstudio.com/items?itemName=YuankuanZhang.agent-notify-for-vscode) | Agent Notify for VS Code | 1.0.0 | Windows toast notifications when Claude Code finishes a task, needs approval, o… |
+| 2026-12-02 08:09:53 | [adito.adito-for-copilot](https://marketplace.visualstudio.com/items?itemName=adito.adito-for-copilot) | ADITO for Copilot | 0.1.0 | Use the self-hosted models of the ADITO AI Runtime (adito-code, adito-llm, adit… |
+| 2026-12-02 08:14:23 | [adarshvishal.repo-contributor-readiness](https://marketplace.visualstudio.com/items?itemName=adarshvishal.repo-contributor-readiness) | RepoReady (Contributor Readiness) | 0.1.0 | Local-first VS Code extension that audits repositories for open-source contribu… |
 
 ## Data source
 
