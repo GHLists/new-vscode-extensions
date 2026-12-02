@@ -12,20 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 15:19 UTC
+## Latest list — 2026-12-02 16:20 UTC
 
-New extensions published between 2026-12-02 13:19 UTC and 2026-12-02 15:19 UTC.
+New extensions published between 2026-12-02 14:20 UTC and 2026-12-02 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-02T15-19-16-405263Z.csv)
+[Full CSV](data/new-extensions-2026-12-02T16-20-15-220094Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 14:43:35 | [taleex.hushit](https://marketplace.visualstudio.com/items?itemName=taleex.hushit) | Hushit | 0.0.1 | Hushit: dark theme |
-| 2026-12-02 14:44:29 | [2026-12-0001.utilidades-js](https://marketplace.visualstudio.com/items?itemName=2026-12-0001.utilidades-js) | utilidades-js-intelliSense | 1.0.0 | Uma extensão para autocompletar comandos do utilidades-js |
-| 2026-12-02 14:46:27 | [ericslandry.contextarium](https://marketplace.visualstudio.com/items?itemName=ericslandry.contextarium) | Contextarium Canvas | 0.1.0 | A living planetarium for your GitHub Copilot sessions: an infinite, zoomable HT… |
-| 2026-12-02 14:55:48 | [krowten.sourcebeam-vscode](https://marketplace.visualstudio.com/items?itemName=krowten.sourcebeam-vscode) | Sourcebeam: Live Code Sharing | 0.1.5 | Live code sharing without the screen share: broadcast your project to a read-on… |
-| 2026-12-02 15:03:14 | [AvinashShinde.coldfusion-ultimate-theme-suite](https://marketplace.visualstudio.com/items?itemName=AvinashShinde.coldfusion-ultimate-theme-suite) | ColdFusion Ultimate Theme Suite (18 The… | 3.0.0 | Massive fully offline VS Code theme suite for ColdFusion (CFML), HTML, CSS, and… |
-| 2026-12-02 15:09:12 | [phusy2001.whylimit](https://marketplace.visualstudio.com/items?itemName=phusy2001.whylimit) | WhyLimit | 1.2.1 | Unofficial usage insights for Claude Code: what is contributing to your limits… |
+| 2026-12-02 15:16:51 | [a2c-studios-india.agent-ping-pro](https://marketplace.visualstudio.com/items?itemName=a2c-studios-india.agent-ping-pro) | AgentPing | 0.1.0 | Never leave your AI agent waiting. Local desktop notifications and custom sound… |
+| 2026-12-02 15:20:28 | [stacksaga.stacksaga-vscode](https://marketplace.visualstudio.com/items?itemName=stacksaga.stacksaga-vscode) | StackSaga — Dev Tools | 1.0.2 | StackSaga Saga Orchestration Explorer, Interactive Flow Diagram Visualizer, Val… |
+| 2026-12-02 15:23:16 | [fknejdcwnfi.verilog-companion](https://marketplace.visualstudio.com/items?itemName=fknejdcwnfi.verilog-companion) | Verilog Companion | 1.2.1 | Verilog/SystemVerilog companion for mshr-h.veriloghdl: workspace module index,… |
+| 2026-12-02 15:27:33 | [recas4.insomnia-color-theme](https://marketplace.visualstudio.com/items?itemName=recas4.insomnia-color-theme) | Insomnia | 0.2.1 | A dark monochrome theme with blue accents |
+| 2026-12-02 15:37:06 | [costantinoai.panelist-editor](https://marketplace.visualstudio.com/items?itemName=costantinoai.panelist-editor) | panelist | 0.1.0 | Lay out multi-panel matplotlib figures on a canvas: move, resize and align pane… |
+| 2026-12-02 15:55:31 | [brynhildr.logi-vscode](https://marketplace.visualstudio.com/items?itemName=brynhildr.logi-vscode) | Logi | 0.1.0 | Logitech device battery in the status bar |
+| 2026-12-02 15:57:41 | [Apporto.cotutor-vscode-plugin](https://marketplace.visualstudio.com/items?itemName=Apporto.cotutor-vscode-plugin) | CoTutor Assistant | 1.0.0 | CoTutor AI assistant for code review, feedback, and learning — integrated into… |
+| 2026-12-02 15:59:21 | [MarwanTawansy.sap-abap-easy-tools](https://marketplace.visualstudio.com/items?itemName=MarwanTawansy.sap-abap-easy-tools) | SAP ABAP Easy Tools | 1.5.2 | Silent auto log on and Find ABAP objects in all systems |
+| 2026-12-02 16:05:31 | [impworks.twin-pane-commander](https://marketplace.visualstudio.com/items?itemName=impworks.twin-pane-commander) | Twin Pane Commander | 0.2.0 | Keyboard-driven two-pane file manager in an editor tab (Far Manager / Norton Co… |
+| 2026-12-02 16:06:31 | [PhamVanHinh.cafemenu-grid](https://marketplace.visualstudio.com/items?itemName=PhamVanHinh.cafemenu-grid) | cafemenu-grid | 0.1.0 | Inserts CafeMenu project files into matching empty files. |
 
 ## Data source
 
