@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T07:30:13.593Z,ViHATSoftware.dev-tools-viewer,ViHATSoftware,Dev Tools Viewer,1.0.1,"Rich viewers for log, HAR, JSON Lines, CSV/TSV, Markdown, SVG, GraphQL and Lottie files — right-click a file to open it, or use 'Open With'."
+2026-12-03T07:31:19.407Z,FXEdison.cola-time,FXEdison,Cola Time,3.25.1,Cola Time，VSCode 里也可以看股票 & 基金实时数据，做最好用的投资插件
+2026-12-03T07:36:02.553Z,KhanhChu.ultimate-spec-browser,KhanhChu,BA Spec Browser,0.2.45,"AI-native Specification Browser & Editor for Business Analysts (VS Code, Cursor, Kiro, Antigravity)."
+2026-12-03T07:37:40.07Z,amalnandanp.claude-account-manager,amalnandanp,Account Switcher for Claude,2.1.1,"Switch between Claude accounts and see session and weekly usage, right inside VS Code."
+2026-12-03T07:42:20.873Z,easyExtensions.easy-maven,easyExtensions,EasyMaven,0.16.0,"Maven made easy: pick projects, toggle options (skip tests, force updates, profiles...) and run. Settings are stored in settings.json."
+2026-12-03T07:51:15.743Z,pbstar.menu-kit,pbstar,MenuKit - 开发效率套件,0.1.0,把复制引用、格式化、Git 历史、加入 .gitignore 等高频操作收进右键菜单的轻量开发效率套件
+2026-12-03T07:56:51.413Z,diegoorta.octo-filters,diegoorta,Octo-Filters,1.0.0,"Colorea, filtra y agrupa por entorno (PRG / TEST / TESTC / TMP) y por tipo (pantallas, programas, ficheros...) los fuentes de las tareas en Octo (Remain Software TD/OMS). Extensión no oficial."
+2026-12-03T07:58:42.43Z,tauber-business-solutions.patrol-tools,tauber-business-solutions,PATROL Tools,0.9.78,%patrol.description%
+2026-12-03T08:13:24.88Z,zx122248006.switch-workspaces,zx122248006,switch WorkSpaces Sidebar,0.1.0,在 VS Code 活动栏打开最近的工作区：彩色头像、当前窗口标记、跨窗口自动同步。
