@@ -12,25 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 09:20 UTC
+## Latest list — 2026-12-03 10:21 UTC
 
-New extensions published between 2026-12-03 07:20 UTC and 2026-12-03 09:20 UTC.
+New extensions published between 2026-12-03 08:21 UTC and 2026-12-03 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T09-20-28-802026Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T10-21-46-595452Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 08:17:20 | [lxtzfr.git-weave](https://marketplace.visualstudio.com/items?itemName=lxtzfr.git-weave) | Git Weave | 0.0.1 | Source Control and commit graph in one place: several repositories side by side… |
-| 2026-12-03 08:20:47 | [yx-yan.lanternfish-usage](https://marketplace.visualstudio.com/items?itemName=yx-yan.lanternfish-usage) | Lanternfish: Claude & Codex Usage Limits | 0.2.0 | Your Claude Code and Codex 5-hour and weekly limits in the status bar, from off… |
-| 2026-12-03 08:24:39 | [All-In-OneStatusBar.all-in-one-statusbar](https://marketplace.visualstudio.com/items?itemName=All-In-OneStatusBar.all-in-one-statusbar) | All-In-One StatusBar | 2.4.0 | All-in-one status bar cockpit: local/remote hardware, port inspector, server pr… |
-| 2026-12-03 08:32:02 | [AbhishekJatana.sf-mass-extractor](https://marketplace.visualstudio.com/items?itemName=AbhishekJatana.sf-mass-extractor) | SF Mass Extractor | 1.0.0 | Bulk-extract Salesforce data by batching External IDs into SOQL queries. SOQL a… |
-| 2026-12-03 08:42:02 | [abhisekp.spritesheet-explorer-vscode](https://marketplace.visualstudio.com/items?itemName=abhisekp.spritesheet-explorer-vscode) | Spritesheet Explorer | 0.1.0 | Browse, animate, slice, and export sprites from local texture atlases in VS Cod… |
-| 2026-12-03 08:43:58 | [akmia51.devbridge](https://marketplace.visualstudio.com/items?itemName=akmia51.devbridge) | DevBridge | 0.10.5 | Connect ChatGPT, Claude, Gemini and other web AI agents to VS Code and compatib… |
-| 2026-12-03 08:45:11 | [test-plugins.agent-learning](https://marketplace.visualstudio.com/items?itemName=test-plugins.agent-learning) | Agent Learning | 0.0.1 | 在 VS Code 中通过动手练习学习 Agent 开发。 |
-| 2026-12-03 08:55:37 | [tarun-p-10.cadgpt](https://marketplace.visualstudio.com/items?itemName=tarun-p-10.cadgpt) | Cadgpt | 0.1.0 | VS Code CAD rendering engine. You write OpenSCAD code (with your own Codex/Clau… |
-| 2026-12-03 09:00:52 | [PRODM283DVTWeek1.tensorflow-keras-pro-snippetsM283W1](https://marketplace.visualstudio.com/items?itemName=PRODM283DVTWeek1.tensorflow-keras-pro-snippetsM283W1) | TensorFlow Keras Pro SnippetsM283W1 | 0.1.0 | A practical collection of 163 VS Code snippets for TensorFlow, Keras, deep lear… |
-| 2026-12-03 09:06:45 | [adamward459.diffassistant](https://marketplace.visualstudio.com/items?itemName=adamward459.diffassistant) | DiffAssistant | 0.1.0 | Review a Git branch like a pull request, with Claude Code. |
-| 2026-12-03 09:09:29 | [PGZDP122.fbx-to-mdx](https://marketplace.visualstudio.com/items?itemName=PGZDP122.fbx-to-mdx) | FBX to Warcraft MDX | 0.4.0 | Preview FBX meshes and animations or convert them to Warcraft III MDX 800. |
+| 2026-12-03 09:17:01 | [Axvser.roslyn-generated-explorer](https://marketplace.visualstudio.com/items?itemName=Axvser.roslyn-generated-explorer) | Roslyn Generated Explorer | 1.0.0 | Browse Roslyn source-generator output across solutions, projects and target fra… |
+| 2026-12-03 09:26:27 | [SriRaghuram.codegraph-engine](https://marketplace.visualstudio.com/items?itemName=SriRaghuram.codegraph-engine) | CodeGraph Engine — Deterministic Code I… | 3.0.3 | Deterministic AST repository intelligence, sub-15ms live watcher, route explore… |
+| 2026-12-03 09:47:13 | [void-org.void-reactive-lang](https://marketplace.visualstudio.com/items?itemName=void-org.void-reactive-lang) | Void (.vd) - Reactive Scripting | 1.0.0 | Syntax highlighting and language support for the Void programming language |
+| 2026-12-03 09:53:23 | [spine-local.spine-epub-reader](https://marketplace.visualstudio.com/items?itemName=spine-local.spine-epub-reader) | Spine EPUB Reader | 0.5.1 | Read EPUB books in a VS Code tab with full-book search, footnotes, bookmarks, a… |
+| 2026-12-03 09:53:29 | [subhamsethy.zerogit](https://marketplace.visualstudio.com/items?itemName=subhamsethy.zerogit) | ZeroGit - Auto-Snapshots & One-Click Gi… | 1.0.0 | Zero-command version control: automatic local file snapshots on save, visual di… |
+| 2026-12-03 09:56:42 | [ordinateio.ordinateio-twig-language](https://marketplace.visualstudio.com/items?itemName=ordinateio.ordinateio-twig-language) | Twig Language (Syntax Highlighting) | 0.0.1 | Twig Language (Syntax Highlighting) |
+| 2026-12-03 10:02:13 | [yhaozzz.omnipen](https://marketplace.visualstudio.com/items?itemName=yhaozzz.omnipen) | Omnipen | 0.0.17 | A global Windows screen pen for VS Code — annotate anywhere on the primary scre… |
+| 2026-12-03 10:04:00 | [jinydev.jiny-markdown-live-preview](https://marketplace.visualstudio.com/items?itemName=jinydev.jiny-markdown-live-preview) | Markdown Live Preview & Editor | 1.2.0 | All-in-one Markdown live editor & split preview with line numbers, Mermaid diag… |
+| 2026-12-03 10:12:37 | [muhammetalisongur.terminal-launchers](https://marketplace.visualstudio.com/items?itemName=muhammetalisongur.terminal-launchers) | Terminal Launchers | 1.0.0 | Open terminals and AI coding CLIs (Claude, Codex, Gemini and more) beside your… |
 
 ## Data source
 

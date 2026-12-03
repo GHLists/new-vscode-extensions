@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T09:17:01.117Z,Axvser.roslyn-generated-explorer,Axvser,Roslyn Generated Explorer,1.0.0,"Browse Roslyn source-generator output across solutions, projects and target frameworks."
+2026-12-03T09:26:27.007Z,SriRaghuram.codegraph-engine,SriRaghuram,CodeGraph Engine — Deterministic Code Intelligence,3.0.3,"Deterministic AST repository intelligence, sub-15ms live watcher, route explorer, and PR blast radius engine for VS Code."
+2026-12-03T09:47:13.937Z,void-org.void-reactive-lang,void-org,Void (.vd) - Reactive Scripting,1.0.0,Syntax highlighting and language support for the Void programming language
+2026-12-03T09:53:23.923Z,spine-local.spine-epub-reader,spine-local,Spine EPUB Reader,0.5.1,"Read EPUB books in a VS Code tab with full-book search, footnotes, bookmarks, and adjustable typography. Feedback and contributions welcome."
+2026-12-03T09:53:29.56Z,subhamsethy.zerogit,subhamsethy,ZeroGit - Auto-Snapshots & One-Click GitHub Sync,1.0.0,"Zero-command version control: automatic local file snapshots on save, visual diff/restore, and one-click GitHub repo creation & push."
+2026-12-03T09:56:42.273Z,ordinateio.ordinateio-twig-language,ordinateio,Twig Language (Syntax Highlighting),0.0.1,Twig Language (Syntax Highlighting)
+2026-12-03T10:02:13.817Z,yhaozzz.omnipen,yhaozzz,Omnipen,0.0.17,"A global Windows screen pen for VS Code — annotate anywhere on the primary screen, even when VS Code is minimized or closed."
+2026-12-03T10:04:00.897Z,jinydev.jiny-markdown-live-preview,jinydev,Markdown Live Preview & Editor,1.2.0,"All-in-one Markdown live editor & split preview with line numbers, Mermaid diagrams, KaTeX math, GitHub Alerts, TOC, real-time images, and native PDF/HTML/PNG export."
+2026-12-03T10:12:37.46Z,muhammetalisongur.terminal-launchers,muhammetalisongur,Terminal Launchers,1.0.0,"Open terminals and AI coding CLIs (Claude, Codex, Gemini and more) beside your editor, manage launchers, and open repeatable terminal layouts."
