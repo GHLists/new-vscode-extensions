@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 00:20 UTC
+## Latest list — 2026-12-03 01:21 UTC
 
-New extensions published between 2026-12-02 22:20 UTC and 2026-12-03 00:20 UTC.
+New extensions published between 2026-12-02 23:21 UTC and 2026-12-03 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T00-20-22-389295Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T01-21-14-079421Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-02 23:17:18 | [FileFreak.filefreak](https://marketplace.visualstudio.com/items?itemName=FileFreak.filefreak) | Fred, by FileFreak | 0.1.1 | A coding agent on a model on your own computer: the same Fred as filefreak fred… |
-| 2026-12-02 23:30:50 | [macstab.glassbox-java](https://marketplace.visualstudio.com/items?itemName=macstab.glassbox-java) | GlassBox for Java | 1.0.0 | Test private code directly with GlassBox: no false access errors in tests, quic… |
-| 2026-12-02 23:32:07 | [SinaGhanbarii.gproms-gpl](https://marketplace.visualstudio.com/items?itemName=SinaGhanbarii.gproms-gpl) | gPROMS GPL | 1.0.2 | Syntax highlighting, code snippets, hover documentation and real-time error che… |
-| 2026-12-03 00:01:31 | [remystreich.ibmi-reference-explorer](https://marketplace.visualstudio.com/items?itemName=remystreich.ibmi-reference-explorer) | IBM i Reference Explorer | 0.4.0 | Programs ↔ Files trees (DSPPGMREF), DSPOBJD metadata, DSPFFD / DSPFD fields and… |
+| 2026-12-03 00:16:05 | [KamaljitSingh.play-n-tools](https://marketplace.visualstudio.com/items?itemName=KamaljitSingh.play-n-tools) | Play n Tools | 1.0.1 | Browse the Play n Tools catalog of browser games, calculators and learning tool… |
+| 2026-12-03 00:17:06 | [ddavid050a.datapack-computer](https://marketplace.visualstudio.com/items?itemName=ddavid050a.datapack-computer) | Datapack ComputER | 0.9.4 | Edit Minecraft context_float_provider / context_int_provider JSON and /compute… |
+| 2026-12-03 00:20:21 | [PatapscoAI.patapsco-remote-workspace](https://marketplace.visualstudio.com/items?itemName=PatapscoAI.patapsco-remote-workspace) | Patapsco Remote - Workspace | 0.2.2 | Starts zip-ties-client where this workspace's files are, so Patapsco agents wor… |
+| 2026-12-03 00:35:37 | [grikomsn.vultr-copilot-chat](https://marketplace.visualstudio.com/items?itemName=grikomsn.vultr-copilot-chat) | Vultr Inference for GitHub Copilot Chat | 0.2.0 | Use Vultr Serverless Inference models in GitHub Copilot Chat with your API key.… |
+| 2026-12-03 00:45:45 | [hopeer.hopeer-ide-extension](https://marketplace.visualstudio.com/items?itemName=hopeer.hopeer-ide-extension) | 调试生活的老韩 | 0.1.1 | 在 IDE 侧边栏完整使用 hopeer.cn 的全部工具 |
+| 2026-12-03 00:47:46 | [brothermoreno.more-dark-themes](https://marketplace.visualstudio.com/items?itemName=brothermoreno.more-dark-themes) | More Dark Themes | 0.3.0 | 18 temas oscuros con efecto vidrio y una paleta por defecto para crear los tuyo… |
 
 ## Data source
 
