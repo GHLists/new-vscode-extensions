@@ -12,25 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 19:20 UTC
+## Latest list — 2026-12-03 20:22 UTC
 
-New extensions published between 2026-12-03 17:20 UTC and 2026-12-03 19:20 UTC.
+New extensions published between 2026-12-03 18:22 UTC and 2026-12-03 20:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T19-20-26-924994Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T20-22-29-597937Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 18:14:16 | [lhs-developer.idc-deploy](https://marketplace.visualstudio.com/items?itemName=lhs-developer.idc-deploy) | IDC Deploy | 1.0.1 | IDC 서버를 VSCode에 연결 — 원격 서버(SFTP/FTP) 파일을 탐색·미리보기·편집하고 저장 시 자동 업로드. Connect VS C… |
-| 2026-12-03 18:17:29 | [Nyandol.pdf-editor-direct](https://marketplace.visualstudio.com/items?itemName=Nyandol.pdf-editor-direct) | PDF Editor Direct | 0.1.0 | A private, offline PDF viewer and editor for Visual Studio Code. |
-| 2026-12-03 18:26:40 | [sparkton.rust-analyzer-follow-worktree](https://marketplace.visualstudio.com/items?itemName=sparkton.rust-analyzer-follow-worktree) | Follow Worktree for rust-analyzer | 0.2.0 | Points rust-analyzer at the git worktree of the Rust file you open, so go-to-de… |
-| 2026-12-03 18:37:40 | [joeampon.gasbench-explorer](https://marketplace.visualstudio.com/items?itemName=joeampon.gasbench-explorer) | GasBench Explorer | 0.1.0 | Browse GasBench's 336 gasification runs by study, view and filter the data, sta… |
-| 2026-12-03 18:43:37 | [jakehayes12798.hayes-workshop-sql-rename](https://marketplace.visualstudio.com/items?itemName=jakehayes12798.hayes-workshop-sql-rename) | Hayes Workshop: SQL Rename | 0.1.0 | Safely rename local T-SQL identifiers in the active editor. |
-| 2026-12-03 18:43:46 | [visnjicm.read-aloud-edge](https://marketplace.visualstudio.com/items?itemName=visnjicm.read-aloud-edge) | Read Aloud in Edge | 0.0.8 | Opens Markdown, text files and Copilot Chat answers in Microsoft Edge so its Re… |
-| 2026-12-03 18:44:57 | [visnjicm.chat-quote](https://marketplace.visualstudio.com/items?itemName=visnjicm.chat-quote) | Chat Quote | 0.0.2 | Quote text you highlight in a GitHub Copilot Chat answer into the chat input, k… |
-| 2026-12-03 18:46:35 | [MechX.prunely](https://marketplace.visualstudio.com/items?itemName=MechX.prunely) | Prunely | 0.1.0 | Find what's unused. Remove what's unnecessary. Keep your project lean. Flags un… |
-| 2026-12-03 19:00:50 | [CristianJucoski.account-switcher-usage-claude-code](https://marketplace.visualstudio.com/items?itemName=CristianJucoski.account-switcher-usage-claude-code) | Account Switcher & Usage for Claude Code | 0.1.0 | Keep several Claude Code accounts signed in and switch between them from the si… |
-| 2026-12-03 19:04:45 | [afterdamage.basileous](https://marketplace.visualstudio.com/items?itemName=afterdamage.basileous) | Basileous Theme | 1.0.1 | An oxblood-and-blood dark theme, with a stained-cream light companion. |
-| 2026-12-03 19:06:56 | [joycoach.explorer-tree-filter](https://marketplace.visualstudio.com/items?itemName=joycoach.explorer-tree-filter) | Explorer Tree Filter | 0.1.0 | Fast, real-time file filtering in the VS Code Explorer with full keyboard navig… |
+| 2026-12-03 19:34:24 | [GamerFrom93.autotab](https://marketplace.visualstudio.com/items?itemName=GamerFrom93.autotab) | AutoTab | 0.2.0 | Lightweight FIM inline autocomplete for code and comments across all file types… |
+| 2026-12-03 19:53:39 | [RahulChaube.blyx-workbench](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-workbench) | Blyx Workbench | 0.2.0 | Browse 100 Blyx workflow frameworks and 100 libraries by task. Read each packag… |
+| 2026-12-03 19:53:41 | [RahulChaube.blyx-fd-adamw-step](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adamw-step) | Blyx Adamw Step (Flightdeck) | 0.2.0 | Apply AdamW with decoupled decay, beta1=0.9 and beta2=0.999. Pass bias denomina… |
+| 2026-12-03 19:53:43 | [RahulChaube.blyx-accessible-images](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-accessible-images) | Accessible Images for Blyx | 0.2.0 | Track unresolved image alternatives and count explicitly decorative images as r… |
+| 2026-12-03 19:53:45 | [RahulChaube.blyx-alias-cutover](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-alias-cutover) | Alias Cutover for Blyx | 0.2.0 | Keep a canonical URL active until the replacement target passes a probe for the… |
+| 2026-12-03 19:53:47 | [RahulChaube.blyx-backup-chain](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-backup-chain) | Backup Chain for Blyx | 0.2.0 | Require a base snapshot and contiguous increments before sealing a restorable b… |
+| 2026-12-03 19:53:48 | [RahulChaube.blyx-caption-review](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-caption-review) | Caption Review for Blyx | 0.2.0 | Track outstanding subtitle corrections and return a corrected track for listeni… |
+| 2026-12-03 20:12:38 | [truerows.truerows-table-viewer](https://marketplace.visualstudio.com/items?itemName=truerows.truerows-table-viewer) | TrueRows Table Viewer | 0.1.0 | Open CSV, TSV, XLSX and Parquet files as a sortable, filterable table. Local on… |
 
 ## Data source
 

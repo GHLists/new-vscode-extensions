@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T19:34:24.647Z,GamerFrom93.autotab,GamerFrom93,AutoTab,0.2.0,"Lightweight FIM inline autocomplete for code and comments across all file types via LM Studio, llama.cpp, or any OpenAI-compatible server."
+2026-12-03T19:53:39.993Z,RahulChaube.blyx-workbench,RahulChaube,Blyx Workbench,0.2.0,Browse 100 Blyx workflow frameworks and 100 libraries by task. Read each package guide offline or copy its versioned Nest install command.
+2026-12-03T19:53:41.943Z,RahulChaube.blyx-fd-adamw-step,RahulChaube,Blyx Adamw Step (Flightdeck),0.2.0,"Apply AdamW with decoupled decay, beta1=0.9 and beta2=0.999. Pass bias denominators 1-beta^step and nonnegative second moments."
+2026-12-03T19:53:43.683Z,RahulChaube.blyx-accessible-images,RahulChaube,Accessible Images for Blyx,0.2.0,Track unresolved image alternatives and count explicitly decorative images as reviewed.
+2026-12-03T19:53:45.363Z,RahulChaube.blyx-alias-cutover,RahulChaube,Alias Cutover for Blyx,0.2.0,Keep a canonical URL active until the replacement target passes a probe for the same revision.
+2026-12-03T19:53:47.153Z,RahulChaube.blyx-backup-chain,RahulChaube,Backup Chain for Blyx,0.2.0,Require a base snapshot and contiguous increments before sealing a restorable backup chain.
+2026-12-03T19:53:48.763Z,RahulChaube.blyx-caption-review,RahulChaube,Caption Review for Blyx,0.2.0,Track outstanding subtitle corrections and return a corrected track for listening approval.
+2026-12-03T20:12:38.933Z,truerows.truerows-table-viewer,truerows,TrueRows Table Viewer,0.1.0,"Open CSV, TSV, XLSX and Parquet files as a sortable, filterable table. Local only: nothing leaves your machine."
