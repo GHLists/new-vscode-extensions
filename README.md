@@ -12,23 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 10:21 UTC
+## Latest list — 2026-12-03 11:21 UTC
 
-New extensions published between 2026-12-03 08:21 UTC and 2026-12-03 10:21 UTC.
+New extensions published between 2026-12-03 09:21 UTC and 2026-12-03 11:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T10-21-46-595452Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T11-21-14-164151Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 09:17:01 | [Axvser.roslyn-generated-explorer](https://marketplace.visualstudio.com/items?itemName=Axvser.roslyn-generated-explorer) | Roslyn Generated Explorer | 1.0.0 | Browse Roslyn source-generator output across solutions, projects and target fra… |
-| 2026-12-03 09:26:27 | [SriRaghuram.codegraph-engine](https://marketplace.visualstudio.com/items?itemName=SriRaghuram.codegraph-engine) | CodeGraph Engine — Deterministic Code I… | 3.0.3 | Deterministic AST repository intelligence, sub-15ms live watcher, route explore… |
-| 2026-12-03 09:47:13 | [void-org.void-reactive-lang](https://marketplace.visualstudio.com/items?itemName=void-org.void-reactive-lang) | Void (.vd) - Reactive Scripting | 1.0.0 | Syntax highlighting and language support for the Void programming language |
-| 2026-12-03 09:53:23 | [spine-local.spine-epub-reader](https://marketplace.visualstudio.com/items?itemName=spine-local.spine-epub-reader) | Spine EPUB Reader | 0.5.1 | Read EPUB books in a VS Code tab with full-book search, footnotes, bookmarks, a… |
-| 2026-12-03 09:53:29 | [subhamsethy.zerogit](https://marketplace.visualstudio.com/items?itemName=subhamsethy.zerogit) | ZeroGit - Auto-Snapshots & One-Click Gi… | 1.0.0 | Zero-command version control: automatic local file snapshots on save, visual di… |
-| 2026-12-03 09:56:42 | [ordinateio.ordinateio-twig-language](https://marketplace.visualstudio.com/items?itemName=ordinateio.ordinateio-twig-language) | Twig Language (Syntax Highlighting) | 0.0.1 | Twig Language (Syntax Highlighting) |
-| 2026-12-03 10:02:13 | [yhaozzz.omnipen](https://marketplace.visualstudio.com/items?itemName=yhaozzz.omnipen) | Omnipen | 0.0.17 | A global Windows screen pen for VS Code — annotate anywhere on the primary scre… |
-| 2026-12-03 10:04:00 | [jinydev.jiny-markdown-live-preview](https://marketplace.visualstudio.com/items?itemName=jinydev.jiny-markdown-live-preview) | Markdown Live Preview & Editor | 1.2.0 | All-in-one Markdown live editor & split preview with line numbers, Mermaid diag… |
-| 2026-12-03 10:12:37 | [muhammetalisongur.terminal-launchers](https://marketplace.visualstudio.com/items?itemName=muhammetalisongur.terminal-launchers) | Terminal Launchers | 1.0.0 | Open terminals and AI coding CLIs (Claude, Codex, Gemini and more) beside your… |
+| 2026-12-03 10:18:21 | [PRODM283DVTWeek1.platformio-PRODM283W1](https://marketplace.visualstudio.com/items?itemName=PRODM283DVTWeek1.platformio-PRODM283W1) | PRODM281W3 TESTone On Platform | 3.3.8 | Your Gateway to Embedded Software Development Excellence: CMSIS, ESP-IDF, FreeR… |
+| 2026-12-03 10:21:38 | [JCarrascoF.img-terminal-paste](https://marketplace.visualstudio.com/items?itemName=JCarrascoF.img-terminal-paste) | Img Terminal Paste | 0.1.2 | In the VS Code integrated terminal on macOS, Cmd+V pastes text normally or forw… |
+| 2026-12-03 10:22:18 | [ShunsukeF.block-move](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.block-move) | Block Move - YAML/JSONC Structural Mover | 0.1.1 | Move YAML sequence items and JSON/JSONC array blocks in the text editor while p… |
+| 2026-12-03 10:25:29 | [toolsmith-labs.log-tailor](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.log-tailor) | Log Tailor | 0.1.0 | Fast read-only log viewer for multi-GB files with ANSI colors, level highlighti… |
+| 2026-12-03 10:25:30 | [toolsmith-labs.release-age](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.release-age) | Release Age | 0.1.0 | Show npm dependency release ages and warn on recently published or deprecated v… |
+| 2026-12-03 10:29:57 | [PRODM283DVTWeek1.focus-sounds-adhdM283W1](https://marketplace.visualstudio.com/items?itemName=PRODM283DVTWeek1.focus-sounds-adhdM283W1) | Settle: Focus SoundsM283W1 | 0.11.1 | Calm, real background sounds that help you focus while you code, built for ADHD… |
+| 2026-12-03 10:33:48 | [vDesign.vdesign-vscode](https://marketplace.visualstudio.com/items?itemName=vDesign.vdesign-vscode) | vDesign for VS Code | 0.7.12 | View vDesign (.vd) designs in VS Code: a live preview of every page, the pages… |
+| 2026-12-03 10:35:51 | [yxin.hosts-switcher](https://marketplace.visualstudio.com/items?itemName=yxin.hosts-switcher) | Hosts Switcher | 0.2.0 | 在 macOS 上编辑、切换本机 Hosts 方案，保存后自动刷新 DNS。 |
+| 2026-12-03 10:42:21 | [AximCommerce.axim-theme](https://marketplace.visualstudio.com/items?itemName=AximCommerce.axim-theme) | Axim Theme | 0.1.0 | Go to definition, hover, autocomplete and axim check problems for AXIM storefro… |
+| 2026-12-03 10:52:26 | [The3amCoding.easyemoji](https://marketplace.visualstudio.com/items?itemName=The3amCoding.easyemoji) | EasyEmoji | 1.0.0 | Insert emoji using colon-delimited shortcodes and native suggestions, entirely… |
+| 2026-12-03 10:55:29 | [devbark.cicd-monitor-vscode](https://marketplace.visualstudio.com/items?itemName=devbark.cicd-monitor-vscode) | CI/CD Monitor by DevBark | 1.0.0 | Monitor GitLab, GitHub Actions, Jenkins, and Azure DevOps Services pipelines in… |
+| 2026-12-03 10:57:33 | [Isoplane.isoplane](https://marketplace.visualstudio.com/items?itemName=Isoplane.isoplane) | Isoplane | 0.1.0 | Build and debug your Isoplane .NET APIs without leaving VS Code. |
+| 2026-12-03 11:05:03 | [ShunsukeF.editor-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.editor-pack) | Editor Pack - Fastmd & Block Move | 0.1.0 | Visual Markdown editing and structural YAML/JSON block movement in one VS Code… |
+| 2026-12-03 11:12:20 | [DeEskalator.sql-worksheet-connection-label](https://marketplace.visualstudio.com/items?itemName=DeEskalator.sql-worksheet-connection-label) | SQL Worksheet Connection Label | 1.0.0 | Shows the connection of an Oracle SQL Developer worksheet in its tab title. |
 
 ## Data source
 

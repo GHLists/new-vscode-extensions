@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T10:18:21.997Z,PRODM283DVTWeek1.platformio-PRODM283W1,PRODM283DVTWeek1,PRODM281W3 TESTone On Platform,3.3.8,"Your Gateway to Embedded Software Development Excellence: CMSIS, ESP-IDF, FreeRTOS, libOpenCM3, mbed OS, SPL, STM32Cube, Zephyr RTOS, Arduino, ARM, AVR, Espressif (ESP8266/ESP32), FPGA, MCS-51 (8051), MSP430, Nordic (nRF51/nRF52), PIC32, RISC-V, Raspberry Pi (RP2040), STMicroelectronics (STM8/STM32)"
+2026-12-03T10:21:38.167Z,JCarrascoF.img-terminal-paste,JCarrascoF,Img Terminal Paste,0.1.2,"In the VS Code integrated terminal on macOS, Cmd+V pastes text normally or forwards Ctrl+V when the clipboard contains an image."
+2026-12-03T10:22:18.78Z,ShunsukeF.block-move,ShunsukeF,Block Move - YAML/JSONC Structural Mover,0.1.1,"Move YAML sequence items and JSON/JSONC array blocks in the text editor while preserving comments, blank lines, and document style."
+2026-12-03T10:25:29.437Z,toolsmith-labs.log-tailor,toolsmith-labs,Log Tailor,0.1.0,"Fast read-only log viewer for multi-GB files with ANSI colors, level highlighting, filtering, and follow mode."
+2026-12-03T10:25:30.8Z,toolsmith-labs.release-age,toolsmith-labs,Release Age,0.1.0,Show npm dependency release ages and warn on recently published or deprecated versions in package.json and lockfiles.
+2026-12-03T10:29:57.107Z,PRODM283DVTWeek1.focus-sounds-adhdM283W1,PRODM283DVTWeek1,Settle: Focus SoundsM283W1,0.11.1,"Calm, real background sounds that help you focus while you code, built for ADHD. Two quick questions, one switch: Focus picks a research-backed sound, quiets notifications and fades when you leave VS Code."
+2026-12-03T10:33:48.437Z,vDesign.vdesign-vscode,vDesign,vDesign for VS Code,0.7.12,"View vDesign (.vd) designs in VS Code: a live preview of every page, the pages in the outline, problems as you type, and ```vd fences drawn in the Markdown preview."
+2026-12-03T10:35:51.377Z,yxin.hosts-switcher,yxin,Hosts Switcher,0.2.0,在 macOS 上编辑、切换本机 Hosts 方案，保存后自动刷新 DNS。
+2026-12-03T10:42:21.657Z,AximCommerce.axim-theme,AximCommerce,Axim Theme,0.1.0,"Go to definition, hover, autocomplete and axim check problems for AXIM storefront themes"
+2026-12-03T10:52:26.297Z,The3amCoding.easyemoji,The3amCoding,EasyEmoji,1.0.0,"Insert emoji using colon-delimited shortcodes and native suggestions, entirely offline."
+2026-12-03T10:55:29.75Z,devbark.cicd-monitor-vscode,devbark,CI/CD Monitor by DevBark,1.0.0,"Monitor GitLab, GitHub Actions, Jenkins, and Azure DevOps Services pipelines in VS Code."
+2026-12-03T10:57:33.857Z,Isoplane.isoplane,Isoplane,Isoplane,0.1.0,Build and debug your Isoplane .NET APIs without leaving VS Code.
+2026-12-03T11:05:03.113Z,ShunsukeF.editor-pack,ShunsukeF,Editor Pack - Fastmd & Block Move,0.1.0,Visual Markdown editing and structural YAML/JSON block movement in one VS Code extension pack.
+2026-12-03T11:12:20.597Z,DeEskalator.sql-worksheet-connection-label,DeEskalator,SQL Worksheet Connection Label,1.0.0,Shows the connection of an Oracle SQL Developer worksheet in its tab title.
