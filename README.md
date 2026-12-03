@@ -12,26 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 15:21 UTC
+## Latest list — 2026-12-03 16:21 UTC
 
-New extensions published between 2026-12-03 13:21 UTC and 2026-12-03 15:21 UTC.
+New extensions published between 2026-12-03 14:21 UTC and 2026-12-03 16:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T15-21-13-934906Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T16-21-17-498434Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 14:11:39 | [vinitgore.euler-companion](https://marketplace.visualstudio.com/items?itemName=vinitgore.euler-companion) | Euler Companion (Unofficial) | 0.4.2 | Unofficial companion for Project Euler: read problems, run your solutions, subm… |
-| 2026-12-03 14:19:53 | [toolsmith-labs.toolsmith-todo-ledger](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.toolsmith-todo-ledger) | Todo Ledger for VS Code | 0.1.0 | Fast comment-aware TODO and FIXME index with git blame owner and age. |
-| 2026-12-03 14:20:24 | [tikusieg.css-end-block-labels](https://marketplace.visualstudio.com/items?itemName=tikusieg.css-end-block-labels) | CSS End Block Labels | 0.1.3 | Display selectors beside closing CSS, SCSS and Less braces without changing you… |
-| 2026-12-03 14:22:33 | [uniqueoss.mergecrew](https://marketplace.visualstudio.com/items?itemName=uniqueoss.mergecrew) | MergeCrew | 0.4.0 | Run live coding agents in isolated Git checkouts with a numbered progress board… |
-| 2026-12-03 14:40:57 | [awais4212.imageforge](https://marketplace.visualstudio.com/items?itemName=awais4212.imageforge) | ImageForge - Convert Images to WebP & A… | 0.2.1 | Convert PNG/JPG images in your project (e.g. public folder) to WebP or AVIF in… |
-| 2026-12-03 14:43:57 | [viraj3106.tuntun-lang](https://marketplace.visualstudio.com/items?itemName=viraj3106.tuntun-lang) | Tuntun Language | 0.2.1 | Syntax highlighting for the Tuntun natural-language programming language (.tun) |
-| 2026-12-03 14:48:04 | [islize.margin-notes](https://marketplace.visualstudio.com/items?itemName=islize.margin-notes) | Margin Notes | 0.1.0 | 在编辑器中显示不写入源码的代码边注，代码修改后自动跟随 |
-| 2026-12-03 14:48:09 | [tolgakurtulus.multiseat-for-claude-code-vscode](https://marketplace.visualstudio.com/items?itemName=tolgakurtulus.multiseat-for-claude-code-vscode) | Multiseat for Claude Code | 0.1.0 | Switch between multiple Claude Code accounts without signing out. Unofficial; n… |
-| 2026-12-03 14:53:34 | [revelio-ai.revelio](https://marketplace.visualstudio.com/items?itemName=revelio-ai.revelio) | Revelio AI | 0.1.0 | Understand the app your agent built, without reading its code: every user flow… |
-| 2026-12-03 14:57:07 | [c-dev.nodejs-help-box](https://marketplace.visualstudio.com/items?itemName=c-dev.nodejs-help-box) | Node.js help-box | 1.0.0 | Гипер-хелпер для разработки на Node.js: инициализация, порты, API-тестер, аудит… |
-| 2026-12-03 14:58:58 | [somscript.somscript](https://marketplace.visualstudio.com/items?itemName=somscript.somscript) | Somscript | 1.1.2 | Somscript language support — syntax highlighting, IntelliSense, diagnostics, go… |
-| 2026-12-03 15:01:24 | [niaarc.trustops-provenance](https://marketplace.visualstudio.com/items?itemName=niaarc.trustops-provenance) | TrustOps AI — Provenance | 0.2.3 | Privacy-safe AI-authorship telemetry for TrustOps: session on/off, active assis… |
+| 2026-12-03 15:20:55 | [loalf.kaku-lang](https://marketplace.visualstudio.com/items?itemName=loalf.kaku-lang) | kaku | 0.1.5 | Syntax highlighting, live preview and lint for .kaku drawings |
+| 2026-12-03 15:21:28 | [EntrianSolutions-RichieHindle.entrian-source-search](https://marketplace.visualstudio.com/items?itemName=EntrianSolutions-RichieHindle.entrian-source-search) | Entrian Source Search | 2.0.6 | A search engine for your source code. |
+| 2026-12-03 15:36:13 | [ThomasBlaine.dracula-remastered](https://marketplace.visualstudio.com/items?itemName=ThomasBlaine.dracula-remastered) | Dracula Remastered | 1.0.1 | Dracula, remastered for modern VS Code: purple-tinted surfaces, one consistent… |
+| 2026-12-03 15:54:39 | [mtsougkranis.elaia](https://marketplace.visualstudio.com/items?itemName=mtsougkranis.elaia) | Elaia | 0.1.0 | Beta. Every ticket a worktree. Every worktree an agent. Every project at once.… |
+| 2026-12-03 15:56:24 | [midemig.prism-pico2](https://marketplace.visualstudio.com/items?itemName=midemig.prism-pico2) | PRISM — Pico 2 RISC-V Simulator | 1.0.0 | RARS-style RISC-V step-by-step simulator and debugger for Raspberry Pi Pico 2 (… |
+| 2026-12-03 16:01:16 | [jinydev.jiny-translate-google](https://marketplace.visualstudio.com/items?itemName=jinydev.jiny-translate-google) | Live Google Translate (Insert Below) | 1.0.0 | Free no-API-key Google Translate for VS Code: select any sentence or Markdown b… |
 
 ## Data source
 

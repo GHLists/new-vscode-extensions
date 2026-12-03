@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T15:20:55.103Z,loalf.kaku-lang,loalf,kaku,0.1.5,"Syntax highlighting, live preview and lint for .kaku drawings"
+2026-12-03T15:21:28.827Z,EntrianSolutions-RichieHindle.entrian-source-search,EntrianSolutions-RichieHindle,Entrian Source Search,2.0.6,A search engine for your source code.
+2026-12-03T15:36:13.477Z,ThomasBlaine.dracula-remastered,ThomasBlaine,Dracula Remastered,1.0.1,"Dracula, remastered for modern VS Code: purple-tinted surfaces, one consistent language for active, focus, and selection states, and complete semantic highlighting."
+2026-12-03T15:54:39.203Z,mtsougkranis.elaia,mtsougkranis,Elaia,0.1.0,Beta. Every ticket a worktree. Every worktree an agent. Every project at once. A multi-agent orchestrator for agentic workflow tools.
+2026-12-03T15:56:24.257Z,midemig.prism-pico2,midemig,PRISM — Pico 2 RISC-V Simulator,1.0.0,"RARS-style RISC-V step-by-step simulator and debugger for Raspberry Pi Pico 2 (RP2350), featuring an integrated ecall Mini-OS, bare-metal/SDK modes, interactive MMIO schematic board, and direct .UF2 firmware compilation."
+2026-12-03T16:01:16.99Z,jinydev.jiny-translate-google,jinydev,Live Google Translate (Insert Below),1.0.0,Free no-API-key Google Translate for VS Code: select any sentence or Markdown block and press a shortcut or right-click to auto-insert the translation on the next line (default EN -> KO).
