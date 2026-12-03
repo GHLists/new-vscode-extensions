@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T18:14:16.067Z,lhs-developer.idc-deploy,lhs-developer,IDC Deploy,1.0.1,IDC 서버를 VSCode에 연결 — 원격 서버(SFTP/FTP) 파일을 탐색·미리보기·편집하고 저장 시 자동 업로드. Connect VS Code to remote servers over SFTP/FTP with upload on save.
+2026-12-03T18:17:29.74Z,Nyandol.pdf-editor-direct,Nyandol,PDF Editor Direct,0.1.0,"A private, offline PDF viewer and editor for Visual Studio Code."
+2026-12-03T18:26:40.517Z,sparkton.rust-analyzer-follow-worktree,sparkton,Follow Worktree for rust-analyzer,0.2.0,"Points rust-analyzer at the git worktree of the Rust file you open, so go-to-definition works in every worktree while only one is loaded."
+2026-12-03T18:37:40.987Z,joeampon.gasbench-explorer,joeampon,GasBench Explorer,0.1.0,"Browse GasBench's 336 gasification runs by study, view and filter the data, start a model script and check score cards, all inside VS Code."
+2026-12-03T18:43:37.26Z,jakehayes12798.hayes-workshop-sql-rename,jakehayes12798,Hayes Workshop: SQL Rename,0.1.0,Safely rename local T-SQL identifiers in the active editor.
+2026-12-03T18:43:46.74Z,visnjicm.read-aloud-edge,visnjicm,Read Aloud in Edge,0.0.8,"Opens Markdown, text files and Copilot Chat answers in Microsoft Edge so its Read Aloud feature can read them to you."
+2026-12-03T18:44:57.757Z,visnjicm.chat-quote,visnjicm,Chat Quote,0.0.2,"Quote text you highlight in a GitHub Copilot Chat answer into the chat input, keeping its Markdown."
+2026-12-03T18:46:35.773Z,MechX.prunely,MechX,Prunely,0.1.0,"Find what's unused. Remove what's unnecessary. Keep your project lean. Flags unused dependencies, stale .env keys and dead tsconfig paths."
+2026-12-03T19:00:50.803Z,CristianJucoski.account-switcher-usage-claude-code,CristianJucoski,Account Switcher & Usage for Claude Code,0.1.0,Keep several Claude Code accounts signed in and switch between them from the side bar or the status bar. Unofficial; not affiliated with Anthropic.
+2026-12-03T19:04:45.917Z,afterdamage.basileous,afterdamage,Basileous Theme,1.0.1,"An oxblood-and-blood dark theme, with a stained-cream light companion."
+2026-12-03T19:06:56.5Z,joycoach.explorer-tree-filter,joycoach,Explorer Tree Filter,0.1.0,"Fast, real-time file filtering in the VS Code Explorer with full keyboard navigation and tree view."
