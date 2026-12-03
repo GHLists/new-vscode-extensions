@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T08:17:20.02Z,lxtzfr.git-weave,lxtzfr,Git Weave,0.0.1,"Source Control and commit graph in one place: several repositories side by side, branches, worktrees, stashes."
+2026-12-03T08:20:47.627Z,yx-yan.lanternfish-usage,yx-yan,Lanternfish: Claude & Codex Usage Limits,0.2.0,"Your Claude Code and Codex 5-hour and weekly limits in the status bar, from official sources."
+2026-12-03T08:24:39.083Z,All-In-OneStatusBar.all-in-one-statusbar,All-In-OneStatusBar,All-In-One StatusBar,2.4.0,"All-in-one status bar cockpit: local/remote hardware, port inspector, server probe, coding stats & 7d trend, evolving pet, Git radar, Pomodoro, daily report & privacy Boss Key."
+2026-12-03T08:32:02.877Z,AbhishekJatana.sf-mass-extractor,AbhishekJatana,SF Mass Extractor,1.0.0,"Bulk-extract Salesforce data by batching External IDs into SOQL queries. SOQL autocomplete, saved queries, CSV export."
+2026-12-03T08:42:02.057Z,abhisekp.spritesheet-explorer-vscode,abhisekp,Spritesheet Explorer,0.1.0,"Browse, animate, slice, and export sprites from local texture atlases in VS Code."
+2026-12-03T08:43:58.89Z,akmia51.devbridge,akmia51,DevBridge,0.10.5,"Connect ChatGPT, Claude, Gemini and other web AI agents to VS Code and compatible editors (Cursor, Windsurf, VSCodium, Trae, Kiro, Positron) via MCP. Local access controls, OAuth and private credentials."
+2026-12-03T08:45:11.28Z,test-plugins.agent-learning,test-plugins,Agent Learning,0.0.1,在 VS Code 中通过动手练习学习 Agent 开发。
+2026-12-03T08:55:37.55Z,tarun-p-10.cadgpt,tarun-p-10,Cadgpt,0.1.0,"VS Code CAD rendering engine. You write OpenSCAD code (with your own Codex/Claude), Cadgpt just renders it."
+2026-12-03T09:00:52.44Z,PRODM283DVTWeek1.tensorflow-keras-pro-snippetsM283W1,PRODM283DVTWeek1,TensorFlow Keras Pro SnippetsM283W1,0.1.0,"A practical collection of 163 VS Code snippets for TensorFlow, Keras, deep learning, computer vision, model training, transfer learning, NLP, and time-series workflows."
+2026-12-03T09:06:45.597Z,adamward459.diffassistant,adamward459,DiffAssistant,0.1.0,"Review a Git branch like a pull request, with Claude Code."
+2026-12-03T09:09:29.483Z,PGZDP122.fbx-to-mdx,PGZDP122,FBX to Warcraft MDX,0.4.0,Preview FBX meshes and animations or convert them to Warcraft III MDX 800.

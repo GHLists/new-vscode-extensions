@@ -12,23 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 08:20 UTC
+## Latest list — 2026-12-03 09:20 UTC
 
-New extensions published between 2026-12-03 06:20 UTC and 2026-12-03 08:20 UTC.
+New extensions published between 2026-12-03 07:20 UTC and 2026-12-03 09:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T08-20-06-792886Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T09-20-28-802026Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 07:30:13 | [ViHATSoftware.dev-tools-viewer](https://marketplace.visualstudio.com/items?itemName=ViHATSoftware.dev-tools-viewer) | Dev Tools Viewer | 1.0.1 | Rich viewers for log, HAR, JSON Lines, CSV/TSV, Markdown, SVG, GraphQL and Lott… |
-| 2026-12-03 07:31:19 | [FXEdison.cola-time](https://marketplace.visualstudio.com/items?itemName=FXEdison.cola-time) | Cola Time | 3.25.1 | Cola Time，VSCode 里也可以看股票 & 基金实时数据，做最好用的投资插件 |
-| 2026-12-03 07:36:02 | [KhanhChu.ultimate-spec-browser](https://marketplace.visualstudio.com/items?itemName=KhanhChu.ultimate-spec-browser) | BA Spec Browser | 0.2.45 | AI-native Specification Browser & Editor for Business Analysts (VS Code, Cursor… |
-| 2026-12-03 07:37:40 | [amalnandanp.claude-account-manager](https://marketplace.visualstudio.com/items?itemName=amalnandanp.claude-account-manager) | Account Switcher for Claude | 2.1.1 | Switch between Claude accounts and see session and weekly usage, right inside V… |
-| 2026-12-03 07:42:20 | [easyExtensions.easy-maven](https://marketplace.visualstudio.com/items?itemName=easyExtensions.easy-maven) | EasyMaven | 0.16.0 | Maven made easy: pick projects, toggle options (skip tests, force updates, prof… |
-| 2026-12-03 07:51:15 | [pbstar.menu-kit](https://marketplace.visualstudio.com/items?itemName=pbstar.menu-kit) | MenuKit - 开发效率套件 | 0.1.0 | 把复制引用、格式化、Git 历史、加入 .gitignore 等高频操作收进右键菜单的轻量开发效率套件 |
-| 2026-12-03 07:56:51 | [diegoorta.octo-filters](https://marketplace.visualstudio.com/items?itemName=diegoorta.octo-filters) | Octo-Filters | 1.0.0 | Colorea, filtra y agrupa por entorno (PRG / TEST / TESTC / TMP) y por tipo (pan… |
-| 2026-12-03 07:58:42 | [tauber-business-solutions.patrol-tools](https://marketplace.visualstudio.com/items?itemName=tauber-business-solutions.patrol-tools) | PATROL Tools | 0.9.78 | %patrol.description% |
-| 2026-12-03 08:13:24 | [zx122248006.switch-workspaces](https://marketplace.visualstudio.com/items?itemName=zx122248006.switch-workspaces) | switch WorkSpaces Sidebar | 0.1.0 | 在 VS Code 活动栏打开最近的工作区：彩色头像、当前窗口标记、跨窗口自动同步。 |
+| 2026-12-03 08:17:20 | [lxtzfr.git-weave](https://marketplace.visualstudio.com/items?itemName=lxtzfr.git-weave) | Git Weave | 0.0.1 | Source Control and commit graph in one place: several repositories side by side… |
+| 2026-12-03 08:20:47 | [yx-yan.lanternfish-usage](https://marketplace.visualstudio.com/items?itemName=yx-yan.lanternfish-usage) | Lanternfish: Claude & Codex Usage Limits | 0.2.0 | Your Claude Code and Codex 5-hour and weekly limits in the status bar, from off… |
+| 2026-12-03 08:24:39 | [All-In-OneStatusBar.all-in-one-statusbar](https://marketplace.visualstudio.com/items?itemName=All-In-OneStatusBar.all-in-one-statusbar) | All-In-One StatusBar | 2.4.0 | All-in-one status bar cockpit: local/remote hardware, port inspector, server pr… |
+| 2026-12-03 08:32:02 | [AbhishekJatana.sf-mass-extractor](https://marketplace.visualstudio.com/items?itemName=AbhishekJatana.sf-mass-extractor) | SF Mass Extractor | 1.0.0 | Bulk-extract Salesforce data by batching External IDs into SOQL queries. SOQL a… |
+| 2026-12-03 08:42:02 | [abhisekp.spritesheet-explorer-vscode](https://marketplace.visualstudio.com/items?itemName=abhisekp.spritesheet-explorer-vscode) | Spritesheet Explorer | 0.1.0 | Browse, animate, slice, and export sprites from local texture atlases in VS Cod… |
+| 2026-12-03 08:43:58 | [akmia51.devbridge](https://marketplace.visualstudio.com/items?itemName=akmia51.devbridge) | DevBridge | 0.10.5 | Connect ChatGPT, Claude, Gemini and other web AI agents to VS Code and compatib… |
+| 2026-12-03 08:45:11 | [test-plugins.agent-learning](https://marketplace.visualstudio.com/items?itemName=test-plugins.agent-learning) | Agent Learning | 0.0.1 | 在 VS Code 中通过动手练习学习 Agent 开发。 |
+| 2026-12-03 08:55:37 | [tarun-p-10.cadgpt](https://marketplace.visualstudio.com/items?itemName=tarun-p-10.cadgpt) | Cadgpt | 0.1.0 | VS Code CAD rendering engine. You write OpenSCAD code (with your own Codex/Clau… |
+| 2026-12-03 09:00:52 | [PRODM283DVTWeek1.tensorflow-keras-pro-snippetsM283W1](https://marketplace.visualstudio.com/items?itemName=PRODM283DVTWeek1.tensorflow-keras-pro-snippetsM283W1) | TensorFlow Keras Pro SnippetsM283W1 | 0.1.0 | A practical collection of 163 VS Code snippets for TensorFlow, Keras, deep lear… |
+| 2026-12-03 09:06:45 | [adamward459.diffassistant](https://marketplace.visualstudio.com/items?itemName=adamward459.diffassistant) | DiffAssistant | 0.1.0 | Review a Git branch like a pull request, with Claude Code. |
+| 2026-12-03 09:09:29 | [PGZDP122.fbx-to-mdx](https://marketplace.visualstudio.com/items?itemName=PGZDP122.fbx-to-mdx) | FBX to Warcraft MDX | 0.4.0 | Preview FBX meshes and animations or convert them to Warcraft III MDX 800. |
 
 ## Data source
 
