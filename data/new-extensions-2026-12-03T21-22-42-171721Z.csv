@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T20:19:30.457Z,AlessioBoscolo.git-canvas-view,AlessioBoscolo,Git Canvas View,1.0.1,"A vertical graph for exploring Git commits, branches, and tags in Visual Studio Code."
+2026-12-03T20:31:37.833Z,paulocabreira.commands-refresh,paulocabreira,Commands Refresh,1.0.0,Runs a configurable VS Code command after selected tasks complete successfully.
+2026-12-03T20:40:50.807Z,SonaMorningstar.locale-trace,SonaMorningstar,LocaleTrace,1.0.0,Analyze source code for missing localization keys and preview translations directly in VS Code.
+2026-12-03T21:15:40.59Z,thebentnib.chef-vscode,thebentnib,Chef — Esoteric Programming Language,0.1.0,"Write, run and debug Chef recipes. Intelligent language support, a built-in interpreter and eighteen optional color themes for desktop and web."
