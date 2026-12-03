@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T06:16:08.463Z,iotoweb.iotoweb-code,iotoweb,iotoWeb Code,2.5.15,"AI coding assistant that runs an ensemble of the world's most capable models — Claude, Llama 4, Mistral, Nova, and more — through your iotoWeb instance. Smarter answers, agent tools, workspace access, and terminal integration."
+2026-12-03T06:18:33.75Z,quarry-dev.quarry-db,quarry-dev,Quarry Database Client,0.1.1,"A fast database client for VS Code, powered by a Rust core."
+2026-12-03T06:18:57.9Z,zx122248006.switchworkspaces,zx122248006,switch WorkSpaces,0.8.0,侧边栏快速切换工作区：彩色头像、当前窗口标记、跨窗口自动同步，对齐 Trae 原版项目切换体验。
+2026-12-03T06:26:39.127Z,kanin-020.adaptative-icons,kanin-020,Adaptative Icons,1.0.0,Icon theme that adapts its palette to any VS Code color theme
+2026-12-03T06:47:47.783Z,rulelens.rulelens,rulelens,"RuleLens: LogQL, MetricsQL & OTel Alert Studio",1.0.0,"Offline LogQL, MetricsQL & LogsQL syntax highlighting, VMRule/Loki alert YAML linter, OpenTelemetry Structured Metadata checker, and local unit-test sandbox."
+2026-12-03T07:00:34.357Z,Some-Unknown-Publisher.json-visualizer-vscode,Some-Unknown-Publisher,"JSON Visualizer: Graph, Table & jq",0.1.0,"Format, visualize (Graph & Table views), and query JSON / JSONL files with jq directly inside VS Code."
+2026-12-03T07:02:57.267Z,kunwen01.xeditor,kunwen01,xeditor,0.1.29,在一个文件中混排编辑 Markdown、Python、HTML、CSV、SVG 与服务端脚本，内置换编辑器预览；可直接渲染 .html 网页，并只读查看 Word / Excel 文件。
+2026-12-03T07:05:28.78Z,joshuaLiu04110303.wpf-canvas,joshuaLiu04110303,WPF Canvas,1.0.0,"Edit XAML with a live, native WPF preview. 在 VS Code 中编辑 XAML 并实时预览 WPF 界面。"
+2026-12-03T07:11:43.913Z,AashishPrasad.git-worktree-master,AashishPrasad,Git Worktree Master,0.2.0,"Manage git worktrees and the AI agents working in them: changes, unmerged commits, PR status, conflict radar, agent activity, notes, safe cleanup with snapshots."
