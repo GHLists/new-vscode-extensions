@@ -1,0 +1,18 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T13:23:29.457Z,victor-rentea.copilot-loaded-context,victor-rentea,Copilot Loaded Context,0.1.0,"One click in the Chat view's ⋯ menu shows the exact text the open Copilot chat sent to the model: system prompt by section, custom instructions, skills, every user message, tool call and result — read from Copilot's own session log."
+2026-12-03T13:24:03.767Z,suzukimitsuru.yogolint,suzukimitsuru,yogolint,0.4.0,定義名の語彙を用語辞書で検査し、「問題」パネルに報告する
+2026-12-03T13:24:06.757Z,lilinhuang.heirloom-rooms-theme,lilinhuang,Heirloom Rooms Theme,1.0.0,"Five vintage interiors in poppy, palm, bramble, ochre and Prussian blue."
+2026-12-03T13:25:45.183Z,toolsmith-labs.branch-sweeper,toolsmith-labs,Branch Sweeper,0.1.0,"Find and delete local git branches whose upstream is gone, that are merged or that have been idle, with a preview, a protected list and one-step undo."
+2026-12-03T13:27:05.747Z,PRYSKY-Studio.token-limits-monitor,PRYSKY-Studio,"Claude, Codex & AI Quota",1.1.9,"VS Code usage limits & 5h reset: Claude Code, Copilot, Gemini & Cursor — 100% local AI credits, subscription ROI & real $ spend."
+2026-12-03T13:27:46.18Z,ArthurNishikawa.swigpylint,ArthurNishikawa,SWIG for Python (swigpylint),0.1.0,"SWIG .i files for Python bindings: highlighting with embedded Python/C++, ruff/ty diagnostics and ruff/clang-format formatting via swigpylint"
+2026-12-03T13:30:21.5Z,Hyoung.project-ignore-explorer,Hyoung,Ignore Fold,0.4.0,Group Git-ignored files and organize project shortcuts in your own virtual folders.
+2026-12-03T13:37:00.627Z,ZanellaIvanoff.gta-iv-theme-extended6,ZanellaIvanoff,Gta-6 Theme 6,0.3.2,"unofficial, fan-made vscode theme based on gta 6 color palette."
+2026-12-03T13:41:22.913Z,padcom.pikoc,padcom,Pikoc,0.15.0,"The Pikoc Programming Language: highlighting, diagnostics, completion, hover, rename, formatting and debugging, through the pikoc language server."
+2026-12-03T13:41:51.977Z,pouyanprz.md-mio-studio,pouyanprz,MD MIO Studio,1.0.0,Visual Military Industrial Organization editor for Hearts of Iron IV: Millennium Dawn
+2026-12-03T13:42:20.29Z,ultrafastwork.vscode-phpcs-phpcbf,ultrafastwork,PHPCS & PHPCBF,0.1.2,PHP Code Sniffer & Beautifier for Visual Studio Code
+2026-12-03T13:43:37.483Z,toolsmith-labs.undo-timeline,toolsmith-labs,Undo Timeline,0.1.0,"Persistent per-file edit history with a branching timeline, diff and restore. Survives restarts, stays on your machine."
+2026-12-03T13:46:30.65Z,leonardleroy.poke-agents,leonardleroy,Poke Agents,0.5.0,Watch your coding agents and their sub-agents work as animated Pokémon in a pixel-art lab.
+2026-12-03T13:49:34.913Z,viswa-jagadeesan.claude-mini-player,viswa-jagadeesan,Mirror for Claude (Beta),0.3.3,"Adds a Mirror button to the status bar that opens Mirror for Claude, and lets the player send messages to Claude in VS Code."
+2026-12-03T13:51:35.243Z,romain-goose.editor-goose,romain-goose,Editor Goose,0.4.0,"A Desktop Goose-style goose that lives in VS Code: it walks on your code, steals your mouse, tracks mud, brings notes and pictures, invades your terminal, and sometimes grabs the remote to turn your volume up and HONK."
+2026-12-03T13:52:52.44Z,Intshar.agent-workspace-manager,Intshar,Agent Workspace Manager,1.0.0,"Use several Claude Code accounts side by side: an isolated sign-in for each account, an account for each workspace, and your local conversation history. Independent extension; not affiliated with Anthropic."
+2026-12-03T14:07:30.133Z,trapscript.trapscript,trapscript,TrapScript,0.1.1,"Syntax colouring, snippets, a file icon, and a Run button for TrapScript (.trap) files."
