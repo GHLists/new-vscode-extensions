@@ -12,20 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 22:21 UTC
+## Latest list — 2026-12-03 23:20 UTC
 
-New extensions published between 2026-12-03 20:21 UTC and 2026-12-03 22:21 UTC.
+New extensions published between 2026-12-03 21:20 UTC and 2026-12-03 23:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T22-21-59-856899Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T23-20-21-72872Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 21:38:09 | [RyanEwen.vault-autofill](https://marketplace.visualstudio.com/items?itemName=RyanEwen.vault-autofill) | Bitwarden for VS Code (unofficial) | 0.2.0 | Fills logins, one-time codes and passkeys from your Bitwarden® or Vaultwarden v… |
-| 2026-12-03 21:38:49 | [viacheslav-kladov.part-inventory](https://marketplace.visualstudio.com/items?itemName=viacheslav-kladov.part-inventory) | Part Inventory | 1.0.0 | Keep local part inventory |
-| 2026-12-03 21:42:13 | [AJPC.viveserver](https://marketplace.visualstudio.com/items?itemName=AJPC.viveserver) | ViveServer | 0.5.1 | Local development server with live reload, POST/PUT/DELETE support, mock routes… |
-| 2026-12-03 21:46:09 | [AlbertoVelandia.esmeralda](https://marketplace.visualstudio.com/items?itemName=AlbertoVelandia.esmeralda) | Esmeralda | 0.0.1 | A dark VS Code color theme with a pure black background, emerald green UI and a… |
-| 2026-12-03 21:56:33 | [jpscaletti.jx](https://marketplace.visualstudio.com/items?itemName=jpscaletti.jx) | Jx Components | 1.0.0 | Syntax highlighting, snippets, go-to-definition and diagnostics for Jx, the Pyt… |
-| 2026-12-03 22:14:53 | [myclr08.foreshock](https://marketplace.visualstudio.com/items?itemName=myclr08.foreshock) | Foreshock | 0.1.0 | Before you open a pull request: builds your .NET solution without restore, send… |
+| 2026-12-03 21:24:44 | [souhhcong.antigravity-context-monitor](https://marketplace.visualstudio.com/items?itemName=souhhcong.antigravity-context-monitor) | Antigravity Context & Cache Monitor | 1.2.4 | Live session context window breakdown, prompt cache hit rate & TTLs, and turn h… |
+| 2026-12-03 22:20:03 | [alejandroantunez.workspace-tools-mcp-server](https://marketplace.visualstudio.com/items?itemName=alejandroantunez.workspace-tools-mcp-server) | Workspace Tools MCP Server | 0.1.0 | Exposes the open VS Code workspace to AI agents through a Model Context Protoco… |
+| 2026-12-03 22:26:19 | [BladesawStudios.totk-vscode](https://marketplace.visualstudio.com/items?itemName=BladesawStudios.totk-vscode) | TKVSC | 1.0.2 | Canonically Amazing |
+| 2026-12-03 22:29:55 | [lizyoko9.zzz-nano-theme](https://marketplace.visualstudio.com/items?itemName=lizyoko9.zzz-nano-theme) | ZZZ Nano Theme | 1.1.0 | A minimalist dark and light color theme inspired by Nano Theme and Zenless Zone… |
+| 2026-12-03 22:38:19 | [djheintzschel.code-judge](https://marketplace.visualstudio.com/items?itemName=djheintzschel.code-judge) | Code Judge | 0.1.1 | Judges your code quality. If the code is ass, the session is terminated. Warnin… |
+| 2026-12-03 22:46:42 | [vvedran.light-md-reader](https://marketplace.visualstudio.com/items?itemName=vvedran.light-md-reader) | Light MD Reader | 0.3.4 | Open Markdown files in a clean, book-like reading view. |
+| 2026-12-03 23:03:41 | [markpekar.mpyflow](https://marketplace.visualstudio.com/items?itemName=markpekar.mpyflow) | MPyFlow | 0.1.0 | Fast, native-addon-free MicroPython extension for VS Code (ESP32, RP2040/Pico,… |
 
 ## Data source
 

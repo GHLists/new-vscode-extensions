@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T21:24:44.247Z,souhhcong.antigravity-context-monitor,souhhcong,Antigravity Context & Cache Monitor,1.2.4,"Live session context window breakdown, prompt cache hit rate & TTLs, and turn history for Google Antigravity — zero extra LLM tokens."
+2026-12-03T22:20:03.303Z,alejandroantunez.workspace-tools-mcp-server,alejandroantunez,Workspace Tools MCP Server,0.1.0,"Exposes the open VS Code workspace to AI agents through a Model Context Protocol (MCP) server: files, search, terminal commands and diagnostics."
+2026-12-03T22:26:19.62Z,BladesawStudios.totk-vscode,BladesawStudios,TKVSC,1.0.2,Canonically Amazing
+2026-12-03T22:29:55.333Z,lizyoko9.zzz-nano-theme,lizyoko9,ZZZ Nano Theme,1.1.0,A minimalist dark and light color theme inspired by Nano Theme and Zenless Zone Zero.
+2026-12-03T22:38:19.813Z,djheintzschel.code-judge,djheintzschel,Code Judge,0.1.1,"Judges your code quality. If the code is ass, the session is terminated. Warning: by default this really discards unsaved changes and quits VS Code."
+2026-12-03T22:46:42.283Z,vvedran.light-md-reader,vvedran,Light MD Reader,0.3.4,"Open Markdown files in a clean, book-like reading view."
+2026-12-03T23:03:41.537Z,markpekar.mpyflow,markpekar,MPyFlow,0.1.0,"Fast, native-addon-free MicroPython extension for VS Code (ESP32, RP2040/Pico, STM32, ESP8266) powered by a persistent mpremote sidecar."
