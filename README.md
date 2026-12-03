@@ -12,31 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 14:19 UTC
+## Latest list — 2026-12-03 15:21 UTC
 
-New extensions published between 2026-12-03 12:19 UTC and 2026-12-03 14:19 UTC.
+New extensions published between 2026-12-03 13:21 UTC and 2026-12-03 15:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T14-19-57-882687Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T15-21-13-934906Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 13:23:29 | [victor-rentea.copilot-loaded-context](https://marketplace.visualstudio.com/items?itemName=victor-rentea.copilot-loaded-context) | Copilot Loaded Context | 0.1.0 | One click in the Chat view's ⋯ menu shows the exact text the open Copilot chat… |
-| 2026-12-03 13:24:03 | [suzukimitsuru.yogolint](https://marketplace.visualstudio.com/items?itemName=suzukimitsuru.yogolint) | yogolint | 0.4.0 | 定義名の語彙を用語辞書で検査し、「問題」パネルに報告する |
-| 2026-12-03 13:24:06 | [lilinhuang.heirloom-rooms-theme](https://marketplace.visualstudio.com/items?itemName=lilinhuang.heirloom-rooms-theme) | Heirloom Rooms Theme | 1.0.0 | Five vintage interiors in poppy, palm, bramble, ochre and Prussian blue. |
-| 2026-12-03 13:25:45 | [toolsmith-labs.branch-sweeper](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.branch-sweeper) | Branch Sweeper | 0.1.0 | Find and delete local git branches whose upstream is gone, that are merged or t… |
-| 2026-12-03 13:27:05 | [PRYSKY-Studio.token-limits-monitor](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.token-limits-monitor) | Claude, Codex & AI Quota | 1.1.9 | VS Code usage limits & 5h reset: Claude Code, Copilot, Gemini & Cursor — 100% l… |
-| 2026-12-03 13:27:46 | [ArthurNishikawa.swigpylint](https://marketplace.visualstudio.com/items?itemName=ArthurNishikawa.swigpylint) | SWIG for Python (swigpylint) | 0.1.0 | SWIG .i files for Python bindings: highlighting with embedded Python/C++, ruff/… |
-| 2026-12-03 13:30:21 | [Hyoung.project-ignore-explorer](https://marketplace.visualstudio.com/items?itemName=Hyoung.project-ignore-explorer) | Ignore Fold | 0.4.0 | Group Git-ignored files and organize project shortcuts in your own virtual fold… |
-| 2026-12-03 13:37:00 | [ZanellaIvanoff.gta-iv-theme-extended6](https://marketplace.visualstudio.com/items?itemName=ZanellaIvanoff.gta-iv-theme-extended6) | Gta-6 Theme 6 | 0.3.2 | unofficial, fan-made vscode theme based on gta 6 color palette. |
-| 2026-12-03 13:41:22 | [padcom.pikoc](https://marketplace.visualstudio.com/items?itemName=padcom.pikoc) | Pikoc | 0.15.0 | The Pikoc Programming Language: highlighting, diagnostics, completion, hover, r… |
-| 2026-12-03 13:41:51 | [pouyanprz.md-mio-studio](https://marketplace.visualstudio.com/items?itemName=pouyanprz.md-mio-studio) | MD MIO Studio | 1.0.0 | Visual Military Industrial Organization editor for Hearts of Iron IV: Millenniu… |
-| 2026-12-03 13:42:20 | [ultrafastwork.vscode-phpcs-phpcbf](https://marketplace.visualstudio.com/items?itemName=ultrafastwork.vscode-phpcs-phpcbf) | PHPCS & PHPCBF | 0.1.2 | PHP Code Sniffer & Beautifier for Visual Studio Code |
-| 2026-12-03 13:43:37 | [toolsmith-labs.undo-timeline](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.undo-timeline) | Undo Timeline | 0.1.0 | Persistent per-file edit history with a branching timeline, diff and restore. S… |
-| 2026-12-03 13:46:30 | [leonardleroy.poke-agents](https://marketplace.visualstudio.com/items?itemName=leonardleroy.poke-agents) | Poke Agents | 0.5.0 | Watch your coding agents and their sub-agents work as animated Pokémon in a pix… |
-| 2026-12-03 13:49:34 | [viswa-jagadeesan.claude-mini-player](https://marketplace.visualstudio.com/items?itemName=viswa-jagadeesan.claude-mini-player) | Mirror for Claude (Beta) | 0.3.3 | Adds a Mirror button to the status bar that opens Mirror for Claude, and lets t… |
-| 2026-12-03 13:51:35 | [romain-goose.editor-goose](https://marketplace.visualstudio.com/items?itemName=romain-goose.editor-goose) | Editor Goose | 0.4.0 | A Desktop Goose-style goose that lives in VS Code: it walks on your code, steal… |
-| 2026-12-03 13:52:52 | [Intshar.agent-workspace-manager](https://marketplace.visualstudio.com/items?itemName=Intshar.agent-workspace-manager) | Agent Workspace Manager | 1.0.0 | Use several Claude Code accounts side by side: an isolated sign-in for each acc… |
-| 2026-12-03 14:07:30 | [trapscript.trapscript](https://marketplace.visualstudio.com/items?itemName=trapscript.trapscript) | TrapScript | 0.1.1 | Syntax colouring, snippets, a file icon, and a Run button for TrapScript (.trap… |
+| 2026-12-03 14:11:39 | [vinitgore.euler-companion](https://marketplace.visualstudio.com/items?itemName=vinitgore.euler-companion) | Euler Companion (Unofficial) | 0.4.2 | Unofficial companion for Project Euler: read problems, run your solutions, subm… |
+| 2026-12-03 14:19:53 | [toolsmith-labs.toolsmith-todo-ledger](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.toolsmith-todo-ledger) | Todo Ledger for VS Code | 0.1.0 | Fast comment-aware TODO and FIXME index with git blame owner and age. |
+| 2026-12-03 14:20:24 | [tikusieg.css-end-block-labels](https://marketplace.visualstudio.com/items?itemName=tikusieg.css-end-block-labels) | CSS End Block Labels | 0.1.3 | Display selectors beside closing CSS, SCSS and Less braces without changing you… |
+| 2026-12-03 14:22:33 | [uniqueoss.mergecrew](https://marketplace.visualstudio.com/items?itemName=uniqueoss.mergecrew) | MergeCrew | 0.4.0 | Run live coding agents in isolated Git checkouts with a numbered progress board… |
+| 2026-12-03 14:40:57 | [awais4212.imageforge](https://marketplace.visualstudio.com/items?itemName=awais4212.imageforge) | ImageForge - Convert Images to WebP & A… | 0.2.1 | Convert PNG/JPG images in your project (e.g. public folder) to WebP or AVIF in… |
+| 2026-12-03 14:43:57 | [viraj3106.tuntun-lang](https://marketplace.visualstudio.com/items?itemName=viraj3106.tuntun-lang) | Tuntun Language | 0.2.1 | Syntax highlighting for the Tuntun natural-language programming language (.tun) |
+| 2026-12-03 14:48:04 | [islize.margin-notes](https://marketplace.visualstudio.com/items?itemName=islize.margin-notes) | Margin Notes | 0.1.0 | 在编辑器中显示不写入源码的代码边注，代码修改后自动跟随 |
+| 2026-12-03 14:48:09 | [tolgakurtulus.multiseat-for-claude-code-vscode](https://marketplace.visualstudio.com/items?itemName=tolgakurtulus.multiseat-for-claude-code-vscode) | Multiseat for Claude Code | 0.1.0 | Switch between multiple Claude Code accounts without signing out. Unofficial; n… |
+| 2026-12-03 14:53:34 | [revelio-ai.revelio](https://marketplace.visualstudio.com/items?itemName=revelio-ai.revelio) | Revelio AI | 0.1.0 | Understand the app your agent built, without reading its code: every user flow… |
+| 2026-12-03 14:57:07 | [c-dev.nodejs-help-box](https://marketplace.visualstudio.com/items?itemName=c-dev.nodejs-help-box) | Node.js help-box | 1.0.0 | Гипер-хелпер для разработки на Node.js: инициализация, порты, API-тестер, аудит… |
+| 2026-12-03 14:58:58 | [somscript.somscript](https://marketplace.visualstudio.com/items?itemName=somscript.somscript) | Somscript | 1.1.2 | Somscript language support — syntax highlighting, IntelliSense, diagnostics, go… |
+| 2026-12-03 15:01:24 | [niaarc.trustops-provenance](https://marketplace.visualstudio.com/items?itemName=niaarc.trustops-provenance) | TrustOps AI — Provenance | 0.2.3 | Privacy-safe AI-authorship telemetry for TrustOps: session on/off, active assis… |
 
 ## Data source
 
