@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 17:22 UTC
+## Latest list — 2026-12-03 18:20 UTC
 
-New extensions published between 2026-12-03 15:22 UTC and 2026-12-03 17:22 UTC.
+New extensions published between 2026-12-03 16:20 UTC and 2026-12-03 18:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T17-22-04-069116Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T18-20-13-675449Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 16:20:15 | [Xiurik.exyo-theme](https://marketplace.visualstudio.com/items?itemName=Xiurik.exyo-theme) | Exyo Dark Theme | 0.1.0 | A calm, minimal dark theme for long coding sessions: cool near-black background… |
-| 2026-12-03 16:20:36 | [ahmadsaad-where.where-dotenv](https://marketplace.visualstudio.com/items?itemName=ahmadsaad-where.where-dotenv) | WHERE? — The dotenv detective | 0.1.2 | See which dotenv file your Node.js app actually loaded. Detect inherited overri… |
-| 2026-12-03 16:27:13 | [viraj3106.tuntun-debugger](https://marketplace.visualstudio.com/items?itemName=viraj3106.tuntun-debugger) | Tuntun Debugger | 0.1.0 | Debugger and F5 runner for the Tuntun programming language (.tun) |
-| 2026-12-03 16:37:10 | [Cmdv.pi-pair-vscode](https://marketplace.visualstudio.com/items?itemName=Cmdv.pi-pair-vscode) | Pi Pair | 0.1.0 | Source-and-diff bridge for Pi Pair's terminal workflow |
-| 2026-12-03 16:49:13 | [txvish.invisiscan](https://marketplace.visualstudio.com/items?itemName=txvish.invisiscan) | InvisiScan | 0.2.0 | Scan code locally for likely secrets and personal information before sharing wi… |
-| 2026-12-03 16:56:09 | [44345aa7-e5dd-4b98-8067-b5524af89617.dev-team-local](https://marketplace.visualstudio.com/items?itemName=44345aa7-e5dd-4b98-8067-b5524af89617.dev-team-local) | Dev Team Local | 0.3.2 | Protótipo de equipe de desenvolvimento com modelos disponíveis no VS Code. |
-| 2026-12-03 16:58:33 | [kaptenamv.firewatch-secret-guard](https://marketplace.visualstudio.com/items?itemName=kaptenamv.firewatch-secret-guard) | FireWatch Secret Guard | 0.0.2 | FireWatch protects your secrets 100% locally, blocks secret paste and protects… |
-| 2026-12-03 17:07:27 | [RadwanAlmsora.pixelwhy](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.pixelwhy) | PixelWhy: Visual Change Debugger | 0.1.0 | See what your change did to your app, before and after, then find the exact lin… |
+| 2026-12-03 17:18:33 | [VLADISLAW9.anime-pets](https://marketplace.visualstudio.com/items?itemName=VLADISLAW9.anime-pets) | Anime Pets | 0.1.10 | Offline pixel anime companions for your editor and sidebar. |
+| 2026-12-03 17:26:33 | [oxabl-project.oxabl](https://marketplace.visualstudio.com/items?itemName=oxabl-project.oxabl) | oxabl — ABL tooling | 0.16.0 | Progress ABL for VS Code: syntax highlighting, plus format-on-save and live dia… |
+| 2026-12-03 17:30:06 | [bane-dysta.banelib-gjf](https://marketplace.visualstudio.com/items?itemName=bane-dysta.banelib-gjf) | BaneLib Gaussian Input Support | 0.1.0 | Gaussian input highlighting, route completion and diagnostics |
+| 2026-12-03 17:34:08 | [BridgeMerger.bridgemerger-vscode](https://marketplace.visualstudio.com/items?itemName=BridgeMerger.bridgemerger-vscode) | BridgeMerger | 0.1.0 | Connect AI assistants (ChatGPT, Gemini, Claude, Codex CLI, and MCP clients) saf… |
+| 2026-12-03 17:35:27 | [uvesarshad.recent-projects-dashboard](https://marketplace.visualstudio.com/items?itemName=uvesarshad.recent-projects-dashboard) | Recent Projects Dashboard | 0.1.0 | Replace the welcome page with a searchable grid of recent and pinned projects:… |
+| 2026-12-03 17:44:42 | [eventigizer.mastermind](https://marketplace.visualstudio.com/items?itemName=eventigizer.mastermind) | Agent Mastermind | 1.0.0 | A desk for your Claude Code agents: who needs you, in every VS Code window. |
+| 2026-12-03 17:45:12 | [olola73.ml-workbench](https://marketplace.visualstudio.com/items?itemName=olola73.ml-workbench) | ML Workbench | 0.5.0 | AI assisted machine learning development, benchmarks, tuning and collaborative… |
+| 2026-12-03 17:55:44 | [AlexanderUlm.pbip-tools](https://marketplace.visualstudio.com/items?itemName=AlexanderUlm.pbip-tools) | PBIP Tools | 0.12.7 | Power BI Project (PBIP/PBIR) explorer: visual and page name in the status bar,… |
 
 ## Data source
 

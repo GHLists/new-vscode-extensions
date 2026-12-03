@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T17:18:33.53Z,VLADISLAW9.anime-pets,VLADISLAW9,Anime Pets,0.1.10,Offline pixel anime companions for your editor and sidebar.
+2026-12-03T17:26:33.813Z,oxabl-project.oxabl,oxabl-project,oxabl — ABL tooling,0.16.0,"Progress ABL for VS Code: syntax highlighting, plus format-on-save and live diagnostics from the oxabl language server, driven from oxabl.toml."
+2026-12-03T17:30:06.97Z,bane-dysta.banelib-gjf,bane-dysta,BaneLib Gaussian Input Support,0.1.0,"Gaussian input highlighting, route completion and diagnostics"
+2026-12-03T17:34:08.093Z,BridgeMerger.bridgemerger-vscode,BridgeMerger,BridgeMerger,0.1.0,"Connect AI assistants (ChatGPT, Gemini, Claude, Codex CLI, and MCP clients) safely to your local VS Code workspace with human-in-the-loop diff approval."
+2026-12-03T17:35:27.933Z,uvesarshad.recent-projects-dashboard,uvesarshad,Recent Projects Dashboard,0.1.0,"Replace the welcome page with a searchable grid of recent and pinned projects: notes, colour tags, Git status, groups, keyboard control. Local-first: no network requests of its own."
+2026-12-03T17:44:42.673Z,eventigizer.mastermind,eventigizer,Agent Mastermind,1.0.0,"A desk for your Claude Code agents: who needs you, in every VS Code window."
+2026-12-03T17:45:12.803Z,olola73.ml-workbench,olola73,ML Workbench,0.5.0,"AI assisted machine learning development, benchmarks, tuning and collaborative debugging"
+2026-12-03T17:55:44.197Z,AlexanderUlm.pbip-tools,AlexanderUlm,PBIP Tools,0.12.7,"Power BI Project (PBIP/PBIR) explorer: visual and page name in the status bar, a searchable tree of pages, visuals and used fields, a field usage overview, the security roles and a diagram of the tables and relationships of the semantic model."
