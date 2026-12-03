@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 21:22 UTC
+## Latest list — 2026-12-03 22:21 UTC
 
-New extensions published between 2026-12-03 19:22 UTC and 2026-12-03 21:22 UTC.
+New extensions published between 2026-12-03 20:21 UTC and 2026-12-03 22:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T21-22-42-171721Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T22-21-59-856899Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 20:19:30 | [AlessioBoscolo.git-canvas-view](https://marketplace.visualstudio.com/items?itemName=AlessioBoscolo.git-canvas-view) | Git Canvas View | 1.0.1 | A vertical graph for exploring Git commits, branches, and tags in Visual Studio… |
-| 2026-12-03 20:31:37 | [paulocabreira.commands-refresh](https://marketplace.visualstudio.com/items?itemName=paulocabreira.commands-refresh) | Commands Refresh | 1.0.0 | Runs a configurable VS Code command after selected tasks complete successfully. |
-| 2026-12-03 20:40:50 | [SonaMorningstar.locale-trace](https://marketplace.visualstudio.com/items?itemName=SonaMorningstar.locale-trace) | LocaleTrace | 1.0.0 | Analyze source code for missing localization keys and preview translations dire… |
-| 2026-12-03 21:15:40 | [thebentnib.chef-vscode](https://marketplace.visualstudio.com/items?itemName=thebentnib.chef-vscode) | Chef — Esoteric Programming Language | 0.1.0 | Write, run and debug Chef recipes. Intelligent language support, a built-in int… |
+| 2026-12-03 21:38:09 | [RyanEwen.vault-autofill](https://marketplace.visualstudio.com/items?itemName=RyanEwen.vault-autofill) | Bitwarden for VS Code (unofficial) | 0.2.0 | Fills logins, one-time codes and passkeys from your Bitwarden® or Vaultwarden v… |
+| 2026-12-03 21:38:49 | [viacheslav-kladov.part-inventory](https://marketplace.visualstudio.com/items?itemName=viacheslav-kladov.part-inventory) | Part Inventory | 1.0.0 | Keep local part inventory |
+| 2026-12-03 21:42:13 | [AJPC.viveserver](https://marketplace.visualstudio.com/items?itemName=AJPC.viveserver) | ViveServer | 0.5.1 | Local development server with live reload, POST/PUT/DELETE support, mock routes… |
+| 2026-12-03 21:46:09 | [AlbertoVelandia.esmeralda](https://marketplace.visualstudio.com/items?itemName=AlbertoVelandia.esmeralda) | Esmeralda | 0.0.1 | A dark VS Code color theme with a pure black background, emerald green UI and a… |
+| 2026-12-03 21:56:33 | [jpscaletti.jx](https://marketplace.visualstudio.com/items?itemName=jpscaletti.jx) | Jx Components | 1.0.0 | Syntax highlighting, snippets, go-to-definition and diagnostics for Jx, the Pyt… |
+| 2026-12-03 22:14:53 | [myclr08.foreshock](https://marketplace.visualstudio.com/items?itemName=myclr08.foreshock) | Foreshock | 0.1.0 | Before you open a pull request: builds your .NET solution without restore, send… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T21:38:09.547Z,RyanEwen.vault-autofill,RyanEwen,Bitwarden for VS Code (unofficial),0.2.0,"Fills logins, one-time codes and passkeys from your Bitwarden® or Vaultwarden vault into VS Code's integrated browser. Not affiliated with Bitwarden, Inc."
+2026-12-03T21:38:49.653Z,viacheslav-kladov.part-inventory,viacheslav-kladov,Part Inventory,1.0.0,Keep local part inventory
+2026-12-03T21:42:13.89Z,AJPC.viveserver,AJPC,ViveServer,0.5.1,"Local development server with live reload, POST/PUT/DELETE support, mock routes and proxy. Free alternative to Live Server."
+2026-12-03T21:46:09.78Z,AlbertoVelandia.esmeralda,AlbertoVelandia,Esmeralda,0.0.1,"A dark VS Code color theme with a pure black background, emerald green UI and amber text."
+2026-12-03T21:56:33.15Z,jpscaletti.jx,jpscaletti,Jx Components,1.0.0,"Syntax highlighting, snippets, go-to-definition and diagnostics for Jx, the Python library of server-side components"
+2026-12-03T22:14:53Z,myclr08.foreshock,myclr08,Foreshock,0.1.0,"Before you open a pull request: builds your .NET solution without restore, sends a SonarQube pull request analysis of your branch and lists its code smells; or runs your tests with coverage and checks the quality gate."
