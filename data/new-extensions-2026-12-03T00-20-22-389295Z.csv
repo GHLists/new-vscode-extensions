@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-02T23:17:18.887Z,FileFreak.filefreak,FileFreak,"Fred, by FileFreak",0.1.1,"A coding agent on a model on your own computer: the same Fred as filefreak fred, in a panel, with each change it asks about in VS Code's own diff."
+2026-12-02T23:30:50.457Z,macstab.glassbox-java,macstab,GlassBox for Java,1.0.0,"Test private code directly with GlassBox: no false access errors in tests, quick fixes that open a member, completion, and reflection rewritten into plain Java."
+2026-12-02T23:32:07.053Z,SinaGhanbarii.gproms-gpl,SinaGhanbarii,gPROMS GPL,1.0.2,"Syntax highlighting, code snippets, hover documentation and real-time error checking for gPROMS ModelBuilder."
+2026-12-03T00:01:31.643Z,remystreich.ibmi-reference-explorer,remystreich,IBM i Reference Explorer,0.4.0,"Programs ↔ Files trees (DSPPGMREF), DSPOBJD metadata, DSPFFD / DSPFD fields and keys, PF ↔ LF relations, on the Code for IBM i connection."
