@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T03:42:58.217Z,Cofoundr-Technologies-Ltd.vesk-vscode,Cofoundr-Technologies-Ltd,Vesk Component Studio,0.3.25,Language support for .vsk component files
+2026-12-03T03:50:28.99Z,leekh.vsmdir,leekh,VSMdir,0.1.1,Mdir 키보드 조작에 탐색기·Finder 같은 표 목록을 더한 듀얼 패널 파일 관리자. 폴더 트리·탭·미리보기·압축 파일 탐색·폴더 비교·Git 표시
+2026-12-03T03:59:18.13Z,adamward459.changewise,adamward459,Changewise,0.1.0,"Review a Git branch like a pull request, with Claude Code."
+2026-12-03T03:59:30.81Z,sefas-labs.ai-skills-manager,sefas-labs,AI Skills Manager,0.3.0,"See which AI agents (Claude Code, Cursor, Codex, Copilot) actually load each Agent Skill, catch conflicts and invalid skills, and install skills from GitHub with a security review."
+2026-12-03T04:13:25.283Z,k4va.k4va-contract-explorer,k4va,K4VA Contract Explorer,0.6.1,Explore OpenAPI contracts in VS Code. No account. No uploads.
+2026-12-03T04:14:19.173Z,onratlgn.paddock-k8s,onratlgn,Paddock for Kubernetes,0.1.0,"A Kubernetes workbench for VS Code: every pod in view, what connects to what, and changes made with the gate latched."
