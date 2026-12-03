@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T04:14:38.433Z,FewBox.den,FewBox,FewBox Den,0.0.2,Den a Smart HANDOFF Kit
+2026-12-03T04:36:30.97Z,ysajang.commons-hover,ysajang,Commons Hover,0.0.2,Show a thumbnail when hovering a Wikimedia Commons File: link in HTML.
+2026-12-03T05:00:50.35Z,oxide-sloc.oxide-sloc,oxide-sloc,oxide-sloc,0.2.0,"Code metrics in VS Code, powered by oxide-sloc: lines of code, test coverage, cyclomatic complexity, COCOMO estimates, per-language & per-file breakdowns, HTML/web reports, and a live SLOC status-bar count."
+2026-12-03T05:05:34.97Z,i314q159.pig-agent,i314q159,PiG Agent,0.1.0,"Use the PiG coding agent inside VS Code, with a Claude-Code-like chat experience."
+2026-12-03T05:08:28.683Z,zecro.ship-list,zecro,Ship List: Publish Preview & Leak Check for npm,0.1.1,"Preview exactly what npm publish would put in your package (the same list as npm pack --dry-run), right in the editor. Pro shows why each file ships or not, diffs the set against your last snapshot, flags leaks in the would-ship set (.env files, private keys, registry tokens, source maps, tests, AI"
