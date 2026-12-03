@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T02:26:25.423Z,barbaragianazi.gnz-theme,barbaragianazi,GNZ Theme,0.1.0,"A dark, high-contrast theme with Electric Lime accents, based on the GNZ visual identity."
+2026-12-03T02:26:35.297Z,uniqueoss.permissionproof,uniqueoss,PermissionProof,0.1.1,JSON policy completion and validation for PermissionProof
+2026-12-03T02:31:21.04Z,Nother.scm-auto-follow,Nother,SCM Auto Follow,0.2.1,"Makes the Source Control ""Changes"" view follow the repository of the active editor (single repository selection mode)."
+2026-12-03T02:37:31.99Z,Figsh.xfcmd,Figsh,xfcmd,0.1.0,"XFCMD scripting language, CLI, automation and VS Code support. Scaffold FSCSS projects, check and enable component packages, run scripts from npm, CI and your editor."
+2026-12-03T02:49:27.143Z,sjzhong.deployment,sjzhong,Deployment,0.1.9,SSH/SFTP 目录映射、自动上传与 rsync 增量传输
+2026-12-03T03:03:24.67Z,taksyon.criticality-theme,taksyon,Criticality,1.0.0,"Void black, hard reds, brushed steel, and ice-blue data readouts"
+2026-12-03T03:03:43.3Z,artemnolol1-cyber.dark-2026-legacy,artemnolol1-cyber,Dark 2026 Legacy,1.0.0,Original VS Code Dark 2026 theme from version 1.148.0
+2026-12-03T03:09:31.98Z,Itukas.english-word-completion,Itukas,English Word Completion,0.1.2,Offline English word completion with IPA and Chinese definitions.
+2026-12-03T03:13:17.673Z,tangmingwu.git-image-diff,tangmingwu,Git Image Diff,0.8.4,Compare images from Git or the Explorer side by side with a pixel difference view and Git LFS support.
