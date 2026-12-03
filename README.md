@@ -12,20 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 16:21 UTC
+## Latest list — 2026-12-03 17:22 UTC
 
-New extensions published between 2026-12-03 14:21 UTC and 2026-12-03 16:21 UTC.
+New extensions published between 2026-12-03 15:22 UTC and 2026-12-03 17:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T16-21-17-498434Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T17-22-04-069116Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 15:20:55 | [loalf.kaku-lang](https://marketplace.visualstudio.com/items?itemName=loalf.kaku-lang) | kaku | 0.1.5 | Syntax highlighting, live preview and lint for .kaku drawings |
-| 2026-12-03 15:21:28 | [EntrianSolutions-RichieHindle.entrian-source-search](https://marketplace.visualstudio.com/items?itemName=EntrianSolutions-RichieHindle.entrian-source-search) | Entrian Source Search | 2.0.6 | A search engine for your source code. |
-| 2026-12-03 15:36:13 | [ThomasBlaine.dracula-remastered](https://marketplace.visualstudio.com/items?itemName=ThomasBlaine.dracula-remastered) | Dracula Remastered | 1.0.1 | Dracula, remastered for modern VS Code: purple-tinted surfaces, one consistent… |
-| 2026-12-03 15:54:39 | [mtsougkranis.elaia](https://marketplace.visualstudio.com/items?itemName=mtsougkranis.elaia) | Elaia | 0.1.0 | Beta. Every ticket a worktree. Every worktree an agent. Every project at once.… |
-| 2026-12-03 15:56:24 | [midemig.prism-pico2](https://marketplace.visualstudio.com/items?itemName=midemig.prism-pico2) | PRISM — Pico 2 RISC-V Simulator | 1.0.0 | RARS-style RISC-V step-by-step simulator and debugger for Raspberry Pi Pico 2 (… |
-| 2026-12-03 16:01:16 | [jinydev.jiny-translate-google](https://marketplace.visualstudio.com/items?itemName=jinydev.jiny-translate-google) | Live Google Translate (Insert Below) | 1.0.0 | Free no-API-key Google Translate for VS Code: select any sentence or Markdown b… |
+| 2026-12-03 16:20:15 | [Xiurik.exyo-theme](https://marketplace.visualstudio.com/items?itemName=Xiurik.exyo-theme) | Exyo Dark Theme | 0.1.0 | A calm, minimal dark theme for long coding sessions: cool near-black background… |
+| 2026-12-03 16:20:36 | [ahmadsaad-where.where-dotenv](https://marketplace.visualstudio.com/items?itemName=ahmadsaad-where.where-dotenv) | WHERE? — The dotenv detective | 0.1.2 | See which dotenv file your Node.js app actually loaded. Detect inherited overri… |
+| 2026-12-03 16:27:13 | [viraj3106.tuntun-debugger](https://marketplace.visualstudio.com/items?itemName=viraj3106.tuntun-debugger) | Tuntun Debugger | 0.1.0 | Debugger and F5 runner for the Tuntun programming language (.tun) |
+| 2026-12-03 16:37:10 | [Cmdv.pi-pair-vscode](https://marketplace.visualstudio.com/items?itemName=Cmdv.pi-pair-vscode) | Pi Pair | 0.1.0 | Source-and-diff bridge for Pi Pair's terminal workflow |
+| 2026-12-03 16:49:13 | [txvish.invisiscan](https://marketplace.visualstudio.com/items?itemName=txvish.invisiscan) | InvisiScan | 0.2.0 | Scan code locally for likely secrets and personal information before sharing wi… |
+| 2026-12-03 16:56:09 | [44345aa7-e5dd-4b98-8067-b5524af89617.dev-team-local](https://marketplace.visualstudio.com/items?itemName=44345aa7-e5dd-4b98-8067-b5524af89617.dev-team-local) | Dev Team Local | 0.3.2 | Protótipo de equipe de desenvolvimento com modelos disponíveis no VS Code. |
+| 2026-12-03 16:58:33 | [kaptenamv.firewatch-secret-guard](https://marketplace.visualstudio.com/items?itemName=kaptenamv.firewatch-secret-guard) | FireWatch Secret Guard | 0.0.2 | FireWatch protects your secrets 100% locally, blocks secret paste and protects… |
+| 2026-12-03 17:07:27 | [RadwanAlmsora.pixelwhy](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.pixelwhy) | PixelWhy: Visual Change Debugger | 0.1.0 | See what your change did to your app, before and after, then find the exact lin… |
 
 ## Data source
 

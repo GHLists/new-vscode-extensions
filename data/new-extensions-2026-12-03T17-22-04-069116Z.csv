@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T16:20:15.137Z,Xiurik.exyo-theme,Xiurik,Exyo Dark Theme,0.1.0,"A calm, minimal dark theme for long coding sessions: cool near-black backgrounds, a single steel-blue accent and balanced, low-glare syntax colors."
+2026-12-03T16:20:36.963Z,ahmadsaad-where.where-dotenv,ahmadsaad-where,WHERE? — The dotenv detective,0.1.2,See which dotenv file your Node.js app actually loaded. Detect inherited overrides and stale configuration without revealing values.
+2026-12-03T16:27:13Z,viraj3106.tuntun-debugger,viraj3106,Tuntun Debugger,0.1.0,Debugger and F5 runner for the Tuntun programming language (.tun)
+2026-12-03T16:37:10.8Z,Cmdv.pi-pair-vscode,Cmdv,Pi Pair,0.1.0,Source-and-diff bridge for Pi Pair's terminal workflow
+2026-12-03T16:49:13.92Z,txvish.invisiscan,txvish,InvisiScan,0.2.0,Scan code locally for likely secrets and personal information before sharing with AI tools.
+2026-12-03T16:56:09.437Z,44345aa7-e5dd-4b98-8067-b5524af89617.dev-team-local,44345aa7-e5dd-4b98-8067-b5524af89617,Dev Team Local,0.3.2,Protótipo de equipe de desenvolvimento com modelos disponíveis no VS Code.
+2026-12-03T16:58:33.623Z,kaptenamv.firewatch-secret-guard,kaptenamv,FireWatch Secret Guard,0.0.2,"FireWatch protects your secrets 100% locally, blocks secret paste and protects .env, no server no cloud no login"
+2026-12-03T17:07:27.407Z,RadwanAlmsora.pixelwhy,RadwanAlmsora,PixelWhy: Visual Change Debugger,0.1.0,"See what your change did to your app, before and after, then find the exact line of code behind each visual difference."
