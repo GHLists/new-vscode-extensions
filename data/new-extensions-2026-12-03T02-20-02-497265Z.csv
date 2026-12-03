@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T01:23:48.133Z,omegasupreme.programs,omegasupreme,c++/lab,0.0.1,Quickly view and open my C++ OOPs lab programs
+2026-12-03T01:43:32.7Z,Guichen.moyu-code-reader,Guichen,摸鱼阅读器 · CodeReader,0.1.0,"Read local EPUB, TXT and other ebooks in the VS Code sidebar or editor, with code-style themes and shared reading progress."
+2026-12-03T01:55:19.263Z,quiet-tools.readonly-excel-csv-viewer,quiet-tools,Read-only Excel & CSV Viewer,0.0.1,"Open .xlsx, .xls, .ods and CSV files as a table in VS Code. Read-only, so it never changes your file. No ads, no license key, no telemetry."
+2026-12-03T02:06:49.773Z,KonstantinosPassadis.aca-sandbox-runner,KonstantinosPassadis,ACA Sandbox Runner,0.1.0,Run code (and AI-generated code) in isolated Azure Container Apps Sandboxes instead of on your machine. Includes a Copilot agent tool.

@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 01:21 UTC
+## Latest list — 2026-12-03 02:20 UTC
 
-New extensions published between 2026-12-02 23:21 UTC and 2026-12-03 01:21 UTC.
+New extensions published between 2026-12-03 00:20 UTC and 2026-12-03 02:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T01-21-14-079421Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T02-20-02-497265Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 00:16:05 | [KamaljitSingh.play-n-tools](https://marketplace.visualstudio.com/items?itemName=KamaljitSingh.play-n-tools) | Play n Tools | 1.0.1 | Browse the Play n Tools catalog of browser games, calculators and learning tool… |
-| 2026-12-03 00:17:06 | [ddavid050a.datapack-computer](https://marketplace.visualstudio.com/items?itemName=ddavid050a.datapack-computer) | Datapack ComputER | 0.9.4 | Edit Minecraft context_float_provider / context_int_provider JSON and /compute… |
-| 2026-12-03 00:20:21 | [PatapscoAI.patapsco-remote-workspace](https://marketplace.visualstudio.com/items?itemName=PatapscoAI.patapsco-remote-workspace) | Patapsco Remote - Workspace | 0.2.2 | Starts zip-ties-client where this workspace's files are, so Patapsco agents wor… |
-| 2026-12-03 00:35:37 | [grikomsn.vultr-copilot-chat](https://marketplace.visualstudio.com/items?itemName=grikomsn.vultr-copilot-chat) | Vultr Inference for GitHub Copilot Chat | 0.2.0 | Use Vultr Serverless Inference models in GitHub Copilot Chat with your API key.… |
-| 2026-12-03 00:45:45 | [hopeer.hopeer-ide-extension](https://marketplace.visualstudio.com/items?itemName=hopeer.hopeer-ide-extension) | 调试生活的老韩 | 0.1.1 | 在 IDE 侧边栏完整使用 hopeer.cn 的全部工具 |
-| 2026-12-03 00:47:46 | [brothermoreno.more-dark-themes](https://marketplace.visualstudio.com/items?itemName=brothermoreno.more-dark-themes) | More Dark Themes | 0.3.0 | 18 temas oscuros con efecto vidrio y una paleta por defecto para crear los tuyo… |
+| 2026-12-03 01:23:48 | [omegasupreme.programs](https://marketplace.visualstudio.com/items?itemName=omegasupreme.programs) | c++/lab | 0.0.1 | Quickly view and open my C++ OOPs lab programs |
+| 2026-12-03 01:43:32 | [Guichen.moyu-code-reader](https://marketplace.visualstudio.com/items?itemName=Guichen.moyu-code-reader) | 摸鱼阅读器 · CodeReader | 0.1.0 | Read local EPUB, TXT and other ebooks in the VS Code sidebar or editor, with co… |
+| 2026-12-03 01:55:19 | [quiet-tools.readonly-excel-csv-viewer](https://marketplace.visualstudio.com/items?itemName=quiet-tools.readonly-excel-csv-viewer) | Read-only Excel & CSV Viewer | 0.0.1 | Open .xlsx, .xls, .ods and CSV files as a table in VS Code. Read-only, so it ne… |
+| 2026-12-03 02:06:49 | [KonstantinosPassadis.aca-sandbox-runner](https://marketplace.visualstudio.com/items?itemName=KonstantinosPassadis.aca-sandbox-runner) | ACA Sandbox Runner | 0.1.0 | Run code (and AI-generated code) in isolated Azure Container Apps Sandboxes ins… |
 
 ## Data source
 
