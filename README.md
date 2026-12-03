@@ -12,19 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 05:20 UTC
+## Latest list — 2026-12-03 06:19 UTC
 
-New extensions published between 2026-12-03 03:20 UTC and 2026-12-03 05:20 UTC.
+New extensions published between 2026-12-03 04:19 UTC and 2026-12-03 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-03T05-20-34-132906Z.csv)
+[Full CSV](data/new-extensions-2026-12-03T06-19-53-159983Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-03 04:14:38 | [FewBox.den](https://marketplace.visualstudio.com/items?itemName=FewBox.den) | FewBox Den | 0.0.2 | Den a Smart HANDOFF Kit |
-| 2026-12-03 04:36:30 | [ysajang.commons-hover](https://marketplace.visualstudio.com/items?itemName=ysajang.commons-hover) | Commons Hover | 0.0.2 | Show a thumbnail when hovering a Wikimedia Commons File: link in HTML. |
-| 2026-12-03 05:00:50 | [oxide-sloc.oxide-sloc](https://marketplace.visualstudio.com/items?itemName=oxide-sloc.oxide-sloc) | oxide-sloc | 0.2.0 | Code metrics in VS Code, powered by oxide-sloc: lines of code, test coverage, c… |
-| 2026-12-03 05:05:34 | [i314q159.pig-agent](https://marketplace.visualstudio.com/items?itemName=i314q159.pig-agent) | PiG Agent | 0.1.0 | Use the PiG coding agent inside VS Code, with a Claude-Code-like chat experienc… |
-| 2026-12-03 05:08:28 | [zecro.ship-list](https://marketplace.visualstudio.com/items?itemName=zecro.ship-list) | Ship List: Publish Preview & Leak Check… | 0.1.1 | Preview exactly what npm publish would put in your package (the same list as np… |
+| 2026-12-03 05:14:56 | [markdown-tools.readme-format-tools](https://marketplace.visualstudio.com/items?itemName=markdown-tools.readme-format-tools) | BlocoMD README Formatter | 1.0.0 | Formatação de README e inserção manual de modelos Markdown. |
+| 2026-12-03 05:22:38 | [LeArtiste.focus-sounds-adhd](https://marketplace.visualstudio.com/items?itemName=LeArtiste.focus-sounds-adhd) | Settle: Focus Sounds | 0.11.1 | Calm, real background sounds that help you focus while you code, built for ADHD… |
+| 2026-12-03 05:48:22 | [ManuelGarcia147199.delphi6-live-linter](https://marketplace.visualstudio.com/items?itemName=ManuelGarcia147199.delphi6-live-linter) | Delphi 6 Live Linter | 1.0.1 | Hybrid real-time syntax validator, linter, Quick Fixes, and dcc32/fpc compiler… |
+| 2026-12-03 05:52:42 | [hendratommy.mood-themes](https://marketplace.visualstudio.com/items?itemName=hendratommy.mood-themes) | Mood Themes | 0.6.0 | Twelve colour themes named for their moods, built from traditional Japanese col… |
+| 2026-12-03 06:01:30 | [KihoChoi.omni-ai-deck](https://marketplace.visualstudio.com/items?itemName=KihoChoi.omni-ai-deck) | Omni AI Deck | 1.0.1 | Multi-model AI coding assistant inside VS Code: chat with Genspark, GPT, Gemini… |
 
 ## Data source
 

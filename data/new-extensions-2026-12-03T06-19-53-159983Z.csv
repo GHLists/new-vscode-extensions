@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-03T05:14:56.217Z,markdown-tools.readme-format-tools,markdown-tools,BlocoMD README Formatter,1.0.0,Formatação de README e inserção manual de modelos Markdown.
+2026-12-03T05:22:38.19Z,LeArtiste.focus-sounds-adhd,LeArtiste,Settle: Focus Sounds,0.11.1,"Calm, real background sounds that help you focus while you code, built for ADHD. Two quick questions, one switch: Focus picks a research-backed sound, quiets notifications and fades when you leave VS Code."
+2026-12-03T05:48:22.743Z,ManuelGarcia147199.delphi6-live-linter,ManuelGarcia147199,Delphi 6 Live Linter,1.0.1,"Hybrid real-time syntax validator, linter, Quick Fixes, and dcc32/fpc compiler integration for Delphi 6 (.pas) files."
+2026-12-03T05:52:42.507Z,hendratommy.mood-themes,hendratommy,Mood Themes,0.6.0,"Twelve colour themes named for their moods, built from traditional Japanese colour combinations."
+2026-12-03T06:01:30.723Z,KihoChoi.omni-ai-deck,KihoChoi,Omni AI Deck,1.0.1,"Multi-model AI coding assistant inside VS Code: chat with Genspark, GPT, Gemini, Claude Code, Antigravity, Codex and local LLMs, file edits with diffs, projects, sessions, plan mode and more."
