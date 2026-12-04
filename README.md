@@ -12,17 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:28 UTC
+## Latest list — 2026-12-04 02:19 UTC
 
-New extensions published between 2026-12-03 23:28 UTC and 2026-12-04 01:28 UTC.
+New extensions published between 2026-12-04 00:19 UTC and 2026-12-04 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T01-28-59-393458Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T02-19-09-322255Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 00:39:57 | [Callum.clawd-companion](https://marketplace.visualstudio.com/items?itemName=Callum.clawd-companion) | Clawd Companion | 0.1.1 | Unofficial. A Sims-style relationship, mood and evolving personality for your C… |
-| 2026-12-04 00:58:00 | [kgraph-ai.file-browser-plus](https://marketplace.visualstudio.com/items?itemName=kgraph-ai.file-browser-plus) | File Browser Plus | 1.0.0 | Browse folders, manage files and permissions, and preview Office documents, med… |
-| 2026-12-04 01:00:38 | [ODACode.oda-code](https://marketplace.visualstudio.com/items?itemName=ODACode.oda-code) | ODA Code for VS Code | 1.0.8 | ODA Code for VS Code: Harness the power of ODA directly in your editor. |
+| 2026-12-04 01:27:55 | [Studio344.line-formatter](https://marketplace.visualstudio.com/items?itemName=Studio344.line-formatter) | LineFormatter (Studio344) | 0.1.2 | Copy text so blank lines survive pasting into rich text editors such as Dynamic… |
+| 2026-12-04 01:40:49 | [devlink.devlink](https://marketplace.visualstudio.com/items?itemName=devlink.devlink) | devlink | 0.1.2 | Click a DOM element to jump to the code, or click code to find it in the DOM —… |
+| 2026-12-04 01:44:23 | [pranaaviyer.justintime](https://marketplace.visualstudio.com/items?itemName=pranaaviyer.justintime) | JustInTime | 1.0.0 | Step-by-step walkthroughs of your own code. Ask a question and it walks you thr… |
+| 2026-12-04 02:07:40 | [andrewbranch.vscode-content-mapper-inspector](https://marketplace.visualstudio.com/items?itemName=andrewbranch.vscode-content-mapper-inspector) | TypeScript Content Mapper Inspector | 0.0.1 | Inspect TypeScript content mapper virtual documents and span mappings |
 
 ## Data source
 

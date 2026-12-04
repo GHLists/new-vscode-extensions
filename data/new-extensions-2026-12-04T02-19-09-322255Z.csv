@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T01:27:55.657Z,Studio344.line-formatter,Studio344,LineFormatter (Studio344),0.1.2,"Copy text so blank lines survive pasting into rich text editors such as Dynamics 365 and web mail, on Windows and Mac. Plus quick newline cleanup commands."
+2026-12-04T01:40:49.08Z,devlink.devlink,devlink,devlink,0.1.2,"Click a DOM element to jump to the code, or click code to find it in the DOM — so you can easily see what you’re working on."
+2026-12-04T01:44:23.873Z,pranaaviyer.justintime,pranaaviyer,JustInTime,1.0.0,"Step-by-step walkthroughs of your own code. Ask a question and it walks you through the files that matter, or describe a bug and it proposes each change as a diff you approve. Works with Claude, OpenAI, Ollama and Codex."
+2026-12-04T02:07:40.673Z,andrewbranch.vscode-content-mapper-inspector,andrewbranch,TypeScript Content Mapper Inspector,0.0.1,Inspect TypeScript content mapper virtual documents and span mappings
