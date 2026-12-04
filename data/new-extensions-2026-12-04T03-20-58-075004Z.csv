@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T02:23:41.637Z,LuauXTX.luauxtx,LuauXTX,LuauXTX,0.1.0,Semantic Luau language tooling with native LuauXTX and XTPKG support
+2026-12-04T02:27:20.643Z,PulseControl.daxut-workbench,PulseControl,"Daxut Workbench – SQL, PL/SQL, Debugger & DBA Tools for Oracle Database",0.71.8,"SQL and PL/SQL development and DBA tools for Oracle Database: connections, object explorer, results grid, PL/SQL debugger and profiler, session monitoring and diagnostics. User interface in English and German."
+2026-12-04T02:43:21.22Z,acp-jr.acp-build,acp-jr,ACP Build - 预览版,0.1.0,在 VS Code 里编译、下载、仿真 Keil MDK 工程：全系列编译器（AC5 / AC6 / ARM GCC / RISC-V / C-SKY / SDCC / C51 / C251 / C166）通用，参数与 MDK 对齐
+2026-12-04T02:45:32.707Z,Tiinex.tiinex-vscode,Tiinex,Tiinex,0.1.7,"Keep project work and AI-assisted sessions connected with portable Workspaces, reviewable Handoffs and explicit Git workflows."
+2026-12-04T03:00:36.517Z,izzatannafs.extension-lens-vs-code,izzatannafs,Block & Reference Lens,0.0.1,"Reference/implementation counts above every symbol and block hints at closing braces, for all languages."
+2026-12-04T03:01:08.79Z,MuTsunTsai.markdown-custom-footnote,MuTsunTsai,Markdown Custom Footnote,0.1.0,"Footnotes for the built-in Markdown preview, with customizable placement, numbering and labels, and hover popups."
+2026-12-04T03:09:37.613Z,steadysailing.steadysailing-vscode,steadysailing,SteadySailing,1.0.1,"Your SteadySailing projects in VS Code: services and their status, deploys, logs, terminals with a service's secrets, and secrets."
