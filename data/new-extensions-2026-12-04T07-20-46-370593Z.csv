@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T06:19:10.743Z,toolsmith-labs.tab-deck,toolsmith-labs,Tab Deck,0.1.0,"Vertical open-editor tree view and named, color-tagged editor decks per task or Git branch."
+2026-12-04T06:36:47.23Z,tujukey-ai.tujukey-code,tujukey-ai,TUJUKEY AI AGENT,3.7.0,"TUJUKEY AI AGENT - Autonomous AI coding agent untuk VS Code, Cursor, dan Windsurf dari TUJUKEY AI."
+2026-12-04T06:39:18.653Z,toolsmith-labs.hunk-stepper,toolsmith-labs,Hunk Stepper,0.1.0,Step through every git hunk across all changed files in your repositories with one shortcut.
+2026-12-04T06:47:53.353Z,toolsmith-labs.clean-diff,toolsmith-labs,Clean Diff,0.1.0,"Compare files ignoring whitespace, blank lines, line-break placement, case or comments, with key-sorted JSON and YAML diffs."
+2026-12-04T06:52:59.873Z,paraakh.paraakh-lab,paraakh,Paraakh Lab,0.1.0,"Take a Paraakh practical test inside VS Code: laptop check, start, timer, checks, Ask AI and hand-in."
+2026-12-04T07:00:24.583Z,xd11012202.markreview-ai,xd11012202,MarkReview - Visual & Formal Math,0.2.1,"Visual double-click Markdown review, color-coded inline annotations, and formal math verification cards (SymPy / Z3 / Lean 4) — 100% offline, Remote-SSH native, built for Claude Code / Antigravity / Cursor / Codex."
+2026-12-04T07:04:30.797Z,ash-tinkers.vibetocode,ash-tinkers,VibeToCode,1.0.0,"Vibe → code, or code + vibe → code, in one keypress. Ctrl+I uses a fast model, Ctrl+Shift+I a strong one. Works with any OpenAI-style endpoint, including local models and reasoning models (the thinking streams in the status bar). Vibe coded and human reviewed."
+2026-12-04T07:07:39.543Z,Itukas.japanese-word-hint,Itukas,Japanese Word Hint,0.1.8,日语单词本地补全与释义，支持假名、汉字、罗马字和日中英释义。
+2026-12-04T07:12:32.5Z,inkmap.keepfix-vscode,inkmap,Bugfix Regression Guard · KeepFix,0.1.0,"Keep every bug fix alive: pin historical bugfixes to your AST and stop AI coding agents from accidentally deleting edge-case guards during refactors. Works with DeepSeek Harness, Cursor, Claude Code & VS Code."

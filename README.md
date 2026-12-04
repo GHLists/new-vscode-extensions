@@ -12,22 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 06:19 UTC
+## Latest list — 2026-12-04 07:20 UTC
 
-New extensions published between 2026-12-04 04:19 UTC and 2026-12-04 06:19 UTC.
+New extensions published between 2026-12-04 05:20 UTC and 2026-12-04 07:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T06-19-41-729372Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T07-20-46-370593Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 05:20:40 | [toolsmith-labs.file-stats-explorer](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.file-stats-explorer) | File Stats Explorer | 0.1.0 | File sizes, line counts and modified dates in a sortable Explorer tree with act… |
-| 2026-12-04 05:24:28 | [ShunsukeF.diagram-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.diagram-xray) | DIAGRAM-X-RAY | 0.1.1 | AI-agent-ready Mermaid and SVG linter with bounded deterministic repairs for VS… |
-| 2026-12-04 05:24:30 | [ShunsukeF.pdf-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.pdf-xray) | PDF-X-RAY | 0.1.1 | AI-agent-ready PDF structure, font, layout, link, and metadata scanner with bou… |
-| 2026-12-04 05:35:08 | [chiragvijay.agent-coordinator](https://marketplace.visualstudio.com/items?itemName=chiragvijay.agent-coordinator) | Agent Coordinator | 0.0.1 | A project desk for your coding agents: shared memory, threads in their own work… |
-| 2026-12-04 05:51:22 | [patty.mirr-code-agent](https://marketplace.visualstudio.com/items?itemName=patty.mirr-code-agent) | Mirr Code | 0.1.0 | 주식회사 패티의 미르 코드 — 한국어로 대화하고, VS Code에서 일이 끝날 때까지 같이 가는 코딩 에이전트. |
-| 2026-12-04 05:55:11 | [flycoo.copy-for-cli-agent](https://marketplace.visualstudio.com/items?itemName=flycoo.copy-for-cli-agent) | Copy for CLI Agent | 0.1.1 | Copy or send standard file/line references (@path#L10-L25) and code blocks to C… |
-| 2026-12-04 06:02:37 | [toolsmith-labs.workspace-pins](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.workspace-pins) | Workspace Pins | 0.1.0 | Pin external files and folders into an Explorer tree without adding multi-root… |
-| 2026-12-04 06:11:21 | [guangjun.video-review-ai](https://marketplace.visualstudio.com/items?itemName=guangjun.video-review-ai) | Video Review for AI | 1.3.0 | 在 VS Code 中审片并按时间点精准记录修改意见，支持画面标注与有声播放，一键复制结构化提示词发给 AI 修改视频。 |
+| 2026-12-04 06:19:10 | [toolsmith-labs.tab-deck](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.tab-deck) | Tab Deck | 0.1.0 | Vertical open-editor tree view and named, color-tagged editor decks per task or… |
+| 2026-12-04 06:36:47 | [tujukey-ai.tujukey-code](https://marketplace.visualstudio.com/items?itemName=tujukey-ai.tujukey-code) | TUJUKEY AI AGENT | 3.7.0 | TUJUKEY AI AGENT - Autonomous AI coding agent untuk VS Code, Cursor, dan Windsu… |
+| 2026-12-04 06:39:18 | [toolsmith-labs.hunk-stepper](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.hunk-stepper) | Hunk Stepper | 0.1.0 | Step through every git hunk across all changed files in your repositories with… |
+| 2026-12-04 06:47:53 | [toolsmith-labs.clean-diff](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.clean-diff) | Clean Diff | 0.1.0 | Compare files ignoring whitespace, blank lines, line-break placement, case or c… |
+| 2026-12-04 06:52:59 | [paraakh.paraakh-lab](https://marketplace.visualstudio.com/items?itemName=paraakh.paraakh-lab) | Paraakh Lab | 0.1.0 | Take a Paraakh practical test inside VS Code: laptop check, start, timer, check… |
+| 2026-12-04 07:00:24 | [xd11012202.markreview-ai](https://marketplace.visualstudio.com/items?itemName=xd11012202.markreview-ai) | MarkReview - Visual & Formal Math | 0.2.1 | Visual double-click Markdown review, color-coded inline annotations, and formal… |
+| 2026-12-04 07:04:30 | [ash-tinkers.vibetocode](https://marketplace.visualstudio.com/items?itemName=ash-tinkers.vibetocode) | VibeToCode | 1.0.0 | Vibe → code, or code + vibe → code, in one keypress. Ctrl+I uses a fast model,… |
+| 2026-12-04 07:07:39 | [Itukas.japanese-word-hint](https://marketplace.visualstudio.com/items?itemName=Itukas.japanese-word-hint) | Japanese Word Hint | 0.1.8 | 日语单词本地补全与释义，支持假名、汉字、罗马字和日中英释义。 |
+| 2026-12-04 07:12:32 | [inkmap.keepfix-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.keepfix-vscode) | Bugfix Regression Guard · KeepFix | 0.1.0 | Keep every bug fix alive: pin historical bugfixes to your AST and stop AI codin… |
 
 ## Data source
 
