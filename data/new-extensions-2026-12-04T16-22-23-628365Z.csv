@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T15:23:55.863Z,AlbertoVelandia.obsidiana,AlbertoVelandia,Obsidiana,0.1.0,A dark VS Code color theme with a near-black background and electric violet and cyan accents. Fork of Obsidiana Shine by Timoideas.
+2026-12-04T15:30:36.463Z,nawrasse.verma-language,nawrasse,Verma Language Support,1.0.1,"Official language support for Verma: .vrm recognition, syntax highlighting, IntelliSense, diagnostics, formatting, navigation and debugging."
+2026-12-04T15:33:39.407Z,ServiceDeck4u.servicedesk4u-vscode,ServiceDeck4u,ServiceDesk4u,0.1.1,Generate step-by-step testing guides from your code and send them to ServiceDesk4u.
+2026-12-04T15:36:11.803Z,Wirespec.byterails,Wirespec,Byterails,0.0.1,"Semantic highlighting, diagnostics, an outline and folding for byterails.kts architecture rules"
+2026-12-04T15:40:24.77Z,dev-kohanlinhtet.akkhara-supporter,dev-kohanlinhtet,Akkhara-Supporter,0.1.0,Syntax highlighting for the Akkhara (Myanmar) programming language
+2026-12-04T15:45:23.89Z,OnAlex.on-cafe-snippets,OnAlex,OnCK React Native - Cafe Menu Snippets (Cau 1-10),1.0.0,Bo snippet full-file TypeScript/React Native tu Cau 1 den Cau 10 (Cafe Menu App) giup code va on luyen nhanh trong VS Code.
+2026-12-04T15:52:16.177Z,cristhianzl.beautify-terminals,cristhianzl,Beautify Terminals,0.1.0,"See what every terminal is doing, and which Claude Code, Codex and other agent sessions need you."
+2026-12-04T16:06:02.027Z,FlowRust.flowrust,FlowRust,FlowRust (.fr) Framework IDE,0.3.1,"IDE completo para FlowRust (.fr): Sidebar Explorer, Outline, References (Shift+F12), Go-to-Definition (F12), Rename (F2), Quick Fixes (Ctrl+.), Snippets, Autocompletado contextual y CLI integrado."
+2026-12-04T16:08:29.98Z,OnAlex.reactnative-snipper-cafe,OnAlex,ReactNative Snipper Cafe,1.0.0,Bo snippet full-file TypeScript/React Native tu Cau 1 den Cau 10 (Cafe Menu App) giup code va on luyen nhanh trong VS Code.
+2026-12-04T16:10:32.183Z,BaoDongDuo.esppython,BaoDongDuo,ESPPython,26.12.0,Develop and debug applications for Espressif ESP32 chips with Python

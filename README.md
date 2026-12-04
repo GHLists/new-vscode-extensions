@@ -12,34 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 15:18 UTC
+## Latest list — 2026-12-04 16:22 UTC
 
-New extensions published between 2026-12-04 13:18 UTC and 2026-12-04 15:18 UTC.
+New extensions published between 2026-12-04 14:22 UTC and 2026-12-04 16:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T15-18-57-178821Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T16-22-23-628365Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 14:11:55 | [JEALER.javascript-minifier](https://marketplace.visualstudio.com/items?itemName=JEALER.javascript-minifier) | JavaScript Minifier | 1.0.0 | Minify JavaScript with Terser on save or from the Command Palette. |
-| 2026-12-04 14:14:04 | [marwanvx.oxyaml](https://marketplace.visualstudio.com/items?itemName=marwanvx.oxyaml) | oxyaml: Fast YAML | 1.0.0 | YAML validation, completion, hover and formatting with JSON Schema, Kubernetes… |
-| 2026-12-04 14:19:53 | [AnurajSingh.codex-two-account-switcher](https://marketplace.visualstudio.com/items?itemName=AnurajSingh.codex-two-account-switcher) | Codex Two-Account Switcher | 0.1.1 | Switch between two local Codex logins without handling token refresh. |
-| 2026-12-04 14:24:49 | [abhay-bisht.branch-diff-stats](https://marketplace.visualstudio.com/items?itemName=abhay-bisht.branch-diff-stats) | Branch Diff Stats | 0.4.0 | Shows the lines added and deleted on your branch (+12 −3) in the status bar, co… |
-| 2026-12-04 14:26:20 | [micstn.step-guide-studio](https://marketplace.visualstudio.com/items?itemName=micstn.step-guide-studio) | Step Guide Studio | 0.2.1 | Local-first, offline step-by-step guide and single-file interactive HTML walkth… |
-| 2026-12-04 14:27:40 | [manon42bcn.toolium-cucumber](https://marketplace.visualstudio.com/items?itemName=manon42bcn.toolium-cucumber) | Toolium Cucumber | 1.1.2 | Gherkin editing for Toolium projects |
-| 2026-12-04 14:36:23 | [Mika76.csharp-xray](https://marketplace.visualstudio.com/items?itemName=Mika76.csharp-xray) | C# X-Ray | 0.1.1 | See what the C# compiler produces: browse source generator output in the Explor… |
-| 2026-12-04 14:38:23 | [AnandKumarKeshavan.first-lang](https://marketplace.visualstudio.com/items?itemName=AnandKumarKeshavan.first-lang) | First Language | 0.5.7 | Language support for the First programming language (syntax highlighting, diagn… |
-| 2026-12-04 14:40:22 | [blanchex.agent-dingdingding](https://marketplace.visualstudio.com/items?itemName=blanchex.agent-dingdingding) | Agent DingDingDing | 0.1.0 | Plays a sound when Claude Code finishes or is waiting for you — works with the… |
-| 2026-12-04 14:44:01 | [RealVisualStudio.visualstudioplus](https://marketplace.visualstudio.com/items?itemName=RealVisualStudio.visualstudioplus) | Visual Studio Themes (blue and dark) | 1.0.0 | visual studio themes - light themes and blue themes, dark themes |
-| 2026-12-04 14:47:38 | [yanmingyu92.xpt-dataset-json-viewer](https://marketplace.visualstudio.com/items?itemName=yanmingyu92.xpt-dataset-json-viewer) | XPT and Dataset-JSON Viewer | 0.1.0 | Open SAS transport (XPT) and CDISC Dataset-JSON files as a filterable grid, and… |
-| 2026-12-04 14:48:08 | [yanmingyu92.statistical-program-navigator](https://marketplace.visualstudio.com/items?itemName=yanmingyu92.statistical-program-navigator) | Statistical Program Navigator | 0.1.0 | Reads statistical programs without running them: syntax highlighting, diagnosti… |
-| 2026-12-04 14:50:26 | [brederdev.gitveil](https://marketplace.visualstudio.com/items?itemName=brederdev.gitveil) | GitVeil | 0.0.1 | Manage local Git filters (info/exclude, skip-worktree and assume-unchanged) fro… |
-| 2026-12-04 14:54:56 | [RahulChaube.blyx-animation-scrub](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-animation-scrub) | Animation Scrub for Blyx | 0.2.0 | Fence asynchronous preview callbacks to the most recently selected animation fr… |
-| 2026-12-04 14:54:59 | [RahulChaube.blyx-annotation-budget](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-annotation-budget) | Annotation Budget for Blyx | 0.2.0 | Reserve a bounded labeling budget, route affordable tasks and close the campaig… |
-| 2026-12-04 14:55:00 | [RahulChaube.blyx-archive-verify](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-archive-verify) | Archive Verify for Blyx | 0.2.0 | Compare uncompressed member counts and request integrity checks before acceptin… |
-| 2026-12-04 14:55:02 | [RahulChaube.blyx-artifact-promote](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-artifact-promote) | Artifact Promote for Blyx | 0.2.0 | Promote exactly the artifact digest token that passed staging and block substit… |
-| 2026-12-04 14:55:04 | [RahulChaube.blyx-auction-close](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-auction-close) | Auction Close for Blyx | 0.2.0 | Drive a single-item ascending auction with a reserve, strictly increasing bids… |
-| 2026-12-04 14:55:06 | [RahulChaube.blyx-audio-preroll](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-audio-preroll) | Audio Preroll for Blyx | 0.2.0 | Prime a playback buffer and recover from underrun without emitting premature pl… |
-| 2026-12-04 15:05:11 | [uxpilot-ai.uxpilot-ai](https://marketplace.visualstudio.com/items?itemName=uxpilot-ai.uxpilot-ai) | UX Pilot AI | 1.0.1 | Registers the UX Pilot MCP server for GitHub Copilot Agent in VS Code. |
+| 2026-12-04 15:23:55 | [AlbertoVelandia.obsidiana](https://marketplace.visualstudio.com/items?itemName=AlbertoVelandia.obsidiana) | Obsidiana | 0.1.0 | A dark VS Code color theme with a near-black background and electric violet and… |
+| 2026-12-04 15:30:36 | [nawrasse.verma-language](https://marketplace.visualstudio.com/items?itemName=nawrasse.verma-language) | Verma Language Support | 1.0.1 | Official language support for Verma: .vrm recognition, syntax highlighting, Int… |
+| 2026-12-04 15:33:39 | [ServiceDeck4u.servicedesk4u-vscode](https://marketplace.visualstudio.com/items?itemName=ServiceDeck4u.servicedesk4u-vscode) | ServiceDesk4u | 0.1.1 | Generate step-by-step testing guides from your code and send them to ServiceDes… |
+| 2026-12-04 15:36:11 | [Wirespec.byterails](https://marketplace.visualstudio.com/items?itemName=Wirespec.byterails) | Byterails | 0.0.1 | Semantic highlighting, diagnostics, an outline and folding for byterails.kts ar… |
+| 2026-12-04 15:40:24 | [dev-kohanlinhtet.akkhara-supporter](https://marketplace.visualstudio.com/items?itemName=dev-kohanlinhtet.akkhara-supporter) | Akkhara-Supporter | 0.1.0 | Syntax highlighting for the Akkhara (Myanmar) programming language |
+| 2026-12-04 15:45:23 | [OnAlex.on-cafe-snippets](https://marketplace.visualstudio.com/items?itemName=OnAlex.on-cafe-snippets) | OnCK React Native - Cafe Menu Snippets… | 1.0.0 | Bo snippet full-file TypeScript/React Native tu Cau 1 den Cau 10 (Cafe Menu App… |
+| 2026-12-04 15:52:16 | [cristhianzl.beautify-terminals](https://marketplace.visualstudio.com/items?itemName=cristhianzl.beautify-terminals) | Beautify Terminals | 0.1.0 | See what every terminal is doing, and which Claude Code, Codex and other agent… |
+| 2026-12-04 16:06:02 | [FlowRust.flowrust](https://marketplace.visualstudio.com/items?itemName=FlowRust.flowrust) | FlowRust (.fr) Framework IDE | 0.3.1 | IDE completo para FlowRust (.fr): Sidebar Explorer, Outline, References (Shift+… |
+| 2026-12-04 16:08:29 | [OnAlex.reactnative-snipper-cafe](https://marketplace.visualstudio.com/items?itemName=OnAlex.reactnative-snipper-cafe) | ReactNative Snipper Cafe | 1.0.0 | Bo snippet full-file TypeScript/React Native tu Cau 1 den Cau 10 (Cafe Menu App… |
+| 2026-12-04 16:10:32 | [BaoDongDuo.esppython](https://marketplace.visualstudio.com/items?itemName=BaoDongDuo.esppython) | ESPPython | 26.12.0 | Develop and debug applications for Espressif ESP32 chips with Python |
 
 ## Data source
 
