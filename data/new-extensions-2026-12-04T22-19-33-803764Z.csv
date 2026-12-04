@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T21:27:55.63Z,haddy18.inline-git-diff,haddy18,Inline Git Diff (GitHub style),0.2.0,"Paints the new lines of the open file in GitHub green, live, without leaving the editor."
+2026-12-04T21:40:15.337Z,mahan-sepehri.sidepick,mahan-sepehri,Sidepick,0.35.2,"A shared browser for Claude Code: a live Chrome window next to VS Code and Cursor that you and Claude both see and drive. Pick elements into the prompt, verify changes after hot reload, measure, fill forms, test every screen size."
+2026-12-04T21:42:03.35Z,dsl-lang.dsl-language,dsl-lang,dsl-lang,0.0.3,"Semantic highlighting, diagnostics, an outline and folding for byterails.kts architecture rules"

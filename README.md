@@ -12,20 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 21:20 UTC
+## Latest list — 2026-12-04 22:19 UTC
 
-New extensions published between 2026-12-04 19:20 UTC and 2026-12-04 21:20 UTC.
+New extensions published between 2026-12-04 20:19 UTC and 2026-12-04 22:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T21-20-21-11848Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T22-19-33-803764Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 20:16:01 | [ytides.ytides-vscode](https://marketplace.visualstudio.com/items?itemName=ytides.ytides-vscode) | Ytides | 0.1.0 | Why this code is the way it is, where you are already working. |
-| 2026-12-04 20:31:36 | [getphoton.photon-ai](https://marketplace.visualstudio.com/items?itemName=getphoton.photon-ai) | Photon — AI Coding Agent | 0.1.0 | Local-first AI coding agent for Ollama, llama.cpp, and BYOK cloud models — adap… |
-| 2026-12-04 20:37:32 | [BertranMiquelOliver.experiment-explorer](https://marketplace.visualstudio.com/items?itemName=BertranMiquelOliver.experiment-explorer) | Experiment Explorer | 0.21.0 | Explore Slurm/Python experiments, source workflows, output folders and logs loc… |
-| 2026-12-04 20:42:22 | [gmm.gmm-apache-vscode](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-apache-vscode) | Apache Config (GMM) | 0.1.0 | Apache httpd configuration and .htaccess support with real linting: directives… |
-| 2026-12-04 21:06:32 | [truerows.truerows-local-chat](https://marketplace.visualstudio.com/items?itemName=truerows.truerows-local-chat) | TrueRows Local Chat | 0.1.1 | Chat with and edit code using a model running on your own machine (Ollama, LM S… |
-| 2026-12-04 21:11:48 | [BachiMjavanadze.usage-meter-for-claude-code](https://marketplace.visualstudio.com/items?itemName=BachiMjavanadze.usage-meter-for-claude-code) | Usage Meter for Claude_Code | 1.0.0 | Shows your Claude Code usage limits (5-hour session and weekly) in the status b… |
+| 2026-12-04 21:27:55 | [haddy18.inline-git-diff](https://marketplace.visualstudio.com/items?itemName=haddy18.inline-git-diff) | Inline Git Diff (GitHub style) | 0.2.0 | Paints the new lines of the open file in GitHub green, live, without leaving th… |
+| 2026-12-04 21:40:15 | [mahan-sepehri.sidepick](https://marketplace.visualstudio.com/items?itemName=mahan-sepehri.sidepick) | Sidepick | 0.35.2 | A shared browser for Claude Code: a live Chrome window next to VS Code and Curs… |
+| 2026-12-04 21:42:03 | [dsl-lang.dsl-language](https://marketplace.visualstudio.com/items?itemName=dsl-lang.dsl-language) | dsl-lang | 0.0.3 | Semantic highlighting, diagnostics, an outline and folding for byterails.kts ar… |
 
 ## Data source
 
