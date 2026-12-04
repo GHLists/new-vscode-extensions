@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T16:14:13.937Z,bothpage.bothpage-vscode,bothpage,Markdown Notes & Agent Memory · BothPage,0.2.3,"Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights."
+2026-12-04T16:24:00.837Z,pskingxd.pibe-theme,pskingxd,Pibe Theme,1.0.0,JetBrains Islands Dark inspired for VS Code color theme.
+2026-12-04T16:32:06.617Z,2026-12-0001.utilidades-js-legacy,2026-12-0001,utilidades-js intelliSense for legacy vscode versions,1.1.0,Uma extensão para autocompletar comandos do utilidades-js
+2026-12-04T16:37:10.257Z,toolsmith-labs.file-usages,toolsmith-labs,File Usages,0.1.0,"Find every import, url() and link that points at a file. Right-click any file in the Explorer to see who uses it, then check folder impact and find orphans."
+2026-12-04T16:45:31.753Z,Binho.vscode-atira,Binho,Binho Atira,0.2.0,"Power, flash and debug Cortex-M targets with the Binho Atira debug probe, with UART, RTT and SWO consoles and a live Trace view."
+2026-12-04T16:46:15.053Z,gopu-inc.goscript-language,gopu-inc,Goscript,1.0.0,"Goscript language support for GitHub, VS Code, and other editors"
+2026-12-04T17:00:04.21Z,mahdibiniqbal.index-of-array,mahdibiniqbal,Index of Array,0.0.1,"Hover any C/C++ or Python array, vector, list, tuple, set, dict or string to see its elements with indices and shape."
+2026-12-04T17:04:24.133Z,OnAlex.react-snipper-book,OnAlex,React Snipper Book,1.0.0,Bo snippet full-file TypeScript/React Native cho bai tap BookStore (Bai 10.1 - 10.11) voi React Navigation va Redux Toolkit.
+2026-12-04T17:12:29.957Z,armaxri.logbuch-vscode,armaxri,Logbuch – Log Viewer,1.0.0,"Log viewer for VS Code: open .log files as a filterable table, follow them live, merge logs by time, connect to streams and export – with built-in and custom formats."
