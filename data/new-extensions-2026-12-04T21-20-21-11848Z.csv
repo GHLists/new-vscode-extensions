@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T20:16:01.737Z,ytides.ytides-vscode,ytides,Ytides,0.1.0,"Why this code is the way it is, where you are already working."
+2026-12-04T20:31:36.03Z,getphoton.photon-ai,getphoton,Photon — AI Coding Agent,0.1.0,"Local-first AI coding agent for Ollama, llama.cpp, and BYOK cloud models — adaptively tuned so small local LLMs run reliably on everyday laptops."
+2026-12-04T20:37:32.543Z,BertranMiquelOliver.experiment-explorer,BertranMiquelOliver,Experiment Explorer,0.21.0,"Explore Slurm/Python experiments, source workflows, output folders and logs locally in VS Code."
+2026-12-04T20:42:22.543Z,gmm.gmm-apache-vscode,gmm,Apache Config (GMM),0.1.0,"Apache httpd configuration and .htaccess support with real linting: directives checked by context, .htaccess and argument count, mod_rewrite flags and regexes, hover docs from httpd.apache.org, completion, Include navigation, a formatter that never drops lines, TLS and security lint, and CertView in"
+2026-12-04T21:06:32.203Z,truerows.truerows-local-chat,truerows,TrueRows Local Chat,0.1.1,"Chat with and edit code using a model running on your own machine (Ollama, LM Studio, llama.cpp). Free, no account, nothing leaves your computer."
+2026-12-04T21:11:48.397Z,BachiMjavanadze.usage-meter-for-claude-code,BachiMjavanadze,Usage Meter for Claude_Code,1.0.0,Shows your Claude Code usage limits (5-hour session and weekly) in the status bar. Not affiliated with Anthropic.

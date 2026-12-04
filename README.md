@@ -12,21 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 20:19 UTC
+## Latest list — 2026-12-04 21:20 UTC
 
-New extensions published between 2026-12-04 18:19 UTC and 2026-12-04 20:19 UTC.
+New extensions published between 2026-12-04 19:20 UTC and 2026-12-04 21:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T20-19-46-157675Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T21-20-21-11848Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 19:26:00 | [litchi-gh.pc-g850-devtools](https://marketplace.visualstudio.com/items?itemName=litchi-gh.pc-g850-devtools) | PC-G850 Development Tools | 0.1.0 | PC-G850 series BASIC and Z80 assembly (g850asm) syntax checking, and running, d… |
-| 2026-12-04 19:27:41 | [SPIA.clean-unused-rpg-declarations](https://marketplace.visualstudio.com/items?itemName=SPIA.clean-unused-rpg-declarations) | Clean Unused RPG Declarations | 1.0.0 | Finds unused variable declarations in RPG (free/fixed/SQLRPGLE) and CL sources.… |
-| 2026-12-04 19:34:54 | [hixumo.hixumo-hive](https://marketplace.visualstudio.com/items?itemName=hixumo.hixumo-hive) | Hixumo Hive | 0.0.2 | Your Hive project's environments and key names in VS Code: set and unset develo… |
-| 2026-12-04 19:39:19 | [pham2006-ux.donelog](https://marketplace.visualstudio.com/items?itemName=pham2006-ux.donelog) | donelog | 0.1.0 | See what your AI coding agent (Claude Code) did as tasks: list, search and ask… |
-| 2026-12-04 19:45:28 | [life-tech.drbt](https://marketplace.visualstudio.com/items?itemName=life-tech.drbt) | drbt — Distribution & SEO Wizard | 0.1.0 | Free beta. LIFE Technology's distribution and SEO wizard: verify release artifa… |
-| 2026-12-04 19:45:54 | [actus-lang.vscode-actus](https://marketplace.visualstudio.com/items?itemName=actus-lang.vscode-actus) | Actus Language Support | 0.2.0 | Syntax highlighting and LSP support for the Actus programming language. |
-| 2026-12-04 20:04:13 | [KilmanHeare.min-theme5](https://marketplace.visualstudio.com/items?itemName=KilmanHeare.min-theme5) | Min Theme 5 | 1.5.0 | A minimal theme that comes in dark and light. |
+| 2026-12-04 20:16:01 | [ytides.ytides-vscode](https://marketplace.visualstudio.com/items?itemName=ytides.ytides-vscode) | Ytides | 0.1.0 | Why this code is the way it is, where you are already working. |
+| 2026-12-04 20:31:36 | [getphoton.photon-ai](https://marketplace.visualstudio.com/items?itemName=getphoton.photon-ai) | Photon — AI Coding Agent | 0.1.0 | Local-first AI coding agent for Ollama, llama.cpp, and BYOK cloud models — adap… |
+| 2026-12-04 20:37:32 | [BertranMiquelOliver.experiment-explorer](https://marketplace.visualstudio.com/items?itemName=BertranMiquelOliver.experiment-explorer) | Experiment Explorer | 0.21.0 | Explore Slurm/Python experiments, source workflows, output folders and logs loc… |
+| 2026-12-04 20:42:22 | [gmm.gmm-apache-vscode](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-apache-vscode) | Apache Config (GMM) | 0.1.0 | Apache httpd configuration and .htaccess support with real linting: directives… |
+| 2026-12-04 21:06:32 | [truerows.truerows-local-chat](https://marketplace.visualstudio.com/items?itemName=truerows.truerows-local-chat) | TrueRows Local Chat | 0.1.1 | Chat with and edit code using a model running on your own machine (Ollama, LM S… |
+| 2026-12-04 21:11:48 | [BachiMjavanadze.usage-meter-for-claude-code](https://marketplace.visualstudio.com/items?itemName=BachiMjavanadze.usage-meter-for-claude-code) | Usage Meter for Claude_Code | 1.0.0 | Shows your Claude Code usage limits (5-hour session and weekly) in the status b… |
 
 ## Data source
 
