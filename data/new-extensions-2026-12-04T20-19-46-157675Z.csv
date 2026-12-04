@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T19:26:00.417Z,litchi-gh.pc-g850-devtools,litchi-gh,PC-G850 Development Tools,0.1.0,"PC-G850 series BASIC and Z80 assembly (g850asm) syntax checking, and running, debugging and testing in the PC-G850 emulator (also C)."
+2026-12-04T19:27:41.143Z,SPIA.clean-unused-rpg-declarations,SPIA,Clean Unused RPG Declarations,1.0.0,Finds unused variable declarations in RPG (free/fixed/SQLRPGLE) and CL sources. Detecta variables definidas y no utilizadas en RPG y CL. Local editor analysis only — does not replace IBM i tooling or claim to be an IBM product.
+2026-12-04T19:34:54.517Z,hixumo.hixumo-hive,hixumo,Hixumo Hive,0.0.2,"Your Hive project's environments and key names in VS Code: set and unset development values, and run your app with watch. Never shows a value."
+2026-12-04T19:39:19.16Z,pham2006-ux.donelog,pham2006-ux,donelog,0.1.0,"See what your AI coding agent (Claude Code) did as tasks: list, search and ask about them in the sidebar."
+2026-12-04T19:45:28.47Z,life-tech.drbt,life-tech,drbt — Distribution & SEO Wizard,0.1.0,"Free beta. LIFE Technology's distribution and SEO wizard: verify release artifacts, plan releases, prepare SEO-ready product index pages, and publish VS Code extensions to Visual Studio Marketplace and Open VSX with idempotent, receipted releases."
+2026-12-04T19:45:54.83Z,actus-lang.vscode-actus,actus-lang,Actus Language Support,0.2.0,Syntax highlighting and LSP support for the Actus programming language.
+2026-12-04T20:04:13.963Z,KilmanHeare.min-theme5,KilmanHeare,Min Theme 5,1.5.0,A minimal theme that comes in dark and light.
