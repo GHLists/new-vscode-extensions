@@ -12,23 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 07:20 UTC
+## Latest list — 2026-12-04 08:19 UTC
 
-New extensions published between 2026-12-04 05:20 UTC and 2026-12-04 07:20 UTC.
+New extensions published between 2026-12-04 06:19 UTC and 2026-12-04 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T07-20-46-370593Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T08-19-53-748569Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 06:19:10 | [toolsmith-labs.tab-deck](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.tab-deck) | Tab Deck | 0.1.0 | Vertical open-editor tree view and named, color-tagged editor decks per task or… |
-| 2026-12-04 06:36:47 | [tujukey-ai.tujukey-code](https://marketplace.visualstudio.com/items?itemName=tujukey-ai.tujukey-code) | TUJUKEY AI AGENT | 3.7.0 | TUJUKEY AI AGENT - Autonomous AI coding agent untuk VS Code, Cursor, dan Windsu… |
-| 2026-12-04 06:39:18 | [toolsmith-labs.hunk-stepper](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.hunk-stepper) | Hunk Stepper | 0.1.0 | Step through every git hunk across all changed files in your repositories with… |
-| 2026-12-04 06:47:53 | [toolsmith-labs.clean-diff](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.clean-diff) | Clean Diff | 0.1.0 | Compare files ignoring whitespace, blank lines, line-break placement, case or c… |
-| 2026-12-04 06:52:59 | [paraakh.paraakh-lab](https://marketplace.visualstudio.com/items?itemName=paraakh.paraakh-lab) | Paraakh Lab | 0.1.0 | Take a Paraakh practical test inside VS Code: laptop check, start, timer, check… |
-| 2026-12-04 07:00:24 | [xd11012202.markreview-ai](https://marketplace.visualstudio.com/items?itemName=xd11012202.markreview-ai) | MarkReview - Visual & Formal Math | 0.2.1 | Visual double-click Markdown review, color-coded inline annotations, and formal… |
-| 2026-12-04 07:04:30 | [ash-tinkers.vibetocode](https://marketplace.visualstudio.com/items?itemName=ash-tinkers.vibetocode) | VibeToCode | 1.0.0 | Vibe → code, or code + vibe → code, in one keypress. Ctrl+I uses a fast model,… |
-| 2026-12-04 07:07:39 | [Itukas.japanese-word-hint](https://marketplace.visualstudio.com/items?itemName=Itukas.japanese-word-hint) | Japanese Word Hint | 0.1.8 | 日语单词本地补全与释义，支持假名、汉字、罗马字和日中英释义。 |
-| 2026-12-04 07:12:32 | [inkmap.keepfix-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.keepfix-vscode) | Bugfix Regression Guard · KeepFix | 0.1.0 | Keep every bug fix alive: pin historical bugfixes to your AST and stop AI codin… |
+| 2026-12-04 07:14:13 | [nifan950624.wechat-minapp-vscode-plugin](https://marketplace.visualstudio.com/items?itemName=nifan950624.wechat-minapp-vscode-plugin) | WeChat Minapp WXML | 2.4.16 | WXML language service for WeChat mini programs: completion, navigation, formatt… |
+| 2026-12-04 07:15:28 | [eigenrez.spotter](https://marketplace.visualstudio.com/items?itemName=eigenrez.spotter) | Spotter | 0.1.0 | Breadcrumbed ghost-text code typing inside VS Code |
+| 2026-12-04 07:19:29 | [team-yonguk.ty-theme](https://marketplace.visualstudio.com/items?itemName=team-yonguk.ty-theme) | TY Theme | 1.0.0 | Notion-style Day, Night, and Sunrise color themes with pictogram file icons, tu… |
+| 2026-12-04 07:22:33 | [TrungQuam.smart-vscode-trungquam](https://marketplace.visualstudio.com/items?itemName=TrungQuam.smart-vscode-trungquam) | Smart VScode by Quam | 9.2.0 | Bộ cài AI trọn gói cho Windows: Claude Code + Codex + Copilot full quyền, điều… |
+| 2026-12-04 07:28:08 | [kmmz1127.vscode-wash](https://marketplace.visualstudio.com/items?itemName=kmmz1127.vscode-wash) | Wash | 0.0.1 | Web Unix-like Shell for VS Code for the Web |
+| 2026-12-04 07:33:19 | [KIRANGOWDAD.code-notebook-ai](https://marketplace.visualstudio.com/items?itemName=KIRANGOWDAD.code-notebook-ai) | Code Notebook AI | 0.0.1 | Understand your code and explore better alternatives with Gemini. |
+| 2026-12-04 07:38:14 | [JEALER.lightning-css](https://marketplace.visualstudio.com/items?itemName=JEALER.lightning-css) | LightningCSS | 1.0.0 | Transform and minify CSS with Lightning CSS on save or on demand. |
+| 2026-12-04 07:38:52 | [comp-markdown.compmd](https://marketplace.visualstudio.com/items?itemName=comp-markdown.compmd) | CompMD | 0.1.0 | CompMD, Markdown with components: highlighting, the language server, a pack's o… |
+| 2026-12-04 07:45:34 | [kmmz1127.vscode-like-c](https://marketplace.visualstudio.com/items?itemName=kmmz1127.vscode-like-c) | Like-C | 0.0.1 | A Plugin that compiling Like-C lightly on VSCode for Web |
+| 2026-12-04 07:46:31 | [kmmz1127.wash-git](https://marketplace.visualstudio.com/items?itemName=kmmz1127.wash-git) | Wash Git | 0.0.1 | git command for Wash, the Web Unix-like Shell |
+| 2026-12-04 07:48:43 | [alexejberger.blohm-nc-extension](https://marketplace.visualstudio.com/items?itemName=alexejberger.blohm-nc-extension) | Blohm NC | 0.4.0 | Build panel for Blohm NC cycles: builds selected packages and single cycles of… |
+| 2026-12-04 07:53:02 | [inkmap.warmpass-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.warmpass-vscode) | WarmPass — Cross-Agent Live Handoff | 0.1.0 | Switch coding agents without the cold start — cross-agent live workspace handof… |
+| 2026-12-04 07:53:15 | [JadaanDev.editable-markdown-view](https://marketplace.visualstudio.com/items?itemName=JadaanDev.editable-markdown-view) | Editable Markdown View | 1.0.2 | Right-click any .md file to edit rendered Markdown (headings, lists, tasks, cod… |
 
 ## Data source
 

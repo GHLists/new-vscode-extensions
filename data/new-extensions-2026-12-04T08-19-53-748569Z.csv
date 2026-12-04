@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T07:14:13.36Z,nifan950624.wechat-minapp-vscode-plugin,nifan950624,WeChat Minapp WXML,2.4.16,"WXML language service for WeChat mini programs: completion, navigation, formatting, and component tools."
+2026-12-04T07:15:28.17Z,eigenrez.spotter,eigenrez,Spotter,0.1.0,Breadcrumbed ghost-text code typing inside VS Code
+2026-12-04T07:19:29.063Z,team-yonguk.ty-theme,team-yonguk,TY Theme,1.0.0,"Notion-style Day, Night, and Sunrise color themes with pictogram file icons, tuned for low-quality monitors and EDA work."
+2026-12-04T07:22:33.683Z,TrungQuam.smart-vscode-trungquam,TrungQuam,Smart VScode by Quam,9.2.0,"Bộ cài AI trọn gói cho Windows: Claude Code + Codex + Copilot full quyền, điều khiển AI qua Telegram 2 chiều, hiện quota Claude/Codex/Antigravity, tự Accept cho Antigravity, tự sao lưu dự án lên GitHub, tự cập nhật bản mới mỗi lần mở VS Code."
+2026-12-04T07:28:08.4Z,kmmz1127.vscode-wash,kmmz1127,Wash,0.0.1,Web Unix-like Shell for VS Code for the Web
+2026-12-04T07:33:19.75Z,KIRANGOWDAD.code-notebook-ai,KIRANGOWDAD,Code Notebook AI,0.0.1,Understand your code and explore better alternatives with Gemini.
+2026-12-04T07:38:14.913Z,JEALER.lightning-css,JEALER,LightningCSS,1.0.0,Transform and minify CSS with Lightning CSS on save or on demand.
+2026-12-04T07:38:52.75Z,comp-markdown.compmd,comp-markdown,CompMD,0.1.0,"CompMD, Markdown with components: highlighting, the language server, a pack's own grammars for its blocks, and the preview in the browser."
+2026-12-04T07:45:34.103Z,kmmz1127.vscode-like-c,kmmz1127,Like-C,0.0.1,A Plugin that compiling Like-C lightly on VSCode for Web
+2026-12-04T07:46:31.957Z,kmmz1127.wash-git,kmmz1127,Wash Git,0.0.1,"git command for Wash, the Web Unix-like Shell"
+2026-12-04T07:48:43.743Z,alexejberger.blohm-nc-extension,alexejberger,Blohm NC,0.4.0,"Build panel for Blohm NC cycles: builds selected packages and single cycles of a GrindingScript project locally (header, compression, packages, protector) with the core of nc-build-tools. Internal use only."
+2026-12-04T07:53:02.417Z,inkmap.warmpass-vscode,inkmap,WarmPass — Cross-Agent Live Handoff,0.1.0,"Switch coding agents without the cold start — cross-agent live workspace handoff capsule for Cursor, DeepSeek Harness, VS Code, and Antigravity."
+2026-12-04T07:53:15.733Z,JadaanDev.editable-markdown-view,JadaanDev,Editable Markdown View,1.0.2,"Right-click any .md file to edit rendered Markdown (headings, lists, tasks, code blocks, and GFM tables with RTL/LTR support) and save directly back to the real file."
