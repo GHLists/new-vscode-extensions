@@ -12,17 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 22:19 UTC
+## Latest list — 2026-12-04 23:21 UTC
 
-New extensions published between 2026-12-04 20:19 UTC and 2026-12-04 22:19 UTC.
+New extensions published between 2026-12-04 21:21 UTC and 2026-12-04 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T22-19-33-803764Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T23-21-09-589245Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 21:27:55 | [haddy18.inline-git-diff](https://marketplace.visualstudio.com/items?itemName=haddy18.inline-git-diff) | Inline Git Diff (GitHub style) | 0.2.0 | Paints the new lines of the open file in GitHub green, live, without leaving th… |
-| 2026-12-04 21:40:15 | [mahan-sepehri.sidepick](https://marketplace.visualstudio.com/items?itemName=mahan-sepehri.sidepick) | Sidepick | 0.35.2 | A shared browser for Claude Code: a live Chrome window next to VS Code and Curs… |
-| 2026-12-04 21:42:03 | [dsl-lang.dsl-language](https://marketplace.visualstudio.com/items?itemName=dsl-lang.dsl-language) | dsl-lang | 0.0.3 | Semantic highlighting, diagnostics, an outline and folding for byterails.kts ar… |
+| 2026-12-04 22:18:05 | [jwlei.projects-start-page](https://marketplace.visualstudio.com/items?itemName=jwlei.projects-start-page) | Projects Start Page | 0.1.0 | A start page and welcome screen for VS Code: your projects folder as a tree nex… |
+| 2026-12-04 22:30:02 | [sprajs.plumb](https://marketplace.visualstudio.com/items?itemName=sprajs.plumb) | Plumb | 0.1.0 | Language support for Plumb, the formal verification language for physics |
+| 2026-12-04 22:31:23 | [GlitchMuseum.glitchmuseum-vscode](https://marketplace.visualstudio.com/items?itemName=GlitchMuseum.glitchmuseum-vscode) | GlitchMuseum | 0.3.0 | Validate GlitchSpec contracts and inspect offline regression results. |
+| 2026-12-04 22:40:29 | [ThalesoMilas.scriptedreview](https://marketplace.visualstudio.com/items?itemName=ThalesoMilas.scriptedreview) | ScriptedReview | 1.6.4 | Let your Copilot agent walk you through a pull request: guided diff tour, inlin… |
+| 2026-12-04 22:49:19 | [FlentemBV.ssh-organizer](https://marketplace.visualstudio.com/items?itemName=FlentemBV.ssh-organizer) | SSH Organizer | 0.1.0 | Organize Remote - SSH hosts into groups, favorites and remote folders, with opt… |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T22:18:05.9Z,jwlei.projects-start-page,jwlei,Projects Start Page,0.1.0,A start page and welcome screen for VS Code: your projects folder as a tree next to a searchable grid of recent projects. Made for people with lots of projects.
+2026-12-04T22:30:02.397Z,sprajs.plumb,sprajs,Plumb,0.1.0,"Language support for Plumb, the formal verification language for physics"
+2026-12-04T22:31:23.327Z,GlitchMuseum.glitchmuseum-vscode,GlitchMuseum,GlitchMuseum,0.3.0,Validate GlitchSpec contracts and inspect offline regression results.
+2026-12-04T22:40:29.273Z,ThalesoMilas.scriptedreview,ThalesoMilas,ScriptedReview,1.6.4,"Let your Copilot agent walk you through a pull request: guided diff tour, inline findings, static-analysis results on changed lines, one-key verdicts, live Q&A."
+2026-12-04T22:49:19.977Z,FlentemBV.ssh-organizer,FlentemBV,SSH Organizer,0.1.0,"Organize Remote - SSH hosts into groups, favorites and remote folders, with optional end-to-end encrypted synchronization to storage you control."
