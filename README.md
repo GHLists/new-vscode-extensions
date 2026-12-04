@@ -12,30 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 11:21 UTC
+## Latest list — 2026-12-04 12:19 UTC
 
-New extensions published between 2026-12-04 09:21 UTC and 2026-12-04 11:21 UTC.
+New extensions published between 2026-12-04 10:19 UTC and 2026-12-04 12:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T11-21-44-903767Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T12-19-22-313586Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 10:13:41 | [BestSolutionat.vscode-rsd](https://marketplace.visualstudio.com/items?itemName=BestSolutionat.vscode-rsd) | RSD - Remote Service Definition | 0.0.1 | VS Code extension for Remote Service Definition |
-| 2026-12-04 10:28:10 | [UPDIVISION.ultra-coach](https://marketplace.visualstudio.com/items?itemName=UPDIVISION.ultra-coach) | Ultra Coach: AI Coding Insights | 0.1.25 | Local, read-only analysis of AI coding assistant usage across Cline, Claude Cod… |
-| 2026-12-04 10:31:07 | [sa-coach-studio.sa-coach](https://marketplace.visualstudio.com/items?itemName=sa-coach-studio.sa-coach) | Spec Runner | 1.0.0 | IDE-native stealth System Analyst (系统分析师 第2版) study, FSRS review, case/essay AI… |
-| 2026-12-04 10:33:26 | [consulo.consulo-lsp-server](https://marketplace.visualstudio.com/items?itemName=consulo.consulo-lsp-server) | Consulo LSP Server | 0.0.6 | Consulo as a language server: code insight, refactorings, build and run, plugin… |
-| 2026-12-04 10:35:47 | [SazidulAlam.antigravity-selection-popup](https://marketplace.visualstudio.com/items?itemName=SazidulAlam.antigravity-selection-popup) | Antigravity Selection Popup | 1.0.1 | Shows a compact 'Add to Chat Ctrl+L' popup when code is selected and triggers A… |
-| 2026-12-04 10:38:09 | [otanoh.bitbake-hover](https://marketplace.visualstudio.com/items?itemName=otanoh.bitbake-hover) | BitBake Highlight & Hover | 0.2.1 | BitBake / Yocto syntax highlighting, a file icon for BitBake files, and hover d… |
-| 2026-12-04 10:41:33 | [JEALER.javascript-compressor](https://marketplace.visualstudio.com/items?itemName=JEALER.javascript-compressor) | JavaScript Compressor | 1.0.0 | Minify JavaScript with Terser on save or from the Command Palette. |
-| 2026-12-04 10:52:09 | [Frxnklyn.ai-worklog](https://marketplace.visualstudio.com/items?itemName=Frxnklyn.ai-worklog) | AI Worklog | 0.1.0 | Lokale Copilot-Zeiterfassung, Aufgaben und BuchungsvorschlÃ¤ge. |
-| 2026-12-04 10:56:51 | [Hirsel.hirsel](https://marketplace.visualstudio.com/items?itemName=Hirsel.hirsel) | Hirsel | 0.1.0 | Syntax highlighting and language server support for Hirsel |
-| 2026-12-04 10:59:00 | [SazidulAlam.odoo-dev-server-restarter](https://marketplace.visualstudio.com/items?itemName=SazidulAlam.odoo-dev-server-restarter) | Odoo Development Server Restarter | 1.2.2 | One-click Run, Stop (Ctrl+C), and Instant Restart for Odoo, Python, Node and de… |
-| 2026-12-04 11:04:08 | [neuro-oj.neuro-oj-vscode](https://marketplace.visualstudio.com/items?itemName=neuro-oj.neuro-oj-vscode) | Neuro OJ | 0.1.1 | 在 VS Code 中登录 Neuro OJ、初始化题目工作区、本地 Mock 调试、提交单文件或多文件 ZIP 包并查看可视化评测报告。 |
-| 2026-12-04 11:04:48 | [H8IO.psi](https://marketplace.visualstudio.com/items?itemName=H8IO.psi) | Psi Configuration | 0.1.0 | Ψ (Psi), the configuration format of cfg: highlighting, the loader's own syntax… |
-| 2026-12-04 11:10:50 | [HafizMuhammadShoaibSilat.memory-monitor](https://marketplace.visualstudio.com/items?itemName=HafizMuhammadShoaibSilat.memory-monitor) | Memory Monitor | 0.0.1 | Shows the memory each extension process of this window uses, and lets you resta… |
-| 2026-12-04 11:11:45 | [xapbug.xapbug](https://marketplace.visualstudio.com/items?itemName=xapbug.xapbug) | XapBug | 1.0.0 | Real-time resource leak, UAF, double-free, and null-deref detection via Pure-AS… |
-| 2026-12-04 11:14:20 | [davidaguilar.concord-agents](https://marketplace.visualstudio.com/items?itemName=davidaguilar.concord-agents) | Concord: AI Agent Instructions | 0.2.0 | One source of truth for your AI agent instructions: generates CLAUDE.md, AGENTS… |
-| 2026-12-04 11:14:37 | [itsatifsiddiqui.stage-edit](https://marketplace.visualstudio.com/items?itemName=itsatifsiddiqui.stage-edit) | Stage Edit | 0.1.0 | Edit the staged copy of a file right in the staged diff, with Go to Definition. |
+| 2026-12-04 11:19:32 | [code045.project-starter](https://marketplace.visualstudio.com/items?itemName=code045.project-starter) | Project Starter: for Appwrite & Github… | 0.2.22 | A project starter to quickly create, connect, or manage projects. Create or con… |
+| 2026-12-04 11:28:12 | [YTsaurus.yql-vscode](https://marketplace.visualstudio.com/items?itemName=YTsaurus.yql-vscode) | YQL | 1.0.0 | Provides syntax highlighting and code support to help you write YQL queries mor… |
+| 2026-12-04 11:30:59 | [lBRAHIM8323.remold](https://marketplace.visualstudio.com/items?itemName=lBRAHIM8323.remold) | Remold | 0.1.0 | Convert any file from VS Code, powered by Filee (filee.sh): images, documents,… |
+| 2026-12-04 11:48:01 | [nujtech.halflight-theme](https://marketplace.visualstudio.com/items?itemName=nujtech.halflight-theme) | Nujtech Halflight | 1.0.0 | Calm midtone themes that sit between dark and light. WCAG AA on every token, co… |
+| 2026-12-04 11:50:22 | [igor-sirotin.obsidian-style-links](https://marketplace.visualstudio.com/items?itemName=igor-sirotin.obsidian-style-links) | Obsidian Style Links | 0.1.0 | Cmd/Ctrl+click Obsidian-style links in Markdown — [[wikilinks]] and short [text… |
+| 2026-12-04 11:55:55 | [rdxsqlstudio.rdx-sql-studio](https://marketplace.visualstudio.com/items?itemName=rdxsqlstudio.rdx-sql-studio) | RDX SQL Studio | 0.1.0 | MySQL and MariaDB client for VS Code: SSH tunnels, read-only connections, datab… |
+| 2026-12-04 11:58:31 | [riyoddoo.vscode-casl2](https://marketplace.visualstudio.com/items?itemName=riyoddoo.vscode-casl2) | IPA CASL2 & COMET2 Studio | 1.1.0 | 基本情報技術者試験（FE）のCASL2/COMET2仕様に準拠した編集支援（ハイライト・補完・シグネチャ・整形・診断）からCOMET2実行・対話シミュレータ・… |
+| 2026-12-04 12:03:35 | [JEALER.css-minifier](https://marketplace.visualstudio.com/items?itemName=JEALER.css-minifier) | CSS Minifier | 1.0.0 | Transform and minify CSS with Lightning CSS on save or on demand. |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T11:19:32.933Z,code045.project-starter,code045,Project Starter: for Appwrite & Github Projects,0.2.22,"A project starter to quickly create, connect, or manage projects. Create or connect Appwrite projects, sites, and functions. Load Appwrite and GitHub setups from catalog templates and GitHub repositories, without the use of annoying terminal commands."
+2026-12-04T11:28:12.797Z,YTsaurus.yql-vscode,YTsaurus,YQL,1.0.0,Provides syntax highlighting and code support to help you write YQL queries more efficiently
+2026-12-04T11:30:59.547Z,lBRAHIM8323.remold,lBRAHIM8323,Remold,0.1.0,"Convert any file from VS Code, powered by Filee (filee.sh): images, documents, PDF, video, audio, archives, e-books, fonts and 300+ formats. Convert to ▸ in the Explorer, update references, insert images as WebP."
+2026-12-04T11:48:01.863Z,nujtech.halflight-theme,nujtech,Nujtech Halflight,1.0.0,"Calm midtone themes that sit between dark and light. WCAG AA on every token, colour-blind safe, no pure black or white. Free from Nujtech."
+2026-12-04T11:50:22.367Z,igor-sirotin.obsidian-style-links,igor-sirotin,Obsidian Style Links,0.1.0,"Cmd/Ctrl+click Obsidian-style links in Markdown — [[wikilinks]] and short [text](note) links — to open the right file, resolved the way Obsidian does."
+2026-12-04T11:55:55.15Z,rdxsqlstudio.rdx-sql-studio,rdxsqlstudio,RDX SQL Studio,0.1.0,"MySQL and MariaDB client for VS Code: SSH tunnels, read-only connections, database explorer, results grid and export."
+2026-12-04T11:58:31.833Z,riyoddoo.vscode-casl2,riyoddoo,IPA CASL2 & COMET2 Studio,1.1.0,基本情報技術者試験（FE）のCASL2/COMET2仕様に準拠した編集支援（ハイライト・補完・シグネチャ・整形・診断）からCOMET2実行・対話シミュレータ・DAPデバッグ・Web版VS Codeまでを統合提供する拡張機能です。
+2026-12-04T12:03:35.097Z,JEALER.css-minifier,JEALER,CSS Minifier,1.0.0,Transform and minify CSS with Lightning CSS on save or on demand.
