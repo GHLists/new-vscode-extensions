@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T17:24:11.69Z,toolsmith-labs.fold-forge,toolsmith-labs,Fold Forge,0.1.0,"Folded line counts, fold all functions/methods/classes, and custom fold markers."
+2026-12-04T17:40:52.757Z,pagefault.isa-language,pagefault,ISA Language,0.1.0,Language support for .isa instruction-set descriptions using the Odin ISA language server.
+2026-12-04T17:43:56.183Z,LordElias.latex-section-number-hints,LordElias,LaTeX Section Number Hints,0.2.1,Shows compiled LaTeX section numbers as inlay hints in source files.
+2026-12-04T17:52:47.417Z,raiden-171.localeguard,raiden-171,LocaleGuard,0.1.1,"Checks localisation files for missing keys, placeholder mismatches and broken ICU syntax. Read-only."
+2026-12-04T17:57:34.293Z,mahdibiniqbal.hex-to-any,mahdibiniqbal,Hex to Any,0.2.0,"See numbers, IEEE 754 floats, text and bytes in decimal, hex, binary, octal and ASCII — on hover, by shortcut, or in a converter panel, and replace them in place."
+2026-12-04T17:59:30.037Z,ryan-barry-99.crosscut,ryan-barry-99,Crosscut,0.2.1,"Diffs across every git worktree, branch and pull request — with IntelliSense, blame and review comments."
+2026-12-04T18:14:03.227Z,mimir-abdullah.mimir-policy-language,mimir-abdullah,Mimir Policy Language,1.0.0,Syntax colouring for Mimir irrigation policies (.mimir files).
