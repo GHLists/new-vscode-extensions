@@ -1,0 +1,21 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T14:11:55.413Z,JEALER.javascript-minifier,JEALER,JavaScript Minifier,1.0.0,Minify JavaScript with Terser on save or from the Command Palette.
+2026-12-04T14:14:04.103Z,marwanvx.oxyaml,marwanvx,oxyaml: Fast YAML,1.0.0,"YAML validation, completion, hover and formatting with JSON Schema, Kubernetes and SchemaStore. Same settings as Red Hat YAML, written in Rust: up to 400x faster edits and 15x less memory on large files."
+2026-12-04T14:19:53.283Z,AnurajSingh.codex-two-account-switcher,AnurajSingh,Codex Two-Account Switcher,0.1.1,Switch between two local Codex logins without handling token refresh.
+2026-12-04T14:24:49.843Z,abhay-bisht.branch-diff-stats,abhay-bisht,Branch Diff Stats,0.4.0,"Shows the lines added and deleted on your branch (+12 −3) in the status bar, compared with the PR base or the default branch."
+2026-12-04T14:26:20.853Z,micstn.step-guide-studio,micstn,Step Guide Studio,0.2.1,"Local-first, offline step-by-step guide and single-file interactive HTML walkthrough studio bridging humans and AI agents."
+2026-12-04T14:27:40.837Z,manon42bcn.toolium-cucumber,manon42bcn,Toolium Cucumber,1.1.2,Gherkin editing for Toolium projects
+2026-12-04T14:36:23.987Z,Mika76.csharp-xray,Mika76,C# X-Ray,0.1.1,See what the C# compiler produces: browse source generator output in the Explorer.
+2026-12-04T14:38:23.27Z,AnandKumarKeshavan.first-lang,AnandKumarKeshavan,First Language,0.5.7,"Language support for the First programming language (syntax highlighting, diagnostics, hover, completion, go-to-definition)"
+2026-12-04T14:40:22.797Z,blanchex.agent-dingdingding,blanchex,Agent DingDingDing,0.1.0,"Plays a sound when Claude Code finishes or is waiting for you — works with the VS Code native Claude Code panel on Windows, macOS and Linux. Zero config, zero dependencies, custom sounds."
+2026-12-04T14:44:01.193Z,RealVisualStudio.visualstudioplus,RealVisualStudio,Visual Studio Themes (blue and dark),1.0.0,"visual studio themes - light themes and blue themes, dark themes"
+2026-12-04T14:47:38.193Z,yanmingyu92.xpt-dataset-json-viewer,yanmingyu92,XPT and Dataset-JSON Viewer,0.1.0,"Open SAS transport (XPT) and CDISC Dataset-JSON files as a filterable grid, and check them against the study's Define-XML. Works offline; no telemetry."
+2026-12-04T14:48:08.377Z,yanmingyu92.statistical-program-navigator,yanmingyu92,Statistical Program Navigator,0.1.0,"Reads statistical programs without running them: syntax highlighting, diagnostics, outline, go to definition, a macro expansion preview and a program lineage view. Works offline; no telemetry."
+2026-12-04T14:50:26.51Z,brederdev.gitveil,brederdev,GitVeil,0.0.1,"Manage local Git filters (info/exclude, skip-worktree and assume-unchanged) from a sidebar, with protected Pull and Checkout operations."
+2026-12-04T14:54:56.393Z,RahulChaube.blyx-animation-scrub,RahulChaube,Animation Scrub for Blyx,0.2.0,Fence asynchronous preview callbacks to the most recently selected animation frame.
+2026-12-04T14:54:59.137Z,RahulChaube.blyx-annotation-budget,RahulChaube,Annotation Budget for Blyx,0.2.0,"Reserve a bounded labeling budget, route affordable tasks and close the campaign when funds run out."
+2026-12-04T14:55:00.983Z,RahulChaube.blyx-archive-verify,RahulChaube,Archive Verify for Blyx,0.2.0,Compare uncompressed member counts and request integrity checks before accepting a document archive.
+2026-12-04T14:55:02.703Z,RahulChaube.blyx-artifact-promote,RahulChaube,Artifact Promote for Blyx,0.2.0,Promote exactly the artifact digest token that passed staging and block substituted build IDs.
+2026-12-04T14:55:04.687Z,RahulChaube.blyx-auction-close,RahulChaube,Auction Close for Blyx,0.2.0,"Drive a single-item ascending auction with a reserve, strictly increasing bids and a settlement handoff."
+2026-12-04T14:55:06.637Z,RahulChaube.blyx-audio-preroll,RahulChaube,Audio Preroll for Blyx,0.2.0,Prime a playback buffer and recover from underrun without emitting premature play commands.
+2026-12-04T15:05:11.407Z,uxpilot-ai.uxpilot-ai,uxpilot-ai,UX Pilot AI,1.0.1,Registers the UX Pilot MCP server for GitHub Copilot Agent in VS Code.
