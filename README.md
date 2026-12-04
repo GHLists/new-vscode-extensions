@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 13:22 UTC
+## Latest list — 2026-12-04 14:19 UTC
 
-New extensions published between 2026-12-04 11:22 UTC and 2026-12-04 13:22 UTC.
+New extensions published between 2026-12-04 12:19 UTC and 2026-12-04 14:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T13-22-07-057709Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T14-19-07-341676Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 12:19:31 | [vpanvalkar1994.codeckit](https://marketplace.visualstudio.com/items?itemName=vpanvalkar1994.codeckit) | CodecKit | 0.0.1 | encode-decode in various formats, such as base64, base62 etc. |
-| 2026-12-04 12:20:31 | [kerfcss.kerf](https://marketplace.visualstudio.com/items?itemName=kerfcss.kerf) | Kerf | 0.1.0 | Kerf's checks as you type: off-scale values, contrast, missing labels and names… |
-| 2026-12-04 12:21:41 | [AJPC.indentame-vive](https://marketplace.visualstudio.com/items?itemName=AJPC.indentame-vive) | IndentameVive | 2.5.1 | Avisa de la indentación incorrecta y formatea solo cuando se pide: JavaScript,… |
-| 2026-12-04 12:26:48 | [SyeedMDTalha.agent-review-undo](https://marketplace.visualstudio.com/items?itemName=SyeedMDTalha.agent-review-undo) | Code Changes Explorer by Talha | 0.3.0 | See, keep or undo the file changes made by any CLI coding agent (Claude Code, O… |
-| 2026-12-04 12:27:54 | [mayonnaize.rosbag-viewer](https://marketplace.visualstudio.com/items?itemName=mayonnaize.rosbag-viewer) | ROSBAG Viewer | 0.1.0 | ROS Noetic (.bag) timeline-synchronized visualizer for time-series plots, image… |
-| 2026-12-04 12:31:43 | [lolgab.scalino](https://marketplace.visualstudio.com/items?itemName=lolgab.scalino) | Scalino (Scala) | 0.0.36 | JVM-free Scala language server (scalino-lsp, from scalino) -- diagnostics and h… |
-| 2026-12-04 12:39:37 | [ISP-RAS.svacer-vscode](https://marketplace.visualstudio.com/items?itemName=ISP-RAS.svacer-vscode) | Svacer VSCode | 0.1.0 | Svacer extension for Visual Studio Code |
+| 2026-12-04 13:16:21 | [komalang.koma](https://marketplace.visualstudio.com/items?itemName=komalang.koma) | Koma | 0.1.0 | Language support for Koma documents. |
+| 2026-12-04 13:43:46 | [albort-xue.zephyr-build-lens](https://marketplace.visualstudio.com/items?itemName=albort-xue.zephyr-build-lens) | Zephyr Build Lens | 26.0.0 | Inspect build-derived macro output, devicetree nodes and linked C objects besid… |
+| 2026-12-04 13:54:13 | [znissou.rawi](https://marketplace.visualstudio.com/items?itemName=znissou.rawi) | Rawi — Read Aloud for Claude Code | 0.4.0 | Reads Claude Code's replies aloud: dozens of OpenRouter speech models with one… |
+| 2026-12-04 14:05:31 | [levi218.kmps](https://marketplace.visualstudio.com/items?itemName=levi218.kmps) | Compass — build-free code navigation | 0.1.0 | Fast, build-free go to definition, references, implementations and symbol searc… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T13:16:21.567Z,komalang.koma,komalang,Koma,0.1.0,Language support for Koma documents.
+2026-12-04T13:43:46.52Z,albort-xue.zephyr-build-lens,albort-xue,Zephyr Build Lens,26.0.0,"Inspect build-derived macro output, devicetree nodes and linked C objects beside source."
+2026-12-04T13:54:13.69Z,znissou.rawi,znissou,Rawi — Read Aloud for Claude Code,0.4.0,"Reads Claude Code's replies aloud: dozens of OpenRouter speech models with one key, free voices first, or Kokoro offline on your computer."
+2026-12-04T14:05:31.273Z,levi218.kmps,levi218,Compass — build-free code navigation,0.1.0,"Fast, build-free go to definition, references, implementations and symbol search for very large C#, Go, Rust and TypeScript/JavaScript codebases."
