@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T08:21:00.047Z,Boundless.boundless-ai,Boundless,Boundless AI,0.1.0,"Boundless inference models in VS Code chat and GitHub Copilot, listed live from the catalog."
+2026-12-04T08:28:05.75Z,albert-huan.trial-dataset-viewer,albert-huan,Trial Dataset Viewer,0.1.14,"Read-only clinical dataset viewer for SAS, XPORT, CDISC Dataset-JSON v1.1, and RDS data frames."
+2026-12-04T08:31:27.043Z,orinreid.spring-endpoint-finder,orinreid,Spring Endpoint Finder,0.1.0,在 Java Spring 项目中查找、筛选 HTTP endpoint，并跳转到对应的处理方法。
+2026-12-04T08:40:08.433Z,flowgraph-studio.flowgraph-studio,flowgraph-studio,Flowgraph Studio,0.1.0,"Preview Mermaid diagrams in .mmd files and Markdown exactly as Flowgraph Studio draws them: saved positions, rich nodes, icons and themes. Export SVG and PNG, or open them in the web editor."
+2026-12-04T08:40:10.057Z,kmmz1127.vscode-wash-pack,kmmz1127,Wash Developer Toolkit,0.0.1,Install Wash and related extensions together in VS Code.
+2026-12-04T08:46:01.067Z,SjoerdTimmer.image-auto-refresh,SjoerdTimmer,Image Auto Refresh,0.0.1,A read-only image preview that automatically refreshes when its file changes.
+2026-12-04T08:57:56.22Z,maciekv.session-tree-for-claude-code,maciekv,Session Tree for Claude Code,0.8.0,"Organize Claude Code sessions in folders, tag them with labels and see live status: working, waiting for you, done. Unofficial."
+2026-12-04T08:59:23.92Z,linttools.lint-code-aware-grammar,linttools,Lint — Code-Aware Grammar Check,0.1.0,"Grammar and style checking for developers: catches real English errors in comments, docs, and commit messages without flagging camelCase, SQL, or file paths."
+2026-12-04T09:03:19.143Z,Manytw2.stoneway,Manytw2,Stoneway,0.1.0,沉浸式 VS Code 算法练习台，把力扣题库、题面与试跑提交整合进本地编辑器
