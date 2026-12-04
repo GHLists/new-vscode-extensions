@@ -12,23 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:21 UTC
+## Latest list — 2026-12-04 11:21 UTC
 
-New extensions published between 2026-12-04 08:21 UTC and 2026-12-04 10:21 UTC.
+New extensions published between 2026-12-04 09:21 UTC and 2026-12-04 11:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T10-21-09-298882Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T11-21-44-903767Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 09:14:56 | [JEALER.javascript-compress](https://marketplace.visualstudio.com/items?itemName=JEALER.javascript-compress) | JavaScript Compress | 1.0.2 | Minify and obfuscate JavaScript on save or from the Command Palette. |
-| 2026-12-04 09:30:09 | [LearnLoop.learnloop](https://marketplace.visualstudio.com/items?itemName=LearnLoop.learnloop) | LearnLoop: learn from the code AI writes | 0.1.0 | Turns the code your AI assistant just wrote into short lessons, exercises and a… |
-| 2026-12-04 09:38:11 | [file-first-look.file-first-look](https://marketplace.visualstudio.com/items?itemName=file-first-look.file-first-look) | File First Look | 1.0.0 | See which new files in your workspace you haven't opened yet — built for keepin… |
-| 2026-12-04 09:44:59 | [csm-clone-wars.cps-for-c](https://marketplace.visualstudio.com/items?itemName=csm-clone-wars.cps-for-c) | C Project Scaffold | 1.0.0 | Scaffold C projects and create matching source and header files. |
-| 2026-12-04 09:48:49 | [nifan950624.gitcharm-plus](https://marketplace.visualstudio.com/items?itemName=nifan950624.gitcharm-plus) | GitCharm Plus | 0.10.3 | JetBrains-style Git for VS Code: a Commit tool window with changelists, Shelf,… |
-| 2026-12-04 09:50:07 | [yeshandev.marklens-reader](https://marketplace.visualstudio.com/items?itemName=yeshandev.marklens-reader) | MarkLens Reader | 0.2.3 | A better way to read, explore, and navigate Markdown. |
-| 2026-12-04 09:58:03 | [farceli.midscene-yaml-markers](https://marketplace.visualstudio.com/items?itemName=farceli.midscene-yaml-markers) | Midscene YAML Markers | 0.4.10 | Color-code Midscene Test YAML steps and jump to custom Node definitions. |
-| 2026-12-04 10:03:01 | [BrianRecio.ibmi-block-completion](https://marketplace.visualstudio.com/items?itemName=BrianRecio.ibmi-block-completion) | IBMi Block Completion | 0.1.0 | Auto-closes free-format RPG blocks (if/endif, dow/enddo...) and adds snippets.… |
-| 2026-12-04 10:03:17 | [BrianRecio.ibmi-indicators](https://marketplace.visualstudio.com/items?itemName=BrianRecio.ibmi-indicators) | IBMi Indicators | 0.1.0 | Lists the RPG indicators (*IN01, *INLR, *INKC...) in the Outline. / Muestra en… |
+| 2026-12-04 10:13:41 | [BestSolutionat.vscode-rsd](https://marketplace.visualstudio.com/items?itemName=BestSolutionat.vscode-rsd) | RSD - Remote Service Definition | 0.0.1 | VS Code extension for Remote Service Definition |
+| 2026-12-04 10:28:10 | [UPDIVISION.ultra-coach](https://marketplace.visualstudio.com/items?itemName=UPDIVISION.ultra-coach) | Ultra Coach: AI Coding Insights | 0.1.25 | Local, read-only analysis of AI coding assistant usage across Cline, Claude Cod… |
+| 2026-12-04 10:31:07 | [sa-coach-studio.sa-coach](https://marketplace.visualstudio.com/items?itemName=sa-coach-studio.sa-coach) | Spec Runner | 1.0.0 | IDE-native stealth System Analyst (系统分析师 第2版) study, FSRS review, case/essay AI… |
+| 2026-12-04 10:33:26 | [consulo.consulo-lsp-server](https://marketplace.visualstudio.com/items?itemName=consulo.consulo-lsp-server) | Consulo LSP Server | 0.0.6 | Consulo as a language server: code insight, refactorings, build and run, plugin… |
+| 2026-12-04 10:35:47 | [SazidulAlam.antigravity-selection-popup](https://marketplace.visualstudio.com/items?itemName=SazidulAlam.antigravity-selection-popup) | Antigravity Selection Popup | 1.0.1 | Shows a compact 'Add to Chat Ctrl+L' popup when code is selected and triggers A… |
+| 2026-12-04 10:38:09 | [otanoh.bitbake-hover](https://marketplace.visualstudio.com/items?itemName=otanoh.bitbake-hover) | BitBake Highlight & Hover | 0.2.1 | BitBake / Yocto syntax highlighting, a file icon for BitBake files, and hover d… |
+| 2026-12-04 10:41:33 | [JEALER.javascript-compressor](https://marketplace.visualstudio.com/items?itemName=JEALER.javascript-compressor) | JavaScript Compressor | 1.0.0 | Minify JavaScript with Terser on save or from the Command Palette. |
+| 2026-12-04 10:52:09 | [Frxnklyn.ai-worklog](https://marketplace.visualstudio.com/items?itemName=Frxnklyn.ai-worklog) | AI Worklog | 0.1.0 | Lokale Copilot-Zeiterfassung, Aufgaben und BuchungsvorschlÃ¤ge. |
+| 2026-12-04 10:56:51 | [Hirsel.hirsel](https://marketplace.visualstudio.com/items?itemName=Hirsel.hirsel) | Hirsel | 0.1.0 | Syntax highlighting and language server support for Hirsel |
+| 2026-12-04 10:59:00 | [SazidulAlam.odoo-dev-server-restarter](https://marketplace.visualstudio.com/items?itemName=SazidulAlam.odoo-dev-server-restarter) | Odoo Development Server Restarter | 1.2.2 | One-click Run, Stop (Ctrl+C), and Instant Restart for Odoo, Python, Node and de… |
+| 2026-12-04 11:04:08 | [neuro-oj.neuro-oj-vscode](https://marketplace.visualstudio.com/items?itemName=neuro-oj.neuro-oj-vscode) | Neuro OJ | 0.1.1 | 在 VS Code 中登录 Neuro OJ、初始化题目工作区、本地 Mock 调试、提交单文件或多文件 ZIP 包并查看可视化评测报告。 |
+| 2026-12-04 11:04:48 | [H8IO.psi](https://marketplace.visualstudio.com/items?itemName=H8IO.psi) | Psi Configuration | 0.1.0 | Ψ (Psi), the configuration format of cfg: highlighting, the loader's own syntax… |
+| 2026-12-04 11:10:50 | [HafizMuhammadShoaibSilat.memory-monitor](https://marketplace.visualstudio.com/items?itemName=HafizMuhammadShoaibSilat.memory-monitor) | Memory Monitor | 0.0.1 | Shows the memory each extension process of this window uses, and lets you resta… |
+| 2026-12-04 11:11:45 | [xapbug.xapbug](https://marketplace.visualstudio.com/items?itemName=xapbug.xapbug) | XapBug | 1.0.0 | Real-time resource leak, UAF, double-free, and null-deref detection via Pure-AS… |
+| 2026-12-04 11:14:20 | [davidaguilar.concord-agents](https://marketplace.visualstudio.com/items?itemName=davidaguilar.concord-agents) | Concord: AI Agent Instructions | 0.2.0 | One source of truth for your AI agent instructions: generates CLAUDE.md, AGENTS… |
+| 2026-12-04 11:14:37 | [itsatifsiddiqui.stage-edit](https://marketplace.visualstudio.com/items?itemName=itsatifsiddiqui.stage-edit) | Stage Edit | 0.1.0 | Edit the staged copy of a file right in the staged diff, with Go to Definition. |
 
 ## Data source
 

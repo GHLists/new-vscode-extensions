@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T10:13:41.73Z,BestSolutionat.vscode-rsd,BestSolutionat,RSD - Remote Service Definition,0.0.1,VS Code extension for Remote Service Definition
+2026-12-04T10:28:10.14Z,UPDIVISION.ultra-coach,UPDIVISION,Ultra Coach: AI Coding Insights,0.1.25,"Local, read-only analysis of AI coding assistant usage across Cline, Claude Code and Codex CLI: stats and anti-patterns."
+2026-12-04T10:31:07.217Z,sa-coach-studio.sa-coach,sa-coach-studio,Spec Runner,1.0.0,"IDE-native stealth System Analyst (系统分析师 第2版) study, FSRS review, case/essay AI grading, and private Git sync toolkit."
+2026-12-04T10:33:26.803Z,consulo.consulo-lsp-server,consulo,Consulo LSP Server,0.0.6,"Consulo as a language server: code insight, refactorings, build and run, plugins from the Consulo hub."
+2026-12-04T10:35:47.743Z,SazidulAlam.antigravity-selection-popup,SazidulAlam,Antigravity Selection Popup,1.0.1,Shows a compact 'Add to Chat Ctrl+L' popup when code is selected and triggers Antigravity's Add Selection to Chat (Ctrl+L) on click.
+2026-12-04T10:38:09.583Z,otanoh.bitbake-hover,otanoh,BitBake Highlight & Hover,0.2.1,"BitBake / Yocto syntax highlighting, a file icon for BitBake files, and hover documentation for variables, tasks, classes, keywords and operators."
+2026-12-04T10:41:33.573Z,JEALER.javascript-compressor,JEALER,JavaScript Compressor,1.0.0,Minify JavaScript with Terser on save or from the Command Palette.
+2026-12-04T10:52:09.013Z,Frxnklyn.ai-worklog,Frxnklyn,AI Worklog,0.1.0,"Lokale Copilot-Zeiterfassung, Aufgaben und BuchungsvorschlÃ¤ge."
+2026-12-04T10:56:51.29Z,Hirsel.hirsel,Hirsel,Hirsel,0.1.0,Syntax highlighting and language server support for Hirsel
+2026-12-04T10:59:00.357Z,SazidulAlam.odoo-dev-server-restarter,SazidulAlam,Odoo Development Server Restarter,1.2.2,"One-click Run, Stop (Ctrl+C), and Instant Restart for Odoo, Python, Node and development servers from the editor title bar."
+2026-12-04T11:04:08.933Z,neuro-oj.neuro-oj-vscode,neuro-oj,Neuro OJ,0.1.1,在 VS Code 中登录 Neuro OJ、初始化题目工作区、本地 Mock 调试、提交单文件或多文件 ZIP 包并查看可视化评测报告。
+2026-12-04T11:04:48.417Z,H8IO.psi,H8IO,Psi Configuration,0.1.0,"Ψ (Psi), the configuration format of cfg: highlighting, the loader's own syntax errors, outline, folding, go to the key a substitution refers to, completion"
+2026-12-04T11:10:50.3Z,HafizMuhammadShoaibSilat.memory-monitor,HafizMuhammadShoaibSilat,Memory Monitor,0.0.1,"Shows the memory each extension process of this window uses, and lets you restart it."
+2026-12-04T11:11:45.867Z,xapbug.xapbug,xapbug,XapBug,1.0.0,"Real-time resource leak, UAF, double-free, and null-deref detection via Pure-AST & WASM (ΣQ=0 invariant)"
+2026-12-04T11:14:20.73Z,davidaguilar.concord-agents,davidaguilar,Concord: AI Agent Instructions,0.2.0,"One source of truth for your AI agent instructions: generates CLAUDE.md, AGENTS.md, Claude, Copilot and Cursor rules, and warns when they no longer match your code."
+2026-12-04T11:14:37.243Z,itsatifsiddiqui.stage-edit,itsatifsiddiqui,Stage Edit,0.1.0,"Edit the staged copy of a file right in the staged diff, with Go to Definition."
