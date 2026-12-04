@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T04:32:48.367Z,chungvvkt98.ecocodex,chungvvkt98,EcoCodex — agent lập trình của Ecomobi,0.4.2,"Agent lập trình ngay trong VS Code (giống Claude Code): chat, đọc/sửa file, chạy lệnh, duyệt kế hoạch — model và đăng nhập qua hạ tầng Eco."
+2026-12-04T04:33:38.52Z,toolsmith-labs.toolsmith-themes,toolsmith-labs,Toolsmith Themes,0.1.0,"Calm, readable dark and light color themes for long coding sessions"
+2026-12-04T04:34:07.857Z,alibi85.blade-runner-glow,alibi85,Blade Runner Glow,1.0.0,A neon-noir theme with multi-tier selective syntactic glow inspired by Blade Runner (1982).
+2026-12-04T04:41:29.323Z,toolsmith-labs.hex-structs,toolsmith-labs,Hex Structs,0.1.0,"Parse binary files at any offset with safe JSON struct templates, next to any hex view."
+2026-12-04T04:46:56.547Z,jarx64.git-jump,jarx64,Git Jump,0.0.1,"Instantly jump to modified, staged, untracked and conflicted Git files from a single Quick Pick."
+2026-12-04T04:48:47.993Z,DataFlex-dev.dataflex-lsp,DataFlex-dev,DataFlex Language Server,1.0.0,DataFlex language server extension
+2026-12-04T04:49:33.12Z,zecro.frameshot,zecro,Frameshot: Code Screenshot Studio,0.1.0,"Turn code into a beautiful image: live studio, line focus, diff colors, multi-range shots, PNG 1x/2x/3x and real-text SVG, one-key copy. 15 free exports, then Pro ($9 one-time). Offline, no telemetry."
+2026-12-04T04:54:03.077Z,dejely.csl-language,dejely,Cyber Sequence Language,0.1.0,Syntax highlighting for Cyber Sequence Language (.csl).
+2026-12-04T04:56:48.68Z,eliasbenb.pi-vscode-agent,eliasbenb,Pi Agent AHP,0.1.1,Run Pi in VS Code's native Chat and Agents window using a remote agent host.
+2026-12-04T05:15:06.913Z,domlink.domlink,domlink,domlink,0.1.2,"Click a DOM element to jump to the code, or click code to find it in the DOM, so you can easily see what you’re working on."
