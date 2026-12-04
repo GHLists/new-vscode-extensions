@@ -12,23 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 09:20 UTC
+## Latest list — 2026-12-04 10:21 UTC
 
-New extensions published between 2026-12-04 07:20 UTC and 2026-12-04 09:20 UTC.
+New extensions published between 2026-12-04 08:21 UTC and 2026-12-04 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T09-20-06-078284Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T10-21-09-298882Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 08:21:00 | [Boundless.boundless-ai](https://marketplace.visualstudio.com/items?itemName=Boundless.boundless-ai) | Boundless AI | 0.1.0 | Boundless inference models in VS Code chat and GitHub Copilot, listed live from… |
-| 2026-12-04 08:28:05 | [albert-huan.trial-dataset-viewer](https://marketplace.visualstudio.com/items?itemName=albert-huan.trial-dataset-viewer) | Trial Dataset Viewer | 0.1.14 | Read-only clinical dataset viewer for SAS, XPORT, CDISC Dataset-JSON v1.1, and… |
-| 2026-12-04 08:31:27 | [orinreid.spring-endpoint-finder](https://marketplace.visualstudio.com/items?itemName=orinreid.spring-endpoint-finder) | Spring Endpoint Finder | 0.1.0 | 在 Java Spring 项目中查找、筛选 HTTP endpoint，并跳转到对应的处理方法。 |
-| 2026-12-04 08:40:08 | [flowgraph-studio.flowgraph-studio](https://marketplace.visualstudio.com/items?itemName=flowgraph-studio.flowgraph-studio) | Flowgraph Studio | 0.1.0 | Preview Mermaid diagrams in .mmd files and Markdown exactly as Flowgraph Studio… |
-| 2026-12-04 08:40:10 | [kmmz1127.vscode-wash-pack](https://marketplace.visualstudio.com/items?itemName=kmmz1127.vscode-wash-pack) | Wash Developer Toolkit | 0.0.1 | Install Wash and related extensions together in VS Code. |
-| 2026-12-04 08:46:01 | [SjoerdTimmer.image-auto-refresh](https://marketplace.visualstudio.com/items?itemName=SjoerdTimmer.image-auto-refresh) | Image Auto Refresh | 0.0.1 | A read-only image preview that automatically refreshes when its file changes. |
-| 2026-12-04 08:57:56 | [maciekv.session-tree-for-claude-code](https://marketplace.visualstudio.com/items?itemName=maciekv.session-tree-for-claude-code) | Session Tree for Claude Code | 0.8.0 | Organize Claude Code sessions in folders, tag them with labels and see live sta… |
-| 2026-12-04 08:59:23 | [linttools.lint-code-aware-grammar](https://marketplace.visualstudio.com/items?itemName=linttools.lint-code-aware-grammar) | Lint — Code-Aware Grammar Check | 0.1.0 | Grammar and style checking for developers: catches real English errors in comme… |
-| 2026-12-04 09:03:19 | [Manytw2.stoneway](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway) | Stoneway | 0.1.0 | 沉浸式 VS Code 算法练习台，把力扣题库、题面与试跑提交整合进本地编辑器 |
+| 2026-12-04 09:14:56 | [JEALER.javascript-compress](https://marketplace.visualstudio.com/items?itemName=JEALER.javascript-compress) | JavaScript Compress | 1.0.2 | Minify and obfuscate JavaScript on save or from the Command Palette. |
+| 2026-12-04 09:30:09 | [LearnLoop.learnloop](https://marketplace.visualstudio.com/items?itemName=LearnLoop.learnloop) | LearnLoop: learn from the code AI writes | 0.1.0 | Turns the code your AI assistant just wrote into short lessons, exercises and a… |
+| 2026-12-04 09:38:11 | [file-first-look.file-first-look](https://marketplace.visualstudio.com/items?itemName=file-first-look.file-first-look) | File First Look | 1.0.0 | See which new files in your workspace you haven't opened yet — built for keepin… |
+| 2026-12-04 09:44:59 | [csm-clone-wars.cps-for-c](https://marketplace.visualstudio.com/items?itemName=csm-clone-wars.cps-for-c) | C Project Scaffold | 1.0.0 | Scaffold C projects and create matching source and header files. |
+| 2026-12-04 09:48:49 | [nifan950624.gitcharm-plus](https://marketplace.visualstudio.com/items?itemName=nifan950624.gitcharm-plus) | GitCharm Plus | 0.10.3 | JetBrains-style Git for VS Code: a Commit tool window with changelists, Shelf,… |
+| 2026-12-04 09:50:07 | [yeshandev.marklens-reader](https://marketplace.visualstudio.com/items?itemName=yeshandev.marklens-reader) | MarkLens Reader | 0.2.3 | A better way to read, explore, and navigate Markdown. |
+| 2026-12-04 09:58:03 | [farceli.midscene-yaml-markers](https://marketplace.visualstudio.com/items?itemName=farceli.midscene-yaml-markers) | Midscene YAML Markers | 0.4.10 | Color-code Midscene Test YAML steps and jump to custom Node definitions. |
+| 2026-12-04 10:03:01 | [BrianRecio.ibmi-block-completion](https://marketplace.visualstudio.com/items?itemName=BrianRecio.ibmi-block-completion) | IBMi Block Completion | 0.1.0 | Auto-closes free-format RPG blocks (if/endif, dow/enddo...) and adds snippets.… |
+| 2026-12-04 10:03:17 | [BrianRecio.ibmi-indicators](https://marketplace.visualstudio.com/items?itemName=BrianRecio.ibmi-indicators) | IBMi Indicators | 0.1.0 | Lists the RPG indicators (*IN01, *INLR, *INKC...) in the Outline. / Muestra en… |
 
 ## Data source
 

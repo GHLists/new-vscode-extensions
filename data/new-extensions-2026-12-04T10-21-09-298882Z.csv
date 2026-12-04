@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T09:14:56.5Z,JEALER.javascript-compress,JEALER,JavaScript Compress,1.0.2,Minify and obfuscate JavaScript on save or from the Command Palette.
+2026-12-04T09:30:09.58Z,LearnLoop.learnloop,LearnLoop,LearnLoop: learn from the code AI writes,0.1.0,"Turns the code your AI assistant just wrote into short lessons, exercises and a daily spaced-repetition quiz."
+2026-12-04T09:38:11.95Z,file-first-look.file-first-look,file-first-look,File First Look,1.0.0,See which new files in your workspace you haven't opened yet — built for keeping a human in the loop with coding agents.
+2026-12-04T09:44:59.017Z,csm-clone-wars.cps-for-c,csm-clone-wars,C Project Scaffold,1.0.0,Scaffold C projects and create matching source and header files.
+2026-12-04T09:48:49.29Z,nifan950624.gitcharm-plus,nifan950624,GitCharm Plus,0.10.3,"JetBrains-style Git for VS Code: a Commit tool window with changelists, Shelf, and a Log with a commit graph — the same places you use in IntelliJ IDEA, WebStorm, PyCharm and PhpStorm."
+2026-12-04T09:50:07.92Z,yeshandev.marklens-reader,yeshandev,MarkLens Reader,0.2.3,"A better way to read, explore, and navigate Markdown."
+2026-12-04T09:58:03.717Z,farceli.midscene-yaml-markers,farceli,Midscene YAML Markers,0.4.10,Color-code Midscene Test YAML steps and jump to custom Node definitions.
+2026-12-04T10:03:01.283Z,BrianRecio.ibmi-block-completion,BrianRecio,IBMi Block Completion,0.1.0,"Auto-closes free-format RPG blocks (if/endif, dow/enddo...) and adds snippets. / Cierra automáticamente los bloques de RPG free-format e incluye snippets."
+2026-12-04T10:03:17.43Z,BrianRecio.ibmi-indicators,BrianRecio,IBMi Indicators,0.1.0,"Lists the RPG indicators (*IN01, *INLR, *INKC...) in the Outline. / Muestra en el Outline los indicadores RPG usados en el fuente."
