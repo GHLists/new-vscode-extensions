@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 05:22 UTC
+## Latest list — 2026-12-04 06:19 UTC
 
-New extensions published between 2026-12-04 03:22 UTC and 2026-12-04 05:22 UTC.
+New extensions published between 2026-12-04 04:19 UTC and 2026-12-04 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T05-22-10-139961Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T06-19-41-729372Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 04:32:48 | [chungvvkt98.ecocodex](https://marketplace.visualstudio.com/items?itemName=chungvvkt98.ecocodex) | EcoCodex — agent lập trình của Ecomobi | 0.4.2 | Agent lập trình ngay trong VS Code (giống Claude Code): chat, đọc/sửa file, chạ… |
-| 2026-12-04 04:33:38 | [toolsmith-labs.toolsmith-themes](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.toolsmith-themes) | Toolsmith Themes | 0.1.0 | Calm, readable dark and light color themes for long coding sessions |
-| 2026-12-04 04:34:07 | [alibi85.blade-runner-glow](https://marketplace.visualstudio.com/items?itemName=alibi85.blade-runner-glow) | Blade Runner Glow | 1.0.0 | A neon-noir theme with multi-tier selective syntactic glow inspired by Blade Ru… |
-| 2026-12-04 04:41:29 | [toolsmith-labs.hex-structs](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.hex-structs) | Hex Structs | 0.1.0 | Parse binary files at any offset with safe JSON struct templates, next to any h… |
-| 2026-12-04 04:46:56 | [jarx64.git-jump](https://marketplace.visualstudio.com/items?itemName=jarx64.git-jump) | Git Jump | 0.0.1 | Instantly jump to modified, staged, untracked and conflicted Git files from a s… |
-| 2026-12-04 04:48:47 | [DataFlex-dev.dataflex-lsp](https://marketplace.visualstudio.com/items?itemName=DataFlex-dev.dataflex-lsp) | DataFlex Language Server | 1.0.0 | DataFlex language server extension |
-| 2026-12-04 04:49:33 | [zecro.frameshot](https://marketplace.visualstudio.com/items?itemName=zecro.frameshot) | Frameshot: Code Screenshot Studio | 0.1.0 | Turn code into a beautiful image: live studio, line focus, diff colors, multi-r… |
-| 2026-12-04 04:54:03 | [dejely.csl-language](https://marketplace.visualstudio.com/items?itemName=dejely.csl-language) | Cyber Sequence Language | 0.1.0 | Syntax highlighting for Cyber Sequence Language (.csl). |
-| 2026-12-04 04:56:48 | [eliasbenb.pi-vscode-agent](https://marketplace.visualstudio.com/items?itemName=eliasbenb.pi-vscode-agent) | Pi Agent AHP | 0.1.1 | Run Pi in VS Code's native Chat and Agents window using a remote agent host. |
-| 2026-12-04 05:15:06 | [domlink.domlink](https://marketplace.visualstudio.com/items?itemName=domlink.domlink) | domlink | 0.1.2 | Click a DOM element to jump to the code, or click code to find it in the DOM, s… |
+| 2026-12-04 05:20:40 | [toolsmith-labs.file-stats-explorer](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.file-stats-explorer) | File Stats Explorer | 0.1.0 | File sizes, line counts and modified dates in a sortable Explorer tree with act… |
+| 2026-12-04 05:24:28 | [ShunsukeF.diagram-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.diagram-xray) | DIAGRAM-X-RAY | 0.1.1 | AI-agent-ready Mermaid and SVG linter with bounded deterministic repairs for VS… |
+| 2026-12-04 05:24:30 | [ShunsukeF.pdf-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.pdf-xray) | PDF-X-RAY | 0.1.1 | AI-agent-ready PDF structure, font, layout, link, and metadata scanner with bou… |
+| 2026-12-04 05:35:08 | [chiragvijay.agent-coordinator](https://marketplace.visualstudio.com/items?itemName=chiragvijay.agent-coordinator) | Agent Coordinator | 0.0.1 | A project desk for your coding agents: shared memory, threads in their own work… |
+| 2026-12-04 05:51:22 | [patty.mirr-code-agent](https://marketplace.visualstudio.com/items?itemName=patty.mirr-code-agent) | Mirr Code | 0.1.0 | 주식회사 패티의 미르 코드 — 한국어로 대화하고, VS Code에서 일이 끝날 때까지 같이 가는 코딩 에이전트. |
+| 2026-12-04 05:55:11 | [flycoo.copy-for-cli-agent](https://marketplace.visualstudio.com/items?itemName=flycoo.copy-for-cli-agent) | Copy for CLI Agent | 0.1.1 | Copy or send standard file/line references (@path#L10-L25) and code blocks to C… |
+| 2026-12-04 06:02:37 | [toolsmith-labs.workspace-pins](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.workspace-pins) | Workspace Pins | 0.1.0 | Pin external files and folders into an Explorer tree without adding multi-root… |
+| 2026-12-04 06:11:21 | [guangjun.video-review-ai](https://marketplace.visualstudio.com/items?itemName=guangjun.video-review-ai) | Video Review for AI | 1.3.0 | 在 VS Code 中审片并按时间点精准记录修改意见，支持画面标注与有声播放，一键复制结构化提示词发给 AI 修改视频。 |
 
 ## Data source
 

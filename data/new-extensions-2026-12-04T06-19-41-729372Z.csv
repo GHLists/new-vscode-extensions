@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T05:20:40.04Z,toolsmith-labs.file-stats-explorer,toolsmith-labs,File Stats Explorer,0.1.0,"File sizes, line counts and modified dates in a sortable Explorer tree with active-file status bar and workspace analytics."
+2026-12-04T05:24:28.01Z,ShunsukeF.diagram-xray,ShunsukeF,DIAGRAM-X-RAY,0.1.1,"AI-agent-ready Mermaid and SVG linter with bounded deterministic repairs for VS Code, MCP, and CLI."
+2026-12-04T05:24:30.093Z,ShunsukeF.pdf-xray,ShunsukeF,PDF-X-RAY,0.1.1,"AI-agent-ready PDF structure, font, layout, link, and metadata scanner with bounded blank-page and metadata repairs."
+2026-12-04T05:35:08.997Z,chiragvijay.agent-coordinator,chiragvijay,Agent Coordinator,0.0.1,"A project desk for your coding agents: shared memory, threads in their own worktrees, and a coordinator. Coming soon."
+2026-12-04T05:51:22.947Z,patty.mirr-code-agent,patty,Mirr Code,0.1.0,"주식회사 패티의 미르 코드 — 한국어로 대화하고, VS Code에서 일이 끝날 때까지 같이 가는 코딩 에이전트."
+2026-12-04T05:55:11.37Z,flycoo.copy-for-cli-agent,flycoo,Copy for CLI Agent,0.1.1,"Copy or send standard file/line references (@path#L10-L25) and code blocks to Codex CLI, Claude Code, AGY, and other terminal agents."
+2026-12-04T06:02:37.8Z,toolsmith-labs.workspace-pins,toolsmith-labs,Workspace Pins,0.1.0,Pin external files and folders into an Explorer tree without adding multi-root workspace folders.
+2026-12-04T06:11:21.15Z,guangjun.video-review-ai,guangjun,Video Review for AI,1.3.0,在 VS Code 中审片并按时间点精准记录修改意见，支持画面标注与有声播放，一键复制结构化提示词发给 AI 修改视频。
