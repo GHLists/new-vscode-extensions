@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T18:17:48.197Z,PumasAI.pumasaide,PumasAI,PumasAide,0.1.0,"Lets AI agents work on Pumas and Julia code in VS Code, reading files and running code in a Julia session."
+2026-12-04T18:26:29.89Z,snooky234.scribedog,snooky234,ScribeDog,0.28.0,"A lightweight WYSIWYG Markdown editor for specs and docs: read and edit Markdown like a document, and hand any passage to GitHub Copilot, Claude Code or Codex with one shortcut."
+2026-12-04T18:28:25.267Z,VimukthiJayasinghe.md-read-aloud,VimukthiJayasinghe,Markdown Read Aloud: Listen & Follow,0.1.0,"Listen to your Markdown files. Text-to-speech with a floating player, sentence-by-sentence highlighting and a live preview. Fully offline."
+2026-12-04T18:32:25.153Z,Drongo.nilaway-preview-plugin,Drongo,NilAway Flow,0.4.1,"NilAway diagnostics with nil-flow explanations, right in VS Code"
+2026-12-04T18:48:40.983Z,jogrdd.claude-usage-hpee5o,jogrdd,Claude Usage Bars (Unofficial),0.3.2,"Unofficial, not affiliated with Anthropic. Shows Claude plan usage (5h session and weekly) against elapsed time in each window."
+2026-12-04T18:56:07.227Z,noti0na1.atc-vscode,noti0na1,ATC — Agent with Tracked Capabilities,0.2.4,"VS Code extension for ATC: interactive Scala 3 REPL coding agent with capability tracking, confidential data isolation, and scoped permission approvals."
+2026-12-04T18:59:01.713Z,kaptenamv.panther-action-guard,kaptenamv,Panther Action Guard,0.0.1,"Panther stops AI before it sends email, buys, deletes files, or shares secrets."
+2026-12-04T19:03:23.773Z,Yigit.realminimal-theme,Yigit,REALminimal,1.1.1,"A truly minimal, borderless dark theme with a soft pink accent, plus the editor settings that make it feel complete."
+2026-12-04T19:13:29.367Z,lampwins.llm-review,lampwins,LLM Review,0.7.2,"Review AI-generated code with inline comments, follow up with your coding agent, and keep a review history for each worktree."

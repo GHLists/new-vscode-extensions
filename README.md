@@ -12,21 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 18:21 UTC
+## Latest list — 2026-12-04 19:19 UTC
 
-New extensions published between 2026-12-04 16:21 UTC and 2026-12-04 18:21 UTC.
+New extensions published between 2026-12-04 17:19 UTC and 2026-12-04 19:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T18-21-24-627961Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T19-19-18-603028Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 17:24:11 | [toolsmith-labs.fold-forge](https://marketplace.visualstudio.com/items?itemName=toolsmith-labs.fold-forge) | Fold Forge | 0.1.0 | Folded line counts, fold all functions/methods/classes, and custom fold markers. |
-| 2026-12-04 17:40:52 | [pagefault.isa-language](https://marketplace.visualstudio.com/items?itemName=pagefault.isa-language) | ISA Language | 0.1.0 | Language support for .isa instruction-set descriptions using the Odin ISA langu… |
-| 2026-12-04 17:43:56 | [LordElias.latex-section-number-hints](https://marketplace.visualstudio.com/items?itemName=LordElias.latex-section-number-hints) | LaTeX Section Number Hints | 0.2.1 | Shows compiled LaTeX section numbers as inlay hints in source files. |
-| 2026-12-04 17:52:47 | [raiden-171.localeguard](https://marketplace.visualstudio.com/items?itemName=raiden-171.localeguard) | LocaleGuard | 0.1.1 | Checks localisation files for missing keys, placeholder mismatches and broken I… |
-| 2026-12-04 17:57:34 | [mahdibiniqbal.hex-to-any](https://marketplace.visualstudio.com/items?itemName=mahdibiniqbal.hex-to-any) | Hex to Any | 0.2.0 | See numbers, IEEE 754 floats, text and bytes in decimal, hex, binary, octal and… |
-| 2026-12-04 17:59:30 | [ryan-barry-99.crosscut](https://marketplace.visualstudio.com/items?itemName=ryan-barry-99.crosscut) | Crosscut | 0.2.1 | Diffs across every git worktree, branch and pull request — with IntelliSense, b… |
-| 2026-12-04 18:14:03 | [mimir-abdullah.mimir-policy-language](https://marketplace.visualstudio.com/items?itemName=mimir-abdullah.mimir-policy-language) | Mimir Policy Language | 1.0.0 | Syntax colouring for Mimir irrigation policies (.mimir files). |
+| 2026-12-04 18:17:48 | [PumasAI.pumasaide](https://marketplace.visualstudio.com/items?itemName=PumasAI.pumasaide) | PumasAide | 0.1.0 | Lets AI agents work on Pumas and Julia code in VS Code, reading files and runni… |
+| 2026-12-04 18:26:29 | [snooky234.scribedog](https://marketplace.visualstudio.com/items?itemName=snooky234.scribedog) | ScribeDog | 0.28.0 | A lightweight WYSIWYG Markdown editor for specs and docs: read and edit Markdow… |
+| 2026-12-04 18:28:25 | [VimukthiJayasinghe.md-read-aloud](https://marketplace.visualstudio.com/items?itemName=VimukthiJayasinghe.md-read-aloud) | Markdown Read Aloud: Listen & Follow | 0.1.0 | Listen to your Markdown files. Text-to-speech with a floating player, sentence-… |
+| 2026-12-04 18:32:25 | [Drongo.nilaway-preview-plugin](https://marketplace.visualstudio.com/items?itemName=Drongo.nilaway-preview-plugin) | NilAway Flow | 0.4.1 | NilAway diagnostics with nil-flow explanations, right in VS Code |
+| 2026-12-04 18:48:40 | [jogrdd.claude-usage-hpee5o](https://marketplace.visualstudio.com/items?itemName=jogrdd.claude-usage-hpee5o) | Claude Usage Bars (Unofficial) | 0.3.2 | Unofficial, not affiliated with Anthropic. Shows Claude plan usage (5h session… |
+| 2026-12-04 18:56:07 | [noti0na1.atc-vscode](https://marketplace.visualstudio.com/items?itemName=noti0na1.atc-vscode) | ATC — Agent with Tracked Capabilities | 0.2.4 | VS Code extension for ATC: interactive Scala 3 REPL coding agent with capabilit… |
+| 2026-12-04 18:59:01 | [kaptenamv.panther-action-guard](https://marketplace.visualstudio.com/items?itemName=kaptenamv.panther-action-guard) | Panther Action Guard | 0.0.1 | Panther stops AI before it sends email, buys, deletes files, or shares secrets. |
+| 2026-12-04 19:03:23 | [Yigit.realminimal-theme](https://marketplace.visualstudio.com/items?itemName=Yigit.realminimal-theme) | REALminimal | 1.1.1 | A truly minimal, borderless dark theme with a soft pink accent, plus the editor… |
+| 2026-12-04 19:13:29 | [lampwins.llm-review](https://marketplace.visualstudio.com/items?itemName=lampwins.llm-review) | LLM Review | 0.7.2 | Review AI-generated code with inline comments, follow up with your coding agent… |
 
 ## Data source
 
