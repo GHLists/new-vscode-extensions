@@ -12,22 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 12:19 UTC
+## Latest list — 2026-12-04 13:22 UTC
 
-New extensions published between 2026-12-04 10:19 UTC and 2026-12-04 12:19 UTC.
+New extensions published between 2026-12-04 11:22 UTC and 2026-12-04 13:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T12-19-22-313586Z.csv)
+[Full CSV](data/new-extensions-2026-12-04T13-22-07-057709Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 11:19:32 | [code045.project-starter](https://marketplace.visualstudio.com/items?itemName=code045.project-starter) | Project Starter: for Appwrite & Github… | 0.2.22 | A project starter to quickly create, connect, or manage projects. Create or con… |
-| 2026-12-04 11:28:12 | [YTsaurus.yql-vscode](https://marketplace.visualstudio.com/items?itemName=YTsaurus.yql-vscode) | YQL | 1.0.0 | Provides syntax highlighting and code support to help you write YQL queries mor… |
-| 2026-12-04 11:30:59 | [lBRAHIM8323.remold](https://marketplace.visualstudio.com/items?itemName=lBRAHIM8323.remold) | Remold | 0.1.0 | Convert any file from VS Code, powered by Filee (filee.sh): images, documents,… |
-| 2026-12-04 11:48:01 | [nujtech.halflight-theme](https://marketplace.visualstudio.com/items?itemName=nujtech.halflight-theme) | Nujtech Halflight | 1.0.0 | Calm midtone themes that sit between dark and light. WCAG AA on every token, co… |
-| 2026-12-04 11:50:22 | [igor-sirotin.obsidian-style-links](https://marketplace.visualstudio.com/items?itemName=igor-sirotin.obsidian-style-links) | Obsidian Style Links | 0.1.0 | Cmd/Ctrl+click Obsidian-style links in Markdown — [[wikilinks]] and short [text… |
-| 2026-12-04 11:55:55 | [rdxsqlstudio.rdx-sql-studio](https://marketplace.visualstudio.com/items?itemName=rdxsqlstudio.rdx-sql-studio) | RDX SQL Studio | 0.1.0 | MySQL and MariaDB client for VS Code: SSH tunnels, read-only connections, datab… |
-| 2026-12-04 11:58:31 | [riyoddoo.vscode-casl2](https://marketplace.visualstudio.com/items?itemName=riyoddoo.vscode-casl2) | IPA CASL2 & COMET2 Studio | 1.1.0 | 基本情報技術者試験（FE）のCASL2/COMET2仕様に準拠した編集支援（ハイライト・補完・シグネチャ・整形・診断）からCOMET2実行・対話シミュレータ・… |
-| 2026-12-04 12:03:35 | [JEALER.css-minifier](https://marketplace.visualstudio.com/items?itemName=JEALER.css-minifier) | CSS Minifier | 1.0.0 | Transform and minify CSS with Lightning CSS on save or on demand. |
+| 2026-12-04 12:19:31 | [vpanvalkar1994.codeckit](https://marketplace.visualstudio.com/items?itemName=vpanvalkar1994.codeckit) | CodecKit | 0.0.1 | encode-decode in various formats, such as base64, base62 etc. |
+| 2026-12-04 12:20:31 | [kerfcss.kerf](https://marketplace.visualstudio.com/items?itemName=kerfcss.kerf) | Kerf | 0.1.0 | Kerf's checks as you type: off-scale values, contrast, missing labels and names… |
+| 2026-12-04 12:21:41 | [AJPC.indentame-vive](https://marketplace.visualstudio.com/items?itemName=AJPC.indentame-vive) | IndentameVive | 2.5.1 | Avisa de la indentación incorrecta y formatea solo cuando se pide: JavaScript,… |
+| 2026-12-04 12:26:48 | [SyeedMDTalha.agent-review-undo](https://marketplace.visualstudio.com/items?itemName=SyeedMDTalha.agent-review-undo) | Code Changes Explorer by Talha | 0.3.0 | See, keep or undo the file changes made by any CLI coding agent (Claude Code, O… |
+| 2026-12-04 12:27:54 | [mayonnaize.rosbag-viewer](https://marketplace.visualstudio.com/items?itemName=mayonnaize.rosbag-viewer) | ROSBAG Viewer | 0.1.0 | ROS Noetic (.bag) timeline-synchronized visualizer for time-series plots, image… |
+| 2026-12-04 12:31:43 | [lolgab.scalino](https://marketplace.visualstudio.com/items?itemName=lolgab.scalino) | Scalino (Scala) | 0.0.36 | JVM-free Scala language server (scalino-lsp, from scalino) -- diagnostics and h… |
+| 2026-12-04 12:39:37 | [ISP-RAS.svacer-vscode](https://marketplace.visualstudio.com/items?itemName=ISP-RAS.svacer-vscode) | Svacer VSCode | 0.1.0 | Svacer extension for Visual Studio Code |
 
 ## Data source
 

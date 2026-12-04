@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-04T12:19:31.777Z,vpanvalkar1994.codeckit,vpanvalkar1994,CodecKit,0.0.1,"encode-decode in various formats, such as base64, base62 etc."
+2026-12-04T12:20:31.397Z,kerfcss.kerf,kerfcss,Kerf,0.1.0,"Kerf's checks as you type: off-scale values, contrast, missing labels and names. s= completion from your design system, the CSS on hover, and one-click fixes."
+2026-12-04T12:21:41.093Z,AJPC.indentame-vive,AJPC,IndentameVive,2.5.1,"Avisa de la indentación incorrecta y formatea solo cuando se pide: JavaScript, TypeScript, JSON, CSS, HTML, Vue, Svelte, Markdown, C, C++, C#, Java, PHP, SQL, Python, YAML, Ruby, Lua, Shell, Pascal, Visual Basic .NET, F#, COBOL, Fortran, Ada, BASIC y Lisp."
+2026-12-04T12:26:48.94Z,SyeedMDTalha.agent-review-undo,SyeedMDTalha,Code Changes Explorer by Talha,0.3.0,"See, keep or undo the file changes made by any CLI coding agent (Claude Code, OpenCode, Codex, ...): red and green diffs, changed files in the Explorer, and one-click undo and redo of whole turns."
+2026-12-04T12:27:54.153Z,mayonnaize.rosbag-viewer,mayonnaize,ROSBAG Viewer,0.1.0,"ROS Noetic (.bag) timeline-synchronized visualizer for time-series plots, images/video, payload inspection, logs, and 2D trajectories"
+2026-12-04T12:31:43.833Z,lolgab.scalino,lolgab,Scalino (Scala),0.0.36,"JVM-free Scala language server (scalino-lsp, from scalino) -- diagnostics and hover without Metals' JVM dependency."
+2026-12-04T12:39:37.457Z,ISP-RAS.svacer-vscode,ISP-RAS,Svacer VSCode,0.1.0,Svacer extension for Visual Studio Code
