@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T22:14:27.04Z,yexsea.yerel-ajan,yexsea,Yerel Ajan,0.1.6,"Ekran kartınızda (CUDA) yerel LLM'leri kendi Python motoruyla (transformers + PyTorch, GGUF için llama.cpp) çalıştıran, çalışma klasöründe kod okuyup yazan ajan."
+2026-12-05T22:20:12.037Z,Elegovate.elegovate-remote,Elegovate,Elegovate Remote,0.3.1,"Run your VS Code tasks from your iPhone and follow their output. Read files and use Git too. Mac to iPhone, encrypted, on your own network."
+2026-12-05T22:23:57.633Z,edilsoncorrea.git-project-tree,edilsoncorrea,Git Project Tree,0.4.0,"Full project file tree that highlights files changed in Git (modified, added, deleted, renamed, untracked, conflicted)."
+2026-12-05T22:37:05.88Z,debugt-labs.debugt,debugt-labs,Debugt: Trace Services,0.0.1,"Run and debug a system of services from one canvas, and trace every request across them"
+2026-12-05T22:38:39.557Z,rip-super.jamboree,rip-super,jamboree,1.0.0,code with chaos and friends!
+2026-12-05T22:40:31.877Z,WeylandYurii.weyland-icons,WeylandYurii,Weyland Icons,0.7.3,"Bright futuristic file & folder icons drawn for 16px. Smart folders for auth, api, hooks, react, redux, zod, docker, backend/frontend structures and 125+ categories; 3500+ file names, 3800+ extensions."
+2026-12-05T23:03:13.987Z,AndreyChetverikov.quarto-synced-review,AndreyChetverikov,Quarto Synced Review,0.0.29,"Edit, comment on and review tracked changes in the rendered Quarto HTML, which scrolls in sync with its source."
+2026-12-05T23:09:31.133Z,0x15b3f.phpstorm-darcula-ismail,0x15b3f,PhpStorm Darcula & Islands,0.2.0,"Dark VS Code themes styled after JetBrains PhpStorm: Islands Dark (default since 2025.3, current in 2026.3) and classic Darcula."
+2026-12-05T23:16:34.097Z,RahulChaube.blyx-checkpoint-elect,RahulChaube,Checkpoint Elect for Blyx,0.2.0,Keep the best model checkpoint under integer loss minimization and restore it on a stop request.
+2026-12-05T23:16:36.177Z,RahulChaube.blyx-comment-appeals,RahulChaube,Comment Appeals for Blyx,0.2.0,"Preserve a moderation case ID across hiding, appeal, review and restoration."
+2026-12-05T23:16:38.377Z,RahulChaube.blyx-compaction-swap,RahulChaube,Compaction Swap for Blyx,0.2.0,Retain old table segments until the replacement file has the expected record count and readers drain.
+2026-12-05T23:16:42.79Z,RahulChaube.blyx-crs-handoff,RahulChaube,Crs Handoff for Blyx,0.2.0,Require the expected coordinate-system identifier before allowing a vector-layer merge.
+2026-12-05T23:16:44.893Z,RahulChaube.blyx-cycle-count,RahulChaube,Cycle Count for Blyx,0.2.0,Freeze a bin for a blind stock count and require reconciliation for discrepancies.

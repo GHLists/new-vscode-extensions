@@ -12,23 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 22:21 UTC
+## Latest list — 2026-12-05 23:21 UTC
 
-New extensions published between 2026-12-05 20:21 UTC and 2026-12-05 22:21 UTC.
+New extensions published between 2026-12-05 21:21 UTC and 2026-12-05 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T22-21-05-153627Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T23-21-11-19458Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 21:22:41 | [Andreasb95.billes-agentic-workflow-visualizer](https://marketplace.visualstudio.com/items?itemName=Andreasb95.billes-agentic-workflow-visualizer) | Bille's Agentic Workflow Visualizer | 0.1.1 | Interactive React Flow node graph visualizer for Markdown-based agentic workflo… |
-| 2026-12-05 21:34:43 | [arsso.ai-usage-timer](https://marketplace.visualstudio.com/items?itemName=arsso.ai-usage-timer) | Claude & Codex Usage Timer | 0.1.6 | Shows Claude Code and Codex subscription usage and reset countdowns in the VS C… |
-| 2026-12-05 21:54:14 | [opdify.agentfolder](https://marketplace.visualstudio.com/items?itemName=opdify.agentfolder) | AgentFolder | 0.5.3 | Remote Codex sessions across projects and computers |
-| 2026-12-05 21:55:22 | [simonesantoni.julia-themes-for-vscode](https://marketplace.visualstudio.com/items?itemName=simonesantoni.julia-themes-for-vscode) | Julia Themes | 0.1.0 | Light and dark color themes in the four colors of the Julia logo, ported from j… |
-| 2026-12-05 22:01:15 | [Artic-ia.artic-agent](https://marketplace.visualstudio.com/items?itemName=Artic-ia.artic-agent) | Artic | 0.1.0 | Your AI coding partner in VS Code — write, plan, debug, and ship faster. |
-| 2026-12-05 22:02:59 | [simonesantoni.leuven-for-vscode](https://marketplace.visualstudio.com/items?itemName=simonesantoni.leuven-for-vscode) | Leuven | 0.1.0 | Fabrice Niessen's Emacs themes leuven and leuven-dark, ported to VS Code |
-| 2026-12-05 22:06:59 | [simonesantoni.ef-themes-for-vscode](https://marketplace.visualstudio.com/items?itemName=simonesantoni.ef-themes-for-vscode) | Ef Themes for VS Code | 2.0.0 | All Ef Themes for VS Code, based on Protesilaos Stavrou's Emacs palettes. |
-| 2026-12-05 22:07:46 | [saatpilot.botanical-synonyms](https://marketplace.visualstudio.com/items?itemName=saatpilot.botanical-synonyms) | SaatPilot Botanical Synonyms | 1.0.0 | Look up and replace botanical synonyms, accepted names and English common names… |
-| 2026-12-05 22:14:14 | [bc-al-tools.bc-al-analyzer](https://marketplace.visualstudio.com/items?itemName=bc-al-tools.bc-al-analyzer) | BC AL Analyzer | 0.3.0 | Business Central AL: count Record variables, and make procedures easier to read… |
+| 2026-12-05 22:14:27 | [yexsea.yerel-ajan](https://marketplace.visualstudio.com/items?itemName=yexsea.yerel-ajan) | Yerel Ajan | 0.1.6 | Ekran kartınızda (CUDA) yerel LLM'leri kendi Python motoruyla (transformers + P… |
+| 2026-12-05 22:20:12 | [Elegovate.elegovate-remote](https://marketplace.visualstudio.com/items?itemName=Elegovate.elegovate-remote) | Elegovate Remote | 0.3.1 | Run your VS Code tasks from your iPhone and follow their output. Read files and… |
+| 2026-12-05 22:23:57 | [edilsoncorrea.git-project-tree](https://marketplace.visualstudio.com/items?itemName=edilsoncorrea.git-project-tree) | Git Project Tree | 0.4.0 | Full project file tree that highlights files changed in Git (modified, added, d… |
+| 2026-12-05 22:37:05 | [debugt-labs.debugt](https://marketplace.visualstudio.com/items?itemName=debugt-labs.debugt) | Debugt: Trace Services | 0.0.1 | Run and debug a system of services from one canvas, and trace every request acr… |
+| 2026-12-05 22:38:39 | [rip-super.jamboree](https://marketplace.visualstudio.com/items?itemName=rip-super.jamboree) | jamboree | 1.0.0 | code with chaos and friends! |
+| 2026-12-05 22:40:31 | [WeylandYurii.weyland-icons](https://marketplace.visualstudio.com/items?itemName=WeylandYurii.weyland-icons) | Weyland Icons | 0.7.3 | Bright futuristic file & folder icons drawn for 16px. Smart folders for auth, a… |
+| 2026-12-05 23:03:13 | [AndreyChetverikov.quarto-synced-review](https://marketplace.visualstudio.com/items?itemName=AndreyChetverikov.quarto-synced-review) | Quarto Synced Review | 0.0.29 | Edit, comment on and review tracked changes in the rendered Quarto HTML, which… |
+| 2026-12-05 23:09:31 | [0x15b3f.phpstorm-darcula-ismail](https://marketplace.visualstudio.com/items?itemName=0x15b3f.phpstorm-darcula-ismail) | PhpStorm Darcula & Islands | 0.2.0 | Dark VS Code themes styled after JetBrains PhpStorm: Islands Dark (default sinc… |
+| 2026-12-05 23:16:34 | [RahulChaube.blyx-checkpoint-elect](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-checkpoint-elect) | Checkpoint Elect for Blyx | 0.2.0 | Keep the best model checkpoint under integer loss minimization and restore it o… |
+| 2026-12-05 23:16:36 | [RahulChaube.blyx-comment-appeals](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-comment-appeals) | Comment Appeals for Blyx | 0.2.0 | Preserve a moderation case ID across hiding, appeal, review and restoration. |
+| 2026-12-05 23:16:38 | [RahulChaube.blyx-compaction-swap](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-compaction-swap) | Compaction Swap for Blyx | 0.2.0 | Retain old table segments until the replacement file has the expected record co… |
+| 2026-12-05 23:16:42 | [RahulChaube.blyx-crs-handoff](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-crs-handoff) | Crs Handoff for Blyx | 0.2.0 | Require the expected coordinate-system identifier before allowing a vector-laye… |
+| 2026-12-05 23:16:44 | [RahulChaube.blyx-cycle-count](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-cycle-count) | Cycle Count for Blyx | 0.2.0 | Freeze a bin for a blind stock count and require reconciliation for discrepanci… |
 
 ## Data source
 
