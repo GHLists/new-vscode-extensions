@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T21:22:41.62Z,Andreasb95.billes-agentic-workflow-visualizer,Andreasb95,Bille's Agentic Workflow Visualizer,0.1.1,"Interactive React Flow node graph visualizer for Markdown-based agentic workflows, shared skills, MCP tools, and broken reference detection."
+2026-12-05T21:34:43.693Z,arsso.ai-usage-timer,arsso,Claude & Codex Usage Timer,0.1.6,Shows Claude Code and Codex subscription usage and reset countdowns in the VS Code status bar.
+2026-12-05T21:54:14.1Z,opdify.agentfolder,opdify,AgentFolder,0.5.3,Remote Codex sessions across projects and computers
+2026-12-05T21:55:22.32Z,simonesantoni.julia-themes-for-vscode,simonesantoni,Julia Themes,0.1.0,"Light and dark color themes in the four colors of the Julia logo, ported from julia-themes-for-emacs"
+2026-12-05T22:01:15.653Z,Artic-ia.artic-agent,Artic-ia,Artic,0.1.0,"Your AI coding partner in VS Code — write, plan, debug, and ship faster."
+2026-12-05T22:02:59.12Z,simonesantoni.leuven-for-vscode,simonesantoni,Leuven,0.1.0,"Fabrice Niessen's Emacs themes leuven and leuven-dark, ported to VS Code"
+2026-12-05T22:06:59.96Z,simonesantoni.ef-themes-for-vscode,simonesantoni,Ef Themes for VS Code,2.0.0,"All Ef Themes for VS Code, based on Protesilaos Stavrou's Emacs palettes."
+2026-12-05T22:07:46.847Z,saatpilot.botanical-synonyms,saatpilot,SaatPilot Botanical Synonyms,1.0.0,"Look up and replace botanical synonyms, accepted names and English common names of scientific plant names (Catalogue of Life, GBIF) right in the editor."
+2026-12-05T22:14:14.473Z,bc-al-tools.bc-al-analyzer,bc-al-tools,BC AL Analyzer,0.3.0,"Business Central AL: count Record variables, and make procedures easier to read, with a build check and one Undo."
