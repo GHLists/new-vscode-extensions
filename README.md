@@ -12,16 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 05:20 UTC
+## Latest list — 2026-12-05 06:18 UTC
 
-New extensions published between 2026-12-05 03:20 UTC and 2026-12-05 05:20 UTC.
+New extensions published between 2026-12-05 04:18 UTC and 2026-12-05 06:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T05-20-14-703284Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T06-18-40-510815Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 04:28:43 | [GuilberVieiraNeto.KaiStudio](https://marketplace.visualstudio.com/items?itemName=GuilberVieiraNeto.KaiStudio) | KaiStudio | 0.0.1 | A dark theme created for VS Code that combines Visual Studio's "Dark" theme wit… |
-| 2026-12-05 05:07:21 | [rexionmars.sakura-flower-theme](https://marketplace.visualstudio.com/items?itemName=rexionmars.sakura-flower-theme) | Sakura Flower | 0.7.3 | A neutral dark theme with pink, purple, coral, blue and cyan accents. |
+| 2026-12-05 05:17:43 | [mcdottok.dsh-coding-for-vscode](https://marketplace.visualstudio.com/items?itemName=mcdottok.dsh-coding-for-vscode) | DSH Coding For Vscode | 0.1.92 | Continue DSH Desktop sessions in VS Code, attach editor context, and review too… |
+| 2026-12-05 05:19:50 | [popovoleksandr.omarchy-theme-sync](https://marketplace.visualstudio.com/items?itemName=popovoleksandr.omarchy-theme-sync) | Omarchy Theme Sync | 0.1.0 | A color theme that follows your active Omarchy theme, live: switch themes in Om… |
+| 2026-12-05 05:42:32 | [Repotrace.repotrace](https://marketplace.visualstudio.com/items?itemName=Repotrace.repotrace) | RepoTrace | 0.4.1 | RepoTrace investigates GitHub issues, predicts skills, opens matching code, rec… |
+| 2026-12-05 05:59:04 | [PigonAI.echochat](https://marketplace.visualstudio.com/items?itemName=PigonAI.echochat) | EchoChat™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 05:59:28 | [PigonAI.echoadmin](https://marketplace.visualstudio.com/items?itemName=PigonAI.echoadmin) | EchoAdmin™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 05:59:49 | [PigonAI.echogames](https://marketplace.visualstudio.com/items?itemName=PigonAI.echogames) | EchoGames™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 06:00:18 | [PigonAI.echotools](https://marketplace.visualstudio.com/items?itemName=PigonAI.echotools) | EchoTools™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 06:00:37 | [PigonAI.echolearning](https://marketplace.visualstudio.com/items?itemName=PigonAI.echolearning) | EchoLearning™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 06:00:50 | [PigonAI.echolens](https://marketplace.visualstudio.com/items?itemName=PigonAI.echolens) | EchoLens™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 06:01:12 | [PigonAI.echoroute](https://marketplace.visualstudio.com/items?itemName=PigonAI.echoroute) | EchoRoute™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-05 06:02:14 | [diabolo-68.openedge-abl-database-manager](https://marketplace.visualstudio.com/items?itemName=diabolo-68.openedge-abl-database-manager) | OpenEdge ABL - Database Manager | 1.0.0 | Browse, query and edit Progress OpenEdge databases from VS Code — works locally… |
 
 ## Data source
 

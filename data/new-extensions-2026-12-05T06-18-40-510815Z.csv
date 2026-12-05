@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T05:17:43.967Z,mcdottok.dsh-coding-for-vscode,mcdottok,DSH Coding For Vscode,0.1.92,"Continue DSH Desktop sessions in VS Code, attach editor context, and review tool activity and file changes. Community-maintained."
+2026-12-05T05:19:50.153Z,popovoleksandr.omarchy-theme-sync,popovoleksandr,Omarchy Theme Sync,0.1.0,"A color theme that follows your active Omarchy theme, live: switch themes in Omarchy and the editor recolors with it."
+2026-12-05T05:42:32.78Z,Repotrace.repotrace,Repotrace,RepoTrace,0.4.1,"RepoTrace investigates GitHub issues, predicts skills, opens matching code, recommends collaborators, and tracks assignment decisions from a real VS Code sidebar."
+2026-12-05T05:59:04.283Z,PigonAI.echochat,PigonAI,EchoChat™,0.0.1,Coming soon from PiGON.
+2026-12-05T05:59:28.227Z,PigonAI.echoadmin,PigonAI,EchoAdmin™,0.0.1,Coming soon from PiGON.
+2026-12-05T05:59:49.66Z,PigonAI.echogames,PigonAI,EchoGames™,0.0.1,Coming soon from PiGON.
+2026-12-05T06:00:18.923Z,PigonAI.echotools,PigonAI,EchoTools™,0.0.1,Coming soon from PiGON.
+2026-12-05T06:00:37.283Z,PigonAI.echolearning,PigonAI,EchoLearning™,0.0.1,Coming soon from PiGON.
+2026-12-05T06:00:50.333Z,PigonAI.echolens,PigonAI,EchoLens™,0.0.1,Coming soon from PiGON.
+2026-12-05T06:01:12.297Z,PigonAI.echoroute,PigonAI,EchoRoute™,0.0.1,Coming soon from PiGON.
+2026-12-05T06:02:14.203Z,diabolo-68.openedge-abl-database-manager,diabolo-68,OpenEdge ABL - Database Manager,1.0.0,"Browse, query and edit Progress OpenEdge databases from VS Code — works locally, in Dev Containers and remotely. Uses the OpenEdge ABL extension project configuration."
