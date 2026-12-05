@@ -12,16 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:21 UTC
+## Latest list — 2026-12-05 05:20 UTC
 
-New extensions published between 2026-12-05 02:21 UTC and 2026-12-05 04:21 UTC.
+New extensions published between 2026-12-05 03:20 UTC and 2026-12-05 05:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T04-21-07-394785Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T05-20-14-703284Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 03:45:09 | [mayayai.allyk-vscode](https://marketplace.visualstudio.com/items?itemName=mayayai.allyk-vscode) | ALLYK for VS Code | 0.1.106 | ALLYK for VS Code: open your ALLYK workspace beside your code, add a selection… |
-| 2026-12-05 03:55:23 | [h1nseas0n.md2onenote](https://marketplace.visualstudio.com/items?itemName=h1nseas0n.md2onenote) | Markdown to OneNote (Rich Text) | 1.0.6 | Convert Markdown files, selections, or clipboard text into OneNote-optimized ri… |
+| 2026-12-05 04:28:43 | [GuilberVieiraNeto.KaiStudio](https://marketplace.visualstudio.com/items?itemName=GuilberVieiraNeto.KaiStudio) | KaiStudio | 0.0.1 | A dark theme created for VS Code that combines Visual Studio's "Dark" theme wit… |
+| 2026-12-05 05:07:21 | [rexionmars.sakura-flower-theme](https://marketplace.visualstudio.com/items?itemName=rexionmars.sakura-flower-theme) | Sakura Flower | 0.7.3 | A neutral dark theme with pink, purple, coral, blue and cyan accents. |
 
 ## Data source
 
