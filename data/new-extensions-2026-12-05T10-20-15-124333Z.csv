@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T09:31:46.98Z,hkle.market-monitor-vscode,hkle,Market Monitor,0.2.0,与 App 共用界面的行情监控：指数、美港股、历史走势、价格提醒和状态栏报价。
+2026-12-05T09:33:35.003Z,Nef-Language.nef,Nef-Language,nf — Nef Language,1.0.0,nf 语言支持：语法高亮、编译期错误提示、代码补全、悬停说明、转到定义、找引用、重命名与格式化文档，加上断点、单步、变量与内存视图的调试。
+2026-12-05T09:37:28.72Z,venky-1710.text-diff-checker,venky-1710,Text Diff Checker,0.1.1,"Compare two versions of text or files locally — line, word, and character-level diffing with a native VS Code look and feel."
+2026-12-05T09:47:14.813Z,oceancodex.wpsp-helper,oceancodex,WPSP Helper,0.4.5,"Gợi ý và điều hướng route WPSP (WordPress plugin framework) trong PHP và Blade, đọc từ .wpsp-routes.json."

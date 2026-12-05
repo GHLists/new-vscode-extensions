@@ -12,17 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 09:19 UTC
+## Latest list — 2026-12-05 10:20 UTC
 
-New extensions published between 2026-12-05 07:19 UTC and 2026-12-05 09:19 UTC.
+New extensions published between 2026-12-05 08:20 UTC and 2026-12-05 10:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T09-19-35-073289Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T10-20-15-124333Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 08:36:51 | [PineappleGeek.PineappleGeek-Freebuff-VSCode2](https://marketplace.visualstudio.com/items?itemName=PineappleGeek.PineappleGeek-Freebuff-VSCode2) | Freebuff for VS Code | 0.1.0 | Freebuff for VS Code |
-| 2026-12-05 09:02:47 | [jo-hemphill.ai-rate-limit-proxy](https://marketplace.visualstudio.com/items?itemName=jo-hemphill.ai-rate-limit-proxy) | AI Rate Limit Proxy | 0.1.0 | Wait for verified upstream rate limits and resume VS Code Chat streams. |
-| 2026-12-05 09:03:02 | [HemanthAdada.nyaxlor](https://marketplace.visualstudio.com/items?itemName=HemanthAdada.nyaxlor) | Nyaxlor | 1.0.1 | High-contrast midnight dark theme with neon cyan accents crafted by Hemanth Ada… |
+| 2026-12-05 09:31:46 | [hkle.market-monitor-vscode](https://marketplace.visualstudio.com/items?itemName=hkle.market-monitor-vscode) | Market Monitor | 0.2.0 | 与 App 共用界面的行情监控：指数、美港股、历史走势、价格提醒和状态栏报价。 |
+| 2026-12-05 09:33:35 | [Nef-Language.nef](https://marketplace.visualstudio.com/items?itemName=Nef-Language.nef) | nf — Nef Language | 1.0.0 | nf 语言支持：语法高亮、编译期错误提示、代码补全、悬停说明、转到定义、找引用、重命名与格式化文档，加上断点、单步、变量与内存视图的调试。 |
+| 2026-12-05 09:37:28 | [venky-1710.text-diff-checker](https://marketplace.visualstudio.com/items?itemName=venky-1710.text-diff-checker) | Text Diff Checker | 0.1.1 | Compare two versions of text or files locally — line, word, and character-level… |
+| 2026-12-05 09:47:14 | [oceancodex.wpsp-helper](https://marketplace.visualstudio.com/items?itemName=oceancodex.wpsp-helper) | WPSP Helper | 0.4.5 | Gợi ý và điều hướng route WPSP (WordPress plugin framework) trong PHP và Blade,… |
 
 ## Data source
 
