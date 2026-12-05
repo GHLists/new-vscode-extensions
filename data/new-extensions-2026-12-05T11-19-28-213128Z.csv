@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T10:22:59.057Z,vacuumprompts.vacuumprompts,vacuumprompts,VacuumPrompts,0.2.0,"Free AI token reducer for GitHub Copilot, Codex and ChatGPT"
+2026-12-05T10:28:43.4Z,ronny2021.dsh-studio-for-vscode,ronny2021,DSH Studio,0.1.1,dsh-studio-for-vscode：在 VS Code 里运行 DSH，并在编辑器与 DSH 之间传递文件引用（macOS / Windows / Linux 同一份 .vsix）。非官方社区项目，与 DeepSeek 无隶属关系。
+2026-12-05T10:38:06.407Z,DeepakOjha111.ai-credits-saver,DeepakOjha111,Prompt Engineer for Coder,0.0.2,A focused workspace for turning short instructions into richer prompts
+2026-12-05T10:49:13.317Z,nagi-sql.nagi-sql,nagi-sql,nagi SQL,0.1.0,SQL Language Server
+2026-12-05T10:49:29.483Z,vlrmprjct.sot-for-arduino,vlrmprjct,SoT for Arduino,0.3.0,"Arduino in VS Code without the IDE: compile, upload, serial monitor, boards and libraries on arduino-cli, all in one portable folder."
+2026-12-05T10:53:58.6Z,schishti.nb-heading-fold,schishti,Notebook Heading Fold,0.3.0,"Fold every ## or ### section of a Jupyter notebook in one click, and browse its headings in an outline tree."
+2026-12-05T11:02:51.917Z,RahulChaube.blyx-backorder-fill,RahulChaube,Backorder Fill for Blyx,0.3.0,Release a backordered line only after cumulative inbound receipts satisfy its shortage.
+2026-12-05T11:02:53.977Z,RahulChaube.blyx-breaker-probe,RahulChaube,Breaker Probe for Blyx,0.3.0,Open a circuit after a configured number of consecutive failures and admit a single recovery probe.
+2026-12-05T11:02:55.853Z,RahulChaube.blyx-canary-traffic,RahulChaube,Canary Traffic for Blyx,0.3.1,Gate ordered traffic increases on the health of the current rollout percentage.
+2026-12-05T11:02:57.757Z,RahulChaube.blyx-cart-reserve,RahulChaube,Cart Reserve for Blyx,0.3.0,"Reserve a fixed cart quantity, release unneeded units and commit the exact remainder."
+2026-12-05T11:02:59.95Z,RahulChaube.blyx-chapter-lock,RahulChaube,Chapter Lock for Blyx,0.2.0,Prevent a book export from racing a new chapter edit by sealing a numbered manuscript snapshot.
+2026-12-05T11:03:01.973Z,RahulChaube.blyx-charge-session,RahulChaube,Charge Session for Blyx,0.2.0,"Schedule a battery charging session to a target percentage with pause, resume and completion."
+2026-12-05T11:10:04.117Z,GolyadkinMaksim.java-focus-light,GolyadkinMaksim,Java Focus Light,1.0.0,A minimalist light theme designed for relaxed and focused programming.
