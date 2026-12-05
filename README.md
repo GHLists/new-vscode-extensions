@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 23:21 UTC
+## Latest list — 2026-12-05 00:21 UTC
 
-New extensions published between 2026-12-04 21:21 UTC and 2026-12-04 23:21 UTC.
+New extensions published between 2026-12-04 22:21 UTC and 2026-12-05 00:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-04T23-21-09-589245Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T00-21-14-077319Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 22:18:05 | [jwlei.projects-start-page](https://marketplace.visualstudio.com/items?itemName=jwlei.projects-start-page) | Projects Start Page | 0.1.0 | A start page and welcome screen for VS Code: your projects folder as a tree nex… |
-| 2026-12-04 22:30:02 | [sprajs.plumb](https://marketplace.visualstudio.com/items?itemName=sprajs.plumb) | Plumb | 0.1.0 | Language support for Plumb, the formal verification language for physics |
-| 2026-12-04 22:31:23 | [GlitchMuseum.glitchmuseum-vscode](https://marketplace.visualstudio.com/items?itemName=GlitchMuseum.glitchmuseum-vscode) | GlitchMuseum | 0.3.0 | Validate GlitchSpec contracts and inspect offline regression results. |
-| 2026-12-04 22:40:29 | [ThalesoMilas.scriptedreview](https://marketplace.visualstudio.com/items?itemName=ThalesoMilas.scriptedreview) | ScriptedReview | 1.6.4 | Let your Copilot agent walk you through a pull request: guided diff tour, inlin… |
-| 2026-12-04 22:49:19 | [FlentemBV.ssh-organizer](https://marketplace.visualstudio.com/items?itemName=FlentemBV.ssh-organizer) | SSH Organizer | 0.1.0 | Organize Remote - SSH hosts into groups, favorites and remote folders, with opt… |
+| 2026-12-04 23:44:10 | [luizcmarin.v-dev](https://marketplace.visualstudio.com/items?itemName=luizcmarin.v-dev) | VDev | 1.0.0 | A complete V development environment for VS Code, driven by the V compiler itse… |
+| 2026-12-04 23:49:33 | [gordotrabaqi.promptcrate](https://marketplace.visualstudio.com/items?itemName=gordotrabaqi.promptcrate) | PromptCrate — Local AI Prompt Library | 0.1.0 | A version-controlled prompt library for your team, with variables and one-click… |
+| 2026-12-05 00:13:25 | [fleitao.s7-awl-tool](https://marketplace.visualstudio.com/items?itemName=fleitao.s7-awl-tool) | S7-AWL-Tool | 0.4.0 | Offline catalog and AWL source exporter for Siemens STEP 7 Classic (.zip archiv… |
 
 ## Data source
 
