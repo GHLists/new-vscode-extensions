@@ -12,23 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 16:21 UTC
+## Latest list — 2026-12-05 17:19 UTC
 
-New extensions published between 2026-12-05 14:21 UTC and 2026-12-05 16:21 UTC.
+New extensions published between 2026-12-05 15:19 UTC and 2026-12-05 17:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T16-21-47-306715Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T17-19-51-19431Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 15:12:37 | [xiaym13.idea-midea-git](https://marketplace.visualstudio.com/items?itemName=xiaym13.idea-midea-git) | Idea Midea Git | 0.0.1 | IDEA-style Commit, Git Log, editable diff and three-way merge for VS Code. |
-| 2026-12-05 15:17:13 | [SajjadHossain19397.free-code](https://marketplace.visualstudio.com/items?itemName=SajjadHossain19397.free-code) | Free Code | 0.1.0 | Provider-independent coding agent for VS Code with local-first inference, expli… |
-| 2026-12-05 15:28:34 | [ash707987.envcheck-dotenv-audit-ash707987](https://marketplace.visualstudio.com/items?itemName=ash707987.envcheck-dotenv-audit-ash707987) | EnvCheck Dotenv Audit by Ash707987 | 0.1.0 | Find missing, blank, duplicate, and placeholder environment variables before ru… |
-| 2026-12-05 15:33:50 | [CodewinBZN.winasm65-nes-graphics-workbench](https://marketplace.visualstudio.com/items?itemName=CodewinBZN.winasm65-nes-graphics-workbench) | WinASM65 NES Graphics Workbench by Code… | 0.2.1 | Draw NES graphics for WinASM65 projects: tile sets (.chr), palettes, screens an… |
-| 2026-12-05 15:42:14 | [Radhemugdal.switchboard-claude-code](https://marketplace.visualstudio.com/items?itemName=Radhemugdal.switchboard-claude-code) | Switchboard: Account Switcher for Claud… | 1.0.0 | Sign in to several Claude Code accounts and switch between them in one click. S… |
-| 2026-12-05 15:46:59 | [AjayRana.repo-signal-control](https://marketplace.visualstudio.com/items?itemName=AjayRana.repo-signal-control) | Repo Signal Control | 1.0.0 | Metadata-only control theme (no executable code). Normal https repository. |
-| 2026-12-05 15:48:04 | [AjayRana.repo-signal-test](https://marketplace.visualstudio.com/items?itemName=AjayRana.repo-signal-test) | Repo Signal Test | 1.0.0 | Metadata-only test theme (no executable code). Authorized MSRC P0-1 input-prese… |
-| 2026-12-05 15:48:18 | [debuggy-team.debuggy](https://marketplace.visualstudio.com/items?itemName=debuggy-team.debuggy) | debuggy | 0.0.1 | A debugging tutor with progressive hints, saved sessions, and a personal activi… |
-| 2026-12-05 15:57:05 | [JosefFriedrich.pgn-website-helper](https://marketplace.visualstudio.com/items?itemName=JosefFriedrich.pgn-website-helper) | PGN Website Helper | 0.1.0 | Some helper commands to build the website of the Pirckheimer-Gymnasium. |
+| 2026-12-05 16:20:38 | [k0in.justlang](https://marketplace.visualstudio.com/items?itemName=k0in.justlang) | Justfile: Recipes, LSP and Syntax | 0.10.10 | Justfile syntax support for Visual Studio Code with a bundled WebAssembly langu… |
+| 2026-12-05 16:32:31 | [LakesideDigital.log-viewer-highlighter](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.log-viewer-highlighter) | Log Viewer & Log File Highlighter: Tail… | 1.0.0 | View and highlight log files with colors for every log level. Tail and follow l… |
+| 2026-12-05 16:39:23 | [TopMarksDevelopment.top-marks-nuget-package-manager](https://marketplace.visualstudio.com/items?itemName=TopMarksDevelopment.top-marks-nuget-package-manager) | Top Marks NuGet Package Manager | 0.1.0 | Manage NuGet packages across every .NET project in your VS Code workspace. |
+| 2026-12-05 16:39:25 | [TopMarksDevelopment.top-marks-python-package-manager](https://marketplace.visualstudio.com/items?itemName=TopMarksDevelopment.top-marks-python-package-manager) | Top Marks Python Package Manager | 0.1.0 | Browse, install, update, remove and consolidate the Python dependencies of ever… |
+| 2026-12-05 16:42:10 | [SuryaPerumalJeyapandi.mobile-live](https://marketplace.visualstudio.com/items?itemName=SuryaPerumalJeyapandi.mobile-live) | Mobile Live | 0.1.0 | One-click mobile QR server with live reload, instant public tunnel, and built-i… |
+| 2026-12-05 16:45:52 | [txvish.devsill](https://marketplace.visualstudio.com/items?itemName=txvish.devsill) | Devsill | 0.4.0 | Searchable offline utilities, editor tools, local workspace inspection, Git, HT… |
+| 2026-12-05 16:48:19 | [fileveda.branch-radar](https://marketplace.visualstudio.com/items?itemName=fileveda.branch-radar) | Branch Radar | 1.0.0 | Visual dashboard of git branch status: what is merged where, ahead/behind, stal… |
+| 2026-12-05 16:54:25 | [Shinkai.note-workbench-s](https://marketplace.visualstudio.com/items?itemName=Shinkai.note-workbench-s) | Note Workbench S | 1.0.0 | A Markdown notebook for VS Code. Notes are stored in the extension's global sto… |
+| 2026-12-05 16:57:43 | [devstash.stackfizz-php](https://marketplace.visualstudio.com/items?itemName=devstash.stackfizz-php) | Stackfizz PHP Server: One-Click PHP Sit… | 0.0.1 | Run any PHP project in one click at http://<folder>.localhost. No need for XAMP… |
 
 ## Data source
 
