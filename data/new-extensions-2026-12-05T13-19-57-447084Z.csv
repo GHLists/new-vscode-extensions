@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T12:17:16.13Z,TemmiePratt.vschat-host-sync,TemmiePratt,VSChat Host Sync,0.1.0,Local multi-host VS Code chat session synchronization and compressed bundle archive for Remote-SSH and multi-entry workspaces.
+2026-12-05T12:22:51.937Z,cloomf.unerty-white-ecosystem,cloomf,.unerty,1.2.0,.unerty Language Programming
+2026-12-05T12:25:19.443Z,Yazwh0.bitmagic-x16documentation,Yazwh0,BitMagic X16 Documentation,0.1.1,"The Commander X16 Programmer's Reference Guide inside VS Code: read it, search it, and look up KERNAL routines, BASIC keywords, VERA registers and 65C02 instructions from the editor."
+2026-12-05T12:29:41.937Z,ExplorerQwQ.luadraw-intellisense,ExplorerQwQ,LuaDraw IntelliSense,1.0.0,"LuaDraw 3.7 editing support for LaTeX: completion, documentation, signature help and diagnostics."
+2026-12-05T12:51:43.267Z,funnydude.midnight-hangul,funnydude,Midnight Hangul — 다크 테마 & 한국어 마크다운 스니펫,1.0.0,"눈이 편한 미드나잇 다크 테마와 한국어 블로그·문서 작성용 마크다운 스니펫 25종을 한 패키지로. 색 대비를 낮춰 밤에도 편하고, 스니펫은 한글 트리거로 바로 부릅니다."
+2026-12-05T12:59:40.503Z,PawelPajor.dots-viewer,PawelPajor,DOTS Viewer,0.1.0,Preview of DOTS streams
+2026-12-05T13:04:03.183Z,PeterKo.quote-bridge,PeterKo,快速註解,0.1.0,"Annotate code, LaTeX, and PDFs in VS Code with SyncTeX jump, linked trails, nested folders, customizable AI prompt packaging, and universal AI auto-annotations."
+2026-12-05T13:10:50.567Z,vdevai.vdevai,vdevai,VdevAI,1.0.0,"Non-stop AI coding agent with automatic key rotation, Project Intelligence & cloud plans."

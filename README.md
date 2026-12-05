@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 12:21 UTC
+## Latest list — 2026-12-05 13:19 UTC
 
-New extensions published between 2026-12-05 10:21 UTC and 2026-12-05 12:21 UTC.
+New extensions published between 2026-12-05 11:19 UTC and 2026-12-05 13:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T12-21-54-075669Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T13-19-57-447084Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 11:14:19 | [mhungo.orcal-projects](https://marketplace.visualstudio.com/items?itemName=mhungo.orcal-projects) | Orcal Projects | 0.8.1 | Switch between local VS Code projects, their files, and native terminal tabs. |
-| 2026-12-05 11:17:22 | [CodewinBZN.winasm65](https://marketplace.visualstudio.com/items?itemName=CodewinBZN.winasm65) | WinASM65 | 0.4.3 | 6502 assembly for WinASM65 projects: build, debug in any emulator with a WinASM… |
-| 2026-12-05 11:17:58 | [gmm.gmm-caddy-vscode](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-caddy-vscode) | Caddyfile (GMM) | 0.1.0 | Caddyfile support with a real language server: directives, global options and m… |
-| 2026-12-05 11:22:50 | [twometer.vs-code-ansible-vault](https://marketplace.visualstudio.com/items?itemName=twometer.vs-code-ansible-vault) | VS Code Ansible Vault | 0.1.0 | Transparently encrypt and decrypt Ansible Vault files |
-| 2026-12-05 11:32:55 | [ThalesoMilas.pairs](https://marketplace.visualstudio.com/items?itemName=ThalesoMilas.pairs) | PAiRS | 0.28.4 | Code-graph index for AI coding agents: symbol search, call graphs, blast-radius… |
-| 2026-12-05 11:34:20 | [LECORREAntoine.local-ai-pair](https://marketplace.visualstudio.com/items?itemName=LECORREAntoine.local-ai-pair) | Local AI Pair | 0.1.0 | Relecture à la volée, commentaires et génération de tests avec un modèle IA loc… |
-| 2026-12-05 11:43:34 | [CodewinBZN.winasm65-graphics-designer](https://marketplace.visualstudio.com/items?itemName=CodewinBZN.winasm65-graphics-designer) | WinASM65 NES Graphics Workbench | 0.2.0 | Draw NES graphics for WinASM65 projects: tile sets (.chr), palettes, screens an… |
-| 2026-12-05 11:47:56 | [voxshaheen-technologies.shaheenpilot-ai](https://marketplace.visualstudio.com/items?itemName=voxshaheen-technologies.shaheenpilot-ai) | ShaheenPilot AI | 0.0.1 | ShaheenPilot AI — Groq-powered AI coding agent with workspace tools, vision upl… |
-| 2026-12-05 11:56:03 | [seta-international.workverity-kb](https://marketplace.visualstudio.com/items?itemName=seta-international.workverity-kb) | WorkVerity KB | 0.6.1 | Cài plugin Claude Code "workverity": build project knowledge và hướng dẫn Under… |
-| 2026-12-05 11:59:09 | [noxora.noxora](https://marketplace.visualstudio.com/items?itemName=noxora.noxora) | Noxora | 0.1.3 | A premium deep black theme for Visual Studio Code featuring Crimson Ice syntax… |
+| 2026-12-05 12:17:16 | [TemmiePratt.vschat-host-sync](https://marketplace.visualstudio.com/items?itemName=TemmiePratt.vschat-host-sync) | VSChat Host Sync | 0.1.0 | Local multi-host VS Code chat session synchronization and compressed bundle arc… |
+| 2026-12-05 12:22:51 | [cloomf.unerty-white-ecosystem](https://marketplace.visualstudio.com/items?itemName=cloomf.unerty-white-ecosystem) | .unerty | 1.2.0 | .unerty Language Programming |
+| 2026-12-05 12:25:19 | [Yazwh0.bitmagic-x16documentation](https://marketplace.visualstudio.com/items?itemName=Yazwh0.bitmagic-x16documentation) | BitMagic X16 Documentation | 0.1.1 | The Commander X16 Programmer's Reference Guide inside VS Code: read it, search… |
+| 2026-12-05 12:29:41 | [ExplorerQwQ.luadraw-intellisense](https://marketplace.visualstudio.com/items?itemName=ExplorerQwQ.luadraw-intellisense) | LuaDraw IntelliSense | 1.0.0 | LuaDraw 3.7 editing support for LaTeX: completion, documentation, signature hel… |
+| 2026-12-05 12:51:43 | [funnydude.midnight-hangul](https://marketplace.visualstudio.com/items?itemName=funnydude.midnight-hangul) | Midnight Hangul — 다크 테마 & 한국어 마크다운 스니펫 | 1.0.0 | 눈이 편한 미드나잇 다크 테마와 한국어 블로그·문서 작성용 마크다운 스니펫 25종을 한 패키지로. 색 대비를 낮춰 밤에도 편하고, 스니펫은 한… |
+| 2026-12-05 12:59:40 | [PawelPajor.dots-viewer](https://marketplace.visualstudio.com/items?itemName=PawelPajor.dots-viewer) | DOTS Viewer | 0.1.0 | Preview of DOTS streams |
+| 2026-12-05 13:04:03 | [PeterKo.quote-bridge](https://marketplace.visualstudio.com/items?itemName=PeterKo.quote-bridge) | 快速註解 | 0.1.0 | Annotate code, LaTeX, and PDFs in VS Code with SyncTeX jump, linked trails, nes… |
+| 2026-12-05 13:10:50 | [vdevai.vdevai](https://marketplace.visualstudio.com/items?itemName=vdevai.vdevai) | VdevAI | 1.0.0 | Non-stop AI coding agent with automatic key rotation, Project Intelligence & cl… |
 
 ## Data source
 
