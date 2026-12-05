@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T06:15:27.713Z,adventural.vsmoba,adventural,VSMoba,0.6.0,VSMoba — MobaXterm-style SSH/SFTP and split terminal workspace for VS Code.
+2026-12-05T06:27:29.733Z,mikieg.rftoolbench,mikieg,RF Toolbench,1.0.0,"RF analysis inside VS Code: IQ recordings as a zoomable waterfall + spectrum with playback, measurements, markers, spectrum masks and signal extraction to SigMF."
+2026-12-05T06:45:19.257Z,rishabhtripathi.autodoc-vscode,rishabhtripathi,AutoDoc: Ask Your Codebase,0.1.1,"Chat with your codebase using a local, private RAG pipeline (tree-sitter + ChromaDB + LLaMA on ONNX Runtime). No code leaves your machine."
