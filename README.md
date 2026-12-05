@@ -12,18 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 18:19 UTC
+## Latest list — 2026-12-05 19:21 UTC
 
-New extensions published between 2026-12-05 16:19 UTC and 2026-12-05 18:19 UTC.
+New extensions published between 2026-12-05 17:21 UTC and 2026-12-05 19:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T18-19-21-877901Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T19-21-52-1284Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 17:22:31 | [peter-nicolai-alexis-kyaw.tom-ai-extension](https://marketplace.visualstudio.com/items?itemName=peter-nicolai-alexis-kyaw.tom-ai-extension) | @Tom | 0.2.0 | AI-powered workspace automation with Anthropic, Local LLM, and AI Chat integrat… |
-| 2026-12-05 17:28:52 | [PederMunksgaard.x-polio](https://marketplace.visualstudio.com/items?itemName=PederMunksgaard.x-polio) | AdvPL/TLPP Compiler (X-Polio) | 5.0.0 | Syntax highlighting, compiler commands, keybindings and a real debugger (breakp… |
-| 2026-12-05 17:43:15 | [cryogenic.python-latex-docstring-renderer](https://marketplace.visualstudio.com/items?itemName=cryogenic.python-latex-docstring-renderer) | Python LaTeX Docstring Renderer | 1.0.0 | Renders LaTeX for Python docstrings in hover tooltips |
-| 2026-12-05 18:03:09 | [tejas-talole.bug-detective-ai](https://marketplace.visualstudio.com/items?itemName=tejas-talole.bug-detective-ai) | Bug Detective AI | 1.0.0 | Groq-powered AI coding assistant for VS Code |
+| 2026-12-05 18:14:50 | [venky-1710.text-diff-check](https://marketplace.visualstudio.com/items?itemName=venky-1710.text-diff-check) | Text Diff Check | 0.1.3 | Compare two versions of text or files locally — line, word, and character-level… |
+| 2026-12-05 18:16:00 | [pipeline-designer.metal-for-vscode-revised](https://marketplace.visualstudio.com/items?itemName=pipeline-designer.metal-for-vscode-revised) | Metal for VS Code Revised | 1.1.0 | Modern syntax highlighting, language support, and live xcrun metal compiler dia… |
+| 2026-12-05 18:45:05 | [jaktestowac-pl.e2e-test-runner](https://marketplace.visualstudio.com/items?itemName=jaktestowac-pl.e2e-test-runner) | e2e Test Runner for VS Code | 0.5.0 | Run and debug e2e tests from the VS Code Testing view. |
+| 2026-12-05 18:55:58 | [RossellForge.configward](https://marketplace.visualstudio.com/items?itemName=RossellForge.configward) | ConfigWard | 0.1.0 | Local, read-only diagnostics for selected AI agent instructions and MCP JSON co… |
+| 2026-12-05 18:57:44 | [Axiotech.forge-cloud](https://marketplace.visualstudio.com/items?itemName=Axiotech.forge-cloud) | Forge Cloud | 0.1.1 | Sign in to Forge Cloud, watch deploy status, follow logs, deploy, restart, roll… |
+| 2026-12-05 19:05:38 | [diffsmith.diffsmith-git](https://marketplace.visualstudio.com/items?itemName=diffsmith.diffsmith-git) | Diffsmith Git | 0.1.1 | Fast standalone Git commit history, file & line history, inline & gutter Git bl… |
+| 2026-12-05 19:06:19 | [ghostcoder-qa.ghostcoder-for-qa](https://marketplace.visualstudio.com/items?itemName=ghostcoder-qa.ghostcoder-for-qa) | GhostCoder for QA | 1.0.0 | AI ghost-text for test automation: writes Playwright tests with dummy locators,… |
+| 2026-12-05 19:06:32 | [nexodfx.nexo-dfx](https://marketplace.visualstudio.com/items?itemName=nexodfx.nexo-dfx) | Nexo DFX | 0.15.1 | Lenguaje, servidor de lenguaje, depurador y explorador de datos para páginas DF… |
 
 ## Data source
 

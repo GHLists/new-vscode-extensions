@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T18:14:50.117Z,venky-1710.text-diff-check,venky-1710,Text Diff Check,0.1.3,"Compare two versions of text or files locally — line, word, and character-level diffing with a native VS Code look and feel."
+2026-12-05T18:16:00.8Z,pipeline-designer.metal-for-vscode-revised,pipeline-designer,Metal for VS Code Revised,1.1.0,"Modern syntax highlighting, language support, and live xcrun metal compiler diagnostics for Apple Metal Shading Language (MSL 1.0–4.1, C++17, Ray Tracing, Mesh Shaders, Tensors & MPP)."
+2026-12-05T18:45:05.88Z,jaktestowac-pl.e2e-test-runner,jaktestowac-pl,e2e Test Runner for VS Code,0.5.0,Run and debug e2e tests from the VS Code Testing view.
+2026-12-05T18:55:58.607Z,RossellForge.configward,RossellForge,ConfigWard,0.1.0,"Local, read-only diagnostics for selected AI agent instructions and MCP JSON configurations."
+2026-12-05T18:57:44.03Z,Axiotech.forge-cloud,Axiotech,Forge Cloud,0.1.1,"Sign in to Forge Cloud, watch deploy status, follow logs, deploy, restart, roll back and check readiness from VS Code or Cursor."
+2026-12-05T19:05:38.757Z,diffsmith.diffsmith-git,diffsmith,Diffsmith Git,0.1.1,"Fast standalone Git commit history, file & line history, inline & gutter Git blame, branch comparison, stashes, history pickaxe search, and built-in JetBrains-style 3-way conflict resolver for VS Code and Cursor."
+2026-12-05T19:06:19.743Z,ghostcoder-qa.ghostcoder-for-qa,ghostcoder-qa,GhostCoder for QA,1.0.0,"AI ghost-text for test automation: writes Playwright tests with dummy locators, captures real locators from the browser and source code (with your permission), adds plain-English test cases, and sets up Excel data-driven tests. Works with a local Ollama model or any OpenAI-compatible API."
+2026-12-05T19:06:32.287Z,nexodfx.nexo-dfx,nexodfx,Nexo DFX,0.15.1,"Lenguaje, servidor de lenguaje, depurador y explorador de datos para páginas DFX y programas PRG de Nexo Framework."
