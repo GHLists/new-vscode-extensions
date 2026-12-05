@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T13:16:54.93Z,ShunsukeF.hyogi,ShunsukeF,Hyogi - Autonomous AI Council,0.1.0,Autonomous cross-model council and circuit breaker that AI coding agents invoke when stuck in fix loops or architectural forks.
+2026-12-05T13:19:26.443Z,alexnguyen.es7-react-native-tool-alex-tips,alexnguyen,ES7+ React Native Tool Alex Tips,1.0.0,"ES7+ React, React Native, Redux Toolkit & TypeScript code snippets and productivity tips for rapid mobile development."
+2026-12-05T13:26:41.933Z,lumalang.luma-lang,lumalang,Luma (luma-lang.com),0.2.0,"The Luma language: highlighting, and errors as you type, hover, go to definition, completion and rename with luma lsp"
+2026-12-05T13:27:02.62Z,codzee.codzee-vscode,codzee,Codzee,0.1.0,"AI code review of your local changes before you push: findings in the editor, with fixes you can apply."
+2026-12-05T13:34:44.207Z,zvena.zvena,zvena,Zvena,1.0.0,"AI chat sessions as atoms in a moving world, on top of Claude Code."
+2026-12-05T13:40:05.207Z,lumantir.vscode-lumantir,lumantir,Lumantir,0.1.0,"The whole world, live, in your status bar: risk from 1 to 5, live numbers, regions, forecasts and today's briefing."
+2026-12-05T13:40:10.03Z,ShunsukeF.ja-biz-lint,ShunsukeF,JA Biz Lint - Business Japanese Readability,0.1.0,"Local readability diagnostics for Japanese business documents, with VS Code feedback and an MCP tool for agent self-repair."
+2026-12-05T13:41:31.093Z,FilsingerMarke.gta-6-theme-public,FilsingerMarke,Gta-6 Theme Public,0.3.1,Public Grand Theft Auto VI Theme for Visual Studio Code. 🌴
+2026-12-05T13:43:05.12Z,MohammadKhalidAnwar.instructions-explorer,MohammadKhalidAnwar,Instructions Explorer & Linter,0.0.3,Explore predicted Copilot instruction scopes and lint workspace instruction files locally.
+2026-12-05T13:51:40.667Z,LECORREAntoine.my-own-ai-assistant,LECORREAntoine,My own AI assistant,0.1.0,"Relecture et explication du code à la volée, commentaires et génération de tests avec un modèle IA local (Ollama, LM Studio, llama.cpp…) ou n'importe quelle API compatible OpenAI."
+2026-12-05T13:59:28.443Z,pat-lang.pat-language,pat-lang,pat language,0.7.3,"Syntax highlighting, patfmt formatting and the pat language server (diagnostics, hover, go to definition) for .pat files"
+2026-12-05T14:02:52.593Z,AkihiroYAGASAKI.ontology-driven-development,AkihiroYAGASAKI,Ontology-Driven Development,0.7.3,"Build an ontology from requirements and let it drive development: Object Ontology diagrams, validation and AI agent exports, plus OWL, RDF, RDFS and SKOS visualization."
