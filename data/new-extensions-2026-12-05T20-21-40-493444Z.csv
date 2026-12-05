@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T19:17:55.8Z,krasl.krasl-vscode,krasl,Krasl,0.2.0,"Krasl language support: IntelliSense with type inference, references and rename, diagnostics, formatting, and highlighting, including embedded Python, R, Lua, JavaScript and TypeScript"
+2026-12-05T19:54:12.073Z,rubynovadev-tools.moonbridge-vscode,rubynovadev-tools,moonbridge-vscode,0.0.1,"A DAP bridge and debugger for Lua, written in Rust."
+2026-12-05T20:10:32.037Z,BenSmida.ai-token-pulse,BenSmida,"AI Token Usage — Local Claude, Codex & Gemini Tracker",1.0.0,"100% local, zero-network, privacy-first tracker for daily, weekly, and monthly AI token usage across Claude Code, OpenAI Codex CLI, Gemini CLI, and custom tools—with built-in project architecture attribution."
