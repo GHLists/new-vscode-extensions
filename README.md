@@ -12,16 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 01:21 UTC
+## Latest list — 2026-12-05 02:21 UTC
 
-New extensions published between 2026-12-04 23:21 UTC and 2026-12-05 01:21 UTC.
+New extensions published between 2026-12-05 00:21 UTC and 2026-12-05 02:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T01-21-28-202632Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T02-21-09-070517Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 01:01:48 | [tsilvas1712.ntsistemas-theme](https://marketplace.visualstudio.com/items?itemName=tsilvas1712.ntsistemas-theme) | NT Sistemas Theme | 1.0.0 | Tema dark baseado na identidade visual da NT Sistemas: slate profundo + indigo,… |
-| 2026-12-05 01:14:07 | [JMRibault-Perso.ets-debug-bridge](https://marketplace.visualstudio.com/items?itemName=JMRibault-Perso.ets-debug-bridge) | Phar Lap ETS Debugger | 0.2.2 | Source debugging for Phar Lap ETS targets using locally installed vendor DLLs. |
+| 2026-12-05 01:17:06 | [Zero2Webmaster.project-chat](https://marketplace.visualstudio.com/items?itemName=Zero2Webmaster.project-chat) | Z2W Project Chat | 1.10.0 | Each project opens straight into its own Claude Code chat: a project list on Cm… |
+| 2026-12-05 01:22:58 | [gonzaloguevara.hide-clean-repos](https://marketplace.visualstudio.com/items?itemName=gonzaloguevara.hide-clean-repos) | Hide Clean Repositories | 0.0.1 | Source Control shows only the Git repositories that have changes. |
+| 2026-12-05 01:26:44 | [diegotek.clang-config-editor](https://marketplace.visualstudio.com/items?itemName=diegotek.clang-config-editor) | Clang Config Editor | 0.1.0 | Visual editor for .clang-format, .clangd and .clang-tidy files, with a live cla… |
+| 2026-12-05 01:33:58 | [inshomepgup.vscode-worktree-runner](https://marketplace.visualstudio.com/items?itemName=inshomepgup.vscode-worktree-runner) | Git Worktree Script Runner | 0.1.2 | Auto-discover Git worktrees, detect npm/pnpm/yarn/bun/deno, and run package.jso… |
+| 2026-12-05 02:01:10 | [tsilvas1712.bancada](https://marketplace.visualstudio.com/items?itemName=tsilvas1712.bancada) | Bancada — Database Manager | 0.1.0 | Database client for MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, MongoDB and… |
 
 ## Data source
 

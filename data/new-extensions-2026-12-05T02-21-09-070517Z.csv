@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T01:17:06.657Z,Zero2Webmaster.project-chat,Zero2Webmaster,Z2W Project Chat,1.10.0,"Each project opens straight into its own Claude Code chat: a project list on Cmd+Shift+N, windows tiled side by side, and a colored dot showing which chat needs you."
+2026-12-05T01:22:58.243Z,gonzaloguevara.hide-clean-repos,gonzaloguevara,Hide Clean Repositories,0.0.1,Source Control shows only the Git repositories that have changes.
+2026-12-05T01:26:44.03Z,diegotek.clang-config-editor,diegotek,Clang Config Editor,0.1.0,"Visual editor for .clang-format, .clangd and .clang-tidy files, with a live clang-format preview."
+2026-12-05T01:33:58.373Z,inshomepgup.vscode-worktree-runner,inshomepgup,Git Worktree Script Runner,0.1.2,"Auto-discover Git worktrees, detect npm/pnpm/yarn/bun/deno, and run package.json scripts in dedicated terminals."
+2026-12-05T02:01:10.767Z,tsilvas1712.bancada,tsilvas1712,Bancada — Database Manager,0.1.0,"Database client for MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, MongoDB and Redis, with connections saved per project. Gerenciador de bancos de dados com conexões por projeto."
