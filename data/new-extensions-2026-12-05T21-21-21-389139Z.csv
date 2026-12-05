@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-05T20:17:42.163Z,slopsensei.slop-sensei,slopsensei,Slop Sensei — Learn the Code Your AI Wrote,0.5.1,"Learn the code your AI agent wrote: Slop Sensei opens each file, types each class and method, and explains it out loud like a teacher. Pause, seek and change speed like a video."
+2026-12-05T20:18:03.11Z,lordcat.clawLanguage,lordcat,Claw,0.1.0,Language support for Claw.
+2026-12-05T20:20:50.167Z,G-IoT.drakon-flowcharts,G-IoT,DRAKON Flowcharts,0.3.0,View and edit DRAKON flowcharts stored in .drakon files (DrakonHub format)
+2026-12-05T20:28:50.19Z,ghimireaacs.mocha-markdown-preview,ghimireaacs,Mocha Markdown Preview,1.0.0,"Obsidian-inspired dark Markdown preview using the Catppuccin Mocha palette, with callouts, task lists and ==highlights==. Unofficial."
+2026-12-05T20:32:29.413Z,ASSERT-PC.agent-visualizer-for-claude-code,ASSERT-PC,Agent Visualizer for Claude Code,0.5.1,"Live view of what Claude Code is doing: steps, tool calls, subagents and tokens, read from its local session logs. Community extension, not an official Anthropic product."
+2026-12-05T20:37:16.2Z,hellsparadise.tao-balance,hellsparadise,Tao Balance,0.1.4,"Focus timer, tasks, and insights inspired by the Tao of Hell’s Paradise: Jigokuraku."
+2026-12-05T20:37:27.127Z,gmm.gmm-traefik-vscode,gmm,Traefik Config (GMM),0.1.0,"Traefik v2.11 and v3 configuration intelligence for static files, file-provider routing, Docker/Compose labels and Kubernetes CRDs."
+2026-12-05T20:49:19.573Z,luba-houfek.djvu-viewer,luba-houfek,DjVu Viewer,1.0.4,"View DjVu (.djvu, .djv) documents directly in VS Code — no external programs needed."
+2026-12-05T21:03:13.81Z,noxora.prompt-ninja,noxora,Prompt Ninja,0.2.0,"Turn rough notes, in any language, into clear prompts for Claude Code, Copilot and other AI agents, and clean commit messages."
