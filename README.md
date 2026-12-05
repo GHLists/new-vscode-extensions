@@ -12,17 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 00:21 UTC
+## Latest list — 2026-12-05 01:21 UTC
 
-New extensions published between 2026-12-04 22:21 UTC and 2026-12-05 00:21 UTC.
+New extensions published between 2026-12-04 23:21 UTC and 2026-12-05 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T00-21-14-077319Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T01-21-28-202632Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-04 23:44:10 | [luizcmarin.v-dev](https://marketplace.visualstudio.com/items?itemName=luizcmarin.v-dev) | VDev | 1.0.0 | A complete V development environment for VS Code, driven by the V compiler itse… |
-| 2026-12-04 23:49:33 | [gordotrabaqi.promptcrate](https://marketplace.visualstudio.com/items?itemName=gordotrabaqi.promptcrate) | PromptCrate — Local AI Prompt Library | 0.1.0 | A version-controlled prompt library for your team, with variables and one-click… |
-| 2026-12-05 00:13:25 | [fleitao.s7-awl-tool](https://marketplace.visualstudio.com/items?itemName=fleitao.s7-awl-tool) | S7-AWL-Tool | 0.4.0 | Offline catalog and AWL source exporter for Siemens STEP 7 Classic (.zip archiv… |
+| 2026-12-05 01:01:48 | [tsilvas1712.ntsistemas-theme](https://marketplace.visualstudio.com/items?itemName=tsilvas1712.ntsistemas-theme) | NT Sistemas Theme | 1.0.0 | Tema dark baseado na identidade visual da NT Sistemas: slate profundo + indigo,… |
+| 2026-12-05 01:14:07 | [JMRibault-Perso.ets-debug-bridge](https://marketplace.visualstudio.com/items?itemName=JMRibault-Perso.ets-debug-bridge) | Phar Lap ETS Debugger | 0.2.2 | Source debugging for Phar Lap ETS targets using locally installed vendor DLLs. |
 
 ## Data source
 
