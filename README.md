@@ -12,27 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 11:19 UTC
+## Latest list — 2026-12-05 12:21 UTC
 
-New extensions published between 2026-12-05 09:19 UTC and 2026-12-05 11:19 UTC.
+New extensions published between 2026-12-05 10:21 UTC and 2026-12-05 12:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-05T11-19-28-213128Z.csv)
+[Full CSV](data/new-extensions-2026-12-05T12-21-54-075669Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-05 10:22:59 | [vacuumprompts.vacuumprompts](https://marketplace.visualstudio.com/items?itemName=vacuumprompts.vacuumprompts) | VacuumPrompts | 0.2.0 | Free AI token reducer for GitHub Copilot, Codex and ChatGPT |
-| 2026-12-05 10:28:43 | [ronny2021.dsh-studio-for-vscode](https://marketplace.visualstudio.com/items?itemName=ronny2021.dsh-studio-for-vscode) | DSH Studio | 0.1.1 | dsh-studio-for-vscode：在 VS Code 里运行 DSH，并在编辑器与 DSH 之间传递文件引用（macOS / Windows / L… |
-| 2026-12-05 10:38:06 | [DeepakOjha111.ai-credits-saver](https://marketplace.visualstudio.com/items?itemName=DeepakOjha111.ai-credits-saver) | Prompt Engineer for Coder | 0.0.2 | A focused workspace for turning short instructions into richer prompts |
-| 2026-12-05 10:49:13 | [nagi-sql.nagi-sql](https://marketplace.visualstudio.com/items?itemName=nagi-sql.nagi-sql) | nagi SQL | 0.1.0 | SQL Language Server |
-| 2026-12-05 10:49:29 | [vlrmprjct.sot-for-arduino](https://marketplace.visualstudio.com/items?itemName=vlrmprjct.sot-for-arduino) | SoT for Arduino | 0.3.0 | Arduino in VS Code without the IDE: compile, upload, serial monitor, boards and… |
-| 2026-12-05 10:53:58 | [schishti.nb-heading-fold](https://marketplace.visualstudio.com/items?itemName=schishti.nb-heading-fold) | Notebook Heading Fold | 0.3.0 | Fold every ## or ### section of a Jupyter notebook in one click, and browse its… |
-| 2026-12-05 11:02:51 | [RahulChaube.blyx-backorder-fill](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-backorder-fill) | Backorder Fill for Blyx | 0.3.0 | Release a backordered line only after cumulative inbound receipts satisfy its s… |
-| 2026-12-05 11:02:53 | [RahulChaube.blyx-breaker-probe](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-breaker-probe) | Breaker Probe for Blyx | 0.3.0 | Open a circuit after a configured number of consecutive failures and admit a si… |
-| 2026-12-05 11:02:55 | [RahulChaube.blyx-canary-traffic](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-canary-traffic) | Canary Traffic for Blyx | 0.3.1 | Gate ordered traffic increases on the health of the current rollout percentage. |
-| 2026-12-05 11:02:57 | [RahulChaube.blyx-cart-reserve](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-cart-reserve) | Cart Reserve for Blyx | 0.3.0 | Reserve a fixed cart quantity, release unneeded units and commit the exact rema… |
-| 2026-12-05 11:02:59 | [RahulChaube.blyx-chapter-lock](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-chapter-lock) | Chapter Lock for Blyx | 0.2.0 | Prevent a book export from racing a new chapter edit by sealing a numbered manu… |
-| 2026-12-05 11:03:01 | [RahulChaube.blyx-charge-session](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-charge-session) | Charge Session for Blyx | 0.2.0 | Schedule a battery charging session to a target percentage with pause, resume a… |
-| 2026-12-05 11:10:04 | [GolyadkinMaksim.java-focus-light](https://marketplace.visualstudio.com/items?itemName=GolyadkinMaksim.java-focus-light) | Java Focus Light | 1.0.0 | A minimalist light theme designed for relaxed and focused programming. |
+| 2026-12-05 11:14:19 | [mhungo.orcal-projects](https://marketplace.visualstudio.com/items?itemName=mhungo.orcal-projects) | Orcal Projects | 0.8.1 | Switch between local VS Code projects, their files, and native terminal tabs. |
+| 2026-12-05 11:17:22 | [CodewinBZN.winasm65](https://marketplace.visualstudio.com/items?itemName=CodewinBZN.winasm65) | WinASM65 | 0.4.3 | 6502 assembly for WinASM65 projects: build, debug in any emulator with a WinASM… |
+| 2026-12-05 11:17:58 | [gmm.gmm-caddy-vscode](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-caddy-vscode) | Caddyfile (GMM) | 0.1.0 | Caddyfile support with a real language server: directives, global options and m… |
+| 2026-12-05 11:22:50 | [twometer.vs-code-ansible-vault](https://marketplace.visualstudio.com/items?itemName=twometer.vs-code-ansible-vault) | VS Code Ansible Vault | 0.1.0 | Transparently encrypt and decrypt Ansible Vault files |
+| 2026-12-05 11:32:55 | [ThalesoMilas.pairs](https://marketplace.visualstudio.com/items?itemName=ThalesoMilas.pairs) | PAiRS | 0.28.4 | Code-graph index for AI coding agents: symbol search, call graphs, blast-radius… |
+| 2026-12-05 11:34:20 | [LECORREAntoine.local-ai-pair](https://marketplace.visualstudio.com/items?itemName=LECORREAntoine.local-ai-pair) | Local AI Pair | 0.1.0 | Relecture à la volée, commentaires et génération de tests avec un modèle IA loc… |
+| 2026-12-05 11:43:34 | [CodewinBZN.winasm65-graphics-designer](https://marketplace.visualstudio.com/items?itemName=CodewinBZN.winasm65-graphics-designer) | WinASM65 NES Graphics Workbench | 0.2.0 | Draw NES graphics for WinASM65 projects: tile sets (.chr), palettes, screens an… |
+| 2026-12-05 11:47:56 | [voxshaheen-technologies.shaheenpilot-ai](https://marketplace.visualstudio.com/items?itemName=voxshaheen-technologies.shaheenpilot-ai) | ShaheenPilot AI | 0.0.1 | ShaheenPilot AI — Groq-powered AI coding agent with workspace tools, vision upl… |
+| 2026-12-05 11:56:03 | [seta-international.workverity-kb](https://marketplace.visualstudio.com/items?itemName=seta-international.workverity-kb) | WorkVerity KB | 0.6.1 | Cài plugin Claude Code "workverity": build project knowledge và hướng dẫn Under… |
+| 2026-12-05 11:59:09 | [noxora.noxora](https://marketplace.visualstudio.com/items?itemName=noxora.noxora) | Noxora | 0.1.3 | A premium deep black theme for Visual Studio Code featuring Crimson Ice syntax… |
 
 ## Data source
 
