@@ -12,17 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 03:19 UTC
+## Latest list — 2026-12-06 04:20 UTC
 
-New extensions published between 2026-12-06 01:19 UTC and 2026-12-06 03:19 UTC.
+New extensions published between 2026-12-06 02:20 UTC and 2026-12-06 04:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T03-19-38-38794Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T04-20-17-506997Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 02:21:27 | [hypertekt.hypertekt](https://marketplace.visualstudio.com/items?itemName=hypertekt.hypertekt) | Hypertekt | 0.1.0 | Work on Hypertekt sites in VS Code: problems as you type, completion, the templ… |
-| 2026-12-06 02:28:05 | [bjhm-labs.source-hover](https://marketplace.visualstudio.com/items?itemName=bjhm-labs.source-hover) | Source Hover | 0.1.0 | View the full source of Python functions and methods in the editor hover. |
-| 2026-12-06 02:59:45 | [danrabydev.d2t](https://marketplace.visualstudio.com/items?itemName=danrabydev.d2t) | d2t | 0.3.0 | Watch .d2t files, compile them to D2, and rename stable ids — including parent… |
+| 2026-12-06 03:19:43 | [CodeAtlasTeam.codeatlas-extension](https://marketplace.visualstudio.com/items?itemName=CodeAtlasTeam.codeatlas-extension) | CodeAtlas - AI Developer Workspace | 1.0.0 | Understand code, generate and improve code with AI, and track team handovers |
+| 2026-12-06 03:20:52 | [aguilardigital.devcommands](https://marketplace.visualstudio.com/items?itemName=aguilardigital.devcommands) | DevCommands Guide | 1.0.0 | Quick guide to development commands that you can send to the terminal in one cl… |
+| 2026-12-06 03:55:23 | [HaloSoftworks.floating-ide-toolbar](https://marketplace.visualstudio.com/items?itemName=HaloSoftworks.floating-ide-toolbar) | Floating IDE Toolbar | 0.1.1 | Floating shortcut toolbars for VS Code on Windows that snap together and dock t… |
+| 2026-12-06 03:58:40 | [yuliarodrigues.pomodoro-cafe](https://marketplace.visualstudio.com/items?itemName=yuliarodrigues.pomodoro-cafe) | Pomodoro Café | 0.1.0 | Pomodoro com uma xícara de café que esvazia enquanto você foca. Quando ela seca… |
+| 2026-12-06 04:11:41 | [namaa.quiet](https://marketplace.visualstudio.com/items?itemName=namaa.quiet) | Quiet | 1.0.0 | An offline CPU coding assistant in the integrated terminal. |
 
 ## Data source
 
