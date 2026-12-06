@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T10:18:48.007Z,khinkyawtshinn.quiet-notes,khinkyawtshinn,Quiet Notes,0.0.1,Read a text file in a status bar tooltip.
+2026-12-06T10:22:55.033Z,peerawit-y.gitex-flow,peerawit-y,Gitex — Visual Git & PR Flow,0.1.5,"Visual Git graph and PR/MR flow overlay for VS Code (GitHub, GitLab, Bitbucket)."
+2026-12-06T10:47:31.09Z,fmicon.fmicon-icons,fmicon,"fmicon Icons - 1,021 Free Icons in 9 Styles + MCP",0.1.0,"Search and insert 1,021 free icons in 9 styles with payment logos, for React, Vue, Svelte, React Native and plain SVG. Includes setup for the fmicon MCP server so Claude Code, Cursor and Copilot can pick real icons."
+2026-12-06T11:15:50.277Z,cunda.coverops,cunda,CoverOps,0.2.0,"Runtime code coverage in the editor: attaches the CoverOps Java agent to the apps and tests you start, and marks every line that ran and every line that did not. Needs a CoverOps account."

@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 10:19 UTC
+## Latest list — 2026-12-06 11:19 UTC
 
-New extensions published between 2026-12-06 08:19 UTC and 2026-12-06 10:19 UTC.
+New extensions published between 2026-12-06 09:19 UTC and 2026-12-06 11:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T10-19-34-846436Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T11-19-18-670045Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 09:14:46 | [yangwqiu.radian](https://marketplace.visualstudio.com/items?itemName=yangwqiu.radian) | Radian - Pi Agent for VS Code | 0.1.0 | Material 3 chat panel for the pi coding agent: streaming transcript, tool cards… |
-| 2026-12-06 09:33:53 | [Nauja.9to5-vscode](https://marketplace.visualstudio.com/items?itemName=Nauja.9to5-vscode) | 9to5 Calendar Programming | 0.2.0 | Language server, syntax highlighting, and commands for 9to5 calendar schedules. |
-| 2026-12-06 09:51:27 | [gregkral.captain-grid](https://marketplace.visualstudio.com/items?itemName=gregkral.captain-grid) | Captain Grid | 1.0.0 | Fast viewing and comparing of tabular data in VS Code. |
-| 2026-12-06 09:52:40 | [linsay.gaussian-copilot-local](https://marketplace.visualstudio.com/items?itemName=linsay.gaussian-copilot-local) | Gaussian Copilot Local | 0.8.0 | Open Gaussian Copilot files in local GaussView, Avogadro 2, or another configur… |
-| 2026-12-06 10:01:40 | [iso20022-learning.iso20022-lens](https://marketplace.visualstudio.com/items?itemName=iso20022-learning.iso20022-lens) | ISO 20022 Lens | 0.0.2 | Learn ISO 20022 payment messages: hover help for XML tags, sample messages (pac… |
-| 2026-12-06 10:08:39 | [nodejs-snippets-ai.nodejs-snippets-ai](https://marketplace.visualstudio.com/items?itemName=nodejs-snippets-ai.nodejs-snippets-ai) | Node.js Snippets & AI | 0.0.1 | Generate JavaScript and TypeScript Node.js backends with CRUD, authentication,… |
-| 2026-12-06 10:10:54 | [zhongwen-code.zhc](https://marketplace.visualstudio.com/items?itemName=zhongwen-code.zhc) | 中文 C | 0.2.0 | 在 VS Code 里写中文 C：高亮、补全、悬停、一键运行、课程 |
+| 2026-12-06 10:18:48 | [khinkyawtshinn.quiet-notes](https://marketplace.visualstudio.com/items?itemName=khinkyawtshinn.quiet-notes) | Quiet Notes | 0.0.1 | Read a text file in a status bar tooltip. |
+| 2026-12-06 10:22:55 | [peerawit-y.gitex-flow](https://marketplace.visualstudio.com/items?itemName=peerawit-y.gitex-flow) | Gitex — Visual Git & PR Flow | 0.1.5 | Visual Git graph and PR/MR flow overlay for VS Code (GitHub, GitLab, Bitbucket). |
+| 2026-12-06 10:47:31 | [fmicon.fmicon-icons](https://marketplace.visualstudio.com/items?itemName=fmicon.fmicon-icons) | fmicon Icons - 1,021 Free Icons in 9 St… | 0.1.0 | Search and insert 1,021 free icons in 9 styles with payment logos, for React, V… |
+| 2026-12-06 11:15:50 | [cunda.coverops](https://marketplace.visualstudio.com/items?itemName=cunda.coverops) | CoverOps | 0.2.0 | Runtime code coverage in the editor: attaches the CoverOps Java agent to the ap… |
 
 ## Data source
 
