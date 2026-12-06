@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 05:20 UTC
+## Latest list — 2026-12-06 06:19 UTC
 
-New extensions published between 2026-12-06 03:20 UTC and 2026-12-06 05:20 UTC.
+New extensions published between 2026-12-06 04:19 UTC and 2026-12-06 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T05-20-56-80478Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T06-19-56-05212Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 04:21:43 | [wenyikun.moyu-xiantu](https://marketplace.visualstudio.com/items?itemName=wenyikun.moyu-xiantu) | 摸鱼仙途 · 问道 | 0.1.0 | 在 VS Code 侧栏玩修仙互动小说《问道》。任选出身，自由行动，让 AI 接着写你的仙途。 |
-| 2026-12-06 04:38:09 | [oxide-engine.oxide-game-engine](https://marketplace.visualstudio.com/items?itemName=oxide-engine.oxide-game-engine) | Oxide Game Engine | 0.1.0 | Create ready-to-run Oxide game projects for C#, Python and Rust. |
-| 2026-12-06 04:38:58 | [flyp.antigravity-env](https://marketplace.visualstudio.com/items?itemName=flyp.antigravity-env) | Antigravity Env | 0.1.0 | 在 Remote-SSH 及 Remote-SSH Docker 容器中为 Google Antigravity 隔离 HOME 与环境变量，避免多人共用服务… |
-| 2026-12-06 04:42:38 | [Sharkeeeeeee.typeid-tools](https://marketplace.visualstudio.com/items?itemName=Sharkeeeeeee.typeid-tools) | TypeID Tools | 0.1.0 | Generate, decode and convert TypeIDs (type-safe, K-sortable UUIDv7 identifiers)… |
-| 2026-12-06 05:01:04 | [blackopscenter.blackops-dossier](https://marketplace.visualstudio.com/items?itemName=blackopscenter.blackops-dossier) | BlackOps Dossier: Live Preview for Mark… | 0.3.0 | Obsidian-compatible live preview editing for Markdown in VS Code: clickable tas… |
-| 2026-12-06 05:05:20 | [orion-agents.orion-code](https://marketplace.visualstudio.com/items?itemName=orion-agents.orion-code) | Orion Code | 0.5.0 | Use the Orion Code coding agent in your VS Code workspace via ACP. |
-| 2026-12-06 05:08:10 | [OnAlex.es7-react-native-coffee-color](https://marketplace.visualstudio.com/items?itemName=OnAlex.es7-react-native-coffee-color) | ES7 React Native Coffee Color | 1.0.0 | sinpper react for helping coding |
+| 2026-12-06 05:49:14 | [changfazhi.arch-swarm](https://marketplace.visualstudio.com/items?itemName=changfazhi.arch-swarm) | UnderstandBtr | 0.2.0 | See how a codebase fits together: an interactive architecture map where every b… |
+| 2026-12-06 05:59:00 | [oiedCA.ct176-files](https://marketplace.visualstudio.com/items?itemName=oiedCA.ct176-files) | CT176 - Bài tập Java | 1.0.0 | Tự tạo thư mục ct176 (buoi1–buoi5) với các bài tập Java khi cài extension. |
+| 2026-12-06 06:04:44 | [paymos.paymos-vscode](https://marketplace.visualstudio.com/items?itemName=paymos.paymos-vscode) | Paymos — Stablecoin Payments & MCP | 0.1.0 | Official Paymos VS Code extension: 1-click Paymos Merchant MCP (OAuth 2.1 + opt… |
+| 2026-12-06 06:09:50 | [yuvraj-ships.reviewmap](https://marketplace.visualstudio.com/items?itemName=yuvraj-ships.reviewmap) | Review Map by Ships Free | 0.2.1 | See which changes need a careful look before you read the diff. Spots when a co… |
 
 ## Data source
 

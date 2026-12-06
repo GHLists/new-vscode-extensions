@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T05:49:14.633Z,changfazhi.arch-swarm,changfazhi,UnderstandBtr,0.2.0,"See how a codebase fits together: an interactive architecture map where every box links to the exact code behind it, with quizzes to check you understand it."
+2026-12-06T05:59:00.73Z,oiedCA.ct176-files,oiedCA,CT176 - Bài tập Java,1.0.0,Tự tạo thư mục ct176 (buoi1–buoi5) với các bài tập Java khi cài extension.
+2026-12-06T06:04:44.393Z,paymos.paymos-vscode,paymos,Paymos — Stablecoin Payments & MCP,0.1.0,"Official Paymos VS Code extension: 1-click Paymos Merchant MCP (OAuth 2.1 + optional local stdio), SDK snippets for 8 languages, and offline X-Webhook-Signature verification."
+2026-12-06T06:09:50.393Z,yuvraj-ships.reviewmap,yuvraj-ships,Review Map by Ships Free,0.2.1,"See which changes need a careful look before you read the diff. Spots when a coding agent skips tests or wanders off task, writes your PR description, and checks if your app is safe to launch. Rule-based, nothing uploaded."
