@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T11:18:27.713Z,RahulChaube.blyx-dark-frame-stack,RahulChaube,Dark Frame Stack for Blyx,0.2.0,Acquire a required stack of dark frames and repeat the acquisition when a light leak is detected.
+2026-12-06T11:18:29.69Z,RahulChaube.blyx-deadletter-replay,RahulChaube,Deadletter Replay for Blyx,0.2.0,Replay a dead-letter batch with an explicit per-message attempt budget and manual escalation.
+2026-12-06T11:18:31.657Z,RahulChaube.blyx-device-pairing,RahulChaube,Device Pairing for Blyx,0.2.0,"Match a nonsecret device discovery ID across discovery, user selection and connection callbacks."
+2026-12-06T11:18:33.55Z,RahulChaube.blyx-dispatch-manifest,RahulChaube,Dispatch Manifest for Blyx,0.2.0,Seal one route manifest only after all listed stops have been scanned or explicitly removed.
+2026-12-06T11:18:36.02Z,RahulChaube.blyx-distill-cache,RahulChaube,Distill Cache for Blyx,0.2.0,Seal teacher predictions at a pinned teacher revision and invalidate stale targets when it changes.
+2026-12-06T11:18:38.133Z,RahulChaube.blyx-dock-appointments,RahulChaube,Dock Appointments for Blyx,0.2.0,Keep a loading bay available until its booked arrival time and account for late arrivals.
+2026-12-06T11:25:36.523Z,moole.moole-sast,moole,Moole Code Security,1.0.0,"Find vulnerabilities in your code, your dependencies and your infrastructure code, right in the editor."
+2026-12-06T11:37:38.48Z,Upstream17.warmday,Upstream17,WarmDay,0.1.6,"暖日 WarmDay — cream paper light theme and a cool lamplight dark theme, one warm palette in two moods. Inspired by a Google Antigravity window; not affiliated with Google."
+2026-12-06T11:50:25.35Z,PatrickNasralla.ariad,PatrickNasralla,Ariad,1.0.0,"Guided review of agent-written code, from Ariad walkthroughs."
+2026-12-06T11:53:15.387Z,venky-1710.data-formatter,venky-1710,"Data Formatter – JSON, SQL & Code Beautifier",0.1.0,"Unified formatting and beautification for JSON, SQL, YAML, JavaScript, TypeScript, HTML, CSS and Markdown."
+2026-12-06T11:53:28.31Z,shydoors.jmz-plugin,shydoors,JMZ Viewer,0.0.2,在 VS Code 中渲染 .jmz 文件（内含 webp 图片的 zip 压缩包）
+2026-12-06T12:03:04.68Z,VikasPatel22.frontieragent-cockpit,VikasPatel22,FrontierAgent Cockpit,0.3.0,"Sovereign, hallucination-verified, multi-model AI coding & web research agent for VS Code with anti-loop circuit breaker, surgical diffs, checkpoints & free web search."
+2026-12-06T12:03:30.557Z,habibium.bengali-spell-checker-vscode,habibium,Bengali Spell Checker,0.1.0,Offline Bengali (Bangla) spell checker for Visual Studio Code and the web
