@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T12:19:11.403Z,monsoon-lang.monsoon,monsoon-lang,Monsoon,0.1.0,Colours and a Run button for Monsoon (.mon) programs.
+2026-12-06T12:31:21.537Z,incodebd.secure-my-env,incodebd,SecureMyEnv,0.1.0,Encrypt .env files into GitHub-safe .env.enc with smart interactive merge
+2026-12-06T12:39:50.643Z,tolbert-innovation-hub.grandpa-ai,tolbert-innovation-hub,Grandpa AI,0.2.0,"A coding agent from Liberia: Grandpa reads your project, writes and fixes code, and runs your tests, asking before every change. Also explains code, plans videos and counts things in pictures."
+2026-12-06T12:55:04.047Z,prasadupilla.alan-vscode,prasadupilla,Alan Staging,0.1.0,Alan coding agent in VS Code
+2026-12-06T13:04:28.42Z,palang-dev.pa-lang,palang-dev,Pa Language,0.1.2,"Pa (.pa / .paw): syntax, inferred-type inlay hints, memory-audit hover and diagnostics via `pac lsp`"
+2026-12-06T13:09:02.347Z,darknight07.cpp-fastio-scaffold,darknight07,C++ FastIO & Algorithm Scaffold,1.0.0,"Essential C++ snippets, algorithm scaffolds, and standard problem templates."
+2026-12-06T13:15:20.483Z,pyyupsk.code-loadout,pyyupsk,Code Loadout,0.1.0,Choose the VS Code extensions you want for each project.
