@@ -12,20 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 16:21 UTC
+## Latest list — 2026-12-06 17:19 UTC
 
-New extensions published between 2026-12-06 14:21 UTC and 2026-12-06 16:21 UTC.
+New extensions published between 2026-12-06 15:19 UTC and 2026-12-06 17:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T16-21-17-873835Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T17-19-40-040939Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 15:20:07 | [tangvyn.antigravity-refined](https://marketplace.visualstudio.com/items?itemName=tangvyn.antigravity-refined) | Antigravity Refined | 0.1.0 | All-in-one enhancement & patch suite for Google Antigravity: top-right toggle i… |
-| 2026-12-06 15:27:57 | [husseinabourida17-hue.nightfall-snow](https://marketplace.visualstudio.com/items?itemName=husseinabourida17-hue.nightfall-snow) | Nightfall Snow | 0.0.1 | A deep midnight dark theme with toggleable falling snow in your editor. |
-| 2026-12-06 15:33:51 | [vulp-lang.vulp](https://marketplace.visualstudio.com/items?itemName=vulp-lang.vulp) | Vulp | 0.1.0 | Syntax highlighting and language support for Vulp |
-| 2026-12-06 15:37:32 | [jienow.jienow-claude-theme](https://marketplace.visualstudio.com/items?itemName=jienow.jienow-claude-theme) | Claude Theme by jienow | 0.2.2 | Warm editorial Light, Mirage, and Dark color themes inspired by Claude, built o… |
-| 2026-12-06 15:52:18 | [LakesideDigital.glsl-shader-studio](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.glsl-shader-studio) | GLSL Shader Studio: Preview, Lint & Vul… | 1.0.0 | GLSL shader editor for OpenGL, WebGL and Vulkan: live Shadertoy preview with un… |
-| 2026-12-06 15:59:04 | [avidworks.theme-solarized-2026](https://marketplace.visualstudio.com/items?itemName=avidworks.theme-solarized-2026) | Solarized 2026 Theme | 0.0.1 | A modern port of Solarized for VSCode |
+| 2026-12-06 16:22:25 | [hanjo-winter.visual-code-explorer](https://marketplace.visualstudio.com/items?itemName=hanjo-winter.visual-code-explorer) | Visual Code Explorer | 1.0.1 | Interactive Obsidian-style force-directed architecture graph for full-stack JS/… |
+| 2026-12-06 16:23:09 | [hanjo-winter.visual-flow-explorer](https://marketplace.visualstudio.com/items?itemName=hanjo-winter.visual-flow-explorer) | Visual Flow Explorer | 1.0.1 | Interactive code execution flow visualizer for TS/JS projects — Function Flowch… |
+| 2026-12-06 16:25:20 | [Shinkai.csv-workbench-s](https://marketplace.visualstudio.com/items?itemName=Shinkai.csv-workbench-s) | CSV Workbench S | 1.0.0 | View CSV and TSV files as a table in VS Code, with search, filters, sorting, te… |
+| 2026-12-06 16:29:58 | [LakesideDigital.k6-load-testing](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.k6-load-testing) | k6 Load Testing: Run, Debug & Results | 1.0.0 | Run and debug Grafana k6 load tests in VS Code: thresholds and checks as pass/f… |
+| 2026-12-06 16:31:11 | [UniverFox.formatcode-snipet-plus](https://marketplace.visualstudio.com/items?itemName=UniverFox.formatcode-snipet-plus) | FormatCode Snipet+ | 1.3.0 | Fast, lightweight offline code formatter (Ctrl+Alt+L) and TypeScript/JSX snippe… |
+| 2026-12-06 16:49:41 | [commentflow-team.commentflow](https://marketplace.visualstudio.com/items?itemName=commentflow-team.commentflow) | CommentFlow | 0.1.0 | Write better comments, faster. Offline word and phrase predictions for programm… |
+| 2026-12-06 16:52:37 | [ArthurBernierJr.language-mambascript](https://marketplace.visualstudio.com/items?itemName=ArthurBernierJr.language-mambascript) | MambaScript 2.0 | 2.0.0 | MambaScript 2.0 syntax highlighting, indentation, and native-language snippets… |
+| 2026-12-06 17:06:21 | [LuisFominaya.textoic-code](https://marketplace.visualstudio.com/items?itemName=LuisFominaya.textoic-code) | Textoic: prose linter | 0.2.0 | Finds the words and sentence shapes that make writing padded, vague or machine-… |
+| 2026-12-06 17:09:25 | [xzcacademic.xzc-study-abroad-audit-toolkit](https://marketplace.visualstudio.com/items?itemName=xzcacademic.xzc-study-abroad-audit-toolkit) | Study Abroad Contract & Academic PS/RP… | 1.0.0 | Offline 12-item China study-abroad agency contract risk auditor, 2026-2027 5-re… |
+| 2026-12-06 17:12:10 | [thirawat27.qbnex](https://marketplace.visualstudio.com/items?itemName=thirawat27.qbnex) | QBNex BASIC | 1.0.0 | QBasic, QuickBASIC and QB64 for the QBNex compiler: highlighting, snippets, liv… |
+| 2026-12-06 17:16:05 | [L1r1h28.better-welcome-page](https://marketplace.visualstudio.com/items?itemName=L1r1h28.better-welcome-page) | Better Welcome Page | 0.0.1 | A workspace dashboard welcome page featuring GitHub Contributions, Source Contr… |
 
 ## Data source
 
