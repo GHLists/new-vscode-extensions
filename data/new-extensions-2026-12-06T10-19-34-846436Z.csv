@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T09:14:46.403Z,yangwqiu.radian,yangwqiu,Radian - Pi Agent for VS Code,0.1.0,"Material 3 chat panel for the pi coding agent: streaming transcript, tool cards, diff review before writes"
+2026-12-06T09:33:53.383Z,Nauja.9to5-vscode,Nauja,9to5 Calendar Programming,0.2.0,"Language server, syntax highlighting, and commands for 9to5 calendar schedules."
+2026-12-06T09:51:27.683Z,gregkral.captain-grid,gregkral,Captain Grid,1.0.0,Fast viewing and comparing of tabular data in VS Code.
+2026-12-06T09:52:40.153Z,linsay.gaussian-copilot-local,linsay,Gaussian Copilot Local,0.8.0,"Open Gaussian Copilot files in local GaussView, Avogadro 2, or another configured application, including from Remote SSH workspaces."
+2026-12-06T10:01:40.37Z,iso20022-learning.iso20022-lens,iso20022-learning,ISO 20022 Lens,0.0.2,"Learn ISO 20022 payment messages: hover help for XML tags, sample messages (pacs.008, pain.001, camt.053) and a message guide."
+2026-12-06T10:08:39.13Z,nodejs-snippets-ai.nodejs-snippets-ai,nodejs-snippets-ai,Node.js Snippets & AI,0.0.1,"Generate JavaScript and TypeScript Node.js backends with CRUD, authentication, snippets, ORM/ODM relationships, Redis utilities, and file uploads."
+2026-12-06T10:10:54.43Z,zhongwen-code.zhc,zhongwen-code,中文 C,0.2.0,在 VS Code 里写中文 C：高亮、补全、悬停、一键运行、课程
