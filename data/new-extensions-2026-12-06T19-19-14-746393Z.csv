@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T18:18:32.847Z,DailyOffer.dailyoffer-extension-vscode,DailyOffer,DailyOffer Interview Captions,0.0.3,Writes live Interviewer and Me captions into the VS Code and Cursor AI chat input.
+2026-12-06T18:20:24.817Z,VibhorSharma.busted-agent-checker,VibhorSharma,Busted: Agent Claim Checker,0.1.0,"Catches coding agents that say ""all tests pass"", ""committed"", ""pushed"" or ""checked all N"" when their own session log shows otherwise. Works with Claude Code, Codex CLI, Gemini CLI, Copilot Chat and Cursor. Local only."
+2026-12-06T18:33:57.183Z,unknot-code.unknot-code,unknot-code,UnKnot Code,0.4.0,Explore function and method calls in a graph next to your VS Code editor.
+2026-12-06T18:35:30.11Z,ExploitFirst.exploitfirst-sbom-guard,ExploitFirst,ExploitFirst SBOM Guard (CISA KEV & EPSS),0.1.0,"Real-time CISA KEV & EPSS vulnerability diagnostics and 1-click Quick-Fix upgrades in package.json, requirements.txt, and go.mod powered by ExploitFirst CVE Intel."
+2026-12-06T18:37:54.057Z,jxn.xplore-suite,jxn,Xplore Suite,0.1.0,"The lightest viewers for your data files: Apache Parquet and SQLite, together in one pack."
+2026-12-06T18:43:16.8Z,codecrane.codecrane,codecrane,CodeCrane,0.1.0,Your codebase as a living construction site: a pixel-art building in the sidebar that grows as you and your coding agent write code.
+2026-12-06T18:46:03.6Z,johnconwell.mdtocgen,johnconwell,mdtoc - Markdown Table of Contents,0.0.1,A VS Code extension that inserts a table of contents into Markdown files.
+2026-12-06T18:55:26.037Z,RajithaDisanayaka.stickride,RajithaDisanayaka,Stickride,0.6.1,"A line-art physics game for the minutes while a build runs: ride a bike or car over hand-drawn tracks, race friends live, draw your own tracks and spend coins in the shop."
+2026-12-06T19:02:02.453Z,skysheri.codeexpiry-deadline-guard,skysheri,CodeExpiry Deadline Guard,1.0.0,"Give temporary code an expiry date, owner and renewal budget."

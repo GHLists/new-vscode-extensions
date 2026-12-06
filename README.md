@@ -12,20 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 18:21 UTC
+## Latest list — 2026-12-06 19:19 UTC
 
-New extensions published between 2026-12-06 16:21 UTC and 2026-12-06 18:21 UTC.
+New extensions published between 2026-12-06 17:19 UTC and 2026-12-06 19:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T18-21-38-28093Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T19-19-14-746393Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 17:18:14 | [abel1502.ansi-log-viewer-fork](https://marketplace.visualstudio.com/items?itemName=abel1502.ansi-log-viewer-fork) | ANSI Log Viewer (abel1502's fork) | 0.10.0 | Renders a file's ANSI escape sequences in a WebView panel with line numbers and… |
-| 2026-12-06 17:18:59 | [LakesideDigital.xsd-viewer](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.xsd-viewer) | XSD Viewer & Diagram: XML Schema and WS… | 1.0.0 | XSD viewer, XML Schema diagram and WSDL viewer for VS Code: tree and diagram wi… |
-| 2026-12-06 17:44:44 | [idlecoin.idlecoin](https://marketplace.visualstudio.com/items?itemName=idlecoin.idlecoin) | Idlecoin — earn while your AI thinks | 0.1.0 | Shows a sponsored line in your status bar while your AI is working. You earn 60… |
-| 2026-12-06 17:52:06 | [Kodingin-Mentor.kodingin](https://marketplace.visualstudio.com/items?itemName=Kodingin-Mentor.kodingin) | Kodingin | 0.4.27 | Asisten belajar programming berbasis AI yang membantumu memahami konsep, logika… |
-| 2026-12-06 17:52:06 | [NewLife.newlife-ai-provider](https://marketplace.visualstudio.com/items?itemName=NewLife.newlife-ai-provider) | NewLife AI Provider | 0.3.2 | 新生命AI多模型：在 VS Code Chat 中接入多家 OpenAI 兼容模型服务商，并查看请求级用量与成本。 |
-| 2026-12-06 18:08:48 | [Danglebz.gitlab-pipelines-multi-instance](https://marketplace.visualstudio.com/items?itemName=Danglebz.gitlab-pipelines-multi-instance) | GitLab Pipelines for Multiple Instances | 2.0.1 | One dashboard for pipelines and jobs across several self-hosted GitLab accounts… |
+| 2026-12-06 18:18:32 | [DailyOffer.dailyoffer-extension-vscode](https://marketplace.visualstudio.com/items?itemName=DailyOffer.dailyoffer-extension-vscode) | DailyOffer Interview Captions | 0.0.3 | Writes live Interviewer and Me captions into the VS Code and Cursor AI chat inp… |
+| 2026-12-06 18:20:24 | [VibhorSharma.busted-agent-checker](https://marketplace.visualstudio.com/items?itemName=VibhorSharma.busted-agent-checker) | Busted: Agent Claim Checker | 0.1.0 | Catches coding agents that say "all tests pass", "committed", "pushed" or "chec… |
+| 2026-12-06 18:33:57 | [unknot-code.unknot-code](https://marketplace.visualstudio.com/items?itemName=unknot-code.unknot-code) | UnKnot Code | 0.4.0 | Explore function and method calls in a graph next to your VS Code editor. |
+| 2026-12-06 18:35:30 | [ExploitFirst.exploitfirst-sbom-guard](https://marketplace.visualstudio.com/items?itemName=ExploitFirst.exploitfirst-sbom-guard) | ExploitFirst SBOM Guard (CISA KEV & EPS… | 0.1.0 | Real-time CISA KEV & EPSS vulnerability diagnostics and 1-click Quick-Fix upgra… |
+| 2026-12-06 18:37:54 | [jxn.xplore-suite](https://marketplace.visualstudio.com/items?itemName=jxn.xplore-suite) | Xplore Suite | 0.1.0 | The lightest viewers for your data files: Apache Parquet and SQLite, together i… |
+| 2026-12-06 18:43:16 | [codecrane.codecrane](https://marketplace.visualstudio.com/items?itemName=codecrane.codecrane) | CodeCrane | 0.1.0 | Your codebase as a living construction site: a pixel-art building in the sideba… |
+| 2026-12-06 18:46:03 | [johnconwell.mdtocgen](https://marketplace.visualstudio.com/items?itemName=johnconwell.mdtocgen) | mdtoc - Markdown Table of Contents | 0.0.1 | A VS Code extension that inserts a table of contents into Markdown files. |
+| 2026-12-06 18:55:26 | [RajithaDisanayaka.stickride](https://marketplace.visualstudio.com/items?itemName=RajithaDisanayaka.stickride) | Stickride | 0.6.1 | A line-art physics game for the minutes while a build runs: ride a bike or car… |
+| 2026-12-06 19:02:02 | [skysheri.codeexpiry-deadline-guard](https://marketplace.visualstudio.com/items?itemName=skysheri.codeexpiry-deadline-guard) | CodeExpiry Deadline Guard | 1.0.0 | Give temporary code an expiry date, owner and renewal budget. |
 
 ## Data source
 
