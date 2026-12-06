@@ -12,22 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 02:22 UTC
+## Latest list — 2026-12-06 03:19 UTC
 
-New extensions published between 2026-12-06 00:22 UTC and 2026-12-06 02:22 UTC.
+New extensions published between 2026-12-06 01:19 UTC and 2026-12-06 03:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T02-22-16-646619Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T03-19-38-38794Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 01:14:18 | [FutacoreStudio.mod-editor-extension](https://marketplace.visualstudio.com/items?itemName=FutacoreStudio.mod-editor-extension) | FS-EX Mod Editor | 0.19.0 | Create and edit Futa Slug EX mods in VS Code with Lua scripting, asset previews… |
-| 2026-12-06 01:33:39 | [PigonAI.echoshield](https://marketplace.visualstudio.com/items?itemName=PigonAI.echoshield) | EchoShield™ | 0.0.1 | Coming soon from PiGON. |
-| 2026-12-06 01:33:57 | [PigonAI.echodrive](https://marketplace.visualstudio.com/items?itemName=PigonAI.echodrive) | EchoDrive™ | 0.0.1 | Coming soon from PiGON. |
-| 2026-12-06 01:34:21 | [PigonAI.echoruntime](https://marketplace.visualstudio.com/items?itemName=PigonAI.echoruntime) | EchoRuntime™ | 0.0.1 | Coming soon from PiGON. |
-| 2026-12-06 01:35:05 | [PigonAI.echosystem](https://marketplace.visualstudio.com/items?itemName=PigonAI.echosystem) | EchoSystem™ | 0.0.1 | Coming soon from PiGON. |
-| 2026-12-06 01:35:18 | [PigonAI.echovision](https://marketplace.visualstudio.com/items?itemName=PigonAI.echovision) | EchoVision™ | 0.0.1 | Coming soon from PiGON. |
-| 2026-12-06 01:35:38 | [PigonAI.echoengine](https://marketplace.visualstudio.com/items?itemName=PigonAI.echoengine) | EchoEngine™ | 0.0.1 | Coming soon from PiGON. |
-| 2026-12-06 02:04:01 | [reign-zu.ext-radio](https://marketplace.visualstudio.com/items?itemName=reign-zu.ext-radio) | EXT Radio | 0.0.1 | EXT Radio streams internet radio stations from the VS Code sidebar. |
+| 2026-12-06 02:21:27 | [hypertekt.hypertekt](https://marketplace.visualstudio.com/items?itemName=hypertekt.hypertekt) | Hypertekt | 0.1.0 | Work on Hypertekt sites in VS Code: problems as you type, completion, the templ… |
+| 2026-12-06 02:28:05 | [bjhm-labs.source-hover](https://marketplace.visualstudio.com/items?itemName=bjhm-labs.source-hover) | Source Hover | 0.1.0 | View the full source of Python functions and methods in the editor hover. |
+| 2026-12-06 02:59:45 | [danrabydev.d2t](https://marketplace.visualstudio.com/items?itemName=danrabydev.d2t) | d2t | 0.3.0 | Watch .d2t files, compile them to D2, and rename stable ids — including parent… |
 
 ## Data source
 

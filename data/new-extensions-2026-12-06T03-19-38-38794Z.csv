@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T02:21:27.413Z,hypertekt.hypertekt,hypertekt,Hypertekt,0.1.0,"Work on Hypertekt sites in VS Code: problems as you type, completion, the template language highlighted in your HTML, the site previewed beside the editor, and pushing and publishing."
+2026-12-06T02:28:05.263Z,bjhm-labs.source-hover,bjhm-labs,Source Hover,0.1.0,View the full source of Python functions and methods in the editor hover.
+2026-12-06T02:59:45.693Z,danrabydev.d2t,danrabydev,d2t,0.3.0,"Watch .d2t files, compile them to D2, and rename stable ids — including parent ids."
