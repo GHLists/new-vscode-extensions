@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T08:40:36.25Z,minnal-client.minnal-client,minnal-client,Minnal Client,0.2.2,"A fast, free, fully local REST API client for VS Code."
+2026-12-06T09:04:54.98Z,OnAlex.es7-react-native-homestay,OnAlex,ES7 React Native Homestay,1.0.0,sinpper react for helping coding
+2026-12-06T09:08:33.643Z,JSONLStreamStudio.jsonl-stream-studio,JSONLStreamStudio,JSONL Stream & Eval Diff - Large NDJSON Viewer,0.1.0,"Open multi-GB JSONL/NDJSON logs and LLM eval files without crashing VS Code. Streaming table & tree view, live tail -f, structured query filter, side-by-side eval diff, and CSV/Markdown export."

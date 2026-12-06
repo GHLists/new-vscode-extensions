@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 08:19 UTC
+## Latest list — 2026-12-06 09:21 UTC
 
-New extensions published between 2026-12-06 06:19 UTC and 2026-12-06 08:19 UTC.
+New extensions published between 2026-12-06 07:21 UTC and 2026-12-06 09:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T08-19-59-719299Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T09-21-12-04179Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 07:18:31 | [Vellanis.ehiko](https://marketplace.visualstudio.com/items?itemName=Vellanis.ehiko) | ehiko — private version control | 0.10.0 | Encrypted, anonymous version control in VS Code: save, review, ideas, a history… |
-| 2026-12-06 07:26:21 | [semantic-cucumber.semantic-cucumber-vscode](https://marketplace.visualstudio.com/items?itemName=semantic-cucumber.semantic-cucumber-vscode) | Semantic Cucumber | 0.1.1 | See what each Cucumber step really does — systems, actors, cases — create step… |
-| 2026-12-06 07:39:40 | [oneInfer.oneinfer-code](https://marketplace.visualstudio.com/items?itemName=oneInfer.oneinfer-code) | OneInfer Code | 2.4.4 | OneInfer Code AI coding assistant for VS Code |
-| 2026-12-06 07:58:46 | [neon-devtools.mermaid-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.mermaid-offline-studio) | Mermaid Studio — Offline Preview & 4K E… | 1.0.0 | 100% offline, zero-login Mermaid diagram previewer & studio for .mmd/.mermaid a… |
-| 2026-12-06 08:12:58 | [reign-zu.EXT-Radio-Streamer](https://marketplace.visualstudio.com/items?itemName=reign-zu.EXT-Radio-Streamer) | EXT Radio Streamer | 1.0.1 | EXT Radio streams internet radio stations from the VS Code sidebar. |
+| 2026-12-06 08:40:36 | [minnal-client.minnal-client](https://marketplace.visualstudio.com/items?itemName=minnal-client.minnal-client) | Minnal Client | 0.2.2 | A fast, free, fully local REST API client for VS Code. |
+| 2026-12-06 09:04:54 | [OnAlex.es7-react-native-homestay](https://marketplace.visualstudio.com/items?itemName=OnAlex.es7-react-native-homestay) | ES7 React Native Homestay | 1.0.0 | sinpper react for helping coding |
+| 2026-12-06 09:08:33 | [JSONLStreamStudio.jsonl-stream-studio](https://marketplace.visualstudio.com/items?itemName=JSONLStreamStudio.jsonl-stream-studio) | JSONL Stream & Eval Diff - Large NDJSON… | 0.1.0 | Open multi-GB JSONL/NDJSON logs and LLM eval files without crashing VS Code. St… |
 
 ## Data source
 
