@@ -12,33 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 15:21 UTC
+## Latest list — 2026-12-06 16:21 UTC
 
-New extensions published between 2026-12-06 13:21 UTC and 2026-12-06 15:21 UTC.
+New extensions published between 2026-12-06 14:21 UTC and 2026-12-06 16:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T15-21-29-513766Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T16-21-17-873835Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 14:18:21 | [neon-devtools.jsonl-ai-eval-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.jsonl-ai-eval-studio) | JSONL & AI Eval Studio — Viewer, LLM Tr… | 1.0.0 | 100% offline, zero-login viewer for .jsonl & .ndjson logs, LLM chat traces, and… |
-| 2026-12-06 14:19:11 | [usefultabs.action-pin-check](https://marketplace.visualstudio.com/items?itemName=usefultabs.action-pin-check) | Action Pin Check | 0.1.7 | Finds GitHub Actions pinned to different commit SHAs across open workflows and… |
-| 2026-12-06 14:23:40 | [BenSmida.mcp-pulse](https://marketplace.visualstudio.com/items?itemName=BenSmida.mcp-pulse) | MCP Pulse — Universal MCP Configurator,… | 1.0.1 | 100% local, privacy-first, ultra-low-memory (< 15 MB RAM) universal MCP server… |
-| 2026-12-06 14:25:04 | [teatosun.cruxcue](https://marketplace.visualstudio.com/items?itemName=teatosun.cruxcue) | CruxCue — Change Awareness | 0.4.23 | Understand, review, and locally gate the exact code changes you are about to co… |
-| 2026-12-06 14:26:04 | [Tyson-01.sikulivs](https://marketplace.visualstudio.com/items?itemName=Tyson-01.sikulivs) | sikuliVS | 0.2.1 | sikuliVS adds the sikuliX specific features of the sikuliX IDE into VScode |
-| 2026-12-06 14:29:47 | [coeyes.cmd-embedded-powershell](https://marketplace.visualstudio.com/items?itemName=coeyes.cmd-embedded-powershell) | CMD Embedded PowerShell | 0.0.2 | Highlights the PowerShell part below a #PS_BEGIN line in .cmd/.bat polyglot scr… |
-| 2026-12-06 14:29:50 | [sebastienrousseau.passmcp-lsp](https://marketplace.visualstudio.com/items?itemName=sebastienrousseau.passmcp-lsp) | passmcp: MCP artefacts | 0.0.11 | Diagnostics for server.json, MCP client configurations, MCP tool definitions, p… |
-| 2026-12-06 14:31:27 | [MatthiasBilger.markdown-annotation-editor](https://marketplace.visualstudio.com/items?itemName=MatthiasBilger.markdown-annotation-editor) | Markdown Annotation Editor (m42e) | 1.0.4 | Open Markdown files in the Markdown Annotator editor inside VS Code. |
-| 2026-12-06 14:37:21 | [GMTX.json-format-plus](https://marketplace.visualstudio.com/items?itemName=GMTX.json-format-plus) | JSON Format Plus | 1.6.0 | 格式化、压缩、排序与校验 JSON，支持 JSONC 校验、文本加解密与加密内容预览。 |
-| 2026-12-06 14:42:28 | [kaiwalya1610.vetted](https://marketplace.visualstudio.com/items?itemName=kaiwalya1610.vetted) | Vetted: Review AI Agent Edits Inline | 0.6.0 | Accept or reject changes made by any coding agent, inside the file, with line-l… |
-| 2026-12-06 14:47:00 | [studiofusion.agent-viz](https://marketplace.visualstudio.com/items?itemName=studiofusion.agent-viz) | Agent Viz | 1.0.0 | Watch your coding agents (Claude Code, Codex, GitHub Copilot) work as little pi… |
-| 2026-12-06 14:47:14 | [yogeshwaran.markdown-hybrid-editor](https://marketplace.visualstudio.com/items?itemName=yogeshwaran.markdown-hybrid-editor) | Hybrid Markdown Editor | 0.1.0 | Obsidian-style hybrid live-preview Markdown editor for VS Code with cursor-awar… |
-| 2026-12-06 14:57:12 | [zhiqiangli.timinglens](https://marketplace.visualstudio.com/items?itemName=zhiqiangli.timinglens) | TimingLens — FPGA/ASIC STA, VCD Wavefor… | 0.5.0 | Zero-upload local Static Timing Analysis (.sta.rpt / Vivado / OpenSTA), interac… |
-| 2026-12-06 15:02:13 | [jiwoomap.treering](https://marketplace.visualstudio.com/items?itemName=jiwoomap.treering) | TreeRing | 0.0.11 | See what your coding agent actually did: every tool call from Claude Code, Grok… |
-| 2026-12-06 15:03:01 | [LakesideDigital.batch-cmd-scripts](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.batch-cmd-scripts) | Batch & CMD Scripts: Lint, Format, Run… | 1.0.0 | Batch and CMD script support for .bat and .cmd files: inspections, completion,… |
-| 2026-12-06 15:06:45 | [devlog-redactor.devlog-redactor](https://marketplace.visualstudio.com/items?itemName=devlog-redactor.devlog-redactor) | DevLog Redactor | 1.0.1 | Redact secrets and personal data from logs and stack traces locally. Preview a… |
-| 2026-12-06 15:09:15 | [juliocbm.park](https://marketplace.visualstudio.com/items?itemName=juliocbm.park) | Park | 0.1.3 | Park the prompts you think of while Claude Code works, and send them when you a… |
-| 2026-12-06 15:15:03 | [BenSmida.git-pulse-ai](https://marketplace.visualstudio.com/items?itemName=BenSmida.git-pulse-ai) | Git Pulse AI — Privacy-First Git Stage,… | 1.0.1 | 100% local, ultra-fast (< 15 MB RAM), zero-dependency Git stage, .gitignore gua… |
-| 2026-12-06 15:15:09 | [snoozemage.omnisession-vscode](https://marketplace.visualstudio.com/items?itemName=snoozemage.omnisession-vscode) | OmniSession Clone | 0.2.1 | Clone sessions between Claude Code and Antigravity using OmniSession. |
+| 2026-12-06 15:20:07 | [tangvyn.antigravity-refined](https://marketplace.visualstudio.com/items?itemName=tangvyn.antigravity-refined) | Antigravity Refined | 0.1.0 | All-in-one enhancement & patch suite for Google Antigravity: top-right toggle i… |
+| 2026-12-06 15:27:57 | [husseinabourida17-hue.nightfall-snow](https://marketplace.visualstudio.com/items?itemName=husseinabourida17-hue.nightfall-snow) | Nightfall Snow | 0.0.1 | A deep midnight dark theme with toggleable falling snow in your editor. |
+| 2026-12-06 15:33:51 | [vulp-lang.vulp](https://marketplace.visualstudio.com/items?itemName=vulp-lang.vulp) | Vulp | 0.1.0 | Syntax highlighting and language support for Vulp |
+| 2026-12-06 15:37:32 | [jienow.jienow-claude-theme](https://marketplace.visualstudio.com/items?itemName=jienow.jienow-claude-theme) | Claude Theme by jienow | 0.2.2 | Warm editorial Light, Mirage, and Dark color themes inspired by Claude, built o… |
+| 2026-12-06 15:52:18 | [LakesideDigital.glsl-shader-studio](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.glsl-shader-studio) | GLSL Shader Studio: Preview, Lint & Vul… | 1.0.0 | GLSL shader editor for OpenGL, WebGL and Vulkan: live Shadertoy preview with un… |
+| 2026-12-06 15:59:04 | [avidworks.theme-solarized-2026](https://marketplace.visualstudio.com/items?itemName=avidworks.theme-solarized-2026) | Solarized 2026 Theme | 0.0.1 | A modern port of Solarized for VSCode |
 
 ## Data source
 
