@@ -12,21 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 20:21 UTC
+## Latest list — 2026-12-06 21:19 UTC
 
-New extensions published between 2026-12-06 18:21 UTC and 2026-12-06 20:21 UTC.
+New extensions published between 2026-12-06 19:19 UTC and 2026-12-06 21:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T20-21-11-951481Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T21-19-34-263794Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 19:21:49 | [hannesweisbach.pdf-live](https://marketplace.visualstudio.com/items?itemName=hannesweisbach.pdf-live) | PDF Live | 0.1.1 | PDF viewer based on pdf.js. Shows the table of contents in a sidebar. Reloads t… |
-| 2026-12-06 19:24:11 | [ArtificialySA.artificialy-vscode](https://marketplace.visualstudio.com/items?itemName=ArtificialySA.artificialy-vscode) | Artificialy Toolkit | 0.1.0 | Setup status board for Artificialy developers: checks tools, GitLab access, VS… |
-| 2026-12-06 19:24:48 | [jamiehodge.sclang-lsp](https://marketplace.visualstudio.com/items?itemName=jamiehodge.sclang-lsp) | SuperCollider (sclang-lsp) | 0.15.0 | Language features for SuperCollider, and an sclang to run it in: evaluation, a… |
-| 2026-12-06 19:31:45 | [enver.enver-code](https://marketplace.visualstudio.com/items?itemName=enver.enver-code) | Enver Code | 0.0.1 | Enver'in Kod alanı VS Code'da: planla, onayla, yaz; kanban panosu, takvim, ekip… |
-| 2026-12-06 19:40:04 | [biplabku.queue-lint](https://marketplace.visualstudio.com/items?itemName=biplabku.queue-lint) | queue-lint | 0.1.1 | Job-queue correctness linter (apalis, Celery, rq, agenda) with rules derived fr… |
-| 2026-12-06 19:53:02 | [jeka-dev.jeka](https://marketplace.visualstudio.com/items?itemName=jeka-dev.jeka) | JeKa | 0.1.0 | Support for the JeKa build tool: explorer of KBeans, commands and dependencies,… |
-| 2026-12-06 20:08:59 | [craftleaf-studio.oops-wifi-moyu](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.oops-wifi-moyu) | 糟了！我只是来恋综修网线的 · 摸鱼版 (Oops! Fix the Wi-F… | 0.23.11 | 在 VS Code / Cursor 里谈恋爱，老板来了一键切回代码！互动恋爱喜剧《糟了！我只是来恋综修网线的》免费试玩版（序章+第一集，自带老板键、默认静音… |
+| 2026-12-06 20:22:37 | [smrik.vba-dev](https://marketplace.visualstudio.com/items?itemName=smrik.vba-dev) | vba-dev for Excel | 0.2.0 | Check, test, and ship source-controlled Excel VBA projects. Compare your files… |
+| 2026-12-06 20:28:49 | [WilliamRogers.high-contrast-dark-mode-2](https://marketplace.visualstudio.com/items?itemName=WilliamRogers.high-contrast-dark-mode-2) | High Contrast Dark Mode v2 | 0.0.2 | A high contrast, dark-mode theme for VS code |
 
 ## Data source
 
