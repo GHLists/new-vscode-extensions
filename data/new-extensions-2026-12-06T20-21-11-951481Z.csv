@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T19:21:49.23Z,hannesweisbach.pdf-live,hannesweisbach,PDF Live,0.1.1,"PDF viewer based on pdf.js. Shows the table of contents in a sidebar. Reloads the PDF when the file changes and restores the page, zoom and expanded TOC entries."
+2026-12-06T19:24:11.473Z,ArtificialySA.artificialy-vscode,ArtificialySA,Artificialy Toolkit,0.1.0,"Setup status board for Artificialy developers: checks tools, GitLab access, VS Code, AI skills and the docs MCP server against the company setup, and helps align what is missing."
+2026-12-06T19:24:48.837Z,jamiehodge.sclang-lsp,jamiehodge,SuperCollider (sclang-lsp),0.15.0,"Language features for SuperCollider, and an sclang to run it in: evaluation, a post window, and class-library compile errors."
+2026-12-06T19:31:45.137Z,enver.enver-code,enver,Enver Code,0.0.1,"Enver'in Kod alanı VS Code'da: planla, onayla, yaz; kanban panosu, takvim, ekip ve proje grafiği. Bilgisayarındaki Enver'e bağlanır, modellerin aktarılır."
+2026-12-06T19:40:04.147Z,biplabku.queue-lint,biplabku,queue-lint,0.1.1,"Job-queue correctness linter (apalis, Celery, rq, agenda) with rules derived from fault-injection results"
+2026-12-06T19:53:02.17Z,jeka-dev.jeka,jeka-dev,JeKa,0.1.0,"Support for the JeKa build tool: explorer of KBeans, commands and dependencies, run/debug, synchronization with the Java extension, project scaffolding and code completion."
+2026-12-06T20:08:59.683Z,craftleaf-studio.oops-wifi-moyu,craftleaf-studio,糟了！我只是来恋综修网线的 · 摸鱼版 (Oops! Fix the Wi-Fi),0.23.11,在 VS Code / Cursor 里谈恋爱，老板来了一键切回代码！互动恋爱喜剧《糟了！我只是来恋综修网线的》免费试玩版（序章+第一集，自带老板键、默认静音、本地存档）。
