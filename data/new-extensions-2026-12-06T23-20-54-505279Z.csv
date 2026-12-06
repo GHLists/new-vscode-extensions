@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T22:17:55.633Z,WilliamRogers.high-contrast-dark-mode-3,WilliamRogers,High Contrast Dark Mode v3,0.0.5,"A high contrast, dark-mode theme for VS code"
+2026-12-06T22:39:04.523Z,k0in.trace-callers,k0in,Trace Callers: Paths and Conditions,0.1.2,"Show every call path to a function as a lazy tree, with the line of each call and the conditions that must hold. Python, Go, TypeScript, JavaScript. Pure WASM tree-sitter."
+2026-12-06T22:42:30.373Z,adaptai-dev.adaptai,adaptai-dev,AdaptAI,0.3.0,"AdaptAI in VS Code: analyse a prompt, see which model covers the task, improve it with the Prompt Coach (diff and apply), and chat, without leaving the editor."
+2026-12-06T23:00:56.713Z,LukeLiukonen.linewrangler,LukeLiukonen,LineWrangler,0.1.0,"Deterministic line surgery, list operations, delimiter slicing, XML namespace cleanup, and Base64/URL tools."
+2026-12-06T23:09:11.4Z,Developer-lfierro743.basalt-lang,Developer-lfierro743,Basalt Language,0.2.1,"Basalt language support for .bsl files: syntax highlighting, snippets, bracket matching, and folding. Declarative only — no runtime code."

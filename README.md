@@ -12,26 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 22:19 UTC
+## Latest list — 2026-12-06 23:20 UTC
 
-New extensions published between 2026-12-06 20:19 UTC and 2026-12-06 22:19 UTC.
+New extensions published between 2026-12-06 21:20 UTC and 2026-12-06 23:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T22-19-35-787841Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T23-20-54-505279Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 21:18:07 | [opentools.dokuwiki-preview](https://marketplace.visualstudio.com/items?itemName=opentools.dokuwiki-preview) | DokuWiki Language & Preview | 0.1.0 | Syntax highlighting and live preview for DokuWiki markup |
-| 2026-12-06 21:39:52 | [SubhrangsuBera.coding-activity-ai-tracker](https://marketplace.visualstudio.com/items?itemName=SubhrangsuBera.coding-activity-ai-tracker) | Coding Activity Tracker | 0.1.1 | Tracks your coding time and how much code you type by hand, paste, or get from… |
-| 2026-12-06 21:43:57 | [shriomtech.ai-tathastu](https://marketplace.visualstudio.com/items?itemName=shriomtech.ai-tathastu) | AI Tathastu | 0.1.0 | Ask 9 top AIs about your code, compare their answers and get the best one. Expl… |
-| 2026-12-06 21:45:05 | [axle-rs.axle](https://marketplace.visualstudio.com/items?itemName=axle-rs.axle) | Axle | 0.1.0 | Run, cache and explore your monorepo's tasks with Axle |
-| 2026-12-06 21:47:35 | [nlozgachev.beton](https://marketplace.visualstudio.com/items?itemName=nlozgachev.beton) | Beton | 1.0.0 | Six tinted themes where functions and type names carry the contrast and the res… |
-| 2026-12-06 21:47:37 | [jungsterh.feature-view](https://marketplace.visualstudio.com/items?itemName=jungsterh.feature-view) | FeatureView | 0.1.0 | Read-only Gherkin preview and behavior graph of the paths your feature files sp… |
-| 2026-12-06 21:47:38 | [nlozgachev.beton-brut](https://marketplace.visualstudio.com/items?itemName=nlozgachev.beton-brut) | Beton Brut | 1.0.0 | Twelve grey themes with one accent hue for functions and a separate grey for ty… |
-| 2026-12-06 21:55:58 | [FatihSglm.diffwright](https://marketplace.visualstudio.com/items?itemName=FatihSglm.diffwright) | Diffwright | 0.0.1 | Generate a commit message from your staged diff with Claude Code, right from th… |
-| 2026-12-06 21:57:48 | [rtc-book.d1a-link](https://marketplace.visualstudio.com/items?itemName=rtc-book.d1a-link) | RTC Book D1a Link | 2.0.0 | Connects a myRIO on USB to the D1a development container, without NI software. |
-| 2026-12-06 21:59:58 | [RAJATBHURE.meridian-lang](https://marketplace.visualstudio.com/items?itemName=RAJATBHURE.meridian-lang) | Meridian Language | 0.2.0 | Official VSCode extension for the Meridian programming language. |
-| 2026-12-06 22:03:30 | [huzaifa-dev.tallyscope-ai](https://marketplace.visualstudio.com/items?itemName=huzaifa-dev.tallyscope-ai) | Tallyscope AI | 0.0.2 | Local-first Claude Code usage and cost dashboard: status bar, dashboard panel a… |
-| 2026-12-06 22:10:26 | [filer2021.codex-phone-relay](https://marketplace.visualstudio.com/items?itemName=filer2021.codex-phone-relay) | Codex Phone Relay | 0.4.1 | Use Codex in VS Code from your phone over Wi-Fi or a home VPN. Linux x64 build… |
+| 2026-12-06 22:17:55 | [WilliamRogers.high-contrast-dark-mode-3](https://marketplace.visualstudio.com/items?itemName=WilliamRogers.high-contrast-dark-mode-3) | High Contrast Dark Mode v3 | 0.0.5 | A high contrast, dark-mode theme for VS code |
+| 2026-12-06 22:39:04 | [k0in.trace-callers](https://marketplace.visualstudio.com/items?itemName=k0in.trace-callers) | Trace Callers: Paths and Conditions | 0.1.2 | Show every call path to a function as a lazy tree, with the line of each call a… |
+| 2026-12-06 22:42:30 | [adaptai-dev.adaptai](https://marketplace.visualstudio.com/items?itemName=adaptai-dev.adaptai) | AdaptAI | 0.3.0 | AdaptAI in VS Code: analyse a prompt, see which model covers the task, improve… |
+| 2026-12-06 23:00:56 | [LukeLiukonen.linewrangler](https://marketplace.visualstudio.com/items?itemName=LukeLiukonen.linewrangler) | LineWrangler | 0.1.0 | Deterministic line surgery, list operations, delimiter slicing, XML namespace c… |
+| 2026-12-06 23:09:11 | [Developer-lfierro743.basalt-lang](https://marketplace.visualstudio.com/items?itemName=Developer-lfierro743.basalt-lang) | Basalt Language | 0.2.1 | Basalt language support for .bsl files: syntax highlighting, snippets, bracket… |
 
 ## Data source
 
