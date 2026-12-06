@@ -12,18 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 07:20 UTC
+## Latest list — 2026-12-06 08:19 UTC
 
-New extensions published between 2026-12-06 05:20 UTC and 2026-12-06 07:20 UTC.
+New extensions published between 2026-12-06 06:19 UTC and 2026-12-06 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T07-20-12-892865Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T08-19-59-719299Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 06:30:54 | [RadwanAlmsora.python-tools](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.python-tools) | Python Tools | 0.1.0 | A complete Python workspace for VS Code: code intelligence, security audit, env… |
-| 2026-12-06 06:47:14 | [niteshrghv.nitesh-chat-bridge-ai](https://marketplace.visualstudio.com/items?itemName=niteshrghv.nitesh-chat-bridge-ai) | Bridge Chat AI by Nitesh | 0.1.1 | Run your local Claude and Codex agents on SSH or local workspaces, with shared… |
-| 2026-12-06 06:56:06 | [rilocode.rilocode](https://marketplace.visualstudio.com/items?itemName=rilocode.rilocode) | RiloCode — AI coding agent | 0.1.0 | Chat with the RiloCode AI coding agent in your editor. |
-| 2026-12-06 07:00:36 | [isha-ghising.christmas-vsextension](https://marketplace.visualstudio.com/items?itemName=isha-ghising.christmas-vsextension) | Christmas Coding Cozy | 0.0.1 | A cozy animated Christmas experience for VS Code: snowy navy theme, Santa's sle… |
+| 2026-12-06 07:18:31 | [Vellanis.ehiko](https://marketplace.visualstudio.com/items?itemName=Vellanis.ehiko) | ehiko — private version control | 0.10.0 | Encrypted, anonymous version control in VS Code: save, review, ideas, a history… |
+| 2026-12-06 07:26:21 | [semantic-cucumber.semantic-cucumber-vscode](https://marketplace.visualstudio.com/items?itemName=semantic-cucumber.semantic-cucumber-vscode) | Semantic Cucumber | 0.1.1 | See what each Cucumber step really does — systems, actors, cases — create step… |
+| 2026-12-06 07:39:40 | [oneInfer.oneinfer-code](https://marketplace.visualstudio.com/items?itemName=oneInfer.oneinfer-code) | OneInfer Code | 2.4.4 | OneInfer Code AI coding assistant for VS Code |
+| 2026-12-06 07:58:46 | [neon-devtools.mermaid-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.mermaid-offline-studio) | Mermaid Studio — Offline Preview & 4K E… | 1.0.0 | 100% offline, zero-login Mermaid diagram previewer & studio for .mmd/.mermaid a… |
+| 2026-12-06 08:12:58 | [reign-zu.EXT-Radio-Streamer](https://marketplace.visualstudio.com/items?itemName=reign-zu.EXT-Radio-Streamer) | EXT Radio Streamer | 1.0.1 | EXT Radio streams internet radio stations from the VS Code sidebar. |
 
 ## Data source
 
