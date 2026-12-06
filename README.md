@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 13:19 UTC
+## Latest list — 2026-12-06 14:20 UTC
 
-New extensions published between 2026-12-06 11:19 UTC and 2026-12-06 13:19 UTC.
+New extensions published between 2026-12-06 12:20 UTC and 2026-12-06 14:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-06T13-19-13-670697Z.csv)
+[Full CSV](data/new-extensions-2026-12-06T14-20-55-131258Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 12:19:11 | [monsoon-lang.monsoon](https://marketplace.visualstudio.com/items?itemName=monsoon-lang.monsoon) | Monsoon | 0.1.0 | Colours and a Run button for Monsoon (.mon) programs. |
-| 2026-12-06 12:31:21 | [incodebd.secure-my-env](https://marketplace.visualstudio.com/items?itemName=incodebd.secure-my-env) | SecureMyEnv | 0.1.0 | Encrypt .env files into GitHub-safe .env.enc with smart interactive merge |
-| 2026-12-06 12:39:50 | [tolbert-innovation-hub.grandpa-ai](https://marketplace.visualstudio.com/items?itemName=tolbert-innovation-hub.grandpa-ai) | Grandpa AI | 0.2.0 | A coding agent from Liberia: Grandpa reads your project, writes and fixes code,… |
-| 2026-12-06 12:55:04 | [prasadupilla.alan-vscode](https://marketplace.visualstudio.com/items?itemName=prasadupilla.alan-vscode) | Alan Staging | 0.1.0 | Alan coding agent in VS Code |
-| 2026-12-06 13:04:28 | [palang-dev.pa-lang](https://marketplace.visualstudio.com/items?itemName=palang-dev.pa-lang) | Pa Language | 0.1.2 | Pa (.pa / .paw): syntax, inferred-type inlay hints, memory-audit hover and diag… |
-| 2026-12-06 13:09:02 | [darknight07.cpp-fastio-scaffold](https://marketplace.visualstudio.com/items?itemName=darknight07.cpp-fastio-scaffold) | C++ FastIO & Algorithm Scaffold | 1.0.0 | Essential C++ snippets, algorithm scaffolds, and standard problem templates. |
-| 2026-12-06 13:15:20 | [pyyupsk.code-loadout](https://marketplace.visualstudio.com/items?itemName=pyyupsk.code-loadout) | Code Loadout | 0.1.0 | Choose the VS Code extensions you want for each project. |
+| 2026-12-06 13:18:43 | [tingxi8087.vscode-editor-minmd](https://marketplace.visualstudio.com/items?itemName=tingxi8087.vscode-editor-minmd) | MinMD 文档编辑器 | 0.1.72 | 在 VS Code 中像写文档一样查看和编辑 Markdown，支持表格、代码块、图片和 Mermaid。 |
+| 2026-12-06 13:19:20 | [M5Dev.rmake](https://marketplace.visualstudio.com/items?itemName=M5Dev.rmake) | RMake - Modern Build System for Rust | 0.4.0 | Syntax highlighting and language support for RMake build files. |
+| 2026-12-06 13:49:10 | [darknight07.simple-cpp-snippets-07](https://marketplace.visualstudio.com/items?itemName=darknight07.simple-cpp-snippets-07) | Simple CPP Snippets | 1.0.0 | Simple modern C++ snippets, algorithms, and problem templates. |
+| 2026-12-06 14:11:26 | [NGPowerToys.rtl-copilot-chat](https://marketplace.visualstudio.com/items?itemName=NGPowerToys.rtl-copilot-chat) | RTL Copilot Chat | 1.0.0 | RTL for Copilot Chat — one-click ⇄ toggle for Hebrew, Arabic & Persian, mixed H… |
+| 2026-12-06 14:15:03 | [mehrab98.latex-live-editor](https://marketplace.visualstudio.com/items?itemName=mehrab98.latex-live-editor) | LaTeX Live Editor – Edit LaTeX Text Dir… | 1.0.0 | Edit LaTeX like a Word file: click text in the PDF, type, and the .tex is updat… |
 
 ## Data source
 

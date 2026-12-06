@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T13:18:43.867Z,tingxi8087.vscode-editor-minmd,tingxi8087,MinMD 文档编辑器,0.1.72,在 VS Code 中像写文档一样查看和编辑 Markdown，支持表格、代码块、图片和 Mermaid。
+2026-12-06T13:19:20.577Z,M5Dev.rmake,M5Dev,RMake - Modern Build System for Rust,0.4.0,Syntax highlighting and language support for RMake build files.
+2026-12-06T13:49:10.363Z,darknight07.simple-cpp-snippets-07,darknight07,Simple CPP Snippets,1.0.0,"Simple modern C++ snippets, algorithms, and problem templates."
+2026-12-06T14:11:26.887Z,NGPowerToys.rtl-copilot-chat,NGPowerToys,RTL Copilot Chat,1.0.0,"RTL for Copilot Chat — one-click ⇄ toggle for Hebrew, Arabic & Persian, mixed Hebrew/English text, AskUserQuestion cards, code blocks and UI kept LTR, automatic re-activation after IDE updates. Works in VS Code, Cursor & Antigravity."
+2026-12-06T14:15:03.66Z,mehrab98.latex-live-editor,mehrab98,LaTeX Live Editor – Edit LaTeX Text Directly on the PDF,1.0.0,"Edit LaTeX like a Word file: click text in the PDF, type, and the .tex is updated and rebuilt."
