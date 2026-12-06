@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T04:21:43.497Z,wenyikun.moyu-xiantu,wenyikun,摸鱼仙途 · 问道,0.1.0,在 VS Code 侧栏玩修仙互动小说《问道》。任选出身，自由行动，让 AI 接着写你的仙途。
+2026-12-06T04:38:09.583Z,oxide-engine.oxide-game-engine,oxide-engine,Oxide Game Engine,0.1.0,"Create ready-to-run Oxide game projects for C#, Python and Rust."
+2026-12-06T04:38:58.63Z,flyp.antigravity-env,flyp,Antigravity Env,0.1.0,在 Remote-SSH 及 Remote-SSH Docker 容器中为 Google Antigravity 隔离 HOME 与环境变量，避免多人共用服务器或容器账号时互相干扰。
+2026-12-06T04:42:38.403Z,Sharkeeeeeee.typeid-tools,Sharkeeeeeee,TypeID Tools,0.1.0,"Generate, decode and convert TypeIDs (type-safe, K-sortable UUIDv7 identifiers) without leaving the editor."
+2026-12-06T05:01:04.967Z,blackopscenter.blackops-dossier,blackopscenter,BlackOps Dossier: Live Preview for Markdown,0.3.0,"Obsidian-compatible live preview editing for Markdown in VS Code: clickable tasks, wiki links that resolve by title, theme.css support, and a Projects panel for BlackOps brains."
+2026-12-06T05:05:20.323Z,orion-agents.orion-code,orion-agents,Orion Code,0.5.0,Use the Orion Code coding agent in your VS Code workspace via ACP.
+2026-12-06T05:08:10.167Z,OnAlex.es7-react-native-coffee-color,OnAlex,ES7 React Native Coffee Color,1.0.0,sinpper react for helping coding
