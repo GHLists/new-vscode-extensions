@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T21:18:07.597Z,opentools.dokuwiki-preview,opentools,DokuWiki Language & Preview,0.1.0,Syntax highlighting and live preview for DokuWiki markup
+2026-12-06T21:39:52.223Z,SubhrangsuBera.coding-activity-ai-tracker,SubhrangsuBera,Coding Activity Tracker,0.1.1,"Tracks your coding time and how much code you type by hand, paste, or get from AI. All data stays on your machine."
+2026-12-06T21:43:57.4Z,shriomtech.ai-tathastu,shriomtech,AI Tathastu,0.1.0,"Ask 9 top AIs about your code, compare their answers and get the best one. Explain code, find bugs and write tests."
+2026-12-06T21:45:05.02Z,axle-rs.axle,axle-rs,Axle,0.1.0,"Run, cache and explore your monorepo's tasks with Axle"
+2026-12-06T21:47:35.637Z,nlozgachev.beton,nlozgachev,Beton,1.0.0,Six tinted themes where functions and type names carry the contrast and the rest of the syntax stays quiet.
+2026-12-06T21:47:37.633Z,jungsterh.feature-view,jungsterh,FeatureView,0.1.0,Read-only Gherkin preview and behavior graph of the paths your feature files specify
+2026-12-06T21:47:38.1Z,nlozgachev.beton-brut,nlozgachev,Beton Brut,1.0.0,Twelve grey themes with one accent hue for functions and a separate grey for type names.
+2026-12-06T21:55:58.667Z,FatihSglm.diffwright,FatihSglm,Diffwright,0.0.1,"Generate a commit message from your staged diff with Claude Code, right from the Source Control view."
+2026-12-06T21:57:48.777Z,rtc-book.d1a-link,rtc-book,RTC Book D1a Link,2.0.0,"Connects a myRIO on USB to the D1a development container, without NI software."
+2026-12-06T21:59:58.42Z,RAJATBHURE.meridian-lang,RAJATBHURE,Meridian Language,0.2.0,Official VSCode extension for the Meridian programming language.
+2026-12-06T22:03:30.827Z,huzaifa-dev.tallyscope-ai,huzaifa-dev,Tallyscope AI,0.0.2,"Local-first Claude Code usage and cost dashboard: status bar, dashboard panel and a local OpenTelemetry receiver."
+2026-12-06T22:10:26.463Z,filer2021.codex-phone-relay,filer2021,Codex Phone Relay,0.4.1,Use Codex in VS Code from your phone over Wi-Fi or a home VPN. Linux x64 build and open source porting guide.
