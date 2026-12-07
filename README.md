@@ -12,19 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 08:20 UTC
+## Latest list — 2026-12-07 09:21 UTC
 
-New extensions published between 2026-12-07 06:20 UTC and 2026-12-07 08:20 UTC.
+New extensions published between 2026-12-07 07:21 UTC and 2026-12-07 09:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T08-20-09-099178Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T09-21-07-211973Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 07:11:51 | [AnandShah.docstudio](https://marketplace.visualstudio.com/items?itemName=AnandShah.docstudio) | DocStudio | 0.1.0 | Microsoft Word-like document editor for VS Code. View, create, edit, format and… |
-| 2026-12-07 07:21:30 | [ShunsukeF.java-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.java-xray) | JAVA-X-RAY | 0.1.0 | JDK-free Java 17/21 and Spring Boot static scanner with deterministic repairs f… |
-| 2026-12-07 07:31:46 | [mika-techs.git4code](https://marketplace.visualstudio.com/items?itemName=mika-techs.git4code) | Git4Code | 0.5.0 | A full Git tool window for VS Code: branch tree, commit graph, filters, multi-c… |
-| 2026-12-07 07:37:54 | [xiaoyuejia.annocoding](https://marketplace.visualstudio.com/items?itemName=xiaoyuejia.annocoding) | AnnoCoding | 0.1.0 | Feishu/Word-style side-by-side code annotation for VS Code with a human-AI coll… |
-| 2026-12-07 08:06:14 | [pasquale95.oh-my-pi-code](https://marketplace.visualstudio.com/items?itemName=pasquale95.oh-my-pi-code) | Oh My Pi Code | 0.1.0 | Chat with the omp coding agent from a sidebar and answer its questions inline. |
+| 2026-12-07 08:23:28 | [BingVader.loopin-vscode](https://marketplace.visualstudio.com/items?itemName=BingVader.loopin-vscode) | Loopin - Real-time Music & Synced Lyrics | 0.1.5 | Stream live music player state, queue, synced LRC lyrics, and playback controls… |
+| 2026-12-07 08:24:26 | [ADII.code-owner](https://marketplace.visualstudio.com/items?itemName=ADII.code-owner) | Gode Runnerr | 1.1.9 | Run C, C++, Java, JS, PHP, Python, Perl, Ruby, Go, Lua, Groovy, PowerShell, CMD… |
+| 2026-12-07 08:28:17 | [algocompiler.algocompiler](https://marketplace.visualstudio.com/items?itemName=algocompiler.algocompiler) | AlgoCompiler — Langage Algorithmique | 1.1.0 | Syntax highlighting, live error diagnostics, IntelliSense, snippets, and one-cl… |
+| 2026-12-07 08:36:50 | [oriancy.stackguard](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard) | StackGuard — MCP, n8n, Docker & Caddy/T… | 0.2.0 | 100% local, zero-telemetry security & reliability linter for MCP configs (mcp.j… |
+| 2026-12-07 08:38:37 | [RickyDev.project-profile-generator](https://marketplace.visualstudio.com/items?itemName=RickyDev.project-profile-generator) | Project Profile Generator | 1.0.0 | Menganalisis workspace Node.js/Next.js dan PHP secara offline untuk menghasilka… |
+| 2026-12-07 08:50:35 | [NoTeNo.laravel-tosql](https://marketplace.visualstudio.com/items?itemName=NoTeNo.laravel-tosql) | Laravel ToSQL | 1.0.0 | Convert Laravel Query Builder / Eloquent code to SQL (MySQL, MariaDB, PostgreSQ… |
+| 2026-12-07 08:53:00 | [grizak.wicklang-vscode](https://marketplace.visualstudio.com/items?itemName=grizak.wicklang-vscode) | WickLang - Syntax & LSP | 0.1.4 | Wick language support |
+| 2026-12-07 08:56:03 | [dronzaya.miniswe-agent-vscode](https://marketplace.visualstudio.com/items?itemName=dronzaya.miniswe-agent-vscode) | Coding agent for mini-swe | 1.0.2 | Guided coding assistant UI in VS Code powered by your local mini-SWE-agent and… |
+| 2026-12-07 08:57:59 | [ShunsukeF.csharp-xray-analyzer](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.csharp-xray-analyzer) | CSHARP-X-RAY | 0.1.0 | Deterministic C# scanner and safe repair guard for AI-generated ASP.NET Core, E… |
 
 ## Data source
 
