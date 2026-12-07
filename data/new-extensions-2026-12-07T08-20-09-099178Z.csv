@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T07:11:51.917Z,AnandShah.docstudio,AnandShah,DocStudio,0.1.0,"Microsoft Word-like document editor for VS Code. View, create, edit, format and save DOCX, ODT, RTF, Markdown, HTML and plain text documents with a professional ribbon interface and paginated layout."
+2026-12-07T07:21:30.053Z,ShunsukeF.java-xray,ShunsukeF,JAVA-X-RAY,0.1.0,JDK-free Java 17/21 and Spring Boot static scanner with deterministic repairs for AI-generated code.
+2026-12-07T07:31:46.613Z,mika-techs.git4code,mika-techs,Git4Code,0.5.0,"A full Git tool window for VS Code: branch tree, commit graph, filters, multi-commit selection with merged diffs, interactive rebase, push/update dialogs, stash, git console and blame annotations."
+2026-12-07T07:37:54.433Z,xiaoyuejia.annocoding,xiaoyuejia,AnnoCoding,0.1.0,Feishu/Word-style side-by-side code annotation for VS Code with a human-AI collaboration loop via MCP & built-in LLM.
+2026-12-07T08:06:14.687Z,pasquale95.oh-my-pi-code,pasquale95,Oh My Pi Code,0.1.0,Chat with the omp coding agent from a sidebar and answer its questions inline.
