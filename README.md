@@ -12,20 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 03:19 UTC
+## Latest list — 2026-12-07 04:20 UTC
 
-New extensions published between 2026-12-07 01:19 UTC and 2026-12-07 03:19 UTC.
+New extensions published between 2026-12-07 02:20 UTC and 2026-12-07 04:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T03-19-13-771139Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T04-20-08-484233Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 02:23:40 | [krh2026.krhBlame](https://marketplace.visualstudio.com/items?itemName=krh2026.krhBlame) | krhBlame | 1.1.2 | 在编辑器左侧展示当前行代码的 Git 提交者信息，并以专属文字颜色区分不同作者，支持大文件异步分页加载 |
-| 2026-12-07 02:51:52 | [arabic-dev.html-css-js-ar](https://marketplace.visualstudio.com/items?itemName=arabic-dev.html-css-js-ar) | HTML CSS JS عربي | 1.0.0 | إضافة لبرمجة الويب باللغة العربية مع دعم RTL والإكمال التلقائي والمعجم الشامل |
-| 2026-12-07 03:00:35 | [FluxScript.fluxscript-lang](https://marketplace.visualstudio.com/items?itemName=FluxScript.fluxscript-lang) | FluxScript (.flx) Tools & Runner | 0.1.0 | FluxScript (.flx) is a portable scripting language and standalone CLI tool (flu… |
-| 2026-12-07 03:11:30 | [SnippetCINE.cine-snippet-ctdlgt](https://marketplace.visualstudio.com/items?itemName=SnippetCINE.cine-snippet-ctdlgt) | Cine Snippet CTDLGT | 0.1.0 | Snippets Java cho môn CTDLGT — bài Remove Consonants from a String (các lời giả… |
-| 2026-12-07 03:12:36 | [UU-cmyk.miniworld-api-desc](https://marketplace.visualstudio.com/items?itemName=UU-cmyk.miniworld-api-desc) | MiniWorld API Description | 0.8.0 | MiniWorld API Description |
-| 2026-12-07 03:15:02 | [tikusieg.smart-line-delete](https://marketplace.visualstudio.com/items?itemName=tikusieg.smart-line-delete) | Smart Line Delete | 0.1.0 | Delete the current logical line and move to the end of the previous line. |
+| 2026-12-07 03:28:08 | [VeloxGate.veloxgate-code](https://marketplace.visualstudio.com/items?itemName=VeloxGate.veloxgate-code) | VeloxGate Code | 4.1.34 | ИИ-агент для кода на моделях VeloxGate: DeepSeek, GLM, Qwen, Kimi и другие по о… |
+| 2026-12-07 03:45:15 | [lixinhong365.release-tool](https://marketplace.visualstudio.com/items?itemName=lixinhong365.release-tool) | Release_Tool 打包助手 | 1.0.1 | 打包流程的 VSCode 插件：编辑配置、调用 Release_Tool 打包 |
+| 2026-12-07 03:49:03 | [RahulChaube.blyx-drag-capture](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-drag-capture) | Drag Capture for Blyx | 0.3.1 | Keep pointer capture with its originating pointer during drag, cancel and drop. |
+| 2026-12-07 03:49:05 | [RahulChaube.blyx-drain-workers](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-drain-workers) | Drain Workers for Blyx | 0.2.0 | Stop new admissions before draining the known count of active workers and termi… |
+| 2026-12-07 03:49:06 | [RahulChaube.blyx-early-plateau](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-early-plateau) | Early Plateau for Blyx | 0.2.0 | Track consecutive unimproved evaluations against a caller-selected patience bud… |
+| 2026-12-07 03:49:09 | [RahulChaube.blyx-edit-lease](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-edit-lease) | Edit Lease for Blyx | 0.3.1 | Control an exclusive editing window with renewal, expiry and explicit release u… |
+| 2026-12-07 03:49:11 | [RahulChaube.blyx-edition-review](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-edition-review) | Edition Review for Blyx | 0.2.0 | Keep editorial approval tied to the submitted revision even when an author edit… |
+| 2026-12-07 03:49:12 | [RahulChaube.blyx-embargo-clock](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-embargo-clock) | Embargo Clock for Blyx | 0.2.0 | Release an embargoed story only after its scheduled timestamp and support postp… |
+| 2026-12-07 03:58:47 | [ShunsukeF.mdx-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.mdx-xray) | MDX-X-RAY | 0.1.0 | Deterministic MDX compiler, JSX boundary, frontmatter, import, heading, link, a… |
 
 ## Data source
 
