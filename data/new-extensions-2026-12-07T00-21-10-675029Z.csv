@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-06T23:37:42.757Z,absurdianvibe.maximize-ai-panel,absurdianvibe,Maximize AI Panel,0.2.0,"Status Bar button to maximize and restore the right panel (Secondary Side Bar) in Antigravity IDE, Cursor, Windsurf, and VS Code."
+2026-12-06T23:57:09.777Z,Appystore.closure-context-scan,Appystore,Closure Context Scan,0.1.0,"Find memory retained by dead closures through V8 shared contexts, right in the Problems panel"
