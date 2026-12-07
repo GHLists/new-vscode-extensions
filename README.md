@@ -12,23 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 21:19 UTC
+## Latest list — 2026-12-07 22:21 UTC
 
-New extensions published between 2026-12-07 19:19 UTC and 2026-12-07 21:19 UTC.
+New extensions published between 2026-12-07 20:21 UTC and 2026-12-07 22:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T21-19-31-867294Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T22-21-07-749432Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 20:17:28 | [ahoy-c.rainbow-folder-icons](https://marketplace.visualstudio.com/items?itemName=ahoy-c.rainbow-folder-icons) | Rainbow Folder Icons | 1.0.0 | Color folder icons by name, with the color automatically inherited by all subfo… |
-| 2026-12-07 20:22:33 | [hunkweave.hunkweave](https://marketplace.visualstudio.com/items?itemName=hunkweave.hunkweave) | Hunkweave | 0.0.4 | Story-driven local code review cockpit inside VS Code, Cursor, and Windsurf |
-| 2026-12-07 20:42:52 | [jamlew.jamlewtest](https://marketplace.visualstudio.com/items?itemName=jamlew.jamlewtest) | JamlewTest | 1.0.0 | Test Extension for VS Marketplace |
-| 2026-12-07 20:43:47 | [Biodiscus.reviewer-extension](https://marketplace.visualstudio.com/items?itemName=Biodiscus.reviewer-extension) | Reviewer by Biodiscus | 1.4.2 | Review code changes and discuss them with Claude |
-| 2026-12-07 20:51:52 | [ballwictb.svgbit](https://marketplace.visualstudio.com/items?itemName=ballwictb.svgbit) | SVGbit | 1.0.0 | Preview, optimize and visually edit SVG files: colors, dimensions, viewBox and… |
-| 2026-12-07 20:52:21 | [wanjizheng.minimax-usage-monitor](https://marketplace.visualstudio.com/items?itemName=wanjizheng.minimax-usage-monitor) | MiniMax Plan Quota | 0.1.1 | Shows your MiniMax M Plan / Token Plan quota (5-hour and weekly) and pay-as-you… |
-| 2026-12-07 21:00:30 | [d-coding.csharphdl](https://marketplace.visualstudio.com/items?itemName=d-coding.csharphdl) | C# HDL | 1.0.0 | Inspect registered C# HDL designs, run hardware tests and view simulation wavef… |
-| 2026-12-07 21:03:40 | [Orquesta.orquesta-vscode](https://marketplace.visualstudio.com/items?itemName=Orquesta.orquesta-vscode) | Orquesta Agent | 0.2.12 | Connect your IDE to Orquesta — receive and execute prompts from your team's das… |
-| 2026-12-07 21:07:29 | [neon-devtools.excel-csv-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.excel-csv-offline-studio) | Excel & CSV Studio — Offline Viewer, Ed… | 1.0.0 | 100% offline, zero-watermark Excel (.xlsx/.xls/.ods) & CSV/TSV viewer, visual e… |
+| 2026-12-07 21:14:58 | [jeffnyman.quiddity](https://marketplace.visualstudio.com/items?itemName=jeffnyman.quiddity) | Quiddity | 0.4.0 | Inform 7 and Inform 6 in VS Code, with Quiddity: highlighting, outlines, foldin… |
+| 2026-12-07 21:23:25 | [Bylaw.bylaw](https://marketplace.visualstudio.com/items?itemName=Bylaw.bylaw) | Bylaw | 0.1.1 | Write Azure Policy in PowerShell with Bylaw: see errors and warnings as you sav… |
+| 2026-12-07 21:36:15 | [zRenard.zrenard-mindmark](https://marketplace.visualstudio.com/items?itemName=zRenard.zrenard-mindmark) | Mindmark (zRenard) | 0.1.0 | Vue mindmap en direct de vos fichiers markdown, éditable depuis la carte : reno… |
+| 2026-12-07 21:50:50 | [junliurt.markdown-navigation-enhanced](https://marketplace.visualstudio.com/items?itemName=junliurt.markdown-navigation-enhanced) | Markdown Navigation (Enhanced) | 2.1.0 | Clean Markdown outline (TOC) panel, without the # marks. Works in the text edit… |
+| 2026-12-07 21:54:25 | [gass.new-file-from-path](https://marketplace.visualstudio.com/items?itemName=gass.new-file-from-path) | New File from Path | 0.3.2 | Right-click a folder to create a new file whose name is built from the folder p… |
+| 2026-12-07 21:56:08 | [Rekkonnect.string-syntax-colorizer](https://marketplace.visualstudio.com/items?itemName=Rekkonnect.string-syntax-colorizer) | StringSyntax Colorizer | 1.0.0 | Embedded syntax highlighting for Java, Kotlin, Python, Ruby, JavaScript, TypeSc… |
+| 2026-12-07 22:13:54 | [vldvr.argv-guard-mcp](https://marketplace.visualstudio.com/items?itemName=vldvr.argv-guard-mcp) | argv-guard MCP Security | 4.0.0 | Inline SARIF diagnostics, one-click Quick-Fixes, Attack Surface auditing, and C… |
+| 2026-12-07 22:15:10 | [jwilenius.jw-clangd-index](https://marketplace.visualstudio.com/items?itemName=jwilenius.jw-clangd-index) | jw-clangd-index | 0.2.0 | Relocates a clangd background index into new git worktrees, so clangd reindexes… |
 
 ## Data source
 
