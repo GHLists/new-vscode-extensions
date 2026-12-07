@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T06:20:41.617Z,Biso.eml-viewer-converter,Biso,EML Viewer & Converter,0.1.0,"Open .eml mail files as a readable mail view, and convert .eml ↔ .html both ways without losing headers."
+2026-12-07T06:21:18.29Z,changetrail.changetrail,changetrail,ChangeTrail: Review Claude Code changes per chat,0.3.2,"See exactly what each Claude Code chat changed, grouped by prompt, and accept or reject it inline."
+2026-12-07T06:26:28.22Z,codebuddy-pool.codebuddy-pool,codebuddy-pool,CodeBuddy Account Pool,0.1.2,CodeBuddy / WorkBuddy 账号池：积分监控、临期提醒、无感切换、自动签到、Buddy 自动领养与旅行托管。
+2026-12-07T06:30:47.657Z,Normahub.1c-copilot,Normahub,"1C Copilot (BSL, AI & MCP) — Norma",2.0.0,"AI Copilot & MCP for 1C / 1С (BSL, OneScript, EDT): inline completion, ITS/BSP audit, queries, SKD, CFE & TechLog."
+2026-12-07T06:35:59.143Z,debasishmishra.dsa-mentor,debasishmishra,DSA Mentor,0.1.1,"AI-powered DSA learning assistant inside VS Code using local Ollama models. Hint-first, solution-last."
+2026-12-07T07:12:42.347Z,huxon.reelpane,huxon,ReelPane — Video Player,1.2.0,"ReelPane is a minimalist native-audio video player for VS Code and compatible editors — automatic AAC/MOV/MKV audio remuxing, frame-by-frame stepping, 200% volume boost, A-B loop, 9:16 safe-zone guide, and lossless PNG frame capture."

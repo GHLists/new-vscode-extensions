@@ -12,17 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 06:21 UTC
+## Latest list — 2026-12-07 07:19 UTC
 
-New extensions published between 2026-12-07 04:21 UTC and 2026-12-07 06:21 UTC.
+New extensions published between 2026-12-07 05:19 UTC and 2026-12-07 07:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T06-21-08-00128Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T07-19-18-984038Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 05:14:08 | [kimjuan-develop.sesac-error-helper](https://marketplace.visualstudio.com/items?itemName=kimjuan-develop.sesac-error-helper) | 파이썬 AI 오류 해결 도우미 | 0.6.1 | 선택한 코드와 문제 창·터미널 오류를 한국어로 설명합니다. |
-| 2026-12-07 05:25:35 | [ShunsukeF.playwright-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.playwright-xray) | PLAYWRIGHT-X-RAY | 0.1.0 | Static Playwright test guard for flaky waits, brittle locators, missing awaits,… |
-| 2026-12-07 05:50:27 | [CodyOunora.react-native-redux-toolkit-snippets](https://marketplace.visualstudio.com/items?itemName=CodyOunora.react-native-redux-toolkit-snippets) | React Navite + Redux Toolkit | 1.0.0 | React Native (Expo, TypeScript, React Navigation, Redux Toolkit) code snippets… |
+| 2026-12-07 06:20:41 | [Biso.eml-viewer-converter](https://marketplace.visualstudio.com/items?itemName=Biso.eml-viewer-converter) | EML Viewer & Converter | 0.1.0 | Open .eml mail files as a readable mail view, and convert .eml ↔ .html both way… |
+| 2026-12-07 06:21:18 | [changetrail.changetrail](https://marketplace.visualstudio.com/items?itemName=changetrail.changetrail) | ChangeTrail: Review Claude Code changes… | 0.3.2 | See exactly what each Claude Code chat changed, grouped by prompt, and accept o… |
+| 2026-12-07 06:26:28 | [codebuddy-pool.codebuddy-pool](https://marketplace.visualstudio.com/items?itemName=codebuddy-pool.codebuddy-pool) | CodeBuddy Account Pool | 0.1.2 | CodeBuddy / WorkBuddy 账号池：积分监控、临期提醒、无感切换、自动签到、Buddy 自动领养与旅行托管。 |
+| 2026-12-07 06:30:47 | [Normahub.1c-copilot](https://marketplace.visualstudio.com/items?itemName=Normahub.1c-copilot) | 1C Copilot (BSL, AI & MCP) — Norma | 2.0.0 | AI Copilot & MCP for 1C / 1С (BSL, OneScript, EDT): inline completion, ITS/BSP… |
+| 2026-12-07 06:35:59 | [debasishmishra.dsa-mentor](https://marketplace.visualstudio.com/items?itemName=debasishmishra.dsa-mentor) | DSA Mentor | 0.1.1 | AI-powered DSA learning assistant inside VS Code using local Ollama models. Hin… |
+| 2026-12-07 07:12:42 | [huxon.reelpane](https://marketplace.visualstudio.com/items?itemName=huxon.reelpane) | ReelPane — Video Player | 1.2.0 | ReelPane is a minimalist native-audio video player for VS Code and compatible e… |
 
 ## Data source
 
