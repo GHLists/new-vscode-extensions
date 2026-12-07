@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T00:28:48.51Z,dselck.see4spec-vscode,dselck,See4Spec Architecture & Specs,0.1.1,"Live diagnostics, Quick Fixes, Outline, Folding, Call Hierarchy, CodeLens, Inlay Hints, Document Links, hover cards, snippets, live status bar, cross-file rename, and bidirectional @spec source annotations for See4Spec."
+2026-12-07T00:42:59.23Z,marco-dominguez.horizontal-code-reader,marco-dominguez,HCR – Horizontal Code Reader,0.1.0,"Visualize your code as a horizontal story: blocks ordered left to right by execution flow, with call arrows and relationships between data structures. Supports 40+ languages."
+2026-12-07T00:53:08.587Z,ianmodding.ian-modding,ianmodding,Ian Modding,0.0.3,"Temas, ícones, snippets e ferramentas oficiais do Ian Modding para o VS Code."
+2026-12-07T01:08:53.327Z,LeonPelzmann.stackscope-rust,LeonPelzmann,StackScope – Rust Stack Visualizer,0.1.1,Visualize native stack frames and compiler-derived offsets from DWARF/CFI.

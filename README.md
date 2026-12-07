@@ -12,16 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:21 UTC
+## Latest list — 2026-12-07 01:21 UTC
 
-New extensions published between 2026-12-06 22:21 UTC and 2026-12-07 00:21 UTC.
+New extensions published between 2026-12-06 23:21 UTC and 2026-12-07 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T00-21-10-675029Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T01-21-06-05488Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-06 23:37:42 | [absurdianvibe.maximize-ai-panel](https://marketplace.visualstudio.com/items?itemName=absurdianvibe.maximize-ai-panel) | Maximize AI Panel | 0.2.0 | Status Bar button to maximize and restore the right panel (Secondary Side Bar)… |
-| 2026-12-06 23:57:09 | [Appystore.closure-context-scan](https://marketplace.visualstudio.com/items?itemName=Appystore.closure-context-scan) | Closure Context Scan | 0.1.0 | Find memory retained by dead closures through V8 shared contexts, right in the… |
+| 2026-12-07 00:28:48 | [dselck.see4spec-vscode](https://marketplace.visualstudio.com/items?itemName=dselck.see4spec-vscode) | See4Spec Architecture & Specs | 0.1.1 | Live diagnostics, Quick Fixes, Outline, Folding, Call Hierarchy, CodeLens, Inla… |
+| 2026-12-07 00:42:59 | [marco-dominguez.horizontal-code-reader](https://marketplace.visualstudio.com/items?itemName=marco-dominguez.horizontal-code-reader) | HCR – Horizontal Code Reader | 0.1.0 | Visualize your code as a horizontal story: blocks ordered left to right by exec… |
+| 2026-12-07 00:53:08 | [ianmodding.ian-modding](https://marketplace.visualstudio.com/items?itemName=ianmodding.ian-modding) | Ian Modding | 0.0.3 | Temas, ícones, snippets e ferramentas oficiais do Ian Modding para o VS Code. |
+| 2026-12-07 01:08:53 | [LeonPelzmann.stackscope-rust](https://marketplace.visualstudio.com/items?itemName=LeonPelzmann.stackscope-rust) | StackScope – Rust Stack Visualizer | 0.1.1 | Visualize native stack frames and compiler-derived offsets from DWARF/CFI. |
 
 ## Data source
 
