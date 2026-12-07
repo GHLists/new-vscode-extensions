@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T01:25:31.887Z,prestonsw.analysis-graph,prestonsw,Analysis Graph,0.2.2,Open .graph.json files as an analysis-graph canvas in their own editor tab.
+2026-12-07T01:26:11.057Z,Texfolia.texfolia-vscode,Texfolia,Texfolia,0.1.0,LaTeX formatting and linting powered by the Texfolia language server (texfolia lsp).
+2026-12-07T01:52:07.163Z,codurvy.codurvy,codurvy,Codurvy,0.5.0,"Run Codurvy agents from VS Code: open Codurvy in a terminal, review its edits, follow its activity and share diagnostics."
+2026-12-07T01:56:51.71Z,DT227.hspice-runner,DT227,HSPICE Runner,0.3.0,"Run / stop HSPICE and open WaveView directly from VS Code, with simulation status in the status bar"
+2026-12-07T01:58:11.177Z,diegodev.codeforces-cpp-workbench,diegodev,Codeforces C++ Workbench,0.1.0,"Resuelve, prueba y depura problemas de Codeforces desde VS Code, con runner local para C++."
+2026-12-07T02:07:01.783Z,LxStudio.mdstudio-lx,LxStudio,MDStudio — Markdown Export Workbench,1.0.0,"Export Markdown to PDF, DOCX and EPUB locally in your editor. Offline, no upload. MCP-callable export."
+2026-12-07T02:09:15.07Z,Mallen.arma-3-sqf-linter,Mallen,Arma 3 - SQF Linter,1.0.0,"Real-time Arma 3 SQF linter, type/scope/syntax checker, custom CfgFunctions/PREP resolver, and wiki hover documentation."
