@@ -12,23 +12,29 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 13:21 UTC
+## Latest list — 2026-12-07 14:22 UTC
 
-New extensions published between 2026-12-07 11:21 UTC and 2026-12-07 13:21 UTC.
+New extensions published between 2026-12-07 12:22 UTC and 2026-12-07 14:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T13-21-29-863914Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T14-22-15-834614Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 12:23:21 | [WilliamSmithE.openphp](https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.openphp) | OpenPHP | 1.0.0 | PHP language intelligence for VS Code: completion, navigation, references, rena… |
-| 2026-12-07 12:32:36 | [kyna-lang.kyna-language-support](https://marketplace.visualstudio.com/items?itemName=kyna-lang.kyna-language-support) | Kyna by Qentrah | 1.0.17 | Kyna syntax, completions, live diagnostics, imports, comments, and run/check to… |
-| 2026-12-07 12:43:47 | [z-huabao.keil-sync](https://marketplace.visualstudio.com/items?itemName=z-huabao.keil-sync) | Keil Project Sync | 0.2.0 | Sync Keil MDK / µVision project groups and include paths with your folder tree.… |
-| 2026-12-07 12:44:18 | [Tarzarov-iniGitHub.text-plugin-vs-code](https://marketplace.visualstudio.com/items?itemName=Tarzarov-iniGitHub.text-plugin-vs-code) | Text Plugin VS Code | 1.0.0 | A test extension for Visual Studio Code Marketplace. |
-| 2026-12-07 12:52:44 | [shipsafe.shipsafe-security](https://marketplace.visualstudio.com/items?itemName=shipsafe.shipsafe-security) | ShipSafe — Local Security Scanner | 0.1.0 | 100% local-first security scanner for AI-built apps with a 0–100 Launch Readine… |
-| 2026-12-07 12:59:26 | [danialama.docsnap-md](https://marketplace.visualstudio.com/items?itemName=danialama.docsnap-md) | DocSnap — Markdown & Mermaid to Word (.… | 1.0.0 | Export Markdown & Mermaid diagrams to editable Word (.docx), Zero-Chromium PDF… |
-| 2026-12-07 13:03:27 | [mucahitimre.shift-reveal](https://marketplace.visualstudio.com/items?itemName=mucahitimre.shift-reveal) | Shift Reveal | 0.0.3 | Shift + click a file link: the file is revealed in File Explorer and the VS Cod… |
-| 2026-12-07 13:06:42 | [deeyo-code.deeyo-code](https://marketplace.visualstudio.com/items?itemName=deeyo-code.deeyo-code) | Deeyo Code | 0.1.10 | Short C++ error hints in Sindhi, Urdu, and English. |
-| 2026-12-07 13:06:55 | [SentinAILab.sentincast-pro](https://marketplace.visualstudio.com/items?itemName=SentinAILab.sentincast-pro) | SentinCast | 1.0.1 | Understand code, review security risks, and retain audit evidence directly in V… |
+| 2026-12-07 13:20:06 | [gentle120.keilutility](https://marketplace.visualstudio.com/items?itemName=gentle120.keilutility) | Keil Utilities | 0.0.1 | Edit, build, program and debug the original Keil project from VS Code. |
+| 2026-12-07 13:24:20 | [spakky.spakky](https://marketplace.visualstudio.com/items?itemName=spakky.spakky) | Spakky | 0.2.0 | Pod injection and event flow of a Spakky (Python DI framework) project: inlay h… |
+| 2026-12-07 13:30:59 | [alexnguyen.es7-reactnative-tooltips-home-toolkit](https://marketplace.visualstudio.com/items?itemName=alexnguyen.es7-reactnative-tooltips-home-toolkit) | ES7+ ReactNative tooltips home Toolkit | 1.0.0 | ES7+ React Native, Expo, Redux Toolkit & Navigation tooltips and productivity s… |
+| 2026-12-07 13:32:29 | [vivide.vivide-companion](https://marketplace.visualstudio.com/items?itemName=vivide.vivide-companion) | Vivide — Terminal Companion | 0.1.2 | A small pixel avatar that lives in your terminal panel and reacts to the code y… |
+| 2026-12-07 13:35:04 | [thinkdream.cli-agent-sessions](https://marketplace.visualstudio.com/items?itemName=thinkdream.cli-agent-sessions) | CLI Agent Sessions | 0.1.3 | Session manager for Claude Code & Codex CLI in VS Code: browse history, read tr… |
+| 2026-12-07 13:40:42 | [algotrigger.algotrigger](https://marketplace.visualstudio.com/items?itemName=algotrigger.algotrigger) | AlgoTrigger — C++ Code Assistant | 1.0.0 | An offline C++ programming practice library with 62 algorithm implementations,… |
+| 2026-12-07 13:42:40 | [pnpm.pnpm](https://marketplace.visualstudio.com/items?itemName=pnpm.pnpm) | Security placeholder (unofficial, not a… | 0.0.1 | Inert placeholder. This ID was referenced by project configs but never existed;… |
+| 2026-12-07 13:43:33 | [hyperpoint.basement-gateway](https://marketplace.visualstudio.com/items?itemName=hyperpoint.basement-gateway) | Basement Gateway | 0.1.0 | Registers Basement's SAP MCP server in Claude Code and shows the local Basement… |
+| 2026-12-07 13:44:46 | [OnAlex.es7-css-snippet](https://marketplace.visualstudio.com/items?itemName=OnAlex.es7-css-snippet) | ES7+ css Snippet | 1.0.0 | Css snippet for everyone from OnAlex |
+| 2026-12-07 13:49:41 | [pegkosa.xedoc](https://marketplace.visualstudio.com/items?itemName=pegkosa.xedoc) | Xedoc | 0.7.2 | Chat with the Codex CLI in VS Code: chats in editor tabs, a chat list, live ans… |
+| 2026-12-07 13:58:16 | [spentacademy.spac-code](https://marketplace.visualstudio.com/items?itemName=spentacademy.spac-code) | SPAC Code: Spent Academy AI coding agent | 0.5.0 | Spent Academy's AI coding agent for VS Code. Builds, fixes and tests any projec… |
+| 2026-12-07 13:58:33 | [yoza.md-babel](https://marketplace.visualstudio.com/items?itemName=yoza.md-babel) | Markdown Babel | 0.1.2 | Run Rust/Java code blocks inside Markdown files. |
+| 2026-12-07 14:04:02 | [SHADHAI.nexus-ai-coding-hub](https://marketplace.visualstudio.com/items?itemName=SHADHAI.nexus-ai-coding-hub) | Nexus AI: Multi-Model, Ollama & Coding… | 0.1.0 | Free local AI with Ollama (no API key) + OpenAI, Claude, Gemini, DeepSeek, Grok… |
+| 2026-12-07 14:09:28 | [amiheretheophilus.auwla-vscode](https://marketplace.visualstudio.com/items?itemName=amiheretheophilus.auwla-vscode) | Auwla | 0.1.0 | The .auwla language for Auwla apps: highlighting, TypeScript checking, completi… |
+| 2026-12-07 14:10:48 | [doehyunbaek.herdr](https://marketplace.visualstudio.com/items?itemName=doehyunbaek.herdr) | Herdr Core Bridge (doehyunbaek) | 0.6.4 | Manage live AI coding agent terminals (Claude Code, Codex, Antigravity, OMP, Pi… |
 
 ## Data source
 
