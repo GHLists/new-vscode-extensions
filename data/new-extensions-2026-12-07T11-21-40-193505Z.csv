@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T10:19:46.247Z,MedComPublisher.itb-helper,MedComPublisher,MedCom ITB Helper,0.10.32,"ITB Helper with warnings, exploration, templates and more"
+2026-12-07T10:26:50.673Z,alhusseinjamil.korr,alhusseinjamil,Korr,0.1.3,"Language support for Korr (.kr): syntax highlighting, diagnostics, completion, formatting, and test runner."
+2026-12-07T10:27:33.113Z,arclask.arclask-vscode,arclask,Arclask,1.0.0,"A coding agent that works by your team's rules, with shared decisions, memory and budgets"
+2026-12-07T10:34:30.613Z,danialama.sheetsnap,danialama,"SheetSnap — CSV, Excel (.xlsx), JSON & JSONL Editor",1.0.0,"Instant local spreadsheet viewer, inline editor, column profiler & 7-format converter for CSV, TSV, Excel (.xlsx), JSON & JSONL — zero Python or cloud required."
+2026-12-07T10:47:09.327Z,Yanlong.vsc-codex-commit-3742,Yanlong,Yanlong Codex Commit 3742,0.1.1,Generate a Git commit message with Codex and fill the Source Control input.
+2026-12-07T10:47:47.86Z,rar-zip.mcu-docs-vscode,rar-zip,MCU Docs — STM32 / Keil / CubeMX Manual Viewer & Auditor,0.9.5,"Line-level STM32/GD32/ESP32 PDF manual viewer (Ctrl+wheel zoom, drag-to-pan, yellow bbox highlights), CMSIS-SVD register lookup, HardFault decoder, and CubeMX .ioc / Keil .uvprojx hardware auditor & project analyzer inside VS Code."
+2026-12-07T10:48:01.997Z,mohiuddin.studio-themes,mohiuddin,Studio Themes,1.2.0,"Dark themes and icons inspired by Android Studio, JetBrains Mono, and git buttons (Update, Push, Rollback, Branches)."
+2026-12-07T10:51:17.133Z,phthalos.tailwind-palette-swatches,phthalos,Tailwind Palette Swatches,0.3.1,"Color swatches for Tailwind's official palette variables such as var(--color-neutral-200), plus your project's and your own color variables"
+2026-12-07T10:53:39.157Z,akil4.conventionalize-vscode,akil4,Conventionalize: Conventional Commits Generator,1.0.0,"Generate Conventional Commits from staged diffs using offline heuristics, VS Code Language Models (Copilot), Gemini, or OpenAI."
+2026-12-07T10:58:43.873Z,MichaelRocksonCoffie.midnight-gopher,MichaelRocksonCoffie,Midnight Gopher,0.0.1,"A near-black dark theme with sky blue keywords, yellow-green functions and purple constants."
+2026-12-07T11:01:10.65Z,NathanVesy.mermaid-usecase-preview,NathanVesy,Mermaid Preview (Use Case beta),1.0.0,"Live preview for .mmd and .mermaid files with Mermaid 12, including usecase-beta."
+2026-12-07T11:06:24.943Z,promptgram.promptgram,promptgram,PromptGram,1.4.0,Search and send AI prompts from your PromptGram feed to your AI chat
+2026-12-07T11:11:51.353Z,MichaelRocksonCoffie.gopher-mine,MichaelRocksonCoffie,Gopher Mine,1.0.0,"A calm charcoal theme that keeps most code white and colours only keywords, functions, strings and constants. Tuned for Go, HTML and CSS."
+2026-12-07T11:12:40.143Z,nbkdevs.massar-moyenne-calculator,nbkdevs,Massar Moyenne Calculator (unofficial),1.0.0,"Unofficial Moroccan grade calculator for VS Code: weighted moyenne out of 20, bac average 50/25/25, national-exam mark needed, Code Massar format check, 2026-2027 breaks. Insert results as Markdown. Offline."
