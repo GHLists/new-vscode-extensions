@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T12:23:21.69Z,WilliamSmithE.openphp,WilliamSmithE,OpenPHP,1.0.0,"PHP language intelligence for VS Code: completion, navigation, references, rename, diagnostics, formatting, an Xdebug debugger and profiler, a PHPUnit and Pest test explorer, and a launchpad for everyday PHP tasks."
+2026-12-07T12:32:36.667Z,kyna-lang.kyna-language-support,kyna-lang,Kyna by Qentrah,1.0.17,"Kyna syntax, completions, live diagnostics, imports, comments, and run/check tools."
+2026-12-07T12:43:47.86Z,z-huabao.keil-sync,z-huabao,Keil Project Sync,0.2.0,Sync Keil MDK / µVision project groups and include paths with your folder tree. Rebuilds <Groups> and <IncludePath> in .uvprojx without touching build or debug settings.
+2026-12-07T12:44:18.45Z,Tarzarov-iniGitHub.text-plugin-vs-code,Tarzarov-iniGitHub,Text Plugin VS Code,1.0.0,A test extension for Visual Studio Code Marketplace.
+2026-12-07T12:52:44.737Z,shipsafe.shipsafe-security,shipsafe,ShipSafe — Local Security Scanner,0.1.0,100% local-first security scanner for AI-built apps with a 0–100 Launch Readiness Score and 1-click Copy AI Fix Prompt.
+2026-12-07T12:59:26.767Z,danialama.docsnap-md,danialama,DocSnap — Markdown & Mermaid to Word (.docx) & PDF,1.0.0,"Export Markdown & Mermaid diagrams to editable Word (.docx), Zero-Chromium PDF & standalone HTML inside VS Code, Cursor & Windsurf — no Chromium or Pandoc needed."
+2026-12-07T13:03:27.83Z,mucahitimre.shift-reveal,mucahitimre,Shift Reveal,0.0.3,Shift + click a file link: the file is revealed in File Explorer and the VS Code tab is closed. Any file type.
+2026-12-07T13:06:42.6Z,deeyo-code.deeyo-code,deeyo-code,Deeyo Code,0.1.10,"Short C++ error hints in Sindhi, Urdu, and English."
+2026-12-07T13:06:55.967Z,SentinAILab.sentincast-pro,SentinAILab,SentinCast,1.0.1,"Understand code, review security risks, and retain audit evidence directly in VS Code."
