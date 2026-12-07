@@ -12,28 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 11:21 UTC
+## Latest list — 2026-12-07 12:20 UTC
 
-New extensions published between 2026-12-07 09:21 UTC and 2026-12-07 11:21 UTC.
+New extensions published between 2026-12-07 10:20 UTC and 2026-12-07 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T11-21-40-193505Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T12-20-22-164369Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 10:19:46 | [MedComPublisher.itb-helper](https://marketplace.visualstudio.com/items?itemName=MedComPublisher.itb-helper) | MedCom ITB Helper | 0.10.32 | ITB Helper with warnings, exploration, templates and more |
-| 2026-12-07 10:26:50 | [alhusseinjamil.korr](https://marketplace.visualstudio.com/items?itemName=alhusseinjamil.korr) | Korr | 0.1.3 | Language support for Korr (.kr): syntax highlighting, diagnostics, completion,… |
-| 2026-12-07 10:27:33 | [arclask.arclask-vscode](https://marketplace.visualstudio.com/items?itemName=arclask.arclask-vscode) | Arclask | 1.0.0 | A coding agent that works by your team's rules, with shared decisions, memory a… |
-| 2026-12-07 10:34:30 | [danialama.sheetsnap](https://marketplace.visualstudio.com/items?itemName=danialama.sheetsnap) | SheetSnap — CSV, Excel (.xlsx), JSON &… | 1.0.0 | Instant local spreadsheet viewer, inline editor, column profiler & 7-format con… |
-| 2026-12-07 10:47:09 | [Yanlong.vsc-codex-commit-3742](https://marketplace.visualstudio.com/items?itemName=Yanlong.vsc-codex-commit-3742) | Yanlong Codex Commit 3742 | 0.1.1 | Generate a Git commit message with Codex and fill the Source Control input. |
-| 2026-12-07 10:47:47 | [rar-zip.mcu-docs-vscode](https://marketplace.visualstudio.com/items?itemName=rar-zip.mcu-docs-vscode) | MCU Docs — STM32 / Keil / CubeMX Manual… | 0.9.5 | Line-level STM32/GD32/ESP32 PDF manual viewer (Ctrl+wheel zoom, drag-to-pan, ye… |
-| 2026-12-07 10:48:01 | [mohiuddin.studio-themes](https://marketplace.visualstudio.com/items?itemName=mohiuddin.studio-themes) | Studio Themes | 1.2.0 | Dark themes and icons inspired by Android Studio, JetBrains Mono, and git butto… |
-| 2026-12-07 10:51:17 | [phthalos.tailwind-palette-swatches](https://marketplace.visualstudio.com/items?itemName=phthalos.tailwind-palette-swatches) | Tailwind Palette Swatches | 0.3.1 | Color swatches for Tailwind's official palette variables such as var(--color-ne… |
-| 2026-12-07 10:53:39 | [akil4.conventionalize-vscode](https://marketplace.visualstudio.com/items?itemName=akil4.conventionalize-vscode) | Conventionalize: Conventional Commits G… | 1.0.0 | Generate Conventional Commits from staged diffs using offline heuristics, VS Co… |
-| 2026-12-07 10:58:43 | [MichaelRocksonCoffie.midnight-gopher](https://marketplace.visualstudio.com/items?itemName=MichaelRocksonCoffie.midnight-gopher) | Midnight Gopher | 0.0.1 | A near-black dark theme with sky blue keywords, yellow-green functions and purp… |
-| 2026-12-07 11:01:10 | [NathanVesy.mermaid-usecase-preview](https://marketplace.visualstudio.com/items?itemName=NathanVesy.mermaid-usecase-preview) | Mermaid Preview (Use Case beta) | 1.0.0 | Live preview for .mmd and .mermaid files with Mermaid 12, including usecase-bet… |
-| 2026-12-07 11:06:24 | [promptgram.promptgram](https://marketplace.visualstudio.com/items?itemName=promptgram.promptgram) | PromptGram | 1.4.0 | Search and send AI prompts from your PromptGram feed to your AI chat |
-| 2026-12-07 11:11:51 | [MichaelRocksonCoffie.gopher-mine](https://marketplace.visualstudio.com/items?itemName=MichaelRocksonCoffie.gopher-mine) | Gopher Mine | 1.0.0 | A calm charcoal theme that keeps most code white and colours only keywords, fun… |
-| 2026-12-07 11:12:40 | [nbkdevs.massar-moyenne-calculator](https://marketplace.visualstudio.com/items?itemName=nbkdevs.massar-moyenne-calculator) | Massar Moyenne Calculator (unofficial) | 1.0.0 | Unofficial Moroccan grade calculator for VS Code: weighted moyenne out of 20, b… |
+| 2026-12-07 11:17:07 | [imog.oglint](https://marketplace.visualstudio.com/items?itemName=imog.oglint) | OG Lint | 0.1.6 | Static analysis for FiveM server-side Lua: checks event handlers for values tha… |
+| 2026-12-07 11:22:09 | [kinetix.neko-light-dark](https://marketplace.visualstudio.com/items?itemName=kinetix.neko-light-dark) | Neko Light / Dark | 1.0.0 | Two themes. One cat. A soft light theme and a true-black dark theme with a blue… |
+| 2026-12-07 11:22:46 | [grownith.lmcli](https://marketplace.visualstudio.com/items?itemName=grownith.lmcli) | Claude Code CLI Provider for Copilot Ch… | 0.1.1 | Use your locally installed, signed-in Claude Code CLI as a language model in VS… |
+| 2026-12-07 11:27:17 | [cardboard-rockets.cbrf](https://marketplace.visualstudio.com/items?itemName=cardboard-rockets.cbrf) | CBRF for VS Code | 1.2.1 | Validate, preview, import and export CardBoard Rockets Format for MySQL. |
+| 2026-12-07 11:31:56 | [oribits.vs-classic-ori](https://marketplace.visualstudio.com/items?itemName=oribits.vs-classic-ori) | Visual Studio Classic Ori Edition | 1.0.0 | Visual Studio Classic light theme with a navy frame, gold accents, tinted side… |
+| 2026-12-07 11:37:16 | [ogres.autab](https://marketplace.visualstudio.com/items?itemName=ogres.autab) | autab | 0.0.1 | 代码自动补全的ai工具 |
+| 2026-12-07 11:43:29 | [Intellara.tokenmax](https://marketplace.visualstudio.com/items?itemName=Intellara.tokenmax) | TokenMax | 0.3.0 | Spend fewer tokens on every AI coding session: TokenMax gives your editor's AI… |
+| 2026-12-07 12:07:03 | [luizgrs.c-didatico-pt-br](https://marketplace.visualstudio.com/items?itemName=luizgrs.c-didatico-pt-br) | C Didático em Português | 0.1.0 | Consulte funções e bibliotecas de C, pratique algoritmos e valide entradas com… |
 
 ## Data source
 

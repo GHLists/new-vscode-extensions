@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T11:17:07.607Z,imog.oglint,imog,OG Lint,0.1.6,Static analysis for FiveM server-side Lua: checks event handlers for values that are not validated on the server.
+2026-12-07T11:22:09.527Z,kinetix.neko-light-dark,kinetix,Neko Light / Dark,1.0.0,Two themes. One cat. A soft light theme and a true-black dark theme with a blue accent and optional corner artwork.
+2026-12-07T11:22:46.927Z,grownith.lmcli,grownith,Claude Code CLI Provider for Copilot Chat (unofficial),0.1.1,"Use your locally installed, signed-in Claude Code CLI as a language model in VS Code chat, with VS Code's own tools, attachments, thinking, effort and usage reporting."
+2026-12-07T11:27:17.397Z,cardboard-rockets.cbrf,cardboard-rockets,CBRF for VS Code,1.2.1,"Validate, preview, import and export CardBoard Rockets Format for MySQL."
+2026-12-07T11:31:56.447Z,oribits.vs-classic-ori,oribits,Visual Studio Classic Ori Edition,1.0.0,"Visual Studio Classic light theme with a navy frame, gold accents, tinted side panels and a dark, readable terminal."
+2026-12-07T11:37:16.38Z,ogres.autab,ogres,autab,0.0.1,代码自动补全的ai工具
+2026-12-07T11:43:29.913Z,Intellara.tokenmax,Intellara,TokenMax,0.3.0,"Spend fewer tokens on every AI coding session: TokenMax gives your editor's AI agent a compact project memory instead of re-read documents, and measures your own saving. Free for 14 days."
+2026-12-07T12:07:03.81Z,luizgrs.c-didatico-pt-br,luizgrs,C Didático em Português,0.1.0,"Consulte funções e bibliotecas de C, pratique algoritmos e valide entradas com snippets comentados em português brasileiro."
