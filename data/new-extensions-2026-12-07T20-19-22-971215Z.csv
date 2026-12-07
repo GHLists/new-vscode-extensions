@@ -1,0 +1,18 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T18:20:04.213Z,alias1432.files01-alias1432,alias1432,files01,0.0.1,"Search bundled notebooks and code in a private, offline VS Code terminal."
+2026-12-07T18:31:41.363Z,cematgames.untitled-onetab,cematgames,Untitled OneTab,0.0.1,"OneTab for VS Code. Save all open untitled editors into a session, clear your workspace."
+2026-12-07T18:34:39.183Z,gatecraft-dev.gatecraft,gatecraft-dev,GateCraft,1.0.0,"All-in-one RTL Design Studio for VS Code: Interactive Schematics, Live Simulation, Critical Path, PPA & Memory Analysis, FSM Visualization, and Formal Verification."
+2026-12-07T18:38:54.577Z,Devvy.devvy,Devvy,Devvy Studio,2.0.263411835,"856 developer and document tools inside the editor: run them on your selection, and open spreadsheets, PDFs, Word and PowerPoint files in Devvy's viewers."
+2026-12-07T18:45:27.75Z,habiburrahman.aiep-provider-manager-launcher,habiburrahman,AIEP - Manager,0.2.100,"Preview AIEP provider-management extension for Antigravity IDE, with a native dashboard and Local/WSL workspace service."
+2026-12-07T18:50:46.65Z,getsentry.sentry-routes-explorer,getsentry,Sentry Routes Explorer,0.1.3,"Browse Sentry's Django API routes, their handlers and their owners"
+2026-12-07T18:56:59.927Z,JJordan0C.owlr,JJordan0C,Owlr AI,0.1.17,"Watch Claude Code and Codex work: every edit replayed live in your editor, grouped per prompt."
+2026-12-07T19:05:19.673Z,lyron.lyron-code,lyron,Lyron Code,0.1.0,"Code with Lyron inside VS Code: it reads, changes and runs your project in the open folder, with native diffs and your permission for anything sensitive."
+2026-12-07T19:07:13.827Z,DFlat-CPU.dflat-language-support,DFlat-CPU,DFlat (D♭) Language Support,0.2.1,"Syntax highlighting, errors as you type, completion, hover and debugging for the D♭ (Dflat) programming language"
+2026-12-07T19:07:53.853Z,SciolaD.gta-6-theme-complete,SciolaD,Gta-6 Theme Complete,0.3.1,Public Grand Theft Auto VI Theme for Visual Studio Code. 🌴
+2026-12-07T19:15:50.843Z,lemura.lemura-code-assistant,lemura,Lemura AI – Code Assistant,1.2.0,"Lemura AI for VS Code — chat with the AI model you choose (OpenAI, Anthropic, Google, DeepSeek…) and explain, review, rewrite, fix, test and document your code. Persian & English."
+2026-12-07T19:25:38.577Z,Cryosimorgh.rimeforge,Cryosimorgh,RimeForge,5.0.61,"Local-first coding agent with custom API profiles, repository graphs and persistent context memory."
+2026-12-07T19:31:44.227Z,Kenny2512.autocomplete-toggle,Kenny2512,Autocomplete Toggle,1.1.0,"Turn VS Code's autocomplete, inline suggestions and GitHub Copilot ghost text off and on with one shortcut. Your original settings are restored exactly."
+2026-12-07T19:46:47.31Z,syedmujtaba-s.swapsy,syedmujtaba-s,Swapsy,1.2.2,Claude Code account switcher: a status bar button to switch which account the Claude Code extension uses.
+2026-12-07T19:58:14.613Z,devstash.stackfizz-databases,devstash,"Stackfizz Databases: One-Click Local Database, Nothing to Install",0.0.1,"Run a local MySQL database for your projects with one click: no installer, no admin rights. Creates a database and user for each project, fills in .env or wp-config.php after showing you the change, imports and exports .sql files, and has a small data viewer. Free, local only, no telemetry."
+2026-12-07T19:58:16.61Z,Chiragsinghal.clear-paper,Chiragsinghal,Clear Paper,0.1.0,"A light, high-contrast colour theme. Text colours are measured at 7:1 or better (WCAG AAA) against the background."
+2026-12-07T20:08:00.697Z,kaio.zygarde-vscode-theme,kaio,Zygarde • Ordem Celular,1.1.0,Tema escuro e ícones vetoriais inspirados nas células e nas quatro formas de Zygarde.
