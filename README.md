@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 05:19 UTC
+## Latest list — 2026-12-07 06:21 UTC
 
-New extensions published between 2026-12-07 03:19 UTC and 2026-12-07 05:19 UTC.
+New extensions published between 2026-12-07 04:21 UTC and 2026-12-07 06:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T05-19-09-08566Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T06-21-08-00128Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 04:26:21 | [orinreid.endpoint-finder](https://marketplace.visualstudio.com/items?itemName=orinreid.endpoint-finder) | Endpoint Navigator | 0.1.0 | Find, filter, and jump to HTTP endpoints in Java Spring projects. |
-| 2026-12-07 04:32:24 | [Zaharatot.anypeakz](https://marketplace.visualstudio.com/items?itemName=Zaharatot.anypeakz) | AnyPeakZ | 1.6.0 | Edit Markdown and spreadsheets, explore JSON and YAML, and inspect OpenAPI, log… |
-| 2026-12-07 04:40:53 | [duydq12.ai-usage-repo-tracker](https://marketplace.visualstudio.com/items?itemName=duydq12.ai-usage-repo-tracker) | AI Usage Repo Tracker | 0.1.2 | Realtime token usage and cost tracker per repository across Claude Code, Antigr… |
-| 2026-12-07 04:41:43 | [codevilot.workroot](https://marketplace.visualstudio.com/items?itemName=codevilot.workroot) | Workroot | 0.1.0 | Every branch. Its own workspace. |
-| 2026-12-07 05:10:04 | [VinceAjello.PodRunner](https://marketplace.visualstudio.com/items?itemName=VinceAjello.PodRunner) | PodRunner | 0.1.0 | Unofficial RunPod client for VSCode. Manage GPU pods and volumes, upload worksp… |
+| 2026-12-07 05:14:08 | [kimjuan-develop.sesac-error-helper](https://marketplace.visualstudio.com/items?itemName=kimjuan-develop.sesac-error-helper) | 파이썬 AI 오류 해결 도우미 | 0.6.1 | 선택한 코드와 문제 창·터미널 오류를 한국어로 설명합니다. |
+| 2026-12-07 05:25:35 | [ShunsukeF.playwright-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.playwright-xray) | PLAYWRIGHT-X-RAY | 0.1.0 | Static Playwright test guard for flaky waits, brittle locators, missing awaits,… |
+| 2026-12-07 05:50:27 | [CodyOunora.react-native-redux-toolkit-snippets](https://marketplace.visualstudio.com/items?itemName=CodyOunora.react-native-redux-toolkit-snippets) | React Navite + Redux Toolkit | 1.0.0 | React Native (Expo, TypeScript, React Navigation, Redux Toolkit) code snippets… |
 
 ## Data source
 

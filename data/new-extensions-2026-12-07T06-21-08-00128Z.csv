@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T05:14:08.55Z,kimjuan-develop.sesac-error-helper,kimjuan-develop,파이썬 AI 오류 해결 도우미,0.6.1,선택한 코드와 문제 창·터미널 오류를 한국어로 설명합니다.
+2026-12-07T05:25:35.89Z,ShunsukeF.playwright-xray,ShunsukeF,PLAYWRIGHT-X-RAY,0.1.0,"Static Playwright test guard for flaky waits, brittle locators, missing awaits, weak assertions, and AI self-repair regressions."
+2026-12-07T05:50:27.707Z,CodyOunora.react-native-redux-toolkit-snippets,CodyOunora,React Navite + Redux Toolkit,1.0.0,"React Native (Expo, TypeScript, React Navigation, Redux Toolkit) code snippets for rapid development."
