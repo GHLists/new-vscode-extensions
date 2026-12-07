@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T20:17:28.147Z,ahoy-c.rainbow-folder-icons,ahoy-c,Rainbow Folder Icons,1.0.0,"Color folder icons by name, with the color automatically inherited by all subfolders. Built on Material Icon Theme."
+2026-12-07T20:22:33.183Z,hunkweave.hunkweave,hunkweave,Hunkweave,0.0.4,"Story-driven local code review cockpit inside VS Code, Cursor, and Windsurf"
+2026-12-07T20:42:52.063Z,jamlew.jamlewtest,jamlew,JamlewTest,1.0.0,Test Extension for VS Marketplace
+2026-12-07T20:43:47.203Z,Biodiscus.reviewer-extension,Biodiscus,Reviewer by Biodiscus,1.4.2,Review code changes and discuss them with Claude
+2026-12-07T20:51:52.103Z,ballwictb.svgbit,ballwictb,SVGbit,1.0.0,"Preview, optimize and visually edit SVG files: colors, dimensions, viewBox and the attributes of every element."
+2026-12-07T20:52:21.887Z,wanjizheng.minimax-usage-monitor,wanjizheng,MiniMax Plan Quota,0.1.1,"Shows your MiniMax M Plan / Token Plan quota (5-hour and weekly) and pay-as-you-go balance in the VS Code status bar, with a usage dashboard. For the MiniMax international platform (api.minimax.io). Third-party, not affiliated with MiniMax."
+2026-12-07T21:00:30.933Z,d-coding.csharphdl,d-coding,C# HDL,1.0.0,"Inspect registered C# HDL designs, run hardware tests and view simulation waveforms."
+2026-12-07T21:03:40.81Z,Orquesta.orquesta-vscode,Orquesta,Orquesta Agent,0.2.12,"Connect your IDE to Orquesta — receive and execute prompts from your team's dashboard using a local coding CLI (cursor-agent, Claude Code, orquesta) or GitHub Copilot"
+2026-12-07T21:07:29.787Z,neon-devtools.excel-csv-offline-studio,neon-devtools,"Excel & CSV Studio — Offline Viewer, Editor, SQL & Diff",1.0.0,"100% offline, zero-watermark Excel (.xlsx/.xls/.ods) & CSV/TSV viewer, visual editor, SQL query runner, and spreadsheet diff tool. Instant multi-sheet grid, column stats, plus Pro inline editing & save, SQL over sheets, XLSX/CSV diff, data cleaning & unlimited export."
