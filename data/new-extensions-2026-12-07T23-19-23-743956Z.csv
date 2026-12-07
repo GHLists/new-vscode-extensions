@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T22:19:08.997Z,GabrielCordeiro.caret-midnight,GabrielCordeiro,Caret Midnight,0.0.1,"Tema preto, minimalista e moderno + layout limpo aplicado por comando (e reversível)."
+2026-12-07T22:21:44.487Z,HanifAbdur.ambalang,HanifAbdur,Ambalang,0.1.0,Syntax highlighting and editor configuration for the Ambalang programming language
+2026-12-07T22:32:34.03Z,GazanSupport.gazan,GazanSupport,Gazan,0.3.0,"Подсветка, автодополнение и сборка для языка Gazan."
+2026-12-07T22:39:35.513Z,AshishNagar.diffsense-review,AshishNagar,Diffsense Review,0.1.0,"See what a Python branch changes before you review it: changed functions, what changed in each, call graphs, and the API routes and jobs that reach them."
+2026-12-07T22:51:06.7Z,neckrez.neckrez,neckrez,Neckrez,0.1.0,"Create and manage Neckrez VPS, GPU and bare metal servers from VS Code: list, SSH, start, stop, rename, delete, balance in the status bar."
+2026-12-07T23:01:13.94Z,PRYSKY-Studio.ai-multi-chat,PRYSKY-Studio,Claude & Codex Multi Chat,1.1.8,"GitHub Copilot, Gemini, Ollama & Cursor agents in one shared VS Code room: rolling memory, auto-relay & 1-click Cross-Review."
