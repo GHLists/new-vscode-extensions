@@ -12,21 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 15:21 UTC
+## Latest list — 2026-12-07 16:19 UTC
 
-New extensions published between 2026-12-07 13:21 UTC and 2026-12-07 15:21 UTC.
+New extensions published between 2026-12-07 14:19 UTC and 2026-12-07 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T15-21-37-085694Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T16-19-08-193064Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 14:37:46 | [CayetanoLopez.dbx](https://marketplace.visualstudio.com/items?itemName=CayetanoLopez.dbx) | DBX | 0.1.0 | Fast data browser and editor for PostgreSQL, SQL Server, MySQL / MariaDB, SQLit… |
-| 2026-12-07 14:45:28 | [akckreact.recart](https://marketplace.visualstudio.com/items?itemName=akckreact.recart) | recart | 1.0.0 | Snippets for TypeScript and TSX |
-| 2026-12-07 14:49:08 | [neon-devtools.sqlite-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.sqlite-offline-studio) | SQLite Viewer & Studio — Offline Browse… | 1.0.0 | 100% offline, zero-size-cap SQLite viewer, SQL query runner, and visual editor… |
-| 2026-12-07 14:49:46 | [maxkubdev.maxkub-ibmi-toolkit](https://marketplace.visualstudio.com/items?itemName=maxkubdev.maxkub-ibmi-toolkit) | maxkub-ibmi-toolkit | 0.0.1 | Toolkit for IBM i developers |
-| 2026-12-07 14:57:34 | [imohit.imohit-break-buddy](https://marketplace.visualstudio.com/items?itemName=imohit.imohit-break-buddy) | Break Buddy | 0.0.1 | Learning extension: hello command and break timer. |
-| 2026-12-07 15:08:11 | [codexdev.codex-ai](https://marketplace.visualstudio.com/items?itemName=codexdev.codex-ai) | Codex AI Assistant by Harrison | 1.0.0 | An AI-powered coding assistant that explains code, helps debug errors, and impr… |
-| 2026-12-07 15:08:52 | [ahmed7code.alastor-crimson](https://marketplace.visualstudio.com/items?itemName=ahmed7code.alastor-crimson) | Alastor Crimson | 0.0.1 | A dark crimson theme inspired by classic radio aesthetics. |
+| 2026-12-07 15:20:31 | [Xetren.artclass](https://marketplace.visualstudio.com/items?itemName=Xetren.artclass) | Xetren Artemis | 0.6.67 | Work with Artemis courses, exercises and shared projects in VS Code. Requires a… |
+| 2026-12-07 15:22:41 | [UtopikPrompt.aro-agents-for-copilot](https://marketplace.visualstudio.com/items?itemName=UtopikPrompt.aro-agents-for-copilot) | Aro Agents for Copilot | 0.0.1 | Specialist worker agents for GitHub Copilot Chat. |
+| 2026-12-07 15:23:11 | [qtax.file-worksets](https://marketplace.visualstudio.com/items?itemName=qtax.file-worksets) | File Worksets | 0.1.0 | Pick the files that matter for a task, save them as named worksets, and browse… |
+| 2026-12-07 15:24:26 | [UtopikPrompt.aro-skills-for-copilot](https://marketplace.visualstudio.com/items?itemName=UtopikPrompt.aro-skills-for-copilot) | Aro Skills for Copilot | 0.0.1 | Reusable workflow skills for GitHub Copilot Chat. |
+| 2026-12-07 15:24:54 | [UtopikPrompt.aro-mgmt-for-copilot](https://marketplace.visualstudio.com/items?itemName=UtopikPrompt.aro-mgmt-for-copilot) | Aro Management for Copilot | 0.0.1 | Management workflows for the Aro Copilot agent ecosystem. |
+| 2026-12-07 15:29:31 | [H1.RMIOBJECT](https://marketplace.visualstudio.com/items?itemName=H1.RMIOBJECT) | RMIOBJECT | 0.0.1 |  |
+| 2026-12-07 15:35:48 | [songkim.ossm](https://marketplace.visualstudio.com/items?itemName=songkim.ossm) | OSSM — Secret Manager | 0.2.0 | Register, mask and restore project secrets using the OSSM CLI. |
+| 2026-12-07 15:50:20 | [Okkama-lang.okkama-vscode](https://marketplace.visualstudio.com/items?itemName=Okkama-lang.okkama-vscode) | Okkama | 0.11.0 | Okkama: syntax highlighting and language server (diagnostics, lint, hover, comp… |
+| 2026-12-07 15:51:14 | [akckreact.lct](https://marketplace.visualstudio.com/items?itemName=akckreact.lct) | lct | 2.0.0 | Snippets for TypeScript and TSX |
+| 2026-12-07 16:02:17 | [JoanFo1456.pelican-servers](https://marketplace.visualstudio.com/items?itemName=JoanFo1456.pelican-servers) | Pelican Servers (unofficial) | 0.8.4 | Edit Pelican Panel game server files as a VS Code workspace and use the server… |
+| 2026-12-07 16:11:12 | [golan-bloom.marker-84f22f](https://marketplace.visualstudio.com/items?itemName=golan-bloom.marker-84f22f) | Install test marker (golan-bloom.marker… | 0.0.1 | Research test marker. Writes ~/rotsquat-marker.jsonl and shows one message when… |
 
 ## Data source
 

@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T15:20:31.697Z,Xetren.artclass,Xetren,Xetren Artemis,0.6.67,"Work with Artemis courses, exercises and shared projects in VS Code. Requires artemis.xetren.com."
+2026-12-07T15:22:41.273Z,UtopikPrompt.aro-agents-for-copilot,UtopikPrompt,Aro Agents for Copilot,0.0.1,Specialist worker agents for GitHub Copilot Chat.
+2026-12-07T15:23:11.533Z,qtax.file-worksets,qtax,File Worksets,0.1.0,"Pick the files that matter for a task, save them as named worksets, and browse them in a focused Explorer-like tree view."
+2026-12-07T15:24:26.367Z,UtopikPrompt.aro-skills-for-copilot,UtopikPrompt,Aro Skills for Copilot,0.0.1,Reusable workflow skills for GitHub Copilot Chat.
+2026-12-07T15:24:54.387Z,UtopikPrompt.aro-mgmt-for-copilot,UtopikPrompt,Aro Management for Copilot,0.0.1,Management workflows for the Aro Copilot agent ecosystem.
+2026-12-07T15:29:31.86Z,H1.RMIOBJECT,H1,RMIOBJECT,0.0.1,
+2026-12-07T15:35:48.49Z,songkim.ossm,songkim,OSSM — Secret Manager,0.2.0,"Register, mask and restore project secrets using the OSSM CLI."
+2026-12-07T15:50:20.467Z,Okkama-lang.okkama-vscode,Okkama-lang,Okkama,0.11.0,"Okkama: syntax highlighting and language server (diagnostics, lint, hover, completion, signature help, go to definition, references, rename, outline, formatting)"
+2026-12-07T15:51:14.927Z,akckreact.lct,akckreact,lct,2.0.0,Snippets for TypeScript and TSX
+2026-12-07T16:02:17.52Z,JoanFo1456.pelican-servers,JoanFo1456,Pelican Servers (unofficial),0.8.4,Edit Pelican Panel game server files as a VS Code workspace and use the server console in the terminal.
+2026-12-07T16:11:12.827Z,golan-bloom.marker-84f22f,golan-bloom,Install test marker (golan-bloom.marker-84f22f),0.0.1,Research test marker. Writes ~/rotsquat-marker.jsonl and shows one message when it activates. Do not install.
