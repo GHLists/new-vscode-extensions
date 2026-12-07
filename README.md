@@ -12,21 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 02:19 UTC
+## Latest list — 2026-12-07 03:19 UTC
 
-New extensions published between 2026-12-07 00:19 UTC and 2026-12-07 02:19 UTC.
+New extensions published between 2026-12-07 01:19 UTC and 2026-12-07 03:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T02-19-37-250257Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T03-19-13-771139Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 01:25:31 | [prestonsw.analysis-graph](https://marketplace.visualstudio.com/items?itemName=prestonsw.analysis-graph) | Analysis Graph | 0.2.2 | Open .graph.json files as an analysis-graph canvas in their own editor tab. |
-| 2026-12-07 01:26:11 | [Texfolia.texfolia-vscode](https://marketplace.visualstudio.com/items?itemName=Texfolia.texfolia-vscode) | Texfolia | 0.1.0 | LaTeX formatting and linting powered by the Texfolia language server (texfolia… |
-| 2026-12-07 01:52:07 | [codurvy.codurvy](https://marketplace.visualstudio.com/items?itemName=codurvy.codurvy) | Codurvy | 0.5.0 | Run Codurvy agents from VS Code: open Codurvy in a terminal, review its edits,… |
-| 2026-12-07 01:56:51 | [DT227.hspice-runner](https://marketplace.visualstudio.com/items?itemName=DT227.hspice-runner) | HSPICE Runner | 0.3.0 | Run / stop HSPICE and open WaveView directly from VS Code, with simulation stat… |
-| 2026-12-07 01:58:11 | [diegodev.codeforces-cpp-workbench](https://marketplace.visualstudio.com/items?itemName=diegodev.codeforces-cpp-workbench) | Codeforces C++ Workbench | 0.1.0 | Resuelve, prueba y depura problemas de Codeforces desde VS Code, con runner loc… |
-| 2026-12-07 02:07:01 | [LxStudio.mdstudio-lx](https://marketplace.visualstudio.com/items?itemName=LxStudio.mdstudio-lx) | MDStudio — Markdown Export Workbench | 1.0.0 | Export Markdown to PDF, DOCX and EPUB locally in your editor. Offline, no uploa… |
-| 2026-12-07 02:09:15 | [Mallen.arma-3-sqf-linter](https://marketplace.visualstudio.com/items?itemName=Mallen.arma-3-sqf-linter) | Arma 3 - SQF Linter | 1.0.0 | Real-time Arma 3 SQF linter, type/scope/syntax checker, custom CfgFunctions/PRE… |
+| 2026-12-07 02:23:40 | [krh2026.krhBlame](https://marketplace.visualstudio.com/items?itemName=krh2026.krhBlame) | krhBlame | 1.1.2 | 在编辑器左侧展示当前行代码的 Git 提交者信息，并以专属文字颜色区分不同作者，支持大文件异步分页加载 |
+| 2026-12-07 02:51:52 | [arabic-dev.html-css-js-ar](https://marketplace.visualstudio.com/items?itemName=arabic-dev.html-css-js-ar) | HTML CSS JS عربي | 1.0.0 | إضافة لبرمجة الويب باللغة العربية مع دعم RTL والإكمال التلقائي والمعجم الشامل |
+| 2026-12-07 03:00:35 | [FluxScript.fluxscript-lang](https://marketplace.visualstudio.com/items?itemName=FluxScript.fluxscript-lang) | FluxScript (.flx) Tools & Runner | 0.1.0 | FluxScript (.flx) is a portable scripting language and standalone CLI tool (flu… |
+| 2026-12-07 03:11:30 | [SnippetCINE.cine-snippet-ctdlgt](https://marketplace.visualstudio.com/items?itemName=SnippetCINE.cine-snippet-ctdlgt) | Cine Snippet CTDLGT | 0.1.0 | Snippets Java cho môn CTDLGT — bài Remove Consonants from a String (các lời giả… |
+| 2026-12-07 03:12:36 | [UU-cmyk.miniworld-api-desc](https://marketplace.visualstudio.com/items?itemName=UU-cmyk.miniworld-api-desc) | MiniWorld API Description | 0.8.0 | MiniWorld API Description |
+| 2026-12-07 03:15:02 | [tikusieg.smart-line-delete](https://marketplace.visualstudio.com/items?itemName=tikusieg.smart-line-delete) | Smart Line Delete | 0.1.0 | Delete the current logical line and move to the end of the previous line. |
 
 ## Data source
 
