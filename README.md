@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 09:21 UTC
+## Latest list — 2026-12-07 10:19 UTC
 
-New extensions published between 2026-12-07 07:21 UTC and 2026-12-07 09:21 UTC.
+New extensions published between 2026-12-07 08:19 UTC and 2026-12-07 10:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T09-21-07-211973Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T10-19-30-196846Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 08:23:28 | [BingVader.loopin-vscode](https://marketplace.visualstudio.com/items?itemName=BingVader.loopin-vscode) | Loopin - Real-time Music & Synced Lyrics | 0.1.5 | Stream live music player state, queue, synced LRC lyrics, and playback controls… |
-| 2026-12-07 08:24:26 | [ADII.code-owner](https://marketplace.visualstudio.com/items?itemName=ADII.code-owner) | Gode Runnerr | 1.1.9 | Run C, C++, Java, JS, PHP, Python, Perl, Ruby, Go, Lua, Groovy, PowerShell, CMD… |
-| 2026-12-07 08:28:17 | [algocompiler.algocompiler](https://marketplace.visualstudio.com/items?itemName=algocompiler.algocompiler) | AlgoCompiler — Langage Algorithmique | 1.1.0 | Syntax highlighting, live error diagnostics, IntelliSense, snippets, and one-cl… |
-| 2026-12-07 08:36:50 | [oriancy.stackguard](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard) | StackGuard — MCP, n8n, Docker & Caddy/T… | 0.2.0 | 100% local, zero-telemetry security & reliability linter for MCP configs (mcp.j… |
-| 2026-12-07 08:38:37 | [RickyDev.project-profile-generator](https://marketplace.visualstudio.com/items?itemName=RickyDev.project-profile-generator) | Project Profile Generator | 1.0.0 | Menganalisis workspace Node.js/Next.js dan PHP secara offline untuk menghasilka… |
-| 2026-12-07 08:50:35 | [NoTeNo.laravel-tosql](https://marketplace.visualstudio.com/items?itemName=NoTeNo.laravel-tosql) | Laravel ToSQL | 1.0.0 | Convert Laravel Query Builder / Eloquent code to SQL (MySQL, MariaDB, PostgreSQ… |
-| 2026-12-07 08:53:00 | [grizak.wicklang-vscode](https://marketplace.visualstudio.com/items?itemName=grizak.wicklang-vscode) | WickLang - Syntax & LSP | 0.1.4 | Wick language support |
-| 2026-12-07 08:56:03 | [dronzaya.miniswe-agent-vscode](https://marketplace.visualstudio.com/items?itemName=dronzaya.miniswe-agent-vscode) | Coding agent for mini-swe | 1.0.2 | Guided coding assistant UI in VS Code powered by your local mini-SWE-agent and… |
-| 2026-12-07 08:57:59 | [ShunsukeF.csharp-xray-analyzer](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.csharp-xray-analyzer) | CSHARP-X-RAY | 0.1.0 | Deterministic C# scanner and safe repair guard for AI-generated ASP.NET Core, E… |
+| 2026-12-07 09:14:35 | [Websoft.omnicode-wingman](https://marketplace.visualstudio.com/items?itemName=Websoft.omnicode-wingman) | Websoft Wingman Chat for HCM | 26.12.7 | Wingman AI chat for Websoft HCM: agent tools, local code index and eval suite.… |
+| 2026-12-07 09:19:22 | [ZydenoStudio.linewick](https://marketplace.visualstudio.com/items?itemName=ZydenoStudio.linewick) | Linewick — JSONL Viewer & AI Agent Log… | 0.1.0 | Read JSONL and NDJSON as tables, JSON trees, or conversations. Privacy controls… |
+| 2026-12-07 09:30:50 | [ShunsukeF.ui-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.ui-xray) | UI-X-RAY | 0.1.0 | Deterministic UI scanner and actor for Windows applications and CDP-enabled bro… |
+| 2026-12-07 09:35:22 | [FaresSoula.cembly](https://marketplace.visualstudio.com/items?itemName=FaresSoula.cembly) | Cembly | 0.1.0 | Inspect the assembly generated from C in VS Code, with function metrics and inl… |
+| 2026-12-07 09:38:02 | [alicethetechies.agents-collab](https://marketplace.visualstudio.com/items?itemName=alicethetechies.agents-collab) | Agents Collab | 1.0.0 | One chat UI for Antigravity (agy), Claude Code, Codex and OpenCode inside VS Co… |
+| 2026-12-07 10:05:51 | [Aliqyaan.inlinetrace](https://marketplace.visualstudio.com/items?itemName=Aliqyaan.inlinetrace) | InlineTrace | 0.1.0 | See Python, JavaScript, and TypeScript runtime values beside your code. |
+| 2026-12-07 10:10:13 | [phamhieus.claude-auto-switcher](https://marketplace.visualstudio.com/items?itemName=phamhieus.claude-auto-switcher) | Claude Auto Switcher | 0.5.2 | Keep several Claude Code accounts, sign in with your browser, pick the one in u… |
 
 ## Data source
 

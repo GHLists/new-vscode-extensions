@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-07T09:14:35.193Z,Websoft.omnicode-wingman,Websoft,Websoft Wingman Chat for HCM,26.12.7,"Wingman AI chat for Websoft HCM: agent tools, local code index and eval suite. Requires Websoft OmniCode for HCM."
+2026-12-07T09:19:22.063Z,ZydenoStudio.linewick,ZydenoStudio,Linewick — JSONL Viewer & AI Agent Log Reader,0.1.0,"Read JSONL and NDJSON as tables, JSON trees, or conversations. Privacy controls can mask recognizable credentials."
+2026-12-07T09:30:50.19Z,ShunsukeF.ui-xray,ShunsukeF,UI-X-RAY,0.1.0,Deterministic UI scanner and actor for Windows applications and CDP-enabled browsers.
+2026-12-07T09:35:22.213Z,FaresSoula.cembly,FaresSoula,Cembly,0.1.0,"Inspect the assembly generated from C in VS Code, with function metrics and inline previews."
+2026-12-07T09:38:02.4Z,alicethetechies.agents-collab,alicethetechies,Agents Collab,1.0.0,"One chat UI for Antigravity (agy), Claude Code, Codex and OpenCode inside VS Code. Fork of AntiGem by santoshkurmi."
+2026-12-07T10:05:51.49Z,Aliqyaan.inlinetrace,Aliqyaan,InlineTrace,0.1.0,"See Python, JavaScript, and TypeScript runtime values beside your code."
+2026-12-07T10:10:13.047Z,phamhieus.claude-auto-switcher,phamhieus,Claude Auto Switcher,0.5.2,"Keep several Claude Code accounts, sign in with your browser, pick the one in use, and switch automatically when one runs out of usage."
