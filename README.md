@@ -12,22 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 17:22 UTC
+## Latest list — 2026-12-07 18:21 UTC
 
-New extensions published between 2026-12-07 15:22 UTC and 2026-12-07 17:22 UTC.
+New extensions published between 2026-12-07 16:21 UTC and 2026-12-07 18:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T17-22-02-559219Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T18-21-45-932395Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 16:16:07 | [giannideplano.specforge-sdd](https://marketplace.visualstudio.com/items?itemName=giannideplano.specforge-sdd) | SpecForge SDD Toolkit | 0.5.0 | Visual Markdown specification management for Spec-Driven Development. |
-| 2026-12-07 16:40:09 | [truerows.truerows-device-preview](https://marketplace.visualstudio.com/items?itemName=truerows.truerows-device-preview) | TrueRows Device Preview | 0.1.0 | Preview a local page, a dev server or any URL in phone and tablet frames beside… |
-| 2026-12-07 16:58:52 | [kz-beta.kza-language](https://marketplace.visualstudio.com/items?itemName=kz-beta.kza-language) | KZA Language | 0.1.0 | Syntax highlighting and snippets for KZA — an open-source programming language… |
-| 2026-12-07 17:03:50 | [namaa.files-0](https://marketplace.visualstudio.com/items?itemName=namaa.files-0) | files-0 | 0.0.2 | Search bundled notebooks and code in a private, offline VS Code terminal. |
-| 2026-12-07 17:08:09 | [bogomazov-alexey.tailwind-class-editor](https://marketplace.visualstudio.com/items?itemName=bogomazov-alexey.tailwind-class-editor) | Tailwind CSS Class Editor | 0.1.0 | See the CSS of a whole Tailwind class list on hover, edit classes as CSS right… |
-| 2026-12-07 17:10:54 | [kopensource.dari-ssh](https://marketplace.visualstudio.com/items?itemName=kopensource.dari-ssh) | Dari SSH | 0.50.0 | SSH terminal and SFTP remote file editing with nothing to install on the server… |
-| 2026-12-07 17:12:08 | [semindra-labs.pixel-hq](https://marketplace.visualstudio.com/items?itemName=semindra-labs.pixel-hq) | Pixel HQ for Claude Code | 0.15.0 | A pixel-art office where your Claude Code agents come to life as animated chara… |
-| 2026-12-07 17:14:05 | [GitConnectLive.gitconnect-live](https://marketplace.visualstudio.com/items?itemName=GitConnectLive.gitconnect-live) | Git-Connect Live Collaboration | 0.5.0 | Live collaboration inside VS Code: sync edits with teammates, commit and push f… |
+| 2026-12-07 17:15:51 | [Codeweir.codeweir](https://marketplace.visualstudio.com/items?itemName=Codeweir.codeweir) | Codeweir | 0.1.0 | Codeweir's tasks in VS Code: stories, acceptance criteria, regulations and gate… |
+| 2026-12-07 17:22:42 | [Liam3581.redux-toolkit](https://marketplace.visualstudio.com/items?itemName=Liam3581.redux-toolkit) | Redux Toolkit | 1.0.0 | React Native, Expo, React Navigation & Redux Toolkit code snippets |
+| 2026-12-07 17:27:36 | [K4sku.changeset-view](https://marketplace.visualstudio.com/items?itemName=K4sku.changeset-view) | Changeset View | 0.3.3 | Compare your working tree to origin/main (or any ref): list changed files and o… |
+| 2026-12-07 17:31:12 | [mah-devtools.release-audit](https://marketplace.visualstudio.com/items?itemName=mah-devtools.release-audit) | MAH Release Audit Community | 0.6.0 | Local static release evidence scanner for JavaScript and TypeScript projects. |
+| 2026-12-07 17:43:24 | [yogesh402.codevision-yogeshwar](https://marketplace.visualstudio.com/items?itemName=yogesh402.codevision-yogeshwar) | CodeVision - Yogeshwar | 1.0.0 | Advanced Java Code Analysis and Visualization by Yogeshwar |
+| 2026-12-07 17:43:41 | [dark-vector-cognition.mergelock](https://marketplace.visualstudio.com/items?itemName=dark-vector-cognition.mergelock) | MergeLock by DVC | 1.0.1 | Agents write the code. MergeLock notarizes the handoff. Deterministic pre-push… |
 
 ## Data source
 
