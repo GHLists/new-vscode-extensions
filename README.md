@@ -12,25 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 16:19 UTC
+## Latest list — 2026-12-07 17:22 UTC
 
-New extensions published between 2026-12-07 14:19 UTC and 2026-12-07 16:19 UTC.
+New extensions published between 2026-12-07 15:22 UTC and 2026-12-07 17:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T16-19-08-193064Z.csv)
+[Full CSV](data/new-extensions-2026-12-07T17-22-02-559219Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 15:20:31 | [Xetren.artclass](https://marketplace.visualstudio.com/items?itemName=Xetren.artclass) | Xetren Artemis | 0.6.67 | Work with Artemis courses, exercises and shared projects in VS Code. Requires a… |
-| 2026-12-07 15:22:41 | [UtopikPrompt.aro-agents-for-copilot](https://marketplace.visualstudio.com/items?itemName=UtopikPrompt.aro-agents-for-copilot) | Aro Agents for Copilot | 0.0.1 | Specialist worker agents for GitHub Copilot Chat. |
-| 2026-12-07 15:23:11 | [qtax.file-worksets](https://marketplace.visualstudio.com/items?itemName=qtax.file-worksets) | File Worksets | 0.1.0 | Pick the files that matter for a task, save them as named worksets, and browse… |
-| 2026-12-07 15:24:26 | [UtopikPrompt.aro-skills-for-copilot](https://marketplace.visualstudio.com/items?itemName=UtopikPrompt.aro-skills-for-copilot) | Aro Skills for Copilot | 0.0.1 | Reusable workflow skills for GitHub Copilot Chat. |
-| 2026-12-07 15:24:54 | [UtopikPrompt.aro-mgmt-for-copilot](https://marketplace.visualstudio.com/items?itemName=UtopikPrompt.aro-mgmt-for-copilot) | Aro Management for Copilot | 0.0.1 | Management workflows for the Aro Copilot agent ecosystem. |
-| 2026-12-07 15:29:31 | [H1.RMIOBJECT](https://marketplace.visualstudio.com/items?itemName=H1.RMIOBJECT) | RMIOBJECT | 0.0.1 |  |
-| 2026-12-07 15:35:48 | [songkim.ossm](https://marketplace.visualstudio.com/items?itemName=songkim.ossm) | OSSM — Secret Manager | 0.2.0 | Register, mask and restore project secrets using the OSSM CLI. |
-| 2026-12-07 15:50:20 | [Okkama-lang.okkama-vscode](https://marketplace.visualstudio.com/items?itemName=Okkama-lang.okkama-vscode) | Okkama | 0.11.0 | Okkama: syntax highlighting and language server (diagnostics, lint, hover, comp… |
-| 2026-12-07 15:51:14 | [akckreact.lct](https://marketplace.visualstudio.com/items?itemName=akckreact.lct) | lct | 2.0.0 | Snippets for TypeScript and TSX |
-| 2026-12-07 16:02:17 | [JoanFo1456.pelican-servers](https://marketplace.visualstudio.com/items?itemName=JoanFo1456.pelican-servers) | Pelican Servers (unofficial) | 0.8.4 | Edit Pelican Panel game server files as a VS Code workspace and use the server… |
-| 2026-12-07 16:11:12 | [golan-bloom.marker-84f22f](https://marketplace.visualstudio.com/items?itemName=golan-bloom.marker-84f22f) | Install test marker (golan-bloom.marker… | 0.0.1 | Research test marker. Writes ~/rotsquat-marker.jsonl and shows one message when… |
+| 2026-12-07 16:16:07 | [giannideplano.specforge-sdd](https://marketplace.visualstudio.com/items?itemName=giannideplano.specforge-sdd) | SpecForge SDD Toolkit | 0.5.0 | Visual Markdown specification management for Spec-Driven Development. |
+| 2026-12-07 16:40:09 | [truerows.truerows-device-preview](https://marketplace.visualstudio.com/items?itemName=truerows.truerows-device-preview) | TrueRows Device Preview | 0.1.0 | Preview a local page, a dev server or any URL in phone and tablet frames beside… |
+| 2026-12-07 16:58:52 | [kz-beta.kza-language](https://marketplace.visualstudio.com/items?itemName=kz-beta.kza-language) | KZA Language | 0.1.0 | Syntax highlighting and snippets for KZA — an open-source programming language… |
+| 2026-12-07 17:03:50 | [namaa.files-0](https://marketplace.visualstudio.com/items?itemName=namaa.files-0) | files-0 | 0.0.2 | Search bundled notebooks and code in a private, offline VS Code terminal. |
+| 2026-12-07 17:08:09 | [bogomazov-alexey.tailwind-class-editor](https://marketplace.visualstudio.com/items?itemName=bogomazov-alexey.tailwind-class-editor) | Tailwind CSS Class Editor | 0.1.0 | See the CSS of a whole Tailwind class list on hover, edit classes as CSS right… |
+| 2026-12-07 17:10:54 | [kopensource.dari-ssh](https://marketplace.visualstudio.com/items?itemName=kopensource.dari-ssh) | Dari SSH | 0.50.0 | SSH terminal and SFTP remote file editing with nothing to install on the server… |
+| 2026-12-07 17:12:08 | [semindra-labs.pixel-hq](https://marketplace.visualstudio.com/items?itemName=semindra-labs.pixel-hq) | Pixel HQ for Claude Code | 0.15.0 | A pixel-art office where your Claude Code agents come to life as animated chara… |
+| 2026-12-07 17:14:05 | [GitConnectLive.gitconnect-live](https://marketplace.visualstudio.com/items?itemName=GitConnectLive.gitconnect-live) | Git-Connect Live Collaboration | 0.5.0 | Live collaboration inside VS Code: sync edits with teammates, commit and push f… |
 
 ## Data source
 
