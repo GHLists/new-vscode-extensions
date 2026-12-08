@@ -12,26 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 13:20 UTC
+## Latest list — 2026-12-08 14:19 UTC
 
-New extensions published between 2026-12-08 11:20 UTC and 2026-12-08 13:20 UTC.
+New extensions published between 2026-12-08 12:19 UTC and 2026-12-08 14:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T13-20-03-452273Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T14-19-04-710165Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 12:18:32 | [mjvision.locus-vscode](https://marketplace.visualstudio.com/items?itemName=mjvision.locus-vscode) | Locus for VS Code | 0.2.2 | Chat with the AI models on your own PC, in VS Code, from anywhere: the same Loc… |
-| 2026-12-08 12:18:51 | [syrens.prismcop](https://marketplace.visualstudio.com/items?itemName=syrens.prismcop) | PrismCop | 0.3.2 | Zero-dependency, sub-50ms Ruby and Ruby on Rails static analysis powered by @ru… |
-| 2026-12-08 12:42:37 | [kirinnana.docx-peek](https://marketplace.visualstudio.com/items?itemName=kirinnana.docx-peek) | Docx Peek | 0.0.1 | 在 VS Code 中高保真预览 Word 文档：MathType 公式、大纲导航、全文搜索、主题适配。 |
-| 2026-12-08 12:43:03 | [shifat100.markdown-preview-copy-button](https://marketplace.visualstudio.com/items?itemName=shifat100.markdown-preview-copy-button) | Markdown Preview Copy Button | 1.0.0 | Adds a copy button to code blocks in the built-in VS Code Markdown preview. |
-| 2026-12-08 12:44:05 | [ShunsukeF.mock-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.mock-xray) | MOCK-X-RAY | 0.1.0 | Deterministic edge-case fixture generator, test-data linter, and chaos mock ser… |
-| 2026-12-08 12:45:29 | [sushantshrestha.quick-create-explorer](https://marketplace.visualstudio.com/items?itemName=sushantshrestha.quick-create-explorer) | Quick Create: Files & Folders | 0.0.1 | Create files, folders and any missing parent folders from the Explorer with one… |
-| 2026-12-08 12:45:30 | [Franklyn-R-Silva.flutter-terminal-helper](https://marketplace.visualstudio.com/items?itemName=Franklyn-R-Silva.flutter-terminal-helper) | Flutter Terminal Helper | 0.7.0 | Categorized Flutter & Dart CLI commands in a sidebar. Click to paste or run in… |
-| 2026-12-08 12:46:40 | [boymep.agy-code](https://marketplace.visualstudio.com/items?itemName=boymep.agy-code) | Agy Code | 0.1.0 | Unofficial VS Code extension for Antigravity CLI (agy) — multi-tab chat, sessio… |
-| 2026-12-08 12:47:21 | [anisirji.claude-login-profiles](https://marketplace.visualstudio.com/items?itemName=anisirji.claude-login-profiles) | Claude Code Account Switcher by Aniket | 0.2.2 | Switch between multiple Claude Code accounts in VS Code, keep saved logins, res… |
-| 2026-12-08 12:59:44 | [dariusoh.geared](https://marketplace.visualstudio.com/items?itemName=dariusoh.geared) | Geared: GUI, Shortcuts, Terminal & Exte… | 1.0.1 | Customize VS Code your way from one place: layout presets, accent colors, macro… |
-| 2026-12-08 13:00:22 | [AndorAttilaNmet.react-sweeper](https://marketplace.visualstudio.com/items?itemName=AndorAttilaNmet.react-sweeper) | React Sweeper | 1.0.0 | Prepare Vite React and Node.js projects with pnpm, diagnostics, history and aut… |
-| 2026-12-08 13:10:17 | [ashishakkumar.copilot-session-calendar](https://marketplace.visualstudio.com/items?itemName=ashishakkumar.copilot-session-calendar) | Copilot Session Calendar | 0.1.0 | Calendar view of GitHub Copilot Chat and Copilot CLI sessions with per-day dril… |
+| 2026-12-08 13:13:39 | [TimeCodeSecurity.timecs-security-engine](https://marketplace.visualstudio.com/items?itemName=TimeCodeSecurity.timecs-security-engine) | TimeCS Security Engine | 0.2.0 | TimeCS (TimeCodeSecurity) offline AST and cross-file security scanner with 1-cl… |
+| 2026-12-08 13:23:35 | [holokyn.holokyn](https://marketplace.visualstudio.com/items?itemName=holokyn.holokyn) | Holokyn | 0.1.0 | Your Holokyn AI next to your code: it works in your project, tells you when it… |
+| 2026-12-08 13:30:17 | [GodParticle.shopguard-vscode](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) | ShopGuard: Shopify ScriptTag Sunset, WC… | 1.0.1 | Zero-egress IDE diagnostics for all 38 deprecated Shopify ScriptTag apps (March… |
+| 2026-12-08 13:39:54 | [Aleou.profiles-for-claude-code](https://marketplace.visualstudio.com/items?itemName=Aleou.profiles-for-claude-code) | Profiles for Claude Code | 0.1.0 | Several Claude accounts in Claude Code (work, personal...): switch in one click… |
+| 2026-12-08 13:50:38 | [ShunsukeF.teraterm-mcp](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.teraterm-mcp) | Tera Term MCP - SSH, Telnet & Serial fo… | 0.1.0 | Let Copilot Chat run commands on network gear and servers through Tera Term (SS… |
+| 2026-12-08 13:52:01 | [visionlee.visionlee-sidecar](https://marketplace.visualstudio.com/items?itemName=visionlee.visionlee-sidecar) | VisionLee Sidecar | 0.1.0 | One-way send of the current selection or file to a bot routine webhook. |
+| 2026-12-08 14:04:39 | [xd11012202.pdfreview-ai](https://marketplace.visualstudio.com/items?itemName=xd11012202.pdfreview-ai) | PDFReview - Visual PDF Review & AI Tran… | 0.1.0 | Word-style PDF redline review, live two-way Markdown review checklists for AI a… |
+| 2026-12-08 14:08:59 | [DevMKhalil.atlassian-onprem-mcp-server](https://marketplace.visualstudio.com/items?itemName=DevMKhalil.atlassian-onprem-mcp-server) | Atlassian On-Prem MCP Server – Jira, Co… | 2.0.0 | Connect Copilot to Atlassian Server and Data Center: 63 Jira, Confluence and Bi… |
+| 2026-12-08 14:10:18 | [Avianca17.monochrome-theme-avianca17](https://marketplace.visualstudio.com/items?itemName=Avianca17.monochrome-theme-avianca17) | Dark Monochrome Theme | 1.0.0 | A pure black, white and grayscale VS Code theme. |
+| 2026-12-08 14:10:26 | [BRScript.brscript-vscode](https://marketplace.visualstudio.com/items?itemName=BRScript.brscript-vscode) | BRScript - Linguagem em Português para… | 4.0.0 | Extensão Oficial do VS Code para BRScript v4.0.0 (Syntax Highlighting, Sidebar,… |
 
 ## Data source
 
