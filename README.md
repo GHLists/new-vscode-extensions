@@ -12,26 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 05:21 UTC
+## Latest list — 2026-12-08 06:20 UTC
 
-New extensions published between 2026-12-08 03:21 UTC and 2026-12-08 05:21 UTC.
+New extensions published between 2026-12-08 04:20 UTC and 2026-12-08 06:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T05-21-55-062529Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T06-20-09-059766Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 04:14:25 | [banli17.office](https://marketplace.visualstudio.com/items?itemName=banli17.office) | VSSuper Office | 4.2.3 | Preview Word, Excel, PowerPoint, PDF and more in VSCodeSuper. |
-| 2026-12-08 04:17:25 | [ShunsukeF.zod-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.zod-xray) | ZOD-X-RAY - Zod Schema Scanner & AI Gua… | 0.1.0 | Scan and repair TypeScript Zod schemas, expose strict LLM schema previews, dete… |
-| 2026-12-08 04:29:47 | [OnAlex.es7-new-react-native-snipper](https://marketplace.visualstudio.com/items?itemName=OnAlex.es7-new-react-native-snipper) | ES7+ New React Native Snipper | 1.0.0 | sinpper react for helping coding |
-| 2026-12-08 04:36:40 | [ShunsukeF.openapi-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.openapi-xray) | OPENAPI-X-RAY | 0.1.0 | Deterministic OpenAPI 3.1 scanner, bounded self-healer, and contract drift veri… |
-| 2026-12-08 04:42:45 | [aaronstevenwhite.neume](https://marketplace.visualstudio.com/items?itemName=aaronstevenwhite.neume) | neume | 0.1.0 | Language support and colour theme for the neume DSL (.neu). |
-| 2026-12-08 04:46:18 | [ys-dev.quotarings](https://marketplace.visualstudio.com/items?itemName=ys-dev.quotarings) | QuotaRings - AI Usage Bar | 1.0.0 | Display Claude, Codex (GPT), and Antigravity (Gemini) usage limits in the VS Co… |
-| 2026-12-08 04:48:44 | [Omlettuce.beacon-language](https://marketplace.visualstudio.com/items?itemName=Omlettuce.beacon-language) | Beacon Datapack Language | 0.1.0 | Syntax highlighting for Beacon, a small language that builds Minecraft datapacks |
-| 2026-12-08 04:54:24 | [PradipSodha.pro-claude-tab-manager](https://marketplace.visualstudio.com/items?itemName=PradipSodha.pro-claude-tab-manager) | Pro Claude Tab Manager | 1.0.0 | Groups, subgroups, Done, filters, latest-first sorting, and group-colored windo… |
-| 2026-12-08 05:00:00 | [TmNguyen12.high-ocean-theme](https://marketplace.visualstudio.com/items?itemName=TmNguyen12.high-ocean-theme) | High Ocean | 0.1.0 | A deep ocean dark theme with soft clay, sage, sand, sky, lilac and teal accents. |
-| 2026-12-08 05:06:46 | [ashishakkumar.harness-switchboard](https://marketplace.visualstudio.com/items?itemName=ashishakkumar.harness-switchboard) | Harness Switchboard | 0.1.0 | List Copilot customizations (skills, agents, prompts, instructions, MCP servers… |
-| 2026-12-08 05:08:20 | [reylosql.reylo](https://marketplace.visualstudio.com/items?itemName=reylosql.reylo) | Reylo | 0.0.1 | SQL errors, inferred types, completion and go-to-definition from your database |
-| 2026-12-08 05:12:13 | [garudahacks.garudietime](https://marketplace.visualstudio.com/items?itemName=garudahacks.garudietime) | GarudieTime | 0.1.0 | Coding time tracking for Garuda Hacks |
+| 2026-12-08 05:19:52 | [varad177.pgdump-viewer](https://marketplace.visualstudio.com/items?itemName=varad177.pgdump-viewer) | PostgreSQL Dump Viewer | 0.1.0 | Open binary PostgreSQL .dump / .pgdump and .sql dumps directly in VS Code — bro… |
+| 2026-12-08 05:20:31 | [connabyss.past-forever](https://marketplace.visualstudio.com/items?itemName=connabyss.past-forever) | Past Forever | 0.1.0 | Syntax highlighting for Past Forever, the language where a loop can run forever… |
+| 2026-12-08 05:22:52 | [connabyss.trawl-lang](https://marketplace.visualstudio.com/items?itemName=connabyss.trawl-lang) | Trawl | 0.1.0 | Syntax highlighting for Trawl, a tiny stack language for hunting patterns in wh… |
+| 2026-12-08 05:23:53 | [SV-Bench.sv-bench](https://marketplace.visualstudio.com/items?itemName=SV-Bench.sv-bench) | SV-Bench | 0.2.0 | 写用例、跑远程测试机、看设备状态与 CAN 波形 |
+| 2026-12-08 05:24:54 | [iso8583-learning.iso8583-lens](https://marketplace.visualstudio.com/items?itemName=iso8583-learning.iso8583-lens) | ISO 8583 Lens | 0.0.1 | Learn ISO 8583 card messages: decode and build messages, explore bitmaps and da… |
+| 2026-12-08 05:29:32 | [boyninja1555.floorcfg](https://marketplace.visualstudio.com/items?itemName=boyninja1555.floorcfg) | floorcfg | 1.0.0 | Syntax highlighting and language support for floorcfg files |
+| 2026-12-08 05:32:40 | [mcpez.mcpez-config-helper](https://marketplace.visualstudio.com/items?itemName=mcpez.mcpez-config-helper) | MCPez — MCP Config Validator & Generator | 0.1.0 | Check MCP configuration files, generate JSON or TOML for six clients, and conve… |
+| 2026-12-08 05:51:36 | [yagraph.yagraph-vscode](https://marketplace.visualstudio.com/items?itemName=yagraph.yagraph-vscode) | yagraph - architecture map from code | 0.0.1 | A truthful architecture map: blocks (modules) and dependencies taken from the c… |
+| 2026-12-08 05:59:12 | [protex.mthmtc](https://marketplace.visualstudio.com/items?itemName=protex.mthmtc) | mthmtc (.mth) - ライセンス不要 | 2.1.0 | VS Code で、Wolfram 言語の書き方の .nb ノートブックを開いて、実行する。有料のライセンスは要らない: 無料の計算エンジン (Python… |
+| 2026-12-08 06:01:58 | [protex.matex-protex](https://marketplace.visualstudio.com/items?itemName=protex.matex-protex) | MaTeX (.mtex) - ライセンス不要 | 2.1.0 | 式を TeX の数式の書き方で打てるノートブック (.nba)。\int_{0}^{1} x^2 \, dx のように書く。Wolfram 言語の書き方も混ぜ… |
+| 2026-12-08 06:13:32 | [protex.protex-latex](https://marketplace.visualstudio.com/items?itemName=protex.protex-latex) | ProTeX for LaTeX | 1.7.5 | Build and snippets for ProTeX LaTeX documents. |
 
 ## Data source
 

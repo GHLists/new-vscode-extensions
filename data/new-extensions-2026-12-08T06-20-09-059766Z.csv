@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T05:19:52.507Z,varad177.pgdump-viewer,varad177,PostgreSQL Dump Viewer,0.1.0,"Open binary PostgreSQL .dump / .pgdump and .sql dumps directly in VS Code — browse tables, resize/hide columns, inspect JSON cells, view DDL schemas, and export JSONL/CSV/SQL without a DB server."
+2026-12-08T05:20:31.67Z,connabyss.past-forever,connabyss,Past Forever,0.1.0,"Syntax highlighting for Past Forever, the language where a loop can run forever and the program carries on afterward."
+2026-12-08T05:22:52.81Z,connabyss.trawl-lang,connabyss,Trawl,0.1.0,"Syntax highlighting for Trawl, a tiny stack language for hunting patterns in whole numbers (and its older .tide programs)."
+2026-12-08T05:23:53.923Z,SV-Bench.sv-bench,SV-Bench,SV-Bench,0.2.0,写用例、跑远程测试机、看设备状态与 CAN 波形
+2026-12-08T05:24:54.5Z,iso8583-learning.iso8583-lens,iso8583-learning,ISO 8583 Lens,0.0.1,"Learn ISO 8583 card messages: decode and build messages, explore bitmaps and data elements, and watch a mock issuer respond."
+2026-12-08T05:29:32.457Z,boyninja1555.floorcfg,boyninja1555,floorcfg,1.0.0,Syntax highlighting and language support for floorcfg files
+2026-12-08T05:32:40.513Z,mcpez.mcpez-config-helper,mcpez,MCPez — MCP Config Validator & Generator,0.1.0,"Check MCP configuration files, generate JSON or TOML for six clients, and convert common server definitions locally."
+2026-12-08T05:51:36.69Z,yagraph.yagraph-vscode,yagraph,yagraph - architecture map from code,0.0.1,"A truthful architecture map: blocks (modules) and dependencies taken from the compiler, drawn as a UML component diagram with ports, interfaces and connectors."
+2026-12-08T05:59:12.797Z,protex.mthmtc,protex,mthmtc (.mth) - ライセンス不要,2.1.0,VS Code で、Wolfram 言語の書き方の .nb ノートブックを開いて、実行する。有料のライセンスは要らない: 無料の計算エンジン (Python + SymPy) で、式の計算・微積分・微分方程式・Plot・3D (回せる)・Animate・Manipulate を動かす。
+2026-12-08T06:01:58.023Z,protex.matex-protex,protex,MaTeX (.mtex) - ライセンス不要,2.1.0,"式を TeX の数式の書き方で打てるノートブック (.nba)。\int_{0}^{1} x^2 \, dx のように書く。Wolfram 言語の書き方も混ぜられ、ふつうの .nb も開ける。有料のライセンスは要らない: 無料の計算エンジン (Python + SymPy) で、微積分・微分方程式・Plot・3D (回せる)・Animate・Manipulate を動かす。"
+2026-12-08T06:13:32.363Z,protex.protex-latex,protex,ProTeX for LaTeX,1.7.5,Build and snippets for ProTeX LaTeX documents.
