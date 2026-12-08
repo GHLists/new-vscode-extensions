@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T07:24:59.59Z,danialama.logsnap,danialama,"LogSnap — JSON, JSONL, Logfmt & ANSI Log Analyzer",1.0.0,"100% local structured log viewer, error fingerprint grouper, latency profiler & redacted incident report exporter for JSONL, logfmt, Nginx & ANSI logs."
+2026-12-08T07:33:28.68Z,goodwokdev.rust-mcp-gateway,goodwokdev,MCP Gateway,0.1.0,"Serves operations of OpenAPI contracts and tools of existing MCP servers - over Streamable HTTP, or programs it starts - as MCP tools in VS Code; read-only unless a tool is allowed a write by name. It starts no program but the ones mcpgw.yaml names and connects only as that file asks. No telemetry."
+2026-12-08T07:35:51.56Z,zihung20.p4-language-server,zihung20,P4LS,0.5.1,"P4_16 for multi-file, multi-target projects: completion, hover, navigation, rename and error checking for BMv2, Tofino and more."
+2026-12-08T07:38:09.02Z,shiv-jain.mocha-language,shiv-jain,Mocha (.mch) Lang,1.9.0,Syntax highlighting and language support for the Mocha programming language (.mch)
+2026-12-08T07:38:12.973Z,langhuan.langhuan,langhuan,琅寰 (Langhuan),0.4.5,琅寰编程语言 (.lh) 语法高亮、语义分析、方法提示与 Tab 补全、Web 模板/样式/路由语法支持（对齐 LHROOT 2.10.50）
+2026-12-08T07:39:07.677Z,Lifeisafkingmovie.yichip-asm-tools,Lifeisafkingmovie,Yichip Asm Tools,1.3.17,Yichip Asm 一体化开发工具：语法高亮、代码片段、大纲、智能跳转与悬停提示、函数调用与变量引用关系图及双色高亮。
+2026-12-08T07:39:24.213Z,yanhuaiwen.vscode-mendix,yanhuaiwen,Mendix,0.0.1,Popular extensions for mendix development in Visual Studio Code.
+2026-12-08T07:44:07.437Z,Tionfan.ark-plan-meter,Tionfan,方舟套餐用量,0.1.0,在状态栏查看火山方舟个人版 Agent Plan 和 Coding Plan 用量。
+2026-12-08T07:59:23.68Z,omelettesalmon.aurora-motion,omelettesalmon,Aurora Motion,1.0.0,"Minimal dark theme: blue-black depth with teal and violet accents, plus an animated Markdown preview."
+2026-12-08T07:59:33.593Z,Axiler-test.athena-aca-ide,Axiler-test,Athena Code Analysis,0.1.0,"Scan the open folder for code, secret, infrastructure, and dependency findings."
+2026-12-08T08:01:22.25Z,DequnZhang.semantic-provider-tools,DequnZhang,Semantic Provider Tools,0.17.0,"Give coding agents VS Code symbols, references, diagnostics, and refactoring previews through native tools or a workspace-aware MCP bridge."
+2026-12-08T08:08:09.447Z,karson1992.vscode-yuanshan,karson1992,vscode-远山,1.6.2,基于 Winc 远山的界面配色，搭配微调的 WebStorm Darker 代码高亮。
