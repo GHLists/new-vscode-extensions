@@ -12,15 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 19:21 UTC
+## Latest list — 2026-12-08 20:18 UTC
 
-New extensions published between 2026-12-08 17:21 UTC and 2026-12-08 19:21 UTC.
+New extensions published between 2026-12-08 18:18 UTC and 2026-12-08 20:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T19-21-00-396695Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T20-18-47-491222Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 18:19:53 | [ancker1.agentcop](https://marketplace.visualstudio.com/items?itemName=ancker1.agentcop) | agentcop | 0.1.0 | Lint CLAUDE.md, AGENTS.md, skills, subagents, Cursor rules and Claude Code sett… |
+| 2026-12-08 19:18:52 | [Revion.revion](https://marketplace.visualstudio.com/items?itemName=Revion.revion) | Revion | 1.0.0 | Find → Understand → Preview → Fix → Verify. Intelligent code review, EJS/mixed-… |
+| 2026-12-08 19:42:41 | [wireless-cable.gongjubao](https://marketplace.visualstudio.com/items?itemName=wireless-cable.gongjubao) | GongJuBao — a toolkit for Git | 1.0.1 | A complete Git workflow for VS Code: commit graph, unified multi-repository sta… |
+| 2026-12-08 19:43:13 | [wireless-cable.gongjubao-companion](https://marketplace.visualstudio.com/items?itemName=wireless-cable.gongjubao-companion) | GongJuBao Companion | 1.2.1 | Lets GongJuBao colour its comparison views and show your file icon theme in a r… |
+| 2026-12-08 20:04:44 | [nnovic.modbuspal-vscode](https://marketplace.visualstudio.com/items?itemName=nnovic.modbuspal-vscode) | ModbusPal | 0.1.6 | Modbus slave simulator for VS Code (ModbusPal reimplemented on top of pymodbus) |
+| 2026-12-08 20:11:29 | [codibre.gitflow-toolkit](https://marketplace.visualstudio.com/items?itemName=codibre.gitflow-toolkit) | Gitflow Toolkit | 0.1.0 | Start, finish, sync and tag gitflow branches from VS Code and Cursor with the g… |
 
 ## Data source
 

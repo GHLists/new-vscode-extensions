@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T19:18:52.283Z,Revion.revion,Revion,Revion,1.0.0,"Find → Understand → Preview → Fix → Verify. Intelligent code review, EJS/mixed-template diagnostics, native Error Lens, complexity metrics, safe diff auto-fixes, and context-aware AI assistant (Google"
+2026-12-08T19:42:41.043Z,wireless-cable.gongjubao,wireless-cable,GongJuBao — a toolkit for Git,1.0.1,"A complete Git workflow for VS Code: commit graph, unified multi-repository staging, blame, and history rewriting with guards."
+2026-12-08T19:43:13.14Z,wireless-cable.gongjubao-companion,wireless-cable,GongJuBao Companion,1.2.1,"Lets GongJuBao colour its comparison views and show your file icon theme in a remote session (WSL, SSH, Dev Containers): reads the theme, grammars and file icon theme installed on this computer for GongJuBao in the remote, and the signature key files you name in its own two settings. Does nothing on"
+2026-12-08T20:04:44.5Z,nnovic.modbuspal-vscode,nnovic,ModbusPal,0.1.6,Modbus slave simulator for VS Code (ModbusPal reimplemented on top of pymodbus)
+2026-12-08T20:11:29.293Z,codibre.gitflow-toolkit,codibre,Gitflow Toolkit,0.1.0,"Start, finish, sync and tag gitflow branches from VS Code and Cursor with the gitflow-toolkit CLI."
