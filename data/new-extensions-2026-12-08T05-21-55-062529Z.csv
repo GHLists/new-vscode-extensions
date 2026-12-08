@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T04:14:25.89Z,banli17.office,banli17,VSSuper Office,4.2.3,"Preview Word, Excel, PowerPoint, PDF and more in VSCodeSuper."
+2026-12-08T04:17:25.797Z,ShunsukeF.zod-xray,ShunsukeF,ZOD-X-RAY - Zod Schema Scanner & AI Guardrails,0.1.0,"Scan and repair TypeScript Zod schemas, expose strict LLM schema previews, deterministic fuzz inputs, dependency slices, and local MCP tools for AI agents."
+2026-12-08T04:29:47.153Z,OnAlex.es7-new-react-native-snipper,OnAlex,ES7+ New React Native Snipper,1.0.0,sinpper react for helping coding
+2026-12-08T04:36:40.743Z,ShunsukeF.openapi-xray,ShunsukeF,OPENAPI-X-RAY,0.1.0,"Deterministic OpenAPI 3.1 scanner, bounded self-healer, and contract drift verifier for AI agents."
+2026-12-08T04:42:45.523Z,aaronstevenwhite.neume,aaronstevenwhite,neume,0.1.0,Language support and colour theme for the neume DSL (.neu).
+2026-12-08T04:46:18.057Z,ys-dev.quotarings,ys-dev,QuotaRings - AI Usage Bar,1.0.0,"Display Claude, Codex (GPT), and Antigravity (Gemini) usage limits in the VS Code status bar and Activity Bar"
+2026-12-08T04:48:44.953Z,Omlettuce.beacon-language,Omlettuce,Beacon Datapack Language,0.1.0,"Syntax highlighting for Beacon, a small language that builds Minecraft datapacks"
+2026-12-08T04:54:24.01Z,PradipSodha.pro-claude-tab-manager,PradipSodha,Pro Claude Tab Manager,1.0.0,"Groups, subgroups, Done, filters, latest-first sorting, and group-colored windows for Claude Code tabs, with live session status."
+2026-12-08T05:00:00.563Z,TmNguyen12.high-ocean-theme,TmNguyen12,High Ocean,0.1.0,"A deep ocean dark theme with soft clay, sage, sand, sky, lilac and teal accents."
+2026-12-08T05:06:46.087Z,ashishakkumar.harness-switchboard,ashishakkumar,Harness Switchboard,0.1.0,"List Copilot customizations (skills, agents, prompts, instructions, MCP servers, plugins) and switch them on/off via a workspace .copilotignore file."
+2026-12-08T05:08:20.29Z,reylosql.reylo,reylosql,Reylo,0.0.1,"SQL errors, inferred types, completion and go-to-definition from your database"
+2026-12-08T05:12:13.17Z,garudahacks.garudietime,garudahacks,GarudieTime,0.1.0,Coding time tracking for Garuda Hacks

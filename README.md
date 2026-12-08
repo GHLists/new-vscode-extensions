@@ -12,21 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 04:20 UTC
+## Latest list — 2026-12-08 05:21 UTC
 
-New extensions published between 2026-12-08 02:20 UTC and 2026-12-08 04:20 UTC.
+New extensions published between 2026-12-08 03:21 UTC and 2026-12-08 05:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T04-20-42-551032Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T05-21-55-062529Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 03:23:40 | [MrLuis.p3-lang](https://marketplace.visualstudio.com/items?itemName=MrLuis.p3-lang) | P3 Pascal | 0.1.0 | Language support for the P3 Pascal compiler: syntax highlighting, p3.json schem… |
-| 2026-12-08 03:27:20 | [Bevia.bevia](https://marketplace.visualstudio.com/items?itemName=Bevia.bevia) | Bevia: AI memory for your code | 0.1.1 | Gives your coding AI a memory of why: the decisions, reasons and history behind… |
-| 2026-12-08 03:48:10 | [fireinrain.better-counter](https://marketplace.visualstudio.com/items?itemName=fireinrain.better-counter) | BetterCounter | 0.2.1 | VS Code port of the JetBrains Statistic plugin: counts files, size, lines, code… |
-| 2026-12-08 03:55:22 | [kuzeykose.sidenote](https://marketplace.visualstudio.com/items?itemName=kuzeykose.sidenote) | Sidenote – AI Code Descriptions | 0.0.12 | Draw a bracket beside each code block in a right margin with a one-line LLM des… |
-| 2026-12-08 04:09:40 | [rajareddye.sw-engineering-agent-skills](https://marketplace.visualstudio.com/items?itemName=rajareddye.sw-engineering-agent-skills) | SW Engineering Agent Skills | 0.1.2 | Agent skills for code review, architecture documentation, coverage-gap discover… |
-| 2026-12-08 04:10:39 | [banli17.threejs-viewer](https://marketplace.visualstudio.com/items?itemName=banli17.threejs-viewer) | VSSuper Three.js Viewer | 0.1.12 | Preview GLB and glTF models in the editor. |
-| 2026-12-08 04:12:25 | [banli17.threejs-mcp](https://marketplace.visualstudio.com/items?itemName=banli17.threejs-mcp) | VSSuper Three.js MCP | 0.3.3 | Inspect and edit GLB and glTF models with a local MCP server in VSCodeSuper on… |
+| 2026-12-08 04:14:25 | [banli17.office](https://marketplace.visualstudio.com/items?itemName=banli17.office) | VSSuper Office | 4.2.3 | Preview Word, Excel, PowerPoint, PDF and more in VSCodeSuper. |
+| 2026-12-08 04:17:25 | [ShunsukeF.zod-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.zod-xray) | ZOD-X-RAY - Zod Schema Scanner & AI Gua… | 0.1.0 | Scan and repair TypeScript Zod schemas, expose strict LLM schema previews, dete… |
+| 2026-12-08 04:29:47 | [OnAlex.es7-new-react-native-snipper](https://marketplace.visualstudio.com/items?itemName=OnAlex.es7-new-react-native-snipper) | ES7+ New React Native Snipper | 1.0.0 | sinpper react for helping coding |
+| 2026-12-08 04:36:40 | [ShunsukeF.openapi-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.openapi-xray) | OPENAPI-X-RAY | 0.1.0 | Deterministic OpenAPI 3.1 scanner, bounded self-healer, and contract drift veri… |
+| 2026-12-08 04:42:45 | [aaronstevenwhite.neume](https://marketplace.visualstudio.com/items?itemName=aaronstevenwhite.neume) | neume | 0.1.0 | Language support and colour theme for the neume DSL (.neu). |
+| 2026-12-08 04:46:18 | [ys-dev.quotarings](https://marketplace.visualstudio.com/items?itemName=ys-dev.quotarings) | QuotaRings - AI Usage Bar | 1.0.0 | Display Claude, Codex (GPT), and Antigravity (Gemini) usage limits in the VS Co… |
+| 2026-12-08 04:48:44 | [Omlettuce.beacon-language](https://marketplace.visualstudio.com/items?itemName=Omlettuce.beacon-language) | Beacon Datapack Language | 0.1.0 | Syntax highlighting for Beacon, a small language that builds Minecraft datapacks |
+| 2026-12-08 04:54:24 | [PradipSodha.pro-claude-tab-manager](https://marketplace.visualstudio.com/items?itemName=PradipSodha.pro-claude-tab-manager) | Pro Claude Tab Manager | 1.0.0 | Groups, subgroups, Done, filters, latest-first sorting, and group-colored windo… |
+| 2026-12-08 05:00:00 | [TmNguyen12.high-ocean-theme](https://marketplace.visualstudio.com/items?itemName=TmNguyen12.high-ocean-theme) | High Ocean | 0.1.0 | A deep ocean dark theme with soft clay, sage, sand, sky, lilac and teal accents. |
+| 2026-12-08 05:06:46 | [ashishakkumar.harness-switchboard](https://marketplace.visualstudio.com/items?itemName=ashishakkumar.harness-switchboard) | Harness Switchboard | 0.1.0 | List Copilot customizations (skills, agents, prompts, instructions, MCP servers… |
+| 2026-12-08 05:08:20 | [reylosql.reylo](https://marketplace.visualstudio.com/items?itemName=reylosql.reylo) | Reylo | 0.0.1 | SQL errors, inferred types, completion and go-to-definition from your database |
+| 2026-12-08 05:12:13 | [garudahacks.garudietime](https://marketplace.visualstudio.com/items?itemName=garudahacks.garudietime) | GarudieTime | 0.1.0 | Coding time tracking for Garuda Hacks |
 
 ## Data source
 
