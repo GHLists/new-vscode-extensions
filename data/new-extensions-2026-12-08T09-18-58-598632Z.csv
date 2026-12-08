@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T08:21:50.447Z,omelettesalmon.kinetic-motion,omelettesalmon,Kinetic Motion,1.1.0,"The Kinetic design system as VS Code themes: Ink and Bone, one signal orange, JetBrains Mono, Inter and IBM Plex Sans Thai."
+2026-12-08T08:29:22.22Z,ShunsukeF.kagi-secret-guard,ShunsukeF,Kagi - Secret Guard for AI Agents,0.1.0,"Seal credentials and PII before AI agents read workspace files, then restore registered placeholders locally for guarded writes and allowlisted commands."
+2026-12-08T08:37:11.823Z,luckyabdillah.sakuga-type,luckyabdillah,Sakuga Type,0.1.0,"Anime-style typing effects: dust, sparkles and Japanese sound-effect lettering while you type."
+2026-12-08T08:49:09.023Z,ayutaya.workspace-external-file-indicator,ayutaya,Workspace External File Indicator,0.9.1,"Mark files outside the current workspace in the status bar, editor background and tabs."
+2026-12-08T08:50:40.507Z,dahudieyu.pretty-agent-output,dahudieyu,Pretty Output,0.1.0,"Extensible terminal formatting for JSON, Python objects, Java records and structural HTML/XML."
+2026-12-08T08:56:47.023Z,unrpyc.abap-offline-workbench,unrpyc,ABAP Offline Workbench,0.2.0,"Offline ABAP AI development workbench: develop ABAP with any AI tool without connecting it to your SAP system. Scaffolds task folders, rules, spec documents, backups and memories, and supports multi-site migration."
+2026-12-08T09:00:04.34Z,Schwarzemona.sukedachi,Schwarzemona,Continue非公式日本語版,3.2.3,オープンソースのAIコードエージェント
+2026-12-08T09:02:16.28Z,senjanson.intellij-git,senjanson,IntelliJ Git for VS Code,0.1.0,"IntelliJ IDEA style Git tools for VS Code and Cursor: Git Log with graph, Commit panel with changelists and shelf, branches popup, blame and a three-pane merge window"
+2026-12-08T09:07:34.967Z,masanori-satake.drawalong-jam,masanori-satake,DrawAlong-Jam,1.1.1,"Draw diagrams with your AI agent on shared whiteboards, and point at elements by short IDs like [B3]."
+2026-12-08T09:12:31.777Z,Internal-llm-v2.v2-internal-llm-assistant,Internal-llm-v2,V2 LLM internal,0.2.12,"Copilot-style chat for an internal LLM with file tools, MCP support and project-local context."
