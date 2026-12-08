@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T06:23:34.763Z,WindEmi.cafereactcat,WindEmi,CafeReactCat,1.2.0,React Native Cafe Menu snippets and Vietnamese setup guide
+2026-12-08T06:45:56.707Z,arvtekearn.doxygen-comments-maintained,arvtekearn,Doxygen Comment Generator (Maintained),1.5.0,"Type /** and Enter above a C or C++ function: get a Doxygen comment with @brief, @param [in]/[out], @tparam and @return. Maintained fork of the Doxygen Documentation Generator; reads your existing doxdocgen settings."
+2026-12-08T06:49:16.627Z,orinreid.code-folding,orinreid,Code Folding,0.1.6,"Fold a code block from its end, and collapse or expand the current file."
+2026-12-08T06:58:12.117Z,xiaomage13148.pathref-for-ai,xiaomage13148,PathRef for AI,0.2.0,"Copy absolute paths, source anchors, directory trees and Git references for AI."
+2026-12-08T07:10:20.493Z,YSTools.virtual-indent,YSTools,Virtual Indent,0.0.1,"Shows the caret at the indent column on empty lines, as Visual Studio does, without writing whitespace to the file."

@@ -12,25 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 06:20 UTC
+## Latest list — 2026-12-08 07:19 UTC
 
-New extensions published between 2026-12-08 04:20 UTC and 2026-12-08 06:20 UTC.
+New extensions published between 2026-12-08 05:19 UTC and 2026-12-08 07:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T06-20-09-059766Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T07-19-43-767005Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 05:19:52 | [varad177.pgdump-viewer](https://marketplace.visualstudio.com/items?itemName=varad177.pgdump-viewer) | PostgreSQL Dump Viewer | 0.1.0 | Open binary PostgreSQL .dump / .pgdump and .sql dumps directly in VS Code — bro… |
-| 2026-12-08 05:20:31 | [connabyss.past-forever](https://marketplace.visualstudio.com/items?itemName=connabyss.past-forever) | Past Forever | 0.1.0 | Syntax highlighting for Past Forever, the language where a loop can run forever… |
-| 2026-12-08 05:22:52 | [connabyss.trawl-lang](https://marketplace.visualstudio.com/items?itemName=connabyss.trawl-lang) | Trawl | 0.1.0 | Syntax highlighting for Trawl, a tiny stack language for hunting patterns in wh… |
-| 2026-12-08 05:23:53 | [SV-Bench.sv-bench](https://marketplace.visualstudio.com/items?itemName=SV-Bench.sv-bench) | SV-Bench | 0.2.0 | 写用例、跑远程测试机、看设备状态与 CAN 波形 |
-| 2026-12-08 05:24:54 | [iso8583-learning.iso8583-lens](https://marketplace.visualstudio.com/items?itemName=iso8583-learning.iso8583-lens) | ISO 8583 Lens | 0.0.1 | Learn ISO 8583 card messages: decode and build messages, explore bitmaps and da… |
-| 2026-12-08 05:29:32 | [boyninja1555.floorcfg](https://marketplace.visualstudio.com/items?itemName=boyninja1555.floorcfg) | floorcfg | 1.0.0 | Syntax highlighting and language support for floorcfg files |
-| 2026-12-08 05:32:40 | [mcpez.mcpez-config-helper](https://marketplace.visualstudio.com/items?itemName=mcpez.mcpez-config-helper) | MCPez — MCP Config Validator & Generator | 0.1.0 | Check MCP configuration files, generate JSON or TOML for six clients, and conve… |
-| 2026-12-08 05:51:36 | [yagraph.yagraph-vscode](https://marketplace.visualstudio.com/items?itemName=yagraph.yagraph-vscode) | yagraph - architecture map from code | 0.0.1 | A truthful architecture map: blocks (modules) and dependencies taken from the c… |
-| 2026-12-08 05:59:12 | [protex.mthmtc](https://marketplace.visualstudio.com/items?itemName=protex.mthmtc) | mthmtc (.mth) - ライセンス不要 | 2.1.0 | VS Code で、Wolfram 言語の書き方の .nb ノートブックを開いて、実行する。有料のライセンスは要らない: 無料の計算エンジン (Python… |
-| 2026-12-08 06:01:58 | [protex.matex-protex](https://marketplace.visualstudio.com/items?itemName=protex.matex-protex) | MaTeX (.mtex) - ライセンス不要 | 2.1.0 | 式を TeX の数式の書き方で打てるノートブック (.nba)。\int_{0}^{1} x^2 \, dx のように書く。Wolfram 言語の書き方も混ぜ… |
-| 2026-12-08 06:13:32 | [protex.protex-latex](https://marketplace.visualstudio.com/items?itemName=protex.protex-latex) | ProTeX for LaTeX | 1.7.5 | Build and snippets for ProTeX LaTeX documents. |
+| 2026-12-08 06:23:34 | [WindEmi.cafereactcat](https://marketplace.visualstudio.com/items?itemName=WindEmi.cafereactcat) | CafeReactCat | 1.2.0 | React Native Cafe Menu snippets and Vietnamese setup guide |
+| 2026-12-08 06:45:56 | [arvtekearn.doxygen-comments-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.doxygen-comments-maintained) | Doxygen Comment Generator (Maintained) | 1.5.0 | Type /** and Enter above a C or C++ function: get a Doxygen comment with @brief… |
+| 2026-12-08 06:49:16 | [orinreid.code-folding](https://marketplace.visualstudio.com/items?itemName=orinreid.code-folding) | Code Folding | 0.1.6 | Fold a code block from its end, and collapse or expand the current file. |
+| 2026-12-08 06:58:12 | [xiaomage13148.pathref-for-ai](https://marketplace.visualstudio.com/items?itemName=xiaomage13148.pathref-for-ai) | PathRef for AI | 0.2.0 | Copy absolute paths, source anchors, directory trees and Git references for AI. |
+| 2026-12-08 07:10:20 | [YSTools.virtual-indent](https://marketplace.visualstudio.com/items?itemName=YSTools.virtual-indent) | Virtual Indent | 0.0.1 | Shows the caret at the indent column on empty lines, as Visual Studio does, wit… |
 
 ## Data source
 
