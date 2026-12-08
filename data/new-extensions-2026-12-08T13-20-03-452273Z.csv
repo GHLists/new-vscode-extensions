@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T12:18:32.047Z,mjvision.locus-vscode,mjvision,Locus for VS Code,0.2.2,"Chat with the AI models on your own PC, in VS Code, from anywhere: the same Locus chats as your iPhone, encrypted to your PC. LM Studio, Ollama, llama.cpp, KoboldCpp."
+2026-12-08T12:18:51.407Z,syrens.prismcop,syrens,PrismCop,0.3.2,"Zero-dependency, sub-50ms Ruby and Ruby on Rails static analysis powered by @ruby/prism WASM."
+2026-12-08T12:42:37.58Z,kirinnana.docx-peek,kirinnana,Docx Peek,0.0.1,在 VS Code 中高保真预览 Word 文档：MathType 公式、大纲导航、全文搜索、主题适配。
+2026-12-08T12:43:03.913Z,shifat100.markdown-preview-copy-button,shifat100,Markdown Preview Copy Button,1.0.0,Adds a copy button to code blocks in the built-in VS Code Markdown preview.
+2026-12-08T12:44:05.523Z,ShunsukeF.mock-xray,ShunsukeF,MOCK-X-RAY,0.1.0,"Deterministic edge-case fixture generator, test-data linter, and chaos mock server for AI agents. OpenAPI, Zod, and C# DTO to boundary, evil-string, and null-storm fixtures."
+2026-12-08T12:45:29.847Z,sushantshrestha.quick-create-explorer,sushantshrestha,Quick Create: Files & Folders,0.0.1,"Create files, folders and any missing parent folders from the Explorer with one prompt. Type user/user.routes.js and get both."
+2026-12-08T12:45:30.803Z,Franklyn-R-Silva.flutter-terminal-helper,Franklyn-R-Silva,Flutter Terminal Helper,0.7.0,Categorized Flutter & Dart CLI commands in a sidebar. Click to paste or run in your terminal.
+2026-12-08T12:46:40.073Z,boymep.agy-code,boymep,Agy Code,0.1.0,"Unofficial VS Code extension for Antigravity CLI (agy) — multi-tab chat, session manager, quota limits, attachments, and built-in slash command panels."
+2026-12-08T12:47:21.567Z,anisirji.claude-login-profiles,anisirji,Claude Code Account Switcher by Aniket,0.2.2,"Switch between multiple Claude Code accounts in VS Code, keep saved logins, resume recent chats, and continue a conversation under another account."
+2026-12-08T12:59:44.017Z,dariusoh.geared,dariusoh,"Geared: GUI, Shortcuts, Terminal & Extensions",1.0.1,"Customize VS Code your way from one place: layout presets, accent colors, macros, shortcuts, terminal layouts, external terminals, extension audits and a shareable .vscode/geared.json config file."
+2026-12-08T13:00:22.37Z,AndorAttilaNmet.react-sweeper,AndorAttilaNmet,React Sweeper,1.0.0,"Prepare Vite React and Node.js projects with pnpm, diagnostics, history and automation."
+2026-12-08T13:10:17.23Z,ashishakkumar.copilot-session-calendar,ashishakkumar,Copilot Session Calendar,0.1.0,Calendar view of GitHub Copilot Chat and Copilot CLI sessions with per-day drill-down and AI Credits (AIC) consumed.

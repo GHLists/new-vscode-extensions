@@ -12,28 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 12:20 UTC
+## Latest list — 2026-12-08 13:20 UTC
 
-New extensions published between 2026-12-08 10:20 UTC and 2026-12-08 12:20 UTC.
+New extensions published between 2026-12-08 11:20 UTC and 2026-12-08 13:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T12-20-32-277017Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T13-20-03-452273Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 11:20:16 | [devtools-lab.pgstarter](https://marketplace.visualstudio.com/items?itemName=devtools-lab.pgstarter) | Pgstarter — PHP + PostgreSQL templates | 1.0.0 | Starter template for plain PHP + PostgreSQL apps (PDO, sessions, roles, CRUD pa… |
-| 2026-12-08 11:24:55 | [Joeboy.coedit](https://marketplace.visualstudio.com/items?itemName=Joeboy.coedit) | CoEdit | 1.0.0 | Real-time collaborative editing for VS Code: share a file, folder or project wi… |
-| 2026-12-08 11:33:35 | [autoc-tool.autoc](https://marketplace.visualstudio.com/items?itemName=autoc-tool.autoc) | AutoC Agent | 0.19.0 | AUTOSAR AI Agent for VS Code |
-| 2026-12-08 11:37:41 | [zintrust.zintrust-adapter-installer](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-adapter-installer) | ZinTrust Adapter Installer | 0.0.2 | Guided adapter package installation and configuration for ZinTrust projects. |
-| 2026-12-08 11:37:44 | [zintrust.zintrust-cloudflare-toolkit](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-cloudflare-toolkit) | ZinTrust Cloudflare Toolkit | 0.0.2 | Cloudflare Worker, Wrangler, D1, KV, and container workflow tools for ZinTrust… |
-| 2026-12-08 11:37:48 | [zintrust.zintrust-core](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-core) | ZinTrust Core | 0.0.2 | Core VS Code commands, project detection, scaffolding entrypoints, and QA short… |
-| 2026-12-08 11:37:51 | [zintrust.zintrust-developer-pack](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-developer-pack) | ZinTrust Developer Pack | 0.0.2 | Extension pack for the complete ZinTrust VS Code developer tooling suite. |
-| 2026-12-08 11:37:55 | [zintrust.zintrust-docs-recipes](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-docs-recipes) | ZinTrust Docs + Recipes | 0.0.2 | In-editor ZinTrust documentation, recipes, and context-aware snippets. |
-| 2026-12-08 11:37:59 | [zintrust.zintrust-notifications-templates-studio](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-notifications-templates-studio) | ZinTrust Notifications + Templates Stud… | 0.0.2 | Mail, notification, and markdown template tooling for ZinTrust projects. |
-| 2026-12-08 11:38:02 | [zintrust.zintrust-orm-migrations-studio](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-orm-migrations-studio) | ZinTrust ORM + Migrations Studio | 0.0.2 | Model, schema, and migration tooling for ZinTrust projects. |
-| 2026-12-08 11:47:07 | [onnietools.dim-abyss-theme](https://marketplace.visualstudio.com/items?itemName=onnietools.dim-abyss-theme) | Clean Abyss Theme | 1.0.0 | A clean and minimal dark theme for Visual Studio Code, designed to reduce eye s… |
-| 2026-12-08 11:58:12 | [src-dbgr.cfc-llm-context](https://marketplace.visualstudio.com/items?itemName=src-dbgr.cfc-llm-context) | CFC LLM Context | 0.1.0 | Copy files and folders as one document for a language model: header, directory… |
-| 2026-12-08 12:04:36 | [wiredag.wiredag-vscode](https://marketplace.visualstudio.com/items?itemName=wiredag.wiredag-vscode) | Visual Modular Workflow & DAG · WireDag | 0.2.1 | Visual modular workflow & polyglot DAG for coding agents: skip fragile glue scr… |
-| 2026-12-08 12:06:25 | [laptrinh365com.lt365-coding-agent](https://marketplace.visualstudio.com/items?itemName=laptrinh365com.lt365-coding-agent) | LAPTRINH365 Coding Agent | 1.1.0 | AI Coding Agent cho VS Code: khảo sát project, sửa code, chạy lệnh và test bằng… |
+| 2026-12-08 12:18:32 | [mjvision.locus-vscode](https://marketplace.visualstudio.com/items?itemName=mjvision.locus-vscode) | Locus for VS Code | 0.2.2 | Chat with the AI models on your own PC, in VS Code, from anywhere: the same Loc… |
+| 2026-12-08 12:18:51 | [syrens.prismcop](https://marketplace.visualstudio.com/items?itemName=syrens.prismcop) | PrismCop | 0.3.2 | Zero-dependency, sub-50ms Ruby and Ruby on Rails static analysis powered by @ru… |
+| 2026-12-08 12:42:37 | [kirinnana.docx-peek](https://marketplace.visualstudio.com/items?itemName=kirinnana.docx-peek) | Docx Peek | 0.0.1 | 在 VS Code 中高保真预览 Word 文档：MathType 公式、大纲导航、全文搜索、主题适配。 |
+| 2026-12-08 12:43:03 | [shifat100.markdown-preview-copy-button](https://marketplace.visualstudio.com/items?itemName=shifat100.markdown-preview-copy-button) | Markdown Preview Copy Button | 1.0.0 | Adds a copy button to code blocks in the built-in VS Code Markdown preview. |
+| 2026-12-08 12:44:05 | [ShunsukeF.mock-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.mock-xray) | MOCK-X-RAY | 0.1.0 | Deterministic edge-case fixture generator, test-data linter, and chaos mock ser… |
+| 2026-12-08 12:45:29 | [sushantshrestha.quick-create-explorer](https://marketplace.visualstudio.com/items?itemName=sushantshrestha.quick-create-explorer) | Quick Create: Files & Folders | 0.0.1 | Create files, folders and any missing parent folders from the Explorer with one… |
+| 2026-12-08 12:45:30 | [Franklyn-R-Silva.flutter-terminal-helper](https://marketplace.visualstudio.com/items?itemName=Franklyn-R-Silva.flutter-terminal-helper) | Flutter Terminal Helper | 0.7.0 | Categorized Flutter & Dart CLI commands in a sidebar. Click to paste or run in… |
+| 2026-12-08 12:46:40 | [boymep.agy-code](https://marketplace.visualstudio.com/items?itemName=boymep.agy-code) | Agy Code | 0.1.0 | Unofficial VS Code extension for Antigravity CLI (agy) — multi-tab chat, sessio… |
+| 2026-12-08 12:47:21 | [anisirji.claude-login-profiles](https://marketplace.visualstudio.com/items?itemName=anisirji.claude-login-profiles) | Claude Code Account Switcher by Aniket | 0.2.2 | Switch between multiple Claude Code accounts in VS Code, keep saved logins, res… |
+| 2026-12-08 12:59:44 | [dariusoh.geared](https://marketplace.visualstudio.com/items?itemName=dariusoh.geared) | Geared: GUI, Shortcuts, Terminal & Exte… | 1.0.1 | Customize VS Code your way from one place: layout presets, accent colors, macro… |
+| 2026-12-08 13:00:22 | [AndorAttilaNmet.react-sweeper](https://marketplace.visualstudio.com/items?itemName=AndorAttilaNmet.react-sweeper) | React Sweeper | 1.0.0 | Prepare Vite React and Node.js projects with pnpm, diagnostics, history and aut… |
+| 2026-12-08 13:10:17 | [ashishakkumar.copilot-session-calendar](https://marketplace.visualstudio.com/items?itemName=ashishakkumar.copilot-session-calendar) | Copilot Session Calendar | 0.1.0 | Calendar view of GitHub Copilot Chat and Copilot CLI sessions with per-day dril… |
 
 ## Data source
 
