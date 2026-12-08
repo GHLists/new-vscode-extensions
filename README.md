@@ -12,24 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 14:19 UTC
+## Latest list — 2026-12-08 15:21 UTC
 
-New extensions published between 2026-12-08 12:19 UTC and 2026-12-08 14:19 UTC.
+New extensions published between 2026-12-08 13:21 UTC and 2026-12-08 15:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T14-19-04-710165Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T15-21-30-492439Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 13:13:39 | [TimeCodeSecurity.timecs-security-engine](https://marketplace.visualstudio.com/items?itemName=TimeCodeSecurity.timecs-security-engine) | TimeCS Security Engine | 0.2.0 | TimeCS (TimeCodeSecurity) offline AST and cross-file security scanner with 1-cl… |
-| 2026-12-08 13:23:35 | [holokyn.holokyn](https://marketplace.visualstudio.com/items?itemName=holokyn.holokyn) | Holokyn | 0.1.0 | Your Holokyn AI next to your code: it works in your project, tells you when it… |
-| 2026-12-08 13:30:17 | [GodParticle.shopguard-vscode](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) | ShopGuard: Shopify ScriptTag Sunset, WC… | 1.0.1 | Zero-egress IDE diagnostics for all 38 deprecated Shopify ScriptTag apps (March… |
-| 2026-12-08 13:39:54 | [Aleou.profiles-for-claude-code](https://marketplace.visualstudio.com/items?itemName=Aleou.profiles-for-claude-code) | Profiles for Claude Code | 0.1.0 | Several Claude accounts in Claude Code (work, personal...): switch in one click… |
-| 2026-12-08 13:50:38 | [ShunsukeF.teraterm-mcp](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.teraterm-mcp) | Tera Term MCP - SSH, Telnet & Serial fo… | 0.1.0 | Let Copilot Chat run commands on network gear and servers through Tera Term (SS… |
-| 2026-12-08 13:52:01 | [visionlee.visionlee-sidecar](https://marketplace.visualstudio.com/items?itemName=visionlee.visionlee-sidecar) | VisionLee Sidecar | 0.1.0 | One-way send of the current selection or file to a bot routine webhook. |
-| 2026-12-08 14:04:39 | [xd11012202.pdfreview-ai](https://marketplace.visualstudio.com/items?itemName=xd11012202.pdfreview-ai) | PDFReview - Visual PDF Review & AI Tran… | 0.1.0 | Word-style PDF redline review, live two-way Markdown review checklists for AI a… |
-| 2026-12-08 14:08:59 | [DevMKhalil.atlassian-onprem-mcp-server](https://marketplace.visualstudio.com/items?itemName=DevMKhalil.atlassian-onprem-mcp-server) | Atlassian On-Prem MCP Server – Jira, Co… | 2.0.0 | Connect Copilot to Atlassian Server and Data Center: 63 Jira, Confluence and Bi… |
-| 2026-12-08 14:10:18 | [Avianca17.monochrome-theme-avianca17](https://marketplace.visualstudio.com/items?itemName=Avianca17.monochrome-theme-avianca17) | Dark Monochrome Theme | 1.0.0 | A pure black, white and grayscale VS Code theme. |
-| 2026-12-08 14:10:26 | [BRScript.brscript-vscode](https://marketplace.visualstudio.com/items?itemName=BRScript.brscript-vscode) | BRScript - Linguagem em Português para… | 4.0.0 | Extensão Oficial do VS Code para BRScript v4.0.0 (Syntax Highlighting, Sidebar,… |
+| 2026-12-08 13:51:32 | [madorsky-net.workspace-chats](https://marketplace.visualstudio.com/items?itemName=madorsky-net.workspace-chats) | Workspace Chats | 0.20.21 | Organize native Codex chats by project in VS Code. Group conversations, see whi… |
+| 2026-12-08 14:17:32 | [shiyd.vscode-grok-dark](https://marketplace.visualstudio.com/items?itemName=shiyd.vscode-grok-dark) | vscode-grok-dark | 1.0.4 | 2026 Dark 的界面 + Grok Build Dark 的代码配色：只换代码窗口的字体颜色，其余保持 2026 Dark。The workbench… |
+| 2026-12-08 14:17:52 | [tallycraft.model-token-ledger](https://marketplace.visualstudio.com/items?itemName=tallycraft.model-token-ledger) | Model Token Ledger | 0.6.0 | Track local Codex and Claude Code token usage by tool and model. |
+| 2026-12-08 14:25:28 | [JohanChrillesen.coauthor-blame](https://marketplace.visualstudio.com/items?itemName=JohanChrillesen.coauthor-blame) | Co-author Blame | 0.0.2 | Shows the co-authors of the commit that last touched the current line, next to… |
+| 2026-12-08 14:27:58 | [isentmyclone.local-coding-time](https://marketplace.visualstudio.com/items?itemName=isentmyclone.local-coding-time) | Local Coding Time: Time Tracker | 0.1.4 | A coding time tracker that keeps your time on your computer. See how long you c… |
+| 2026-12-08 14:37:33 | [jojo024.st2110-sdp](https://marketplace.visualstudio.com/items?itemName=jojo024.st2110-sdp) | SMPTE ST 2110 SDP | 0.2.0 | Syntax highlighting, validation, hovers and outline for SMPTE ST 2110 / ST 2022… |
+| 2026-12-08 14:44:28 | [NE0N0US.code-artisan](https://marketplace.visualstudio.com/items?itemName=NE0N0US.code-artisan) | Code Artisan | 1.0.0 | Calm, low-glare Light & Dark themes for VS Code — built for comfortable all-day… |
+| 2026-12-08 14:46:23 | [hamzamez.oroboros](https://marketplace.visualstudio.com/items?itemName=hamzamez.oroboros) | Oroboros | 0.1.0 | Syntax highlighting for Oroboros (.oro), a language whose types are sets and wh… |
+| 2026-12-08 14:54:13 | [mostmand.resharper-solution-menu](https://marketplace.visualstudio.com/items?itemName=mostmand.resharper-solution-menu) | ReSharper Solution Menu | 0.1.3 | Right-click a .sln, .slnx, or .slnf file to open or close it in C# by ReSharper. |
+| 2026-12-08 15:03:29 | [roundbytes.hyperclaude](https://marketplace.visualstudio.com/items?itemName=roundbytes.hyperclaude) | HyperClaude | 1.0.0 | Several Claude Code logins in one VS Code: see every login's usage above the ch… |
+| 2026-12-08 15:03:38 | [nguyen-v.keep-or-undo](https://marketplace.visualstudio.com/items?itemName=nguyen-v.keep-or-undo) | Keep or Undo | 0.3.0 | Review Claude Code and Codex edits Cursor-style: Keep or Undo each change, a fi… |
+| 2026-12-08 15:04:51 | [usefultabs.compose-port-clash](https://marketplace.visualstudio.com/items?itemName=usefultabs.compose-port-clash) | Compose Port Clash: Docker Compose port… | 0.1.0 | Check published host-port conflicts for the Compose files and profiles you sele… |
+| 2026-12-08 15:13:56 | [HarrisonArinze.harry-ai](https://marketplace.visualstudio.com/items?itemName=HarrisonArinze.harry-ai) | Harry AI Assistant by Harrison | 1.0.0 | An AI-powered coding assistant that explains code, helps debug errors, and impr… |
 
 ## Data source
 

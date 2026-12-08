@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T13:51:32.11Z,madorsky-net.workspace-chats,madorsky-net,Workspace Chats,0.20.21,"Organize native Codex chats by project in VS Code. Group conversations, see which need a reply, and reopen the original thread in the official Codex editor."
+2026-12-08T14:17:32.06Z,shiyd.vscode-grok-dark,shiyd,vscode-grok-dark,1.0.4,2026 Dark 的界面 + Grok Build Dark 的代码配色：只换代码窗口的字体颜色，其余保持 2026 Dark。The workbench of VS Code 2026 Dark with the editor syntax colors of Grok Build Dark.
+2026-12-08T14:17:52.99Z,tallycraft.model-token-ledger,tallycraft,Model Token Ledger,0.6.0,Track local Codex and Claude Code token usage by tool and model.
+2026-12-08T14:25:28.147Z,JohanChrillesen.coauthor-blame,JohanChrillesen,Co-author Blame,0.0.2,"Shows the co-authors of the commit that last touched the current line, next to GitLens inline blame."
+2026-12-08T14:27:58.68Z,isentmyclone.local-coding-time,isentmyclone,Local Coding Time: Time Tracker,0.1.4,"A coding time tracker that keeps your time on your computer. See how long you code, per project and per language. No account. Optional $15 one-time Pro unlock."
+2026-12-08T14:37:33.747Z,jojo024.st2110-sdp,jojo024,SMPTE ST 2110 SDP,0.2.0,"Syntax highlighting, validation, hovers and outline for SMPTE ST 2110 / ST 2022-7 SDP files."
+2026-12-08T14:44:28.86Z,NE0N0US.code-artisan,NE0N0US,Code Artisan,1.0.0,"Calm, low-glare Light & Dark themes for VS Code — built for comfortable all-day coding with a flat UI and clean 5-role syntax"
+2026-12-08T14:46:23.767Z,hamzamez.oroboros,hamzamez,Oroboros,0.1.0,"Syntax highlighting for Oroboros (.oro), a language whose types are sets and whose programs compile to Go, Windows, Android and the browser."
+2026-12-08T14:54:13.55Z,mostmand.resharper-solution-menu,mostmand,ReSharper Solution Menu,0.1.3,"Right-click a .sln, .slnx, or .slnf file to open or close it in C# by ReSharper."
+2026-12-08T15:03:29.017Z,roundbytes.hyperclaude,roundbytes,HyperClaude,1.0.0,"Several Claude Code logins in one VS Code: see every login's usage above the chat box, switch a chat to another login in one click, and carry on automatically when one hits its usage limit."
+2026-12-08T15:03:38.287Z,nguyen-v.keep-or-undo,nguyen-v,Keep or Undo,0.3.0,"Review Claude Code and Codex edits Cursor-style: Keep or Undo each change, a file or everything, inline in VS Code. One-click setup, private local storage, and the agent hears what you undid."
+2026-12-08T15:04:51.49Z,usefultabs.compose-port-clash,usefultabs,Compose Port Clash: Docker Compose port conflict,0.1.0,"Check published host-port conflicts for the Compose files and profiles you select, and jump to both declarations directly from VS Code."
+2026-12-08T15:13:56.357Z,HarrisonArinze.harry-ai,HarrisonArinze,Harry AI Assistant by Harrison,1.0.0,"An AI-powered coding assistant that explains code, helps debug errors, and improves developer productivity directly inside VS Code."
