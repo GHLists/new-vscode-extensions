@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T03:23:40.717Z,MrLuis.p3-lang,MrLuis,P3 Pascal,0.1.0,"Language support for the P3 Pascal compiler: syntax highlighting, p3.json schema, build/check/run tasks, debugging, and LLVM IR / assembly inspection."
+2026-12-08T03:27:20.753Z,Bevia.bevia,Bevia,Bevia: AI memory for your code,0.1.1,"Gives your coding AI a memory of why: the decisions, reasons and history behind your code, from your own chats, commits and notes. Kept on your computer. Every answer shows where it came from."
+2026-12-08T03:48:10.993Z,fireinrain.better-counter,fireinrain,BetterCounter,0.2.1,"VS Code port of the JetBrains Statistic plugin: counts files, size, lines, code, comment and blank lines per file extension."
+2026-12-08T03:55:22.377Z,kuzeykose.sidenote,kuzeykose,Sidenote – AI Code Descriptions,0.0.12,Draw a bracket beside each code block in a right margin with a one-line LLM description.
+2026-12-08T04:09:40.667Z,rajareddye.sw-engineering-agent-skills,rajareddye,SW Engineering Agent Skills,0.1.2,"Agent skills for code review, architecture documentation, coverage-gap discovery, scenario documentation and repository setup."
+2026-12-08T04:10:39.017Z,banli17.threejs-viewer,banli17,VSSuper Three.js Viewer,0.1.12,Preview GLB and glTF models in the editor.
+2026-12-08T04:12:25.137Z,banli17.threejs-mcp,banli17,VSSuper Three.js MCP,0.3.3,Inspect and edit GLB and glTF models with a local MCP server in VSCodeSuper on Windows x64.
