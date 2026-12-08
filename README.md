@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 10:21 UTC
+## Latest list — 2026-12-08 11:20 UTC
 
-New extensions published between 2026-12-08 08:21 UTC and 2026-12-08 10:21 UTC.
+New extensions published between 2026-12-08 09:20 UTC and 2026-12-08 11:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T10-21-13-078628Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T11-20-36-849568Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 09:15:58 | [whyengineer.autoc-vscode](https://marketplace.visualstudio.com/items?itemName=whyengineer.autoc-vscode) | AutoC | 0.19.0 | AUTOSAR AI Agent for VS Code |
-| 2026-12-08 09:28:31 | [godsagent.godsagent-ace](https://marketplace.visualstudio.com/items?itemName=godsagent.godsagent-ace) | GodsAgent ACE Context Engine | 0.1.3 | Semantic codebase search, symbol outline, and call-graph MCP provider for Visua… |
-| 2026-12-08 09:31:24 | [danialama.schemasnap-erd](https://marketplace.visualstudio.com/items?itemName=danialama.schemasnap-erd) | SchemaSnap — SQL, Prisma & DBML ER Diag… | 1.0.0 | 100% local SQL DDL, Prisma & DBML ER diagram visualizer, schema health linter,… |
-| 2026-12-08 09:38:10 | [jimvekemans.dbt-s2](https://marketplace.visualstudio.com/items?itemName=jimvekemans.dbt-s2) | dbt S2 | 0.9.1 | Column-level lineage for dbt projects on SingleStore, offline, and rows from th… |
-| 2026-12-08 09:55:31 | [tencent-edgeone.edgeone](https://marketplace.visualstudio.com/items?itemName=tencent-edgeone.edgeone) | EdgeOne | 1.2.0 | Tencent Cloud EdgeOne (EO) agent skill and expert for edge acceleration, edge s… |
+| 2026-12-08 10:18:17 | [waylon.fe-module-inspector](https://marketplace.visualstudio.com/items?itemName=waylon.fe-module-inspector) | FE Module Inspector | 0.1.1 | Frontend module workspace inspector and discreet WeRead reader for VS Code |
+| 2026-12-08 10:37:23 | [ZerHI-TI.code-stats-tracker](https://marketplace.visualstudio.com/items?itemName=ZerHI-TI.code-stats-tracker) | Code Stats Tracker | 0.5.0 | Track your coding time by language, project and activity. Dashboard, summaries,… |
+| 2026-12-08 10:39:10 | [Orisell.orilet](https://marketplace.visualstudio.com/items?itemName=Orisell.orilet) | Orilet | 0.1.1 | Theme development for Orisell stores: highlighting, error checking, formatting,… |
 
 ## Data source
 
