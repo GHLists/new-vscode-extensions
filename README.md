@@ -12,22 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 21:20 UTC
+## Latest list — 2026-12-08 22:20 UTC
 
-New extensions published between 2026-12-08 19:20 UTC and 2026-12-08 21:20 UTC.
+New extensions published between 2026-12-08 20:20 UTC and 2026-12-08 22:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T21-20-19-680688Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T22-20-08-7016Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 20:13:06 | [aiekick.clang-fixer](https://marketplace.visualstudio.com/items?itemName=aiekick.clang-fixer) | ClangFixer | 0.0.1 | clang-tidy from a GUI: scan the files of a compile_commands.json, pick the chec… |
-| 2026-12-08 20:16:03 | [fleitao.s5-awl-tool](https://marketplace.visualstudio.com/items?itemName=fleitao.s5-awl-tool) | S5-AWL-Tool | 0.1.0 | Offline Siemens STEP 5 (.zip / *ST.S5D) block cataloger, UTF-8 AWL exporter, an… |
-| 2026-12-08 20:20:49 | [EulerVertex.seek-math](https://marketplace.visualstudio.com/items?itemName=EulerVertex.seek-math) | SEEK-MATH | 0.0.5 | Mathematical research with AI agents, run as an engineering project: claims, pr… |
-| 2026-12-08 20:24:19 | [paizpurua.cssflex](https://marketplace.visualstudio.com/items?itemName=paizpurua.cssflex) | CSS Flex | 0.0.1 | Visual Flexbox editor for CSS, SCSS and LESS, right inside VS Code. |
-| 2026-12-08 20:26:03 | [Murilo0.abyss-explorer](https://marketplace.visualstudio.com/items?itemName=Murilo0.abyss-explorer) | Abyss Explorer | 0.1.0 | A dark VS Code theme inspired by the mysterious depths of Made in Abyss. |
-| 2026-12-08 20:52:15 | [yohanchatelain.pr-review-for-agents](https://marketplace.visualstudio.com/items?itemName=yohanchatelain.pr-review-for-agents) | PR Review for Agents | 0.1.1 | Comment on your code line by line like a GitHub pull request review, then send… |
-| 2026-12-08 20:59:55 | [Palmy.meta-muse-vscode](https://marketplace.visualstudio.com/items?itemName=Palmy.meta-muse-vscode) | Meta Muse for VS Code | 0.5.0 | Use Meta Muse from VS Code: open Muse, ask about selected code, explain, fix, a… |
-| 2026-12-08 21:09:50 | [speleo3.survex-vscode](https://marketplace.visualstudio.com/items?itemName=speleo3.survex-vscode) | Survex Language Support | 0.1.0 | Syntax highlighting for Survex cave survey data files (.svx) |
+| 2026-12-08 21:15:57 | [dipser.fileeye](https://marketplace.visualstudio.com/items?itemName=dipser.fileeye) | FileEye | 1.0.0 | View file formats right in VS Code: STL, 3MF (also sliced), G-code, OBJ, PLY, g… |
+| 2026-12-08 21:19:39 | [disimasar.cross-file-diff-arrows](https://marketplace.visualstudio.com/items?itemName=disimasar.cross-file-diff-arrows) | Cross-File Diff Arrows | 0.2.4 | Toolbar arrows to step through changes across files in Git diffs and GitHub pul… |
+| 2026-12-08 21:33:22 | [WilliamSmithE.openpython](https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.openpython) | OpenPython | 1.0.0 | Fast, MIT-licensed Python language intelligence, debugging, testing and profili… |
+| 2026-12-08 21:38:33 | [nikolchaa.kulisa](https://marketplace.visualstudio.com/items?itemName=nikolchaa.kulisa) | Kulisa | 0.2.0 | Kulisa story files (.kulisa): highlighting, errors as you save, labels in the o… |
+| 2026-12-08 21:39:24 | [RHQ-NETWORK-SRL.panel-connect](https://marketplace.visualstudio.com/items?itemName=RHQ-NETWORK-SRL.panel-connect) | RHQ Hosting – Server Files | 1.1.1 | Open your RHQ Hosting game server files in VS Code with one click from the pane… |
+| 2026-12-08 21:41:40 | [tatotux.dicom-ssh-viewer](https://marketplace.visualstudio.com/items?itemName=tatotux.dicom-ssh-viewer) | DICOM SSH Viewer | 0.1.0 | Preview DICOM images in VS Code, including files on Remote - SSH hosts. |
+| 2026-12-08 21:51:45 | [leonardonedavinci.beatcoden](https://marketplace.visualstudio.com/items?itemName=leonardonedavinci.beatcoden) | beatcoden | 0.1.0 | Turn the code in your editor into a music track and hear which line plays. |
 
 ## Data source
 

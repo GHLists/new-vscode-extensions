@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T21:15:57.903Z,dipser.fileeye,dipser,FileEye,1.0.0,"View file formats right in VS Code: STL, 3MF (also sliced), G-code, OBJ, PLY, glTF, STEP, DXF, PDF, fonts (TTF, OTF, WOFF), archives (ZIP, RAR, 7z, TAR, GZ), PCBs (Gerber, Excellon, KiCad, pick and place), HTML and OpenSCAD. Every format can be switched on and off."
+2026-12-08T21:19:39.283Z,disimasar.cross-file-diff-arrows,disimasar,Cross-File Diff Arrows,0.2.4,Toolbar arrows to step through changes across files in Git diffs and GitHub pull requests.
+2026-12-08T21:33:22.183Z,WilliamSmithE.openpython,WilliamSmithE,OpenPython,1.0.0,"Fast, MIT-licensed Python language intelligence, debugging, testing and profiling for VS Code."
+2026-12-08T21:38:33.5Z,nikolchaa.kulisa,nikolchaa,Kulisa,0.2.0,"Kulisa story files (.kulisa): highlighting, errors as you save, labels in the outline and Go to Definition, and running your game with live reload."
+2026-12-08T21:39:24.71Z,RHQ-NETWORK-SRL.panel-connect,RHQ-NETWORK-SRL,RHQ Hosting – Server Files,1.1.1,"Open your RHQ Hosting game server files in VS Code with one click from the panel. No passwords, no setup."
+2026-12-08T21:41:40.44Z,tatotux.dicom-ssh-viewer,tatotux,DICOM SSH Viewer,0.1.0,"Preview DICOM images in VS Code, including files on Remote - SSH hosts."
+2026-12-08T21:51:45.407Z,leonardonedavinci.beatcoden,leonardonedavinci,beatcoden,0.1.0,Turn the code in your editor into a music track and hear which line plays.
