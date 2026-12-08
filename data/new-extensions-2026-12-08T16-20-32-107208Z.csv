@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T15:21:53.647Z,mah-devtools.code-intelligence-studio,mah-devtools,MAH Code Intelligence Studio,0.9.1,"Local-first JavaScript/TypeScript dependency intelligence, change impact, project continuity and privacy-conscious assurance."
+2026-12-08T15:23:20.613Z,camilovalderrama.bmad-sprint-brief,camilovalderrama,BMAD Sprint Brief,0.1.0,"Review blocked, in-review, and completed BMAD stories inside VS Code and create a Markdown handoff."
+2026-12-08T15:32:31.833Z,ubc-learncoding.learncoding,ubc-learncoding,LearnCoding,0.1.0,Open LearnCoding coding quizzes in VS Code and submit them for grading.
+2026-12-08T15:37:31.567Z,dbmodeling.dbmodeling-vscode,dbmodeling,DB Modeling,0.5.0,Visual and bidirectional relational database modeling with DBML in VS Code
+2026-12-08T15:56:00.153Z,1179.1179,1179,1179,1.0.0,Lightweight comment marker navigation and inline block formatting utilities for source files.
+2026-12-08T16:13:16.527Z,Makerclass.cp-desktop-lab,Makerclass,CP Desktop Lab,0.7.0,"Run and debug CircuitPython-compatible code on your computer with CP Desktop Lab (Linux, Windows, macOS): breakpoints, stepping, variables, real pins through USB adapters or a Raspberry Pi Pico. Downloads the program for you. Unofficial, not made by Adafruit."
