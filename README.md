@@ -12,20 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 23:19 UTC
+## Latest list — 2026-12-08 00:18 UTC
 
-New extensions published between 2026-12-07 21:19 UTC and 2026-12-07 23:19 UTC.
+New extensions published between 2026-12-07 22:18 UTC and 2026-12-08 00:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-07T23-19-23-743956Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T00-18-56-153257Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-07 22:19:08 | [GabrielCordeiro.caret-midnight](https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight) | Caret Midnight | 0.0.1 | Tema preto, minimalista e moderno + layout limpo aplicado por comando (e revers… |
-| 2026-12-07 22:21:44 | [HanifAbdur.ambalang](https://marketplace.visualstudio.com/items?itemName=HanifAbdur.ambalang) | Ambalang | 0.1.0 | Syntax highlighting and editor configuration for the Ambalang programming langu… |
-| 2026-12-07 22:32:34 | [GazanSupport.gazan](https://marketplace.visualstudio.com/items?itemName=GazanSupport.gazan) | Gazan | 0.3.0 | Подсветка, автодополнение и сборка для языка Gazan. |
-| 2026-12-07 22:39:35 | [AshishNagar.diffsense-review](https://marketplace.visualstudio.com/items?itemName=AshishNagar.diffsense-review) | Diffsense Review | 0.1.0 | See what a Python branch changes before you review it: changed functions, what… |
-| 2026-12-07 22:51:06 | [neckrez.neckrez](https://marketplace.visualstudio.com/items?itemName=neckrez.neckrez) | Neckrez | 0.1.0 | Create and manage Neckrez VPS, GPU and bare metal servers from VS Code: list, S… |
-| 2026-12-07 23:01:13 | [PRYSKY-Studio.ai-multi-chat](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-multi-chat) | Claude & Codex Multi Chat | 1.1.8 | GitHub Copilot, Gemini, Ollama & Cursor agents in one shared VS Code room: roll… |
+| 2026-12-07 23:30:18 | [TopMarksDevelopment.top-marks-tab-workspaces](https://marketplace.visualstudio.com/items?itemName=TopMarksDevelopment.top-marks-tab-workspaces) | Top Marks Tab Workspaces | 0.1.0 | Save named sets of editor tabs and groups, and switch between them without rebu… |
+| 2026-12-08 00:01:13 | [papillonai.papillon-ai](https://marketplace.visualstudio.com/items?itemName=papillonai.papillon-ai) | Papillon AI | 1.2.1 | Open-source agentic AI engineering for the PDLC, with multi-model intelligence,… |
+| 2026-12-08 00:04:51 | [code-nexus.codenexus-vsc](https://marketplace.visualstudio.com/items?itemName=code-nexus.codenexus-vsc) | Code Nexus | 1.0.0 | Manage Reviactyl hosting servers, files, and power actions directly from Visual… |
 
 ## Data source
 
