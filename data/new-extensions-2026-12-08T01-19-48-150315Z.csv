@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T00:11:43.107Z,ZerusAI.code-review-map,ZerusAI,Code Review Map,0.1.1,"Interactive spatial dataflow map, table schema viewer, and data-path / IPython inspector for Python, SQL, and Jupyter notebooks."
+2026-12-08T00:19:17.393Z,jdayhuff01.codedra,jdayhuff01,Codedra,0.1.0,"An interactive map of how your app works: routes, the code behind them, screens, and the database, described in plain English. Stay connected to code your AI agents write."
+2026-12-08T00:26:16.38Z,psychometrician.gog,psychometrician,gog: Grammar of Graphics,0.0.2,"Colors gog plot specifications in R, Python, Julia and JavaScript the way the gog book does: tables, marks, channels and transforms each in their own ink."
+2026-12-08T00:43:08.127Z,NishantDubey.apex-beautifier,NishantDubey,Apex Beautifier,0.0.1,A VS Code formatter for Salesforce Apex code
+2026-12-08T00:48:46.493Z,fission-systems.fission-decompiler,fission-systems,Fission Decompiler,0.1.0,"Decompile ELF, PE and Mach-O functions to C, and give Copilot and other agents Fission's MCP tools."
+2026-12-08T00:50:35.903Z,NoName-1991.support-css-bootstrap-native,NoName-1991,Support CSS Bootstrap Native,1.7.0,"Bootstrap-style utility CSS for React Native StyleSheet: s.row, s.between, s.card, s.btnPrimary, s.p2..."
+2026-12-08T00:54:20.503Z,varundevgan.code-sentinel,varundevgan,Code Sentinel,0.1.0,"Live JavaScript, TypeScript, and Python checks, with ESLint, Ruff, Prettier formatting, docs on hover, and quick sandboxed tests."
+2026-12-08T00:55:34.47Z,sorcererdev.sorcerer-tools,sorcererdev,Sorcerer Tools,0.17.1,"Sorcerer in VS Code: scry reviews what you save, conjure writes small changes, spellbook generates code with holes to fill, and lackey is a coding agent whose whole interface is your editor"
+2026-12-08T01:04:15.07Z,RobertWood.lipsumgen,RobertWood,LipsumGen,0.4.1,Generate and render randomised Lorem Ipsum content in VS Code.
