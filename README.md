@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 22:20 UTC
+## Latest list — 2026-12-08 23:21 UTC
 
-New extensions published between 2026-12-08 20:20 UTC and 2026-12-08 22:20 UTC.
+New extensions published between 2026-12-08 21:21 UTC and 2026-12-08 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T22-20-08-7016Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T23-21-14-769974Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 21:15:57 | [dipser.fileeye](https://marketplace.visualstudio.com/items?itemName=dipser.fileeye) | FileEye | 1.0.0 | View file formats right in VS Code: STL, 3MF (also sliced), G-code, OBJ, PLY, g… |
-| 2026-12-08 21:19:39 | [disimasar.cross-file-diff-arrows](https://marketplace.visualstudio.com/items?itemName=disimasar.cross-file-diff-arrows) | Cross-File Diff Arrows | 0.2.4 | Toolbar arrows to step through changes across files in Git diffs and GitHub pul… |
-| 2026-12-08 21:33:22 | [WilliamSmithE.openpython](https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.openpython) | OpenPython | 1.0.0 | Fast, MIT-licensed Python language intelligence, debugging, testing and profili… |
-| 2026-12-08 21:38:33 | [nikolchaa.kulisa](https://marketplace.visualstudio.com/items?itemName=nikolchaa.kulisa) | Kulisa | 0.2.0 | Kulisa story files (.kulisa): highlighting, errors as you save, labels in the o… |
-| 2026-12-08 21:39:24 | [RHQ-NETWORK-SRL.panel-connect](https://marketplace.visualstudio.com/items?itemName=RHQ-NETWORK-SRL.panel-connect) | RHQ Hosting – Server Files | 1.1.1 | Open your RHQ Hosting game server files in VS Code with one click from the pane… |
-| 2026-12-08 21:41:40 | [tatotux.dicom-ssh-viewer](https://marketplace.visualstudio.com/items?itemName=tatotux.dicom-ssh-viewer) | DICOM SSH Viewer | 0.1.0 | Preview DICOM images in VS Code, including files on Remote - SSH hosts. |
-| 2026-12-08 21:51:45 | [leonardonedavinci.beatcoden](https://marketplace.visualstudio.com/items?itemName=leonardonedavinci.beatcoden) | beatcoden | 0.1.0 | Turn the code in your editor into a music track and hear which line plays. |
+| 2026-12-08 22:15:11 | [KabamaruS13.gitelligent](https://marketplace.visualstudio.com/items?itemName=KabamaruS13.gitelligent) | Gitelligent: Git Blame & Commit | 0.1.0 | Commit panel, branches, log and a Git blame column, in the style of the JetBrai… |
+| 2026-12-08 22:26:18 | [optona.mydebug-server](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-server) | MyDebug Server | 0.2.1 | Run, debug, restart and watch your servers from one view: Tomcat with deploymen… |
+| 2026-12-08 22:38:01 | [konlang.konlang](https://marketplace.visualstudio.com/items?itemName=konlang.konlang) | KonLang | 2.0.6 | Rich language support, syntax highlighting, code intelligence, and compiler too… |
+| 2026-12-08 22:39:10 | [BlakeKazmierzak.midnight-canvas](https://marketplace.visualstudio.com/items?itemName=BlakeKazmierzak.midnight-canvas) | Midnight Canvas | 1.0.0 | A true-black dark theme with high-contrast #fcfcfc text and a vivid, carefully… |
+| 2026-12-08 22:44:47 | [dougchardester.vela-theme](https://marketplace.visualstudio.com/items?itemName=dougchardester.vela-theme) | Vela Theme | 1.0.0 | The color themes of Vela IRC: Night, Midnight and Twilight, their light partner… |
+| 2026-12-08 22:55:17 | [wrotolo.flow-docs-code](https://marketplace.visualstudio.com/items?itemName=wrotolo.flow-docs-code) | Flow Docs | 0.4.14 | Genera documentazione XML C#, Javadoc Java e TSDoc TypeScript con Codex, Claude… |
+| 2026-12-08 22:59:55 | [FluxScript.fluxscript-2](https://marketplace.visualstudio.com/items?itemName=FluxScript.fluxscript-2) | FluxScript 2.0 | 2.0.0 | Full language support for FluxScript 2.0 (.fs2) - syntax highlighting, code run… |
 
 ## Data source
 

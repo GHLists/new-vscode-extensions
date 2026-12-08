@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T22:15:11.95Z,KabamaruS13.gitelligent,KabamaruS13,Gitelligent: Git Blame & Commit,0.1.0,"Commit panel, branches, log and a Git blame column, in the style of the JetBrains IDEs."
+2026-12-08T22:26:18.567Z,optona.mydebug-server,optona,MyDebug Server,0.2.1,"Run, debug, restart and watch your servers from one view: Tomcat with deployments, npm scripts, Java applications and any other command."
+2026-12-08T22:38:01.417Z,konlang.konlang,konlang,KonLang,2.0.6,"Rich language support, syntax highlighting, code intelligence, and compiler tooling for KonLang v2.0 Revision 1.4."
+2026-12-08T22:39:10.547Z,BlakeKazmierzak.midnight-canvas,BlakeKazmierzak,Midnight Canvas,1.0.0,"A true-black dark theme with high-contrast #fcfcfc text and a vivid, carefully balanced syntax palette."
+2026-12-08T22:44:47.527Z,dougchardester.vela-theme,dougchardester,Vela Theme,1.0.0,"The color themes of Vela IRC: Night, Midnight and Twilight, their light partners Day, Noon and Dawn, and two high-contrast themes."
+2026-12-08T22:55:17.68Z,wrotolo.flow-docs-code,wrotolo,Flow Docs,0.4.14,"Genera documentazione XML C#, Javadoc Java e TSDoc TypeScript con Codex, Claude Code o GitHub Copilot usando il contesto LSP."
+2026-12-08T22:59:55.283Z,FluxScript.fluxscript-2,FluxScript,FluxScript 2.0,2.0.0,"Full language support for FluxScript 2.0 (.fs2) - syntax highlighting, code runner, and automatic workspace documentation generation"
