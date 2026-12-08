@@ -12,19 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 20:18 UTC
+## Latest list — 2026-12-08 21:20 UTC
 
-New extensions published between 2026-12-08 18:18 UTC and 2026-12-08 20:18 UTC.
+New extensions published between 2026-12-08 19:20 UTC and 2026-12-08 21:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T20-18-47-491222Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T21-20-19-680688Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 19:18:52 | [Revion.revion](https://marketplace.visualstudio.com/items?itemName=Revion.revion) | Revion | 1.0.0 | Find → Understand → Preview → Fix → Verify. Intelligent code review, EJS/mixed-… |
-| 2026-12-08 19:42:41 | [wireless-cable.gongjubao](https://marketplace.visualstudio.com/items?itemName=wireless-cable.gongjubao) | GongJuBao — a toolkit for Git | 1.0.1 | A complete Git workflow for VS Code: commit graph, unified multi-repository sta… |
-| 2026-12-08 19:43:13 | [wireless-cable.gongjubao-companion](https://marketplace.visualstudio.com/items?itemName=wireless-cable.gongjubao-companion) | GongJuBao Companion | 1.2.1 | Lets GongJuBao colour its comparison views and show your file icon theme in a r… |
-| 2026-12-08 20:04:44 | [nnovic.modbuspal-vscode](https://marketplace.visualstudio.com/items?itemName=nnovic.modbuspal-vscode) | ModbusPal | 0.1.6 | Modbus slave simulator for VS Code (ModbusPal reimplemented on top of pymodbus) |
-| 2026-12-08 20:11:29 | [codibre.gitflow-toolkit](https://marketplace.visualstudio.com/items?itemName=codibre.gitflow-toolkit) | Gitflow Toolkit | 0.1.0 | Start, finish, sync and tag gitflow branches from VS Code and Cursor with the g… |
+| 2026-12-08 20:13:06 | [aiekick.clang-fixer](https://marketplace.visualstudio.com/items?itemName=aiekick.clang-fixer) | ClangFixer | 0.0.1 | clang-tidy from a GUI: scan the files of a compile_commands.json, pick the chec… |
+| 2026-12-08 20:16:03 | [fleitao.s5-awl-tool](https://marketplace.visualstudio.com/items?itemName=fleitao.s5-awl-tool) | S5-AWL-Tool | 0.1.0 | Offline Siemens STEP 5 (.zip / *ST.S5D) block cataloger, UTF-8 AWL exporter, an… |
+| 2026-12-08 20:20:49 | [EulerVertex.seek-math](https://marketplace.visualstudio.com/items?itemName=EulerVertex.seek-math) | SEEK-MATH | 0.0.5 | Mathematical research with AI agents, run as an engineering project: claims, pr… |
+| 2026-12-08 20:24:19 | [paizpurua.cssflex](https://marketplace.visualstudio.com/items?itemName=paizpurua.cssflex) | CSS Flex | 0.0.1 | Visual Flexbox editor for CSS, SCSS and LESS, right inside VS Code. |
+| 2026-12-08 20:26:03 | [Murilo0.abyss-explorer](https://marketplace.visualstudio.com/items?itemName=Murilo0.abyss-explorer) | Abyss Explorer | 0.1.0 | A dark VS Code theme inspired by the mysterious depths of Made in Abyss. |
+| 2026-12-08 20:52:15 | [yohanchatelain.pr-review-for-agents](https://marketplace.visualstudio.com/items?itemName=yohanchatelain.pr-review-for-agents) | PR Review for Agents | 0.1.1 | Comment on your code line by line like a GitHub pull request review, then send… |
+| 2026-12-08 20:59:55 | [Palmy.meta-muse-vscode](https://marketplace.visualstudio.com/items?itemName=Palmy.meta-muse-vscode) | Meta Muse for VS Code | 0.5.0 | Use Meta Muse from VS Code: open Muse, ask about selected code, explain, fix, a… |
+| 2026-12-08 21:09:50 | [speleo3.survex-vscode](https://marketplace.visualstudio.com/items?itemName=speleo3.survex-vscode) | Survex Language Support | 0.1.0 | Syntax highlighting for Survex cave survey data files (.svx) |
 
 ## Data source
 

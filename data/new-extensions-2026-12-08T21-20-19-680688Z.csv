@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T20:13:06.093Z,aiekick.clang-fixer,aiekick,ClangFixer,0.0.1,"clang-tidy from a GUI: scan the files of a compile_commands.json, pick the checks, see the problems in the explorer and the editor, and apply the fixes of the checks you choose with clang-apply-replacements."
+2026-12-08T20:16:03.413Z,fleitao.s5-awl-tool,fleitao,S5-AWL-Tool,0.1.0,"Offline Siemens STEP 5 (.zip / *ST.S5D) block cataloger, UTF-8 AWL exporter, and CP850/Windows-1252 return converter."
+2026-12-08T20:20:49.017Z,EulerVertex.seek-math,EulerVertex,SEEK-MATH,0.0.5,"Mathematical research with AI agents, run as an engineering project: claims, proofs, and reviews as versioned files in Git, worked on with Claude Code, Codex, or Antigravity."
+2026-12-08T20:24:19.697Z,paizpurua.cssflex,paizpurua,CSS Flex,0.0.1,"Visual Flexbox editor for CSS, SCSS and LESS, right inside VS Code."
+2026-12-08T20:26:03.877Z,Murilo0.abyss-explorer,Murilo0,Abyss Explorer,0.1.0,A dark VS Code theme inspired by the mysterious depths of Made in Abyss.
+2026-12-08T20:52:15.81Z,yohanchatelain.pr-review-for-agents,yohanchatelain,PR Review for Agents,0.1.1,"Comment on your code line by line like a GitHub pull request review, then send every comment to a coding agent as one batch."
+2026-12-08T20:59:55.203Z,Palmy.meta-muse-vscode,Palmy,Meta Muse for VS Code,0.5.0,"Use Meta Muse from VS Code: open Muse, ask about selected code, explain, fix, and refactor with prompts copied ready to paste."
+2026-12-08T21:09:50.343Z,speleo3.survex-vscode,speleo3,Survex Language Support,0.1.0,Syntax highlighting for Survex cave survey data files (.svx)
