@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-08T11:20:16.71Z,devtools-lab.pgstarter,devtools-lab,Pgstarter — PHP + PostgreSQL templates,1.0.0,"Starter template for plain PHP + PostgreSQL apps (PDO, sessions, roles, CRUD pages, CSV import) and a set of snippets. No frameworks, no dependencies."
+2026-12-08T11:24:55.48Z,Joeboy.coedit,Joeboy,CoEdit,1.0.0,"Real-time collaborative editing for VS Code: share a file, folder or project with a link and edit code together, end-to-end encrypted."
+2026-12-08T11:33:35.627Z,autoc-tool.autoc,autoc-tool,AutoC Agent,0.19.0,AUTOSAR AI Agent for VS Code
+2026-12-08T11:37:41.517Z,zintrust.zintrust-adapter-installer,zintrust,ZinTrust Adapter Installer,0.0.2,Guided adapter package installation and configuration for ZinTrust projects.
+2026-12-08T11:37:44.943Z,zintrust.zintrust-cloudflare-toolkit,zintrust,ZinTrust Cloudflare Toolkit,0.0.2,"Cloudflare Worker, Wrangler, D1, KV, and container workflow tools for ZinTrust projects."
+2026-12-08T11:37:48.45Z,zintrust.zintrust-core,zintrust,ZinTrust Core,0.0.2,"Core VS Code commands, project detection, scaffolding entrypoints, and QA shortcuts for ZinTrust projects."
+2026-12-08T11:37:51.763Z,zintrust.zintrust-developer-pack,zintrust,ZinTrust Developer Pack,0.0.2,Extension pack for the complete ZinTrust VS Code developer tooling suite.
+2026-12-08T11:37:55.4Z,zintrust.zintrust-docs-recipes,zintrust,ZinTrust Docs + Recipes,0.0.2,"In-editor ZinTrust documentation, recipes, and context-aware snippets."
+2026-12-08T11:37:59.087Z,zintrust.zintrust-notifications-templates-studio,zintrust,ZinTrust Notifications + Templates Studio,0.0.2,"Mail, notification, and markdown template tooling for ZinTrust projects."
+2026-12-08T11:38:02.763Z,zintrust.zintrust-orm-migrations-studio,zintrust,ZinTrust ORM + Migrations Studio,0.0.2,"Model, schema, and migration tooling for ZinTrust projects."
+2026-12-08T11:47:07.08Z,onnietools.dim-abyss-theme,onnietools,Clean Abyss Theme,1.0.0,"A clean and minimal dark theme for Visual Studio Code, designed to reduce eye strain and enhance focus."
+2026-12-08T11:58:12.623Z,src-dbgr.cfc-llm-context,src-dbgr,CFC LLM Context,0.1.0,"Copy files and folders as one document for a language model: header, directory tree and files, as plain text, Markdown or XML. Runs the bundled cfc; nothing leaves your machine."
+2026-12-08T12:04:36.163Z,wiredag.wiredag-vscode,wiredag,Visual Modular Workflow & DAG · WireDag,0.2.1,"Visual modular workflow & polyglot DAG for coding agents: skip fragile glue scripts and full reruns. Wire SQL, Python, C++, Rust, Go & Shell modules with 0.0s Arrow caching, 1s A/B replay, and contract/leakage checks—100% locally."
+2026-12-08T12:06:25.19Z,laptrinh365com.lt365-coding-agent,laptrinh365com,LAPTRINH365 Coding Agent,1.1.0,"AI Coding Agent cho VS Code: khảo sát project, sửa code, chạy lệnh và test bằng API laptrinh365 (DeepSeek, ChatGPT). Có xác nhận trước khi ghi file, xem diff và hoàn tác."
