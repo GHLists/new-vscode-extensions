@@ -12,24 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 09:18 UTC
+## Latest list — 2026-12-08 10:21 UTC
 
-New extensions published between 2026-12-08 07:18 UTC and 2026-12-08 09:18 UTC.
+New extensions published between 2026-12-08 08:21 UTC and 2026-12-08 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T09-18-58-598632Z.csv)
+[Full CSV](data/new-extensions-2026-12-08T10-21-13-078628Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 08:21:50 | [omelettesalmon.kinetic-motion](https://marketplace.visualstudio.com/items?itemName=omelettesalmon.kinetic-motion) | Kinetic Motion | 1.1.0 | The Kinetic design system as VS Code themes: Ink and Bone, one signal orange, J… |
-| 2026-12-08 08:29:22 | [ShunsukeF.kagi-secret-guard](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.kagi-secret-guard) | Kagi - Secret Guard for AI Agents | 0.1.0 | Seal credentials and PII before AI agents read workspace files, then restore re… |
-| 2026-12-08 08:37:11 | [luckyabdillah.sakuga-type](https://marketplace.visualstudio.com/items?itemName=luckyabdillah.sakuga-type) | Sakuga Type | 0.1.0 | Anime-style typing effects: dust, sparkles and Japanese sound-effect lettering… |
-| 2026-12-08 08:49:09 | [ayutaya.workspace-external-file-indicator](https://marketplace.visualstudio.com/items?itemName=ayutaya.workspace-external-file-indicator) | Workspace External File Indicator | 0.9.1 | Mark files outside the current workspace in the status bar, editor background a… |
-| 2026-12-08 08:50:40 | [dahudieyu.pretty-agent-output](https://marketplace.visualstudio.com/items?itemName=dahudieyu.pretty-agent-output) | Pretty Output | 0.1.0 | Extensible terminal formatting for JSON, Python objects, Java records and struc… |
-| 2026-12-08 08:56:47 | [unrpyc.abap-offline-workbench](https://marketplace.visualstudio.com/items?itemName=unrpyc.abap-offline-workbench) | ABAP Offline Workbench | 0.2.0 | Offline ABAP AI development workbench: develop ABAP with any AI tool without co… |
-| 2026-12-08 09:00:04 | [Schwarzemona.sukedachi](https://marketplace.visualstudio.com/items?itemName=Schwarzemona.sukedachi) | Continue非公式日本語版 | 3.2.3 | オープンソースのAIコードエージェント |
-| 2026-12-08 09:02:16 | [senjanson.intellij-git](https://marketplace.visualstudio.com/items?itemName=senjanson.intellij-git) | IntelliJ Git for VS Code | 0.1.0 | IntelliJ IDEA style Git tools for VS Code and Cursor: Git Log with graph, Commi… |
-| 2026-12-08 09:07:34 | [masanori-satake.drawalong-jam](https://marketplace.visualstudio.com/items?itemName=masanori-satake.drawalong-jam) | DrawAlong-Jam | 1.1.1 | Draw diagrams with your AI agent on shared whiteboards, and point at elements b… |
-| 2026-12-08 09:12:31 | [Internal-llm-v2.v2-internal-llm-assistant](https://marketplace.visualstudio.com/items?itemName=Internal-llm-v2.v2-internal-llm-assistant) | V2 LLM internal | 0.2.12 | Copilot-style chat for an internal LLM with file tools, MCP support and project… |
+| 2026-12-08 09:15:58 | [whyengineer.autoc-vscode](https://marketplace.visualstudio.com/items?itemName=whyengineer.autoc-vscode) | AutoC | 0.19.0 | AUTOSAR AI Agent for VS Code |
+| 2026-12-08 09:28:31 | [godsagent.godsagent-ace](https://marketplace.visualstudio.com/items?itemName=godsagent.godsagent-ace) | GodsAgent ACE Context Engine | 0.1.3 | Semantic codebase search, symbol outline, and call-graph MCP provider for Visua… |
+| 2026-12-08 09:31:24 | [danialama.schemasnap-erd](https://marketplace.visualstudio.com/items?itemName=danialama.schemasnap-erd) | SchemaSnap — SQL, Prisma & DBML ER Diag… | 1.0.0 | 100% local SQL DDL, Prisma & DBML ER diagram visualizer, schema health linter,… |
+| 2026-12-08 09:38:10 | [jimvekemans.dbt-s2](https://marketplace.visualstudio.com/items?itemName=jimvekemans.dbt-s2) | dbt S2 | 0.9.1 | Column-level lineage for dbt projects on SingleStore, offline, and rows from th… |
+| 2026-12-08 09:55:31 | [tencent-edgeone.edgeone](https://marketplace.visualstudio.com/items?itemName=tencent-edgeone.edgeone) | EdgeOne | 1.2.0 | Tencent Cloud EdgeOne (EO) agent skill and expert for edge acceleration, edge s… |
 
 ## Data source
 
