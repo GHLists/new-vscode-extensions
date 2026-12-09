@@ -12,30 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 14:19 UTC
+## Latest list — 2026-12-09 15:21 UTC
 
-New extensions published between 2026-12-09 12:19 UTC and 2026-12-09 14:19 UTC.
+New extensions published between 2026-12-09 13:21 UTC and 2026-12-09 15:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T14-19-13-825848Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T15-21-23-639934Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 13:14:25 | [commentkit.commentkit](https://marketplace.visualstudio.com/items?itemName=commentkit.commentkit) | CommentKit | 0.1.0 | Consistent, signed, and fast code comments with smart function suggestions. |
-| 2026-12-09 13:28:54 | [SridharNathani.file-watch](https://marketplace.visualstudio.com/items?itemName=SridharNathani.file-watch) | File Watch | 1.1.9 | Watches a day's jobs and their files from a VS Code tab: import the rows from a… |
-| 2026-12-09 13:34:20 | [jasperrosales.tether-web-ai](https://marketplace.visualstudio.com/items?itemName=jasperrosales.tether-web-ai) | Tether: Free Web AI Agent for VS Code | 0.1.2 | Turn a free ChatGPT, Claude or Gemini chat into a coding agent for your workspa… |
-| 2026-12-09 13:36:47 | [an-dev.an-tfs-lens](https://marketplace.visualstudio.com/items?itemName=an-dev.an-tfs-lens) | AN-TFS Lens — Annotation Node for TFS | 1.0.0 | Supercharge TFS & TFVC in VS Code and Antigravity — inline line blame, rich cha… |
-| 2026-12-09 13:42:50 | [livdroid.solid-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.solid-codex) | Code Design Review | 0.11.3 | Review the active file for design principles, contracts, lifecycle, testability… |
-| 2026-12-09 13:42:58 | [livdroid.swiftui-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.swiftui-codex) | SwiftUI Review | 0.3.2 | Review SwiftUI view design, state, accessibility and performance with Instrumen… |
-| 2026-12-09 13:43:16 | [davtax.svg-backdrop](https://marketplace.visualstudio.com/items?itemName=davtax.svg-backdrop) | SVG Backdrop – Preview SVGs on Any Back… | 0.0.1 | Preview SVG files with a switchable background (checker, light, dark or custom)… |
-| 2026-12-09 13:43:45 | [livdroid.architecture-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.architecture-codex) | Architecture Review | 0.5.2 | Review a folder recursively for dependencies and design principles. |
-| 2026-12-09 13:43:51 | [livdroid.flutter-ui-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.flutter-ui-codex) | Flutter Widget Review | 0.6.2 | Review Flutter widget design, lifecycle, Dart idioms and performance opportunit… |
-| 2026-12-09 13:44:54 | [fairyan.splash-vscode](https://marketplace.visualstudio.com/items?itemName=fairyan.splash-vscode) | Splash for VSCode | 0.8.0 | Connect VS Code Chat to a local splash model server. |
-| 2026-12-09 13:55:52 | [SDasaka.storymint](https://marketplace.visualstudio.com/items?itemName=SDasaka.storymint) | StoryMint — AI User Story & QA Co-Pilot | 0.1.0 | Turn rough requirements, Word specs, Excel sheets, screenshots and Figma frames… |
-| 2026-12-09 13:59:54 | [AndrewNageh.readwell](https://marketplace.visualstudio.com/items?itemName=AndrewNageh.readwell) | Readwell | 0.2.1 | Read your project's docs the way they're meant to be read: Markdown, Mermaid di… |
-| 2026-12-09 14:03:03 | [mahyar-moghadam.json-scope](https://marketplace.visualstudio.com/items?itemName=mahyar-moghadam.json-scope) | JSON Scope - Fast JSON & JSONL Viewer | 0.1.0 | Open large JSON and JSONL files in a fast tree and table view with search and J… |
-| 2026-12-09 14:03:30 | [rufp.rufp-plugin](https://marketplace.visualstudio.com/items?itemName=rufp.rufp-plugin) | RUFP — AI-кодинг агент | 1.0.0 | AI-кодинг агент класса Claude Code и Codex в VS Code. Опишите задачу: RUFP спла… |
-| 2026-12-09 14:10:50 | [lazerg.vscode-dark-purple-theme](https://marketplace.visualstudio.com/items?itemName=lazerg.vscode-dark-purple-theme) | Dark Purple Revived | 1.0.0 | A dark theme in purple tones, kept up to date for current Visual Studio Code. |
-| 2026-12-09 14:11:21 | [kem-a.theme-catalina-classic](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic) | Catalina Classic: macOS Theme | 1.0.0 | Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina… |
+| 2026-12-09 14:26:04 | [pgveil.pgveil-vscode](https://marketplace.visualstudio.com/items?itemName=pgveil.pgveil-vscode) | pgveil — PII Schema Guard & masking.yam… | 1.0.0 | Real-time GDPR & DORA PII diagnostics for PostgreSQL, SQL Server, and MySQL/Mar… |
+| 2026-12-09 14:29:00 | [7e3677d5-e3f8-4576-8d09-fa629a02ce92.PedramKamrani](https://marketplace.visualstudio.com/items?itemName=7e3677d5-e3f8-4576-8d09-fa629a02ce92.PedramKamrani) | this is a new extentions | 0.0.3 | add new log |
+| 2026-12-09 14:33:54 | [lakhanadewar.scrcpy-screen](https://marketplace.visualstudio.com/items?itemName=lakhanadewar.scrcpy-screen) | Android Screen (scrcpy) | 0.4.4 | Mirror and control your Android phone inside VS Code, powered by scrcpy. Unoffi… |
+| 2026-12-09 14:35:33 | [IskrenIvanov.rsf-formatter](https://marketplace.visualstudio.com/items?itemName=IskrenIvanov.rsf-formatter) | RSF Formatter | 0.0.2 | Clean whitespace in the active file using the bundled RSF regex rules, directly… |
+| 2026-12-09 14:37:16 | [lwalik.token-dieter-vscode](https://marketplace.visualstudio.com/items?itemName=lwalik.token-dieter-vscode) | Codebase Token-Dieter & AST Map | 0.1.0 | Cut AI agent token usage with a 100% offline MCP server: AST skeletons, symbol… |
+| 2026-12-09 14:48:07 | [MuhammadBasyir.youplayer](https://marketplace.visualstudio.com/items?itemName=MuhammadBasyir.youplayer) | YouPlayer | 0.1.0 | Putar YouTube, Spotify, Vimeo, atau URL embed lain di dalam VS Code. Gratis. |
+| 2026-12-09 14:57:11 | [ardakoksall.quartz-schema](https://marketplace.visualstudio.com/items?itemName=ardakoksall.quartz-schema) | Quartz Schema | 0.2.0 | Quartz schema, configuration, migration highlighting, and Go client tools. |
+| 2026-12-09 14:58:53 | [shyam-sangeeth.headroom-for-claude-code](https://marketplace.visualstudio.com/items?itemName=shyam-sangeeth.headroom-for-claude-code) | Headroom for Claude Code | 0.4.2 | How much of your Claude Code usage limits is left and how long it lasts at your… |
+| 2026-12-09 15:00:50 | [HMCTS.hmcts-cft-builds](https://marketplace.visualstudio.com/items?itemName=HMCTS.hmcts-cft-builds) | HMCTS CFT Builds | 0.1.27 | Watch HMCTS CFT build pipelines by team, get alerts when your pull request buil… |
+| 2026-12-09 15:07:31 | [inkmap.schemadock-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.schemadock-vscode) | Database GUI, ER & SQL Guard · SchemaDo… | 0.1.0 | Local database GUI, ER diagram, migration risk audit (0-100 score), and SQLite… |
+| 2026-12-09 15:12:29 | [inkmap.pactpulse-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.pactpulse-vscode) | API Client, OpenAPI Drift & Mock · Pact… | 0.1.0 | Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ Op… |
+| 2026-12-09 15:16:47 | [rmulukuntla.xenqode](https://marketplace.visualstudio.com/items?itemName=rmulukuntla.xenqode) | Xenqode | 0.1.1 | Local AI coding assistant: chat, explain, review and fix code with your own Xen… |
 
 ## Data source
 
