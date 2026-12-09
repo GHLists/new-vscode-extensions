@@ -12,26 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 15:21 UTC
+## Latest list — 2026-12-09 16:18 UTC
 
-New extensions published between 2026-12-09 13:21 UTC and 2026-12-09 15:21 UTC.
+New extensions published between 2026-12-09 14:18 UTC and 2026-12-09 16:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T15-21-23-639934Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T16-18-52-945372Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 14:26:04 | [pgveil.pgveil-vscode](https://marketplace.visualstudio.com/items?itemName=pgveil.pgveil-vscode) | pgveil — PII Schema Guard & masking.yam… | 1.0.0 | Real-time GDPR & DORA PII diagnostics for PostgreSQL, SQL Server, and MySQL/Mar… |
-| 2026-12-09 14:29:00 | [7e3677d5-e3f8-4576-8d09-fa629a02ce92.PedramKamrani](https://marketplace.visualstudio.com/items?itemName=7e3677d5-e3f8-4576-8d09-fa629a02ce92.PedramKamrani) | this is a new extentions | 0.0.3 | add new log |
-| 2026-12-09 14:33:54 | [lakhanadewar.scrcpy-screen](https://marketplace.visualstudio.com/items?itemName=lakhanadewar.scrcpy-screen) | Android Screen (scrcpy) | 0.4.4 | Mirror and control your Android phone inside VS Code, powered by scrcpy. Unoffi… |
-| 2026-12-09 14:35:33 | [IskrenIvanov.rsf-formatter](https://marketplace.visualstudio.com/items?itemName=IskrenIvanov.rsf-formatter) | RSF Formatter | 0.0.2 | Clean whitespace in the active file using the bundled RSF regex rules, directly… |
-| 2026-12-09 14:37:16 | [lwalik.token-dieter-vscode](https://marketplace.visualstudio.com/items?itemName=lwalik.token-dieter-vscode) | Codebase Token-Dieter & AST Map | 0.1.0 | Cut AI agent token usage with a 100% offline MCP server: AST skeletons, symbol… |
-| 2026-12-09 14:48:07 | [MuhammadBasyir.youplayer](https://marketplace.visualstudio.com/items?itemName=MuhammadBasyir.youplayer) | YouPlayer | 0.1.0 | Putar YouTube, Spotify, Vimeo, atau URL embed lain di dalam VS Code. Gratis. |
-| 2026-12-09 14:57:11 | [ardakoksall.quartz-schema](https://marketplace.visualstudio.com/items?itemName=ardakoksall.quartz-schema) | Quartz Schema | 0.2.0 | Quartz schema, configuration, migration highlighting, and Go client tools. |
-| 2026-12-09 14:58:53 | [shyam-sangeeth.headroom-for-claude-code](https://marketplace.visualstudio.com/items?itemName=shyam-sangeeth.headroom-for-claude-code) | Headroom for Claude Code | 0.4.2 | How much of your Claude Code usage limits is left and how long it lasts at your… |
-| 2026-12-09 15:00:50 | [HMCTS.hmcts-cft-builds](https://marketplace.visualstudio.com/items?itemName=HMCTS.hmcts-cft-builds) | HMCTS CFT Builds | 0.1.27 | Watch HMCTS CFT build pipelines by team, get alerts when your pull request buil… |
-| 2026-12-09 15:07:31 | [inkmap.schemadock-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.schemadock-vscode) | Database GUI, ER & SQL Guard · SchemaDo… | 0.1.0 | Local database GUI, ER diagram, migration risk audit (0-100 score), and SQLite… |
-| 2026-12-09 15:12:29 | [inkmap.pactpulse-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.pactpulse-vscode) | API Client, OpenAPI Drift & Mock · Pact… | 0.1.0 | Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ Op… |
-| 2026-12-09 15:16:47 | [rmulukuntla.xenqode](https://marketplace.visualstudio.com/items?itemName=rmulukuntla.xenqode) | Xenqode | 0.1.1 | Local AI coding assistant: chat, explain, review and fix code with your own Xen… |
+| 2026-12-09 15:17:38 | [inkmap.sheetforge-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.sheetforge-vscode) | Data Wrangler, Excel & BI · SheetForge | 0.1.0 | Local data wrangler, <800-token statistical profiler, N:M join invariant audit… |
+| 2026-12-09 15:18:01 | [mustry-solutions.ignition-lint](https://marketplace.visualstudio.com/items?itemName=mustry-solutions.ignition-lint) | ignition-lint | 0.1.1 | Fast linter for Ignition 8.3 projects: Perspective views, Jython scripts, expre… |
+| 2026-12-09 15:19:53 | [uniqueoss.windowssetupdoctor](https://marketplace.visualstudio.com/items?itemName=uniqueoss.windowssetupdoctor) | Windows Setup Doctor | 1.0.0 | Diagnose Python, Node and Windows PATH mismatches in your project without chang… |
+| 2026-12-09 15:20:08 | [yudaikobayashi.stl-preview](https://marketplace.visualstudio.com/items?itemName=yudaikobayashi.stl-preview) | STL Preview | 0.1.1 | Lightweight STL viewer that reloads automatically |
+| 2026-12-09 15:21:51 | [tuggo.tuggo-vscode](https://marketplace.visualstudio.com/items?itemName=tuggo.tuggo-vscode) | Tuggo | 0.4.1 | Save, sync and push to GitHub safely: asks before every change, explains each s… |
+| 2026-12-09 15:31:25 | [DeepakGandhi.anime-power-up-themes](https://marketplace.visualstudio.com/items?itemName=DeepakGandhi.anime-power-up-themes) | Anime Power-Up Themes — Dragon Ball Z,… | 1.1.0 | 19 anime colour themes in one pack — Goku, Vegeta, Gohan, Piccolo, Frieza, Maji… |
+| 2026-12-09 15:32:26 | [PaciniPierce.firefox-nightly-theme](https://marketplace.visualstudio.com/items?itemName=PaciniPierce.firefox-nightly-theme) | Firefox Nightly Theme | 0.10.9 | A VS Code theme based on the Mozilla Firefox' developer tools colors |
+| 2026-12-09 15:33:19 | [lars-derichter.scribbler](https://marketplace.visualstudio.com/items?itemName=lars-derichter.scribbler) | Scribbler | 0.2.1 | Write a book in plain markdown files: a Scrivener-style outline to reorder, spl… |
+| 2026-12-09 15:40:53 | [ArreatSystems.theme-catalina-classic](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic) | Catalina Classic: macOS Theme | 1.0.0 | Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina… |
+| 2026-12-09 15:46:02 | [SukantaSaha.gamebox](https://marketplace.visualstudio.com/items?itemName=SukantaSaha.gamebox) | GameBox - Code Break Games | 0.1.0 | Casual mini-games to play inside VS Code during your code breaks. |
+| 2026-12-09 15:58:38 | [jarx64.zero-sugar-for-claude](https://marketplace.visualstudio.com/items?itemName=jarx64.zero-sugar-for-claude) | Zero Sugar for Claude | 0.0.1 | Swap Claude Code's whimsical spinner words ("Clauding", "Vibing", …) for plain… |
 
 ## Data source
 

@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T15:17:38.49Z,inkmap.sheetforge-vscode,inkmap,"Data Wrangler, Excel & BI · SheetForge",0.1.0,"Local data wrangler, <800-token statistical profiler, N:M join invariant audit ledger, real .xlsx formula engine, and SVG BI studio for CSV, TSV, JSONL, Markdown & Excel across Cursor, Claude Code, Codex, DSH & VS Code."
+2026-12-09T15:18:01.857Z,mustry-solutions.ignition-lint,mustry-solutions,ignition-lint,0.1.1,"Fast linter for Ignition 8.3 projects: Perspective views, Jython scripts, expressions and gateway resources."
+2026-12-09T15:19:53.937Z,uniqueoss.windowssetupdoctor,uniqueoss,Windows Setup Doctor,1.0.0,"Diagnose Python, Node and Windows PATH mismatches in your project without changing settings or sending data."
+2026-12-09T15:20:08.273Z,yudaikobayashi.stl-preview,yudaikobayashi,STL Preview,0.1.1,Lightweight STL viewer that reloads automatically
+2026-12-09T15:21:51.233Z,tuggo.tuggo-vscode,tuggo,Tuggo,0.4.1,"Save, sync and push to GitHub safely: asks before every change, explains each step, and blocks secret leaks."
+2026-12-09T15:31:25.15Z,DeepakGandhi.anime-power-up-themes,DeepakGandhi,"Anime Power-Up Themes — Dragon Ball Z, Naruto, One Piece & More",1.1.0,"19 anime colour themes in one pack — Goku, Vegeta, Gohan, Piccolo, Frieza, Majin Buu, Naruto, Sasuke, Luffy, Zoro, Tanjiro, Gojo and more — with a character picker dropdown, live preview, a status bar switcher and optional animated power-up effects behind your code. Add your own character pictures a"
+2026-12-09T15:32:26.93Z,PaciniPierce.firefox-nightly-theme,PaciniPierce,Firefox Nightly Theme,0.10.9,A VS Code theme based on the Mozilla Firefox' developer tools colors
+2026-12-09T15:33:19.017Z,lars-derichter.scribbler,lars-derichter,Scribbler,0.2.1,"Write a book in plain markdown files: a Scrivener-style outline to reorder, split and merge them, and one manuscript for pandoc when you export."
+2026-12-09T15:40:53.027Z,ArreatSystems.theme-catalina-classic,ArreatSystems,Catalina Classic: macOS Theme,1.0.0,"Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina's system palette."
+2026-12-09T15:46:02.073Z,SukantaSaha.gamebox,SukantaSaha,GameBox - Code Break Games,0.1.0,Casual mini-games to play inside VS Code during your code breaks.
+2026-12-09T15:58:38.657Z,jarx64.zero-sugar-for-claude,jarx64,Zero Sugar for Claude,0.0.1,"Swap Claude Code's whimsical spinner words (""Clauding"", ""Vibing"", …) for plain ones. One-click patch and restore, with automatic backups."
