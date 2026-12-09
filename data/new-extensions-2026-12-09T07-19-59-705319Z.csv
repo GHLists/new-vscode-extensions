@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T06:22:36.657Z,rmulukuntla.xencode,rmulukuntla,XenCode,0.1.0,"Local AI coding assistant: chat, explain, review and fix code with your own XenCode model. Code is run and checked before you get it."
+2026-12-09T06:27:18.877Z,rachnalabs.branch-navigator,rachnalabs,Branch Navigator,0.5.4,"The Android Studio branches popup and Branches pane, for VS Code, across every repository in the workspace."
+2026-12-09T06:48:32.773Z,LakesideDigital.gcode-toolpath-viewer,LakesideDigital,"G-Code Viewer & Editor: 3D Toolpath, CNC, 3D Printer",1.0.0,"G-code viewer and editor for CNC and 3D printers: syntax highlighting, G/M code hover docs, outline, 2D and 3D toolpath preview with playback, run time estimate, feed heatmap and line renumbering. Fanuc, Haas, LinuxCNC, Marlin, Klipper."
+2026-12-09T07:06:00.43Z,mnswba.urdt-pd,mnswba,URDT-PD,0.3.0,"United Research Design Team · Product Development: 8 named veteran engineers (ROBIN, NASH, ABDUL, LEO, ALAN, WADE, MANDY, Dr. DU) with an interactive Engineering Cockpit, 15 MCP physics/memory/datasheet tools, and 4 domain packs."
+2026-12-09T07:14:34.597Z,damaohub.selection-reference-terminal,damaohub,Selection Reference to Terminal,0.1.2,Send the active editor selection's file and line reference to a VS Code integrated terminal.
