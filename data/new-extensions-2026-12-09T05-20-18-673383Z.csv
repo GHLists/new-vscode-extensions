@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T04:13:24.027Z,JamesKinuthia.vela-multi-theme-extension,JamesKinuthia,Vela Themes & Material Icons,1.0.0,Eight original VS Code color themes and a handcrafted Material-inspired file icon theme.
+2026-12-09T04:28:00.077Z,DanLambiase.qengine-copilot-provider,DanLambiase,QEngine for Copilot Chat,0.1.1,"Use QEngine models in VS Code Copilot Chat with streaming, agent tools and local or authenticated remote endpoints."
+2026-12-09T05:05:14.757Z,namhyeonko.tag-ontology,namhyeonko,Tag Ontology,0.1.0,"Link your tags the way you link notes, with parents, children, and related tags. Explore your tag hierarchy in interactive 2D and 3D graph views with tree layouts."
+2026-12-09T05:06:44.09Z,KiwiVX.kiwivx,KiwiVX,KiwiVX,0.1.0,"KiwiVX AI code agent for VS Code — chat, explain and edit code without leaving the editor."
+2026-12-09T05:10:43.957Z,peakxelstudio.peakxel-studio-nextjs-seo,peakxelstudio,Peakxel Studio Next.js SEO Snippets,1.0.0,"Production-ready Next.js App Router Metadata, Canonical, and JSON-LD Schema snippets by Peakxel Studio."

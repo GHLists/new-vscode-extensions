@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:21 UTC
+## Latest list — 2026-12-09 05:20 UTC
 
-New extensions published between 2026-12-09 02:21 UTC and 2026-12-09 04:21 UTC.
+New extensions published between 2026-12-09 03:20 UTC and 2026-12-09 05:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T04-21-55-638772Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T05-20-18-673383Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 03:15:10 | [sitarist.agent-viewer](https://marketplace.visualstudio.com/items?itemName=sitarist.agent-viewer) | Agent Viewer | 0.2.0 | Review what coding agents changed: sessions, turns, tool calls and diffs. |
-| 2026-12-09 03:26:45 | [QuEraComputing.bloqade-qec-studio](https://marketplace.visualstudio.com/items?itemName=QuEraComputing.bloqade-qec-studio) | Bloqade QEC Studio | 0.1.0 | Design quantum error correction programs on a canvas and simulate them with rea… |
-| 2026-12-09 03:33:20 | [futurrel.eye-care-cream-theme](https://marketplace.visualstudio.com/items?itemName=futurrel.eye-care-cream-theme) | Eye Care Cream Theme | 1.0.0 | A warm, sunrise-inspired cozy light theme designed to reduce eye strain during… |
-| 2026-12-09 03:35:42 | [easy-yapi.easy-yapi-vscode](https://marketplace.visualstudio.com/items?itemName=easy-yapi.easy-yapi-vscode) | EasyYapi for YApi | 0.1.0 | Upload Java Spring API docs to YApi with complex request/response schemas and f… |
-| 2026-12-09 03:49:37 | [fireinrain.asmr-one](https://marketplace.visualstudio.com/items?itemName=fireinrain.asmr-one) | ASMR.ONE Player | 0.1.0 | 在 VS Code 中浏览、搜索并播放 asmr.one 的音声作品。支持代理、账号登录、播放队列与状态栏控制。 |
-| 2026-12-09 04:01:46 | [Jysume.markdown-preview-customizer](https://marketplace.visualstudio.com/items?itemName=Jysume.markdown-preview-customizer) | Markdown Preview Customizer | 0.3.0 | Visually customize VS Code's built-in Markdown preview appearance (colors, font… |
-| 2026-12-09 04:04:22 | [ShunsukeF.chaos-forge](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.chaos-forge) | ChaosForge | 0.1.0 | Zero-LLM deterministic chaos proxy and mock server for AI agents, with reproduc… |
-| 2026-12-09 04:11:47 | [marteko.marteko-lang](https://marketplace.visualstudio.com/items?itemName=marteko.marteko-lang) | Marteko | 0.1.1 | The Marteko language: colours, errors while you type, hover, go to definition,… |
+| 2026-12-09 04:13:24 | [JamesKinuthia.vela-multi-theme-extension](https://marketplace.visualstudio.com/items?itemName=JamesKinuthia.vela-multi-theme-extension) | Vela Themes & Material Icons | 1.0.0 | Eight original VS Code color themes and a handcrafted Material-inspired file ic… |
+| 2026-12-09 04:28:00 | [DanLambiase.qengine-copilot-provider](https://marketplace.visualstudio.com/items?itemName=DanLambiase.qengine-copilot-provider) | QEngine for Copilot Chat | 0.1.1 | Use QEngine models in VS Code Copilot Chat with streaming, agent tools and loca… |
+| 2026-12-09 05:05:14 | [namhyeonko.tag-ontology](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology) | Tag Ontology | 0.1.0 | Link your tags the way you link notes, with parents, children, and related tags… |
+| 2026-12-09 05:06:44 | [KiwiVX.kiwivx](https://marketplace.visualstudio.com/items?itemName=KiwiVX.kiwivx) | KiwiVX | 0.1.0 | KiwiVX AI code agent for VS Code — chat, explain and edit code without leaving… |
+| 2026-12-09 05:10:43 | [peakxelstudio.peakxel-studio-nextjs-seo](https://marketplace.visualstudio.com/items?itemName=peakxelstudio.peakxel-studio-nextjs-seo) | Peakxel Studio Next.js SEO Snippets | 1.0.0 | Production-ready Next.js App Router Metadata, Canonical, and JSON-LD Schema sni… |
 
 ## Data source
 
