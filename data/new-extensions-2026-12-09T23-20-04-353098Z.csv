@@ -1,0 +1,2 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T22:19:33.233Z,Ameva.claude-git-commit-message,Ameva,Claude Commit Writer,2026.12.2,"No API key: uses your Claude subscription. Writes git commit messages for changesets of any size, in your repository's own commit style."
