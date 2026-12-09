@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T03:15:10.16Z,sitarist.agent-viewer,sitarist,Agent Viewer,0.2.0,"Review what coding agents changed: sessions, turns, tool calls and diffs."
+2026-12-09T03:26:45.67Z,QuEraComputing.bloqade-qec-studio,QuEraComputing,Bloqade QEC Studio,0.1.0,Design quantum error correction programs on a canvas and simulate them with real-time decoding
+2026-12-09T03:33:20.25Z,futurrel.eye-care-cream-theme,futurrel,Eye Care Cream Theme,1.0.0,"A warm, sunrise-inspired cozy light theme designed to reduce eye strain during long coding sessions. Includes Two-Tone and Flat variants."
+2026-12-09T03:35:42.673Z,easy-yapi.easy-yapi-vscode,easy-yapi,EasyYapi for YApi,0.1.0,"Upload Java Spring API docs to YApi with complex request/response schemas and field comments, like IDEA EasyApi."
+2026-12-09T03:49:37.203Z,fireinrain.asmr-one,fireinrain,ASMR.ONE Player,0.1.0,在 VS Code 中浏览、搜索并播放 asmr.one 的音声作品。支持代理、账号登录、播放队列与状态栏控制。
+2026-12-09T04:01:46.47Z,Jysume.markdown-preview-customizer,Jysume,Markdown Preview Customizer,0.3.0,"Visually customize VS Code's built-in Markdown preview appearance (colors, fonts, headings, tables, code highlighting, and custom CSS) with live reload and settings.json sync."
+2026-12-09T04:04:22.24Z,ShunsukeF.chaos-forge,ShunsukeF,ChaosForge,0.1.0,"Zero-LLM deterministic chaos proxy and mock server for AI agents, with reproducible HTTP, TCP, timing, state, and resource faults."
+2026-12-09T04:11:47.477Z,marteko.marteko-lang,marteko,Marteko,0.1.1,"The Marteko language: colours, errors while you type, hover, go to definition, completion and snippets."
