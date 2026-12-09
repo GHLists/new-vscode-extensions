@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T16:19:25.07Z,Arqify.arx-language,Arqify,arx Language (Arqify),1.0.0,"Official syntax highlighting, Arqify file icon, snippets, bracket folding, and live IntelliSense autocomplete for .arx files."
+2026-12-09T16:23:46.447Z,Arpita777.vibe-sync,Arpita777,Vibe Sync,0.1.0,Re-themes VS Code from the album art of the song playing in Spotify.
+2026-12-09T16:26:56.757Z,philsherry.alex-linter-continued,philsherry,Alex Linter (Continued),0.6.7,"Find gender favouring, race related, religion inconsiderate or other unequal phrasing"
+2026-12-09T16:30:46.63Z,dallasgere.tokyo-night-custom-theme,dallasgere,Tokyo Night Custom Theme,1.0.0,"Custom Tokyo Night theme for VS Code with harmonized crisp git diff colors, clean file selection, and a #ffffff cursor."
+2026-12-09T16:37:04.037Z,MohammadKhalidAnwar.toolcall-lens,MohammadKhalidAnwar,ToolCall Lens — MCP Tool Evaluation,0.1.2,"Offline tool-call evaluation demo: validate MCP-style catalogs, score simulated calls, compare runs and export evidence. No model or tool execution."
+2026-12-09T16:39:55.87Z,TomWu.skills-linter,TomWu,Skill Lint,0.2.1,Lint SKILL.md files inside the editor. The linter is bundled; nothing else has to be installed.
+2026-12-09T16:42:13.93Z,mohamad-alkaadi.norminette-active,mohamad-alkaadi,Norminette Active File,0.3.1,"Runs norminette on the active .c/.h file, lists issues in a side panel, and generates the 42 header."
+2026-12-09T16:46:41.08Z,harshika-dev.snowflower,harshika-dev,Snowflower,1.1.0,Cozy falling SVG snowflakes and a roaming pixel-art Cat Snowman or Cozy Scarf Penguin for your VS Code window.
+2026-12-09T16:52:35.117Z,dishant-kathiriya.typing-aim,dishant-kathiriya,Typing Aim,1.0.0,"An offline-first indie arcade typing defense game inside VS Code. Sharpen typing speed, accuracy, and reaction time with zero editor interference."
+2026-12-09T17:01:27.19Z,zecro.mockbench,zecro,Mockbench: Mock Data Studio,0.1.0,"Offline mock data studio: visual schema builder, locale-aware fields, foreign keys, seeded results and a live preview. Export JSON, NDJSON, CSV, SQL INSERT or TypeScript fixtures. 15 free generations, then Pro ($12 one-time). No telemetry."
+2026-12-09T17:03:06.007Z,KATTAABHISHEK.relay-ai,KATTAABHISHEK,Relay AI — Token Saver,0.2.0,"Run more, spend fewer tokens. Chat, code commands and an approval-gated agent that run on your machine, powered by your own free AI keys (Gemini, Groq, Cerebras, OpenRouter, Mistral and more) with automatic fallback, a local workspace index and a local response cache."

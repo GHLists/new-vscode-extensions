@@ -12,25 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 16:18 UTC
+## Latest list — 2026-12-09 17:20 UTC
 
-New extensions published between 2026-12-09 14:18 UTC and 2026-12-09 16:18 UTC.
+New extensions published between 2026-12-09 15:20 UTC and 2026-12-09 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T16-18-52-945372Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T17-20-33-459935Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 15:17:38 | [inkmap.sheetforge-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.sheetforge-vscode) | Data Wrangler, Excel & BI · SheetForge | 0.1.0 | Local data wrangler, <800-token statistical profiler, N:M join invariant audit… |
-| 2026-12-09 15:18:01 | [mustry-solutions.ignition-lint](https://marketplace.visualstudio.com/items?itemName=mustry-solutions.ignition-lint) | ignition-lint | 0.1.1 | Fast linter for Ignition 8.3 projects: Perspective views, Jython scripts, expre… |
-| 2026-12-09 15:19:53 | [uniqueoss.windowssetupdoctor](https://marketplace.visualstudio.com/items?itemName=uniqueoss.windowssetupdoctor) | Windows Setup Doctor | 1.0.0 | Diagnose Python, Node and Windows PATH mismatches in your project without chang… |
-| 2026-12-09 15:20:08 | [yudaikobayashi.stl-preview](https://marketplace.visualstudio.com/items?itemName=yudaikobayashi.stl-preview) | STL Preview | 0.1.1 | Lightweight STL viewer that reloads automatically |
-| 2026-12-09 15:21:51 | [tuggo.tuggo-vscode](https://marketplace.visualstudio.com/items?itemName=tuggo.tuggo-vscode) | Tuggo | 0.4.1 | Save, sync and push to GitHub safely: asks before every change, explains each s… |
-| 2026-12-09 15:31:25 | [DeepakGandhi.anime-power-up-themes](https://marketplace.visualstudio.com/items?itemName=DeepakGandhi.anime-power-up-themes) | Anime Power-Up Themes — Dragon Ball Z,… | 1.1.0 | 19 anime colour themes in one pack — Goku, Vegeta, Gohan, Piccolo, Frieza, Maji… |
-| 2026-12-09 15:32:26 | [PaciniPierce.firefox-nightly-theme](https://marketplace.visualstudio.com/items?itemName=PaciniPierce.firefox-nightly-theme) | Firefox Nightly Theme | 0.10.9 | A VS Code theme based on the Mozilla Firefox' developer tools colors |
-| 2026-12-09 15:33:19 | [lars-derichter.scribbler](https://marketplace.visualstudio.com/items?itemName=lars-derichter.scribbler) | Scribbler | 0.2.1 | Write a book in plain markdown files: a Scrivener-style outline to reorder, spl… |
-| 2026-12-09 15:40:53 | [ArreatSystems.theme-catalina-classic](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic) | Catalina Classic: macOS Theme | 1.0.0 | Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina… |
-| 2026-12-09 15:46:02 | [SukantaSaha.gamebox](https://marketplace.visualstudio.com/items?itemName=SukantaSaha.gamebox) | GameBox - Code Break Games | 0.1.0 | Casual mini-games to play inside VS Code during your code breaks. |
-| 2026-12-09 15:58:38 | [jarx64.zero-sugar-for-claude](https://marketplace.visualstudio.com/items?itemName=jarx64.zero-sugar-for-claude) | Zero Sugar for Claude | 0.0.1 | Swap Claude Code's whimsical spinner words ("Clauding", "Vibing", …) for plain… |
+| 2026-12-09 16:19:25 | [Arqify.arx-language](https://marketplace.visualstudio.com/items?itemName=Arqify.arx-language) | arx Language (Arqify) | 1.0.0 | Official syntax highlighting, Arqify file icon, snippets, bracket folding, and… |
+| 2026-12-09 16:23:46 | [Arpita777.vibe-sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) | Vibe Sync | 0.1.0 | Re-themes VS Code from the album art of the song playing in Spotify. |
+| 2026-12-09 16:26:56 | [philsherry.alex-linter-continued](https://marketplace.visualstudio.com/items?itemName=philsherry.alex-linter-continued) | Alex Linter (Continued) | 0.6.7 | Find gender favouring, race related, religion inconsiderate or other unequal ph… |
+| 2026-12-09 16:30:46 | [dallasgere.tokyo-night-custom-theme](https://marketplace.visualstudio.com/items?itemName=dallasgere.tokyo-night-custom-theme) | Tokyo Night Custom Theme | 1.0.0 | Custom Tokyo Night theme for VS Code with harmonized crisp git diff colors, cle… |
+| 2026-12-09 16:37:04 | [MohammadKhalidAnwar.toolcall-lens](https://marketplace.visualstudio.com/items?itemName=MohammadKhalidAnwar.toolcall-lens) | ToolCall Lens — MCP Tool Evaluation | 0.1.2 | Offline tool-call evaluation demo: validate MCP-style catalogs, score simulated… |
+| 2026-12-09 16:39:55 | [TomWu.skills-linter](https://marketplace.visualstudio.com/items?itemName=TomWu.skills-linter) | Skill Lint | 0.2.1 | Lint SKILL.md files inside the editor. The linter is bundled; nothing else has… |
+| 2026-12-09 16:42:13 | [mohamad-alkaadi.norminette-active](https://marketplace.visualstudio.com/items?itemName=mohamad-alkaadi.norminette-active) | Norminette Active File | 0.3.1 | Runs norminette on the active .c/.h file, lists issues in a side panel, and gen… |
+| 2026-12-09 16:46:41 | [harshika-dev.snowflower](https://marketplace.visualstudio.com/items?itemName=harshika-dev.snowflower) | Snowflower | 1.1.0 | Cozy falling SVG snowflakes and a roaming pixel-art Cat Snowman or Cozy Scarf P… |
+| 2026-12-09 16:52:35 | [dishant-kathiriya.typing-aim](https://marketplace.visualstudio.com/items?itemName=dishant-kathiriya.typing-aim) | Typing Aim | 1.0.0 | An offline-first indie arcade typing defense game inside VS Code. Sharpen typin… |
+| 2026-12-09 17:01:27 | [zecro.mockbench](https://marketplace.visualstudio.com/items?itemName=zecro.mockbench) | Mockbench: Mock Data Studio | 0.1.0 | Offline mock data studio: visual schema builder, locale-aware fields, foreign k… |
+| 2026-12-09 17:03:06 | [KATTAABHISHEK.relay-ai](https://marketplace.visualstudio.com/items?itemName=KATTAABHISHEK.relay-ai) | Relay AI — Token Saver | 0.2.0 | Run more, spend fewer tokens. Chat, code commands and an approval-gated agent t… |
 
 ## Data source
 
