@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T02:11:38.173Z,inspektor-gadget.inspektor-gadget,inspektor-gadget,Inspektor Gadget,0.1.0,"IG Desktop in VS Code, with native assistant tools for gadgets and their results."
+2026-12-09T02:45:26.157Z,bytesoft-ai.image-toolkit-vscode,bytesoft-ai,Image Toolkit for Markdown Preview and standalone image files,0.4.1,"image viewer for VS Code's built-in Markdown preview. Click an image to pop it up, then zoom, move, rotate, flip, invert, copy, or pin it."
+2026-12-09T02:59:08.04Z,epanda.demo-multiplatform-cli,epanda,Demo Multi-Platform CLI,0.1.0,Local demo showing 3-platform VSIX packaging (NOT published)
+2026-12-09T02:59:30.44Z,prayforbirdies.doogie-howser-md,prayforbirdies,"Doogie Howser, M.D.",0.1.0,A VS Code theme inspired by Doogie Howser's blue-and-white diary screen.
+2026-12-09T03:05:00.34Z,CakeSliceAI.godeep,CakeSliceAI,godeep,0.0.1,"Sign in to godeep.sh and browse, open and save your systems design files from VS Code."
