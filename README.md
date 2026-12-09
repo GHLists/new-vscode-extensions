@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 23:21 UTC
+## Latest list — 2026-12-09 00:21 UTC
 
-New extensions published between 2026-12-08 21:21 UTC and 2026-12-08 23:21 UTC.
+New extensions published between 2026-12-08 22:21 UTC and 2026-12-09 00:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-08T23-21-14-769974Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T00-21-12-644969Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-08 22:15:11 | [KabamaruS13.gitelligent](https://marketplace.visualstudio.com/items?itemName=KabamaruS13.gitelligent) | Gitelligent: Git Blame & Commit | 0.1.0 | Commit panel, branches, log and a Git blame column, in the style of the JetBrai… |
-| 2026-12-08 22:26:18 | [optona.mydebug-server](https://marketplace.visualstudio.com/items?itemName=optona.mydebug-server) | MyDebug Server | 0.2.1 | Run, debug, restart and watch your servers from one view: Tomcat with deploymen… |
-| 2026-12-08 22:38:01 | [konlang.konlang](https://marketplace.visualstudio.com/items?itemName=konlang.konlang) | KonLang | 2.0.6 | Rich language support, syntax highlighting, code intelligence, and compiler too… |
-| 2026-12-08 22:39:10 | [BlakeKazmierzak.midnight-canvas](https://marketplace.visualstudio.com/items?itemName=BlakeKazmierzak.midnight-canvas) | Midnight Canvas | 1.0.0 | A true-black dark theme with high-contrast #fcfcfc text and a vivid, carefully… |
-| 2026-12-08 22:44:47 | [dougchardester.vela-theme](https://marketplace.visualstudio.com/items?itemName=dougchardester.vela-theme) | Vela Theme | 1.0.0 | The color themes of Vela IRC: Night, Midnight and Twilight, their light partner… |
-| 2026-12-08 22:55:17 | [wrotolo.flow-docs-code](https://marketplace.visualstudio.com/items?itemName=wrotolo.flow-docs-code) | Flow Docs | 0.4.14 | Genera documentazione XML C#, Javadoc Java e TSDoc TypeScript con Codex, Claude… |
-| 2026-12-08 22:59:55 | [FluxScript.fluxscript-2](https://marketplace.visualstudio.com/items?itemName=FluxScript.fluxscript-2) | FluxScript 2.0 | 2.0.0 | Full language support for FluxScript 2.0 (.fs2) - syntax highlighting, code run… |
+| 2026-12-08 23:38:41 | [PigonAI.echothemes](https://marketplace.visualstudio.com/items?itemName=PigonAI.echothemes) | EchoThemes™ | 0.0.1 | Coming soon from PiGON. |
+| 2026-12-08 23:44:51 | [kof-community.kof-language](https://marketplace.visualstudio.com/items?itemName=kof-community.kof-language) | Kof — Community Language Support | 0.1.2 | Suporte à linguagem Kof: sintaxe, identificação de arquivos, edição e snippets. |
+| 2026-12-08 23:59:46 | [change-review-tools.patchhutch](https://marketplace.visualstudio.com/items?itemName=change-review-tools.patchhutch) | PatchHutch | 0.5.0 | Get a change report from your AI coding agent and push only the changes you app… |
+| 2026-12-09 00:00:04 | [RadwanAlmsora.js-tools](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.js-tools) | JS Tools | 1.0.0 | All-in-one JavaScript toolkit: live server, inline runner, regex tester, format… |
+| 2026-12-09 00:12:37 | [theoyanvno.balm-of-gilead](https://marketplace.visualstudio.com/items?itemName=theoyanvno.balm-of-gilead) | Balm of Gilead: Code Medic | 1.0.0 | Finds common mistakes in JavaScript, TypeScript and Python as you type, explain… |
 
 ## Data source
 
