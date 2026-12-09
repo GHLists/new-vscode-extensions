@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T19:20:27.207Z,AliZaeim.anymol,AliZaeim,Anymol,0.1.0,"Interactive 3D molecular structures and trajectories, powered by Mol*"
+2026-12-09T19:33:20.61Z,code-y.code-y,code-y,Code-Y,0.2.2,"Local-first AI coding assistant for VS Code using Ollama for local tasks and your own API key for harder tasks, with Token Saver, checkpoints, and zero telemetry."
+2026-12-09T19:37:43.513Z,dukez7.cyan-mono,dukez7,Cyan Mono,0.4.1,"Flat dark theme with a cyan accent, built on VS Code Dark Modern."
+2026-12-09T19:49:05.587Z,jfheinrich-eu.uno2-language-support,jfheinrich-eu,FCB1010 UnO2 Setup Syntax,0.1.0,Syntax highlighting for UnO2 FCB1010 setup files.
+2026-12-09T20:00:52.16Z,jasperchan.rex-tabs,jasperchan,Rex Tabs,0.4.0,"Unofficial. Shows a Rex session in VS Code: each pane opens as a VS Code terminal, and the session's tabs sit in the status bar."
+2026-12-09T20:04:17.477Z,VerestiucAndrei.jupyter-grouping,VerestiucAndrei,Jupyter Grouping,0.1.0,Group Jupyter notebook cells and tint each group with its own color.
