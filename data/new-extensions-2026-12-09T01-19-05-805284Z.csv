@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T00:21:40.533Z,protex.protex-tex,protex,ProTeX - Calculation inside LaTeX,1.7.15,Build and snippets for ProTeX LaTeX documents.
+2026-12-09T00:27:31.837Z,vitor-malmsteen.dbaser,vitor-malmsteen,DBaser - Database Client,0.1.0,"Database client for VS Code: browse, query, edit and export data from PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, Redis, MongoDB, Databricks and files, with editable results, notebooks and an ER diagram."
+2026-12-09T00:32:44.177Z,pear-of-eyes.pear-of-eyes,pear-of-eyes,Pear of Eyes – Local Code Review with AI,0.1.0,"Review local code changes with Codex or Claude Code, discuss the diff line by line, and guide the next edit from your editor."
+2026-12-09T00:38:39.267Z,mauricioluanss.kof-syntax,mauricioluanss,Kof Syntax,0.1.5,Extensão independente para edição de Kof e KofScript no VS Code.
+2026-12-09T00:44:22.387Z,WilliamSmithE.openjs,WilliamSmithE,OpenJS,1.0.0,"Fast, MIT-licensed JavaScript and TypeScript language intelligence, step debugging, testing, and profiling for VS Code with zero runtime dependencies."
+2026-12-09T00:48:10.863Z,monte3l.m3l,monte3l,m3l,1.1.0,"The VS Code extensions every monte3l project recommends, installed together."
+2026-12-09T00:48:12.533Z,monte3l.m3l-doctor,monte3l,m3l Doctor,1.1.0,"Checks this machine against a monte3l repository's toolchain and editor baseline, and only reports."
