@@ -12,25 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 17:20 UTC
+## Latest list — 2026-12-09 18:20 UTC
 
-New extensions published between 2026-12-09 15:20 UTC and 2026-12-09 17:20 UTC.
+New extensions published between 2026-12-09 16:20 UTC and 2026-12-09 18:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T17-20-33-459935Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T18-20-07-764851Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 16:19:25 | [Arqify.arx-language](https://marketplace.visualstudio.com/items?itemName=Arqify.arx-language) | arx Language (Arqify) | 1.0.0 | Official syntax highlighting, Arqify file icon, snippets, bracket folding, and… |
-| 2026-12-09 16:23:46 | [Arpita777.vibe-sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) | Vibe Sync | 0.1.0 | Re-themes VS Code from the album art of the song playing in Spotify. |
-| 2026-12-09 16:26:56 | [philsherry.alex-linter-continued](https://marketplace.visualstudio.com/items?itemName=philsherry.alex-linter-continued) | Alex Linter (Continued) | 0.6.7 | Find gender favouring, race related, religion inconsiderate or other unequal ph… |
-| 2026-12-09 16:30:46 | [dallasgere.tokyo-night-custom-theme](https://marketplace.visualstudio.com/items?itemName=dallasgere.tokyo-night-custom-theme) | Tokyo Night Custom Theme | 1.0.0 | Custom Tokyo Night theme for VS Code with harmonized crisp git diff colors, cle… |
-| 2026-12-09 16:37:04 | [MohammadKhalidAnwar.toolcall-lens](https://marketplace.visualstudio.com/items?itemName=MohammadKhalidAnwar.toolcall-lens) | ToolCall Lens — MCP Tool Evaluation | 0.1.2 | Offline tool-call evaluation demo: validate MCP-style catalogs, score simulated… |
-| 2026-12-09 16:39:55 | [TomWu.skills-linter](https://marketplace.visualstudio.com/items?itemName=TomWu.skills-linter) | Skill Lint | 0.2.1 | Lint SKILL.md files inside the editor. The linter is bundled; nothing else has… |
-| 2026-12-09 16:42:13 | [mohamad-alkaadi.norminette-active](https://marketplace.visualstudio.com/items?itemName=mohamad-alkaadi.norminette-active) | Norminette Active File | 0.3.1 | Runs norminette on the active .c/.h file, lists issues in a side panel, and gen… |
-| 2026-12-09 16:46:41 | [harshika-dev.snowflower](https://marketplace.visualstudio.com/items?itemName=harshika-dev.snowflower) | Snowflower | 1.1.0 | Cozy falling SVG snowflakes and a roaming pixel-art Cat Snowman or Cozy Scarf P… |
-| 2026-12-09 16:52:35 | [dishant-kathiriya.typing-aim](https://marketplace.visualstudio.com/items?itemName=dishant-kathiriya.typing-aim) | Typing Aim | 1.0.0 | An offline-first indie arcade typing defense game inside VS Code. Sharpen typin… |
-| 2026-12-09 17:01:27 | [zecro.mockbench](https://marketplace.visualstudio.com/items?itemName=zecro.mockbench) | Mockbench: Mock Data Studio | 0.1.0 | Offline mock data studio: visual schema builder, locale-aware fields, foreign k… |
-| 2026-12-09 17:03:06 | [KATTAABHISHEK.relay-ai](https://marketplace.visualstudio.com/items?itemName=KATTAABHISHEK.relay-ai) | Relay AI — Token Saver | 0.2.0 | Run more, spend fewer tokens. Chat, code commands and an approval-gated agent t… |
+| 2026-12-09 17:12:19 | [codescaleai.codescale-ai](https://marketplace.visualstudio.com/items?itemName=codescaleai.codescale-ai) | CodeScale AI | 0.0.1 | Find slow code, benchmark alternatives, and verify faster versions before you s… |
+| 2026-12-09 17:24:31 | [bumkom.landxml-preview](https://marketplace.visualstudio.com/items?itemName=bumkom.landxml-preview) | LandXML Preview | 0.0.2 | View LandXML in 2D/3D: alignments, TIN surfaces, parcels and survey points. Off… |
+| 2026-12-09 17:24:56 | [murilobom.claude-code-manager-vscode](https://marketplace.visualstudio.com/items?itemName=murilobom.claude-code-manager-vscode) | Claude Code Manager — Live Sessions & D… | 0.1.5 | Live dashboard for your Claude Code sessions in VS Code: see which sessions are… |
+| 2026-12-09 17:25:38 | [RobertOstermann.claude-extended](https://marketplace.visualstudio.com/items?itemName=RobertOstermann.claude-extended) | Claude Code Extended | 0.1.0 | Show Claude Code usage in the status bar and switch accounts with cswap (claude… |
+| 2026-12-09 17:31:31 | [intelligentactuaries.scelo-softdata](https://marketplace.visualstudio.com/items?itemName=intelligentactuaries.scelo-softdata) | Scelo SoftData | 0.1.2 | Scelo's Soft Data workstation as a VS Code editor: open a CSV, TSV, Parquet or… |
+| 2026-12-09 17:45:02 | [bumkom.midas-civil-preview](https://marketplace.visualstudio.com/items?itemName=bumkom.midas-civil-preview) | MIDAS Civil Preview | 0.1.0 | Preview MIDAS Civil models (.mct, .mgt): 3D wireframe, nodes, elements, materia… |
+| 2026-12-09 17:45:38 | [forgaro.forgaro](https://marketplace.visualstudio.com/items?itemName=forgaro.forgaro) | Forgaro (Forge) | 0.2.0 | O Forge no VS Code: converse com a IA do Forge, pergunte sobre o código selecio… |
+| 2026-12-09 17:48:22 | [paradigm-shifters.codeframed](https://marketplace.visualstudio.com/items?itemName=paradigm-shifters.codeframed) | Code Framed | 0.1.0 | Turn selected code into framed PNG, SVG and animated GIF images with themes, gr… |
+| 2026-12-09 17:51:14 | [iam0k.leitmotif](https://marketplace.visualstudio.com/items?itemName=iam0k.leitmotif) | Leitmotif | 1.0.0 | Hear your code as music and follow the sounding tokens in the editor. |
+| 2026-12-09 17:53:02 | [koralang-dev.kora-language](https://marketplace.visualstudio.com/items?itemName=koralang-dev.kora-language) | Koralang | 0.4.5 | Language support for Kora (.kr): language server (hover, completion, go to defi… |
+| 2026-12-09 17:55:31 | [blackmammoth.branchmem](https://marketplace.visualstudio.com/items?itemName=blackmammoth.branchmem) | branchmem: Branch Memory | 0.6.0 | Sidebar for branchmem. Shows the notes, todos, commits and stashes of the branc… |
 
 ## Data source
 

@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T17:12:19.727Z,codescaleai.codescale-ai,codescaleai,CodeScale AI,0.0.1,"Find slow code, benchmark alternatives, and verify faster versions before you ship."
+2026-12-09T17:24:31.203Z,bumkom.landxml-preview,bumkom,LandXML Preview,0.0.2,"View LandXML in 2D/3D: alignments, TIN surfaces, parcels and survey points. Offline, VN-2000 ready."
+2026-12-09T17:24:56.313Z,murilobom.claude-code-manager-vscode,murilobom,Claude Code Manager — Live Sessions & Drive Sync,0.1.5,"Live dashboard for your Claude Code sessions in VS Code: see which sessions are working or waiting for you and what each subagent is doing, and start new sessions in git worktrees with one click."
+2026-12-09T17:25:38.843Z,RobertOstermann.claude-extended,RobertOstermann,Claude Code Extended,0.1.0,Show Claude Code usage in the status bar and switch accounts with cswap (claude-swap). Unofficial; not affiliated with Anthropic.
+2026-12-09T17:31:31.387Z,intelligentactuaries.scelo-softdata,intelligentactuaries,Scelo SoftData,0.1.2,"Scelo's Soft Data workstation as a VS Code editor: open a CSV, TSV, Parquet or JSON file as a grid with column profiles, cleaning with undo, derived columns, combines and a chat that runs the cleaning for you."
+2026-12-09T17:45:02.247Z,bumkom.midas-civil-preview,bumkom,MIDAS Civil Preview,0.1.0,"Preview MIDAS Civil models (.mct, .mgt): 3D wireframe, nodes, elements, materials, sections and load cases. Offline."
+2026-12-09T17:45:38.877Z,forgaro.forgaro,forgaro,Forgaro (Forge),0.2.0,"O Forge no VS Code: converse com a IA do Forge, pergunte sobre o código selecionado e consulte as leis brasileiras, com a sua conta do forgaro.io."
+2026-12-09T17:48:22.147Z,paradigm-shifters.codeframed,paradigm-shifters,Code Framed,0.1.0,"Turn selected code into framed PNG, SVG and animated GIF images with themes, gradients and window chrome. Free, open source, fully offline."
+2026-12-09T17:51:14.837Z,iam0k.leitmotif,iam0k,Leitmotif,1.0.0,Hear your code as music and follow the sounding tokens in the editor.
+2026-12-09T17:53:02.31Z,koralang-dev.kora-language,koralang-dev,Koralang,0.4.5,"Language support for Kora (.kr): language server (hover, completion, go to definition, references, rename, inlay hints, quick fixes), semantic highlighting, formatting, run, tests and debugging."
+2026-12-09T17:55:31.843Z,blackmammoth.branchmem,blackmammoth,branchmem: Branch Memory,0.6.0,"Sidebar for branchmem. Shows the notes, todos, commits and stashes of the branch you're on."
