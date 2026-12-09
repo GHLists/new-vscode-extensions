@@ -12,27 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 12:18 UTC
+## Latest list — 2026-12-09 13:18 UTC
 
-New extensions published between 2026-12-09 10:18 UTC and 2026-12-09 12:18 UTC.
+New extensions published between 2026-12-09 11:18 UTC and 2026-12-09 13:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T12-18-55-39761Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T13-18-56-177147Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 11:15:46 | [HirenMandalliya.blank-line-finder](https://marketplace.visualstudio.com/items?itemName=HirenMandalliya.blank-line-finder) | Blank Line Finder | 1.0.0 | Find and multi-select blank, whitespace-only, or consecutive empty lines across… |
-| 2026-12-09 11:19:20 | [francescorondinella.ide-syncbridge](https://marketplace.visualstudio.com/items?itemName=francescorondinella.ide-syncbridge) | Synapse - Integrated Workspace | 1.0.0 | Synapse — Your integrated workspace for Git and cloud storage. Manage branches,… |
-| 2026-12-09 11:19:43 | [marketbrief247-pixel.mcp-budget](https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.mcp-budget) | MCP Profile & Token Budget Manager | 0.2.0 | Measure MCP server context token overhead, detect tool-limit bloat in VS Code &… |
-| 2026-12-09 11:28:38 | [steadyon.steadyon](https://marketplace.visualstudio.com/items?itemName=steadyon.steadyon) | SteadyOn | 0.1.1 | Open production incidents and fixes waiting for your approval, from SteadyOn, i… |
-| 2026-12-09 11:31:22 | [Quassar.quassar-java-sdk](https://marketplace.visualstudio.com/items?itemName=Quassar.quassar-java-sdk) | Quassar | 0.1.1 | Syntax highlighting, file icons and rich DSL documentation for Tara and Itrules… |
-| 2026-12-09 11:39:13 | [menglongdeqiangse.translate-link](https://marketplace.visualstudio.com/items?itemName=menglongdeqiangse.translate-link) | Translate Link | 0.2.0 | 选中即译：选中文本或光标词一键翻译，支持复制译文、替换原文。 |
-| 2026-12-09 11:39:58 | [ThibautMjn.monorepo-folder-colors](https://marketplace.visualstudio.com/items?itemName=ThibautMjn.monorepo-folder-colors) | Monorepo Folder Colors | 0.3.0 | Color VS Code's title bar, status bar and activity bar based on the folder of t… |
-| 2026-12-09 11:45:57 | [krawmire.krawmire-theme](https://marketplace.visualstudio.com/items?itemName=krawmire.krawmire-theme) | KrawMire Theme | 1.0.0 | Calm systems, clear boundaries. A neo-brutalist theme with one accent: KrawMire… |
-| 2026-12-09 11:46:26 | [YuyaFujita.arrow-diagram-editor](https://marketplace.visualstudio.com/items?itemName=YuyaFujita.arrow-diagram-editor) | Arrow Diagram Editor (アローダイアグラムエディタ) | 0.1.1 | PERT/CPM アローダイアグラムを draw.io ライクに編集。クリティカルパス自動計算、担当者・工数・完了想定日、初心者ナビゲータ、ガントチャート自動… |
-| 2026-12-09 11:58:07 | [EdCordata.edcordata-activity-bar-separators](https://marketplace.visualstudio.com/items?itemName=EdCordata.edcordata-activity-bar-separators) | Activity Bar Separators By EdCordata | 0.0.1 | Adds up to 20 visual separators to the Activity Bar. Only one is shown by defau… |
-| 2026-12-09 12:00:07 | [art-construction.swiss-construction-snippets](https://marketplace.visualstudio.com/items?itemName=art-construction.swiss-construction-snippets) | Swiss Construction Snippets: CFC/BKP, U… | 1.0.0 | Snippets for Swiss developers: CFC/BKP/CCC building cost codes in FR-DE-IT-EN,… |
-| 2026-12-09 12:00:55 | [NolweenLopez.claude-code-sound-notification](https://marketplace.visualstudio.com/items?itemName=NolweenLopez.claude-code-sound-notification) | Claude Code Sound Notification | 1.0.0 | Joue une cloche quand Claude Code a terminé une tâche et un carillon quand il a… |
-| 2026-12-09 12:08:32 | [ufrpe-taia.rastro-cognitivo](https://marketplace.visualstudio.com/items?itemName=ufrpe-taia.rastro-cognitivo) | Rastro Cognitivo (Edge AI Edition) | 2.0.0 | Auditoria não-intrusiva de autoria cognitiva na IDE via AST + Voz local (Whispe… |
+| 2026-12-09 12:15:07 | [taskade.taskade](https://marketplace.visualstudio.com/items?itemName=taskade.taskade) | Taskade | 0.1.0 | Add the hosted Taskade MCP server, create Taskade tasks from selected text, and… |
+| 2026-12-09 12:17:59 | [AllenSu0808.ai-cli-usage-status-bar](https://marketplace.visualstudio.com/items?itemName=AllenSu0808.ai-cli-usage-status-bar) | AI CLI Usage Status Bar | 0.1.4 | 在狀態列顯示 Claude Code、Codex CLI 與 Antigravity CLI 的 5 小時用量與重置倒數 |
+| 2026-12-09 12:19:12 | [MariuszCzyrnek.wincc-classic-import](https://marketplace.visualstudio.com/items?itemName=MariuszCzyrnek.wincc-classic-import) | CMsoft Import for WinCC classic | 1.3.0 | Import, edit, export and compile SIMATIC WinCC V8.1 (classic) projects - screen… |
+| 2026-12-09 12:30:59 | [farcall.farcall](https://marketplace.visualstudio.com/items?itemName=farcall.farcall) | Farcall: continue on your phone | 0.1.0 | Keep your editor and your agent. Send the Claude Code or Codex chat you are in… |
+| 2026-12-09 12:36:58 | [toshinamura.alltokens-copilot-provider](https://marketplace.visualstudio.com/items?itemName=toshinamura.alltokens-copilot-provider) | AllTokens Copilot Provider | 0.4.0 | OpenAI-compatible language model provider for AllTokens: add models from the ca… |
+| 2026-12-09 12:59:44 | [DeepakGandhi.avengers-assemble-themes](https://marketplace.visualstudio.com/items?itemName=DeepakGandhi.avengers-assemble-themes) | Avengers Assemble — Hero Themes | 1.2.0 | 18 superhero colour themes in one pack — Spider-Man, Iron Man, Hulk, Thor, Capt… |
+| 2026-12-09 13:04:47 | [7e3677d5-e3f8-4576-8d09-fa629a02ce92.my-first-extention](https://marketplace.visualstudio.com/items?itemName=7e3677d5-e3f8-4576-8d09-fa629a02ce92.my-first-extention) | my name is pedram | 0.0.1 | Adds a greeting command to VS Code. |
 
 ## Data source
 

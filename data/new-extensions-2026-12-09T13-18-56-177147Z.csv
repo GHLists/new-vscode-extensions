@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T12:15:07.263Z,taskade.taskade,taskade,Taskade,0.1.0,"Add the hosted Taskade MCP server, create Taskade tasks from selected text, and browse your projects and open tasks."
+2026-12-09T12:17:59.91Z,AllenSu0808.ai-cli-usage-status-bar,AllenSu0808,AI CLI Usage Status Bar,0.1.4,在狀態列顯示 Claude Code、Codex CLI 與 Antigravity CLI 的 5 小時用量與重置倒數
+2026-12-09T12:19:12.837Z,MariuszCzyrnek.wincc-classic-import,MariuszCzyrnek,CMsoft Import for WinCC classic,1.3.0,"Import, edit, export and compile SIMATIC WinCC V8.1 (classic) projects - screens, tags, alarms, text lists - from VS Code, with Copilot tools and an MCP server."
+2026-12-09T12:30:59.42Z,farcall.farcall,farcall,Farcall: continue on your phone,0.1.0,Keep your editor and your agent. Send the Claude Code or Codex chat you are in to your Android phone and keep going there.
+2026-12-09T12:36:58.447Z,toshinamura.alltokens-copilot-provider,toshinamura,AllTokens Copilot Provider,0.4.0,OpenAI-compatible language model provider for AllTokens: add models from the catalog and use them in Copilot Chat.
+2026-12-09T12:59:44.43Z,DeepakGandhi.avengers-assemble-themes,DeepakGandhi,Avengers Assemble — Hero Themes,1.2.0,"18 superhero colour themes in one pack — Spider-Man, Iron Man, Hulk, Thor, Captain America, Thanos and more — with a hero picker dropdown, live preview, a status bar switcher and optional animated hero artwork behind your code."
+2026-12-09T13:04:47.023Z,7e3677d5-e3f8-4576-8d09-fa629a02ce92.my-first-extention,7e3677d5-e3f8-4576-8d09-fa629a02ce92, my name is pedram,0.0.1,Adds a greeting command to VS Code.
