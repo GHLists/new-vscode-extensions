@@ -12,25 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 18:20 UTC
+## Latest list — 2026-12-09 19:21 UTC
 
-New extensions published between 2026-12-09 16:20 UTC and 2026-12-09 18:20 UTC.
+New extensions published between 2026-12-09 17:21 UTC and 2026-12-09 19:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T18-20-07-764851Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T19-21-43-924504Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 17:12:19 | [codescaleai.codescale-ai](https://marketplace.visualstudio.com/items?itemName=codescaleai.codescale-ai) | CodeScale AI | 0.0.1 | Find slow code, benchmark alternatives, and verify faster versions before you s… |
-| 2026-12-09 17:24:31 | [bumkom.landxml-preview](https://marketplace.visualstudio.com/items?itemName=bumkom.landxml-preview) | LandXML Preview | 0.0.2 | View LandXML in 2D/3D: alignments, TIN surfaces, parcels and survey points. Off… |
-| 2026-12-09 17:24:56 | [murilobom.claude-code-manager-vscode](https://marketplace.visualstudio.com/items?itemName=murilobom.claude-code-manager-vscode) | Claude Code Manager — Live Sessions & D… | 0.1.5 | Live dashboard for your Claude Code sessions in VS Code: see which sessions are… |
-| 2026-12-09 17:25:38 | [RobertOstermann.claude-extended](https://marketplace.visualstudio.com/items?itemName=RobertOstermann.claude-extended) | Claude Code Extended | 0.1.0 | Show Claude Code usage in the status bar and switch accounts with cswap (claude… |
-| 2026-12-09 17:31:31 | [intelligentactuaries.scelo-softdata](https://marketplace.visualstudio.com/items?itemName=intelligentactuaries.scelo-softdata) | Scelo SoftData | 0.1.2 | Scelo's Soft Data workstation as a VS Code editor: open a CSV, TSV, Parquet or… |
-| 2026-12-09 17:45:02 | [bumkom.midas-civil-preview](https://marketplace.visualstudio.com/items?itemName=bumkom.midas-civil-preview) | MIDAS Civil Preview | 0.1.0 | Preview MIDAS Civil models (.mct, .mgt): 3D wireframe, nodes, elements, materia… |
-| 2026-12-09 17:45:38 | [forgaro.forgaro](https://marketplace.visualstudio.com/items?itemName=forgaro.forgaro) | Forgaro (Forge) | 0.2.0 | O Forge no VS Code: converse com a IA do Forge, pergunte sobre o código selecio… |
-| 2026-12-09 17:48:22 | [paradigm-shifters.codeframed](https://marketplace.visualstudio.com/items?itemName=paradigm-shifters.codeframed) | Code Framed | 0.1.0 | Turn selected code into framed PNG, SVG and animated GIF images with themes, gr… |
-| 2026-12-09 17:51:14 | [iam0k.leitmotif](https://marketplace.visualstudio.com/items?itemName=iam0k.leitmotif) | Leitmotif | 1.0.0 | Hear your code as music and follow the sounding tokens in the editor. |
-| 2026-12-09 17:53:02 | [koralang-dev.kora-language](https://marketplace.visualstudio.com/items?itemName=koralang-dev.kora-language) | Koralang | 0.4.5 | Language support for Kora (.kr): language server (hover, completion, go to defi… |
-| 2026-12-09 17:55:31 | [blackmammoth.branchmem](https://marketplace.visualstudio.com/items?itemName=blackmammoth.branchmem) | branchmem: Branch Memory | 0.6.0 | Sidebar for branchmem. Shows the notes, todos, commits and stashes of the branc… |
+| 2026-12-09 18:25:00 | [SriRamA.kafka-python-starter](https://marketplace.visualstudio.com/items?itemName=SriRamA.kafka-python-starter) | Kafka Python Starter | 0.0.3 | Generate Python Kafka Producer and Consumer applications. |
+| 2026-12-09 18:25:25 | [ChristopherAlphonse.alphonse-launcher](https://marketplace.visualstudio.com/items?itemName=ChristopherAlphonse.alphonse-launcher) | Alphonse | 0.1.2 | Open the first installed agent CLI in a terminal with the alphonse skill. |
+| 2026-12-09 18:27:55 | [SolTeam.sol-lang](https://marketplace.visualstudio.com/items?itemName=SolTeam.sol-lang) | Sol Support | 1.0.0 | Support for the Sol Programming language, Snippets, Autocomplete, and others :D. |
+| 2026-12-09 18:51:31 | [a19901201.promptdeck](https://marketplace.visualstudio.com/items?itemName=a19901201.promptdeck) | PromptDeck | 0.1.0 | Cross-project AI prompt staging sidebar with folders, drag-and-drop ordering, a… |
+| 2026-12-09 18:55:57 | [ficwiza.infinitodo-lists](https://marketplace.visualstudio.com/items?itemName=ficwiza.infinitodo-lists) | infinitodo: to-do lists | 0.2.1 | Your infinitodo lists in your editor: see, add, check off and comment on items,… |
+| 2026-12-09 19:13:00 | [cscope-dev.cscope-memory-visualizer](https://marketplace.visualstudio.com/items?itemName=cscope-dev.cscope-memory-visualizer) | CScope C Visualizer | 0.1.45 | Step through C/C++ programs with live code, variables, call stack, and output. |
 
 ## Data source
 
