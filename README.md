@@ -12,21 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 09:20 UTC
+## Latest list — 2026-12-09 10:20 UTC
 
-New extensions published between 2026-12-09 07:20 UTC and 2026-12-09 09:20 UTC.
+New extensions published between 2026-12-09 08:20 UTC and 2026-12-09 10:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T09-20-41-554176Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T10-20-18-779479Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 08:13:28 | [mdadnanengg.notoak](https://marketplace.visualstudio.com/items?itemName=mdadnanengg.notoak) | Notoak | 0.1.0 | Notes beside your work, as plain text files you own. |
-| 2026-12-09 08:24:34 | [ashishakkumar.claude-session-calendar](https://marketplace.visualstudio.com/items?itemName=ashishakkumar.claude-session-calendar) | Claude Session Calendar | 0.1.1 | Calendar view of Claude Code sessions (VS Code and CLI) with per-day drill-down… |
-| 2026-12-09 08:38:07 | [fhrzn.pdfannot](https://marketplace.visualstudio.com/items?itemName=fhrzn.pdfannot) | pdfannot | 0.1.1 | Annotate academic PDFs in VS Code, together with an AI assistant. Highlights an… |
-| 2026-12-09 08:52:00 | [LakesideDigital.nginx-conf-tools](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.nginx-conf-tools) | NGINX Config: Lint, Format, Hover Docs… | 1.0.0 | nginx.conf language support: syntax highlighting, safe formatter, linter (missi… |
-| 2026-12-09 08:59:02 | [frama21.tmux-workspace](https://marketplace.visualstudio.com/items?itemName=frama21.tmux-workspace) | tmux Workspace | 1.0.0 | Manage tmux sessions and windows from the VS Code sidebar, each window in its o… |
-| 2026-12-09 09:06:44 | [alnlabs.cursor-account-switcher-usage](https://marketplace.visualstudio.com/items?itemName=alnlabs.cursor-account-switcher-usage) | Cursor Account Switcher and Usage | 1.0.0 | Save your own Cursor logins, switch between them, and see each plan period, usa… |
-| 2026-12-09 09:09:31 | [nathan-0910.ftl-dev-freemarker](https://marketplace.visualstudio.com/items?itemName=nathan-0910.ftl-dev-freemarker) | ftl-dev (freemarker) | 2.2.4 | Editor tools for Apache FreeMarker templates in Visual Studio Code. While you t… |
+| 2026-12-09 09:16:05 | [rafseggom.flag-matrix](https://marketplace.visualstudio.com/items?itemName=rafseggom.flag-matrix) | Flag Matrix | 0.1.2 | Local feature flag explorer: view, toggle and audit the flags that live in your… |
+| 2026-12-09 09:16:17 | [LakesideDigital.redis-client](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.redis-client) | Redis Client & Explorer: Key Browser, G… | 1.0.0 | Redis client and GUI for VS Code: connect by URL with password, ACL user and TL… |
+| 2026-12-09 09:19:08 | [np3.shiftover](https://marketplace.visualstudio.com/items?itemName=np3.shiftover) | Shiftover: Account Switcher for Claude… | 0.5.2 | Switch between your Claude Code accounts in one click. Never sends anything ove… |
+| 2026-12-09 09:26:11 | [monte3l.m3l-dev](https://marketplace.visualstudio.com/items?itemName=monte3l.m3l-dev) | M3L Dev | 1.2.2 | The VS Code extensions every monte3l project recommends, installed together. |
+| 2026-12-09 09:26:13 | [monte3l.m3l-dev-doctor](https://marketplace.visualstudio.com/items?itemName=monte3l.m3l-dev-doctor) | M3L Dev Doctor | 1.2.2 | Checks this machine against a monte3l repository's toolchain and editor baselin… |
+| 2026-12-09 09:35:15 | [LakesideDigital.elasticsearch-opensearch-client](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.elasticsearch-opensearch-client) | Elasticsearch & OpenSearch Client: Quer… | 1.0.0 | Elasticsearch and OpenSearch client for VS Code: run Kibana Dev Tools style que… |
+| 2026-12-09 09:42:56 | [liveweb.liveweb](https://marketplace.visualstudio.com/items?itemName=liveweb.liveweb) | Live Web | 0.3.0 | Live Web |
+| 2026-12-09 09:50:44 | [youtalok.freerouter](https://marketplace.visualstudio.com/items?itemName=youtalok.freerouter) | FreeRouter — ИИ-помощник для кода | 0.1.0 | Чат и агент для программирования в VS Code на бесплатных моделях через ваш серв… |
+| 2026-12-09 09:55:08 | [liamoco.agent-path](https://marketplace.visualstudio.com/items?itemName=liamoco.agent-path) | Agent Path | 0.1.0 | Copy @file references with line ranges for AI coding agents. |
+| 2026-12-09 10:00:40 | [factspan.mlops-copilot](https://marketplace.visualstudio.com/items?itemName=factspan.mlops-copilot) | Flux-Workbench | 0.3.0 | Turns a data scientist's notebooks into a production-ready Vertex AI repo, with… |
+| 2026-12-09 10:02:34 | [zintrust.zintrust-project-doctor](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-project-doctor) | ZinTrust Project Doctor | 0.0.2 | Startup, config, package, and runtime diagnostics for ZinTrust projects. |
+| 2026-12-09 10:02:37 | [zintrust.zintrust-routes-explorer](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-routes-explorer) | ZinTrust Routes Explorer | 0.0.2 | Route tree, route metadata, and source navigation tools for ZinTrust projects. |
+| 2026-12-09 10:02:40 | [zintrust.zintrust-secrets-environment-manager](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-secrets-environment-manager) | ZinTrust Secrets + Environment Manager | 0.0.2 | Environment, secret, and key management helpers for ZinTrust projects. |
+| 2026-12-09 10:02:45 | [zintrust.zintrust-trace-runtime-debugger](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-trace-runtime-debugger) | ZinTrust Trace + Runtime Debugger | 0.0.2 | Trace, plugin, and runtime diagnostic tooling for ZinTrust projects. |
+| 2026-12-09 10:02:48 | [zintrust.zintrust-upgrade-assistant](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-upgrade-assistant) | ZinTrust Upgrade Assistant | 0.0.2 | Upgrade planning, config drift detection, and migration guidance for ZinTrust p… |
+| 2026-12-09 10:02:51 | [zintrust.zintrust-workers-queue-console](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-workers-queue-console) | ZinTrust Workers + Queue Console | 0.0.2 | Worker, queue, schedule, and recovery controls for ZinTrust projects. |
 
 ## Data source
 

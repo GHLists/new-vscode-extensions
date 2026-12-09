@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T09:16:05.523Z,rafseggom.flag-matrix,rafseggom,Flag Matrix,0.1.2,"Local feature flag explorer: view, toggle and audit the flags that live in your code — no account, no cloud."
+2026-12-09T09:16:17.52Z,LakesideDigital.redis-client,LakesideDigital,"Redis Client & Explorer: Key Browser, GUI, CLI",1.0.0,"Redis client and GUI for VS Code: connect by URL with password, ACL user and TLS, browse keys in a tree by prefix, view strings, hashes, lists, sets, sorted sets, streams and JSON, see TTLs and run commands in a redis-cli console. Pro: edit, delete, TTL, bulk delete, export, server and slowlog dashb"
+2026-12-09T09:19:08.74Z,np3.shiftover,np3,Shiftover: Account Switcher for Claude Code,0.5.2,Switch between your Claude Code accounts in one click. Never sends anything over the network.
+2026-12-09T09:26:11.197Z,monte3l.m3l-dev,monte3l,M3L Dev,1.2.2,"The VS Code extensions every monte3l project recommends, installed together."
+2026-12-09T09:26:13.083Z,monte3l.m3l-dev-doctor,monte3l,M3L Dev Doctor,1.2.2,"Checks this machine against a monte3l repository's toolchain and editor baseline, and only reports."
+2026-12-09T09:35:15.217Z,LakesideDigital.elasticsearch-opensearch-client,LakesideDigital,"Elasticsearch & OpenSearch Client: Query Console, Index Explorer",1.0.0,"Elasticsearch and OpenSearch client for VS Code: run Kibana Dev Tools style queries from .es files with CodeLens, results as JSON or table, cluster and index explorer with health and mappings, Query DSL completion, _bulk and _msearch, API key and basic auth, CSV export, mapping diff."
+2026-12-09T09:42:56.86Z,liveweb.liveweb,liveweb,Live Web,0.3.0,Live Web
+2026-12-09T09:50:44.457Z,youtalok.freerouter,youtalok,FreeRouter — ИИ-помощник для кода,0.1.0,"Чат и агент для программирования в VS Code на бесплатных моделях через ваш сервер FreeRouter: правки файлов с diff, создание файлов, команды в терминале с подтверждением."
+2026-12-09T09:55:08.683Z,liamoco.agent-path,liamoco,Agent Path,0.1.0,Copy @file references with line ranges for AI coding agents.
+2026-12-09T10:00:40.017Z,factspan.mlops-copilot,factspan,Flux-Workbench,0.3.0,"Turns a data scientist's notebooks into a production-ready Vertex AI repo, with a human approving every step."
+2026-12-09T10:02:34.833Z,zintrust.zintrust-project-doctor,zintrust,ZinTrust Project Doctor,0.0.2,"Startup, config, package, and runtime diagnostics for ZinTrust projects."
+2026-12-09T10:02:37.85Z,zintrust.zintrust-routes-explorer,zintrust,ZinTrust Routes Explorer,0.0.2,"Route tree, route metadata, and source navigation tools for ZinTrust projects."
+2026-12-09T10:02:40.837Z,zintrust.zintrust-secrets-environment-manager,zintrust,ZinTrust Secrets + Environment Manager,0.0.2,"Environment, secret, and key management helpers for ZinTrust projects."
+2026-12-09T10:02:45.487Z,zintrust.zintrust-trace-runtime-debugger,zintrust,ZinTrust Trace + Runtime Debugger,0.0.2,"Trace, plugin, and runtime diagnostic tooling for ZinTrust projects."
+2026-12-09T10:02:48.637Z,zintrust.zintrust-upgrade-assistant,zintrust,ZinTrust Upgrade Assistant,0.0.2,"Upgrade planning, config drift detection, and migration guidance for ZinTrust projects."
+2026-12-09T10:02:51.963Z,zintrust.zintrust-workers-queue-console,zintrust,ZinTrust Workers + Queue Console,0.0.2,"Worker, queue, schedule, and recovery controls for ZinTrust projects."
