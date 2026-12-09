@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 05:20 UTC
+## Latest list — 2026-12-09 06:21 UTC
 
-New extensions published between 2026-12-09 03:20 UTC and 2026-12-09 05:20 UTC.
+New extensions published between 2026-12-09 04:21 UTC and 2026-12-09 06:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T05-20-18-673383Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T06-21-19-764243Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 04:13:24 | [JamesKinuthia.vela-multi-theme-extension](https://marketplace.visualstudio.com/items?itemName=JamesKinuthia.vela-multi-theme-extension) | Vela Themes & Material Icons | 1.0.0 | Eight original VS Code color themes and a handcrafted Material-inspired file ic… |
-| 2026-12-09 04:28:00 | [DanLambiase.qengine-copilot-provider](https://marketplace.visualstudio.com/items?itemName=DanLambiase.qengine-copilot-provider) | QEngine for Copilot Chat | 0.1.1 | Use QEngine models in VS Code Copilot Chat with streaming, agent tools and loca… |
-| 2026-12-09 05:05:14 | [namhyeonko.tag-ontology](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology) | Tag Ontology | 0.1.0 | Link your tags the way you link notes, with parents, children, and related tags… |
-| 2026-12-09 05:06:44 | [KiwiVX.kiwivx](https://marketplace.visualstudio.com/items?itemName=KiwiVX.kiwivx) | KiwiVX | 0.1.0 | KiwiVX AI code agent for VS Code — chat, explain and edit code without leaving… |
-| 2026-12-09 05:10:43 | [peakxelstudio.peakxel-studio-nextjs-seo](https://marketplace.visualstudio.com/items?itemName=peakxelstudio.peakxel-studio-nextjs-seo) | Peakxel Studio Next.js SEO Snippets | 1.0.0 | Production-ready Next.js App Router Metadata, Canonical, and JSON-LD Schema sni… |
+| 2026-12-09 05:14:51 | [mindbase.mindbase-vscode](https://marketplace.visualstudio.com/items?itemName=mindbase.mindbase-vscode) | MindBase Code | 1.3.12 | AI agent for VS Code powered by MindBase — reads, writes and edits files, runs… |
+| 2026-12-09 05:53:44 | [Picaloe.pica-dark-theme](https://marketplace.visualstudio.com/items?itemName=Picaloe.pica-dark-theme) | Pica Dark Theme | 1.0.0 | Pica's personal dark theme for VS Code — a fork of GitHub Dark with tuned foreg… |
+| 2026-12-09 06:02:53 | [gmm.gmm-varnish-vscode](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-varnish-vscode) | VCL Config | 0.1.0 | Varnish VCL 4.0/4.1 and Vinyl Cache 9.0 language support with diagnostics, comp… |
 
 ## Data source
 
