@@ -12,30 +12,32 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 10:20 UTC
+## Latest list — 2026-12-09 11:20 UTC
 
-New extensions published between 2026-12-09 08:20 UTC and 2026-12-09 10:20 UTC.
+New extensions published between 2026-12-09 09:20 UTC and 2026-12-09 11:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T10-20-18-779479Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T11-20-50-759525Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 09:16:05 | [rafseggom.flag-matrix](https://marketplace.visualstudio.com/items?itemName=rafseggom.flag-matrix) | Flag Matrix | 0.1.2 | Local feature flag explorer: view, toggle and audit the flags that live in your… |
-| 2026-12-09 09:16:17 | [LakesideDigital.redis-client](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.redis-client) | Redis Client & Explorer: Key Browser, G… | 1.0.0 | Redis client and GUI for VS Code: connect by URL with password, ACL user and TL… |
-| 2026-12-09 09:19:08 | [np3.shiftover](https://marketplace.visualstudio.com/items?itemName=np3.shiftover) | Shiftover: Account Switcher for Claude… | 0.5.2 | Switch between your Claude Code accounts in one click. Never sends anything ove… |
-| 2026-12-09 09:26:11 | [monte3l.m3l-dev](https://marketplace.visualstudio.com/items?itemName=monte3l.m3l-dev) | M3L Dev | 1.2.2 | The VS Code extensions every monte3l project recommends, installed together. |
-| 2026-12-09 09:26:13 | [monte3l.m3l-dev-doctor](https://marketplace.visualstudio.com/items?itemName=monte3l.m3l-dev-doctor) | M3L Dev Doctor | 1.2.2 | Checks this machine against a monte3l repository's toolchain and editor baselin… |
-| 2026-12-09 09:35:15 | [LakesideDigital.elasticsearch-opensearch-client](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.elasticsearch-opensearch-client) | Elasticsearch & OpenSearch Client: Quer… | 1.0.0 | Elasticsearch and OpenSearch client for VS Code: run Kibana Dev Tools style que… |
-| 2026-12-09 09:42:56 | [liveweb.liveweb](https://marketplace.visualstudio.com/items?itemName=liveweb.liveweb) | Live Web | 0.3.0 | Live Web |
-| 2026-12-09 09:50:44 | [youtalok.freerouter](https://marketplace.visualstudio.com/items?itemName=youtalok.freerouter) | FreeRouter — ИИ-помощник для кода | 0.1.0 | Чат и агент для программирования в VS Code на бесплатных моделях через ваш серв… |
-| 2026-12-09 09:55:08 | [liamoco.agent-path](https://marketplace.visualstudio.com/items?itemName=liamoco.agent-path) | Agent Path | 0.1.0 | Copy @file references with line ranges for AI coding agents. |
-| 2026-12-09 10:00:40 | [factspan.mlops-copilot](https://marketplace.visualstudio.com/items?itemName=factspan.mlops-copilot) | Flux-Workbench | 0.3.0 | Turns a data scientist's notebooks into a production-ready Vertex AI repo, with… |
-| 2026-12-09 10:02:34 | [zintrust.zintrust-project-doctor](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-project-doctor) | ZinTrust Project Doctor | 0.0.2 | Startup, config, package, and runtime diagnostics for ZinTrust projects. |
-| 2026-12-09 10:02:37 | [zintrust.zintrust-routes-explorer](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-routes-explorer) | ZinTrust Routes Explorer | 0.0.2 | Route tree, route metadata, and source navigation tools for ZinTrust projects. |
-| 2026-12-09 10:02:40 | [zintrust.zintrust-secrets-environment-manager](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-secrets-environment-manager) | ZinTrust Secrets + Environment Manager | 0.0.2 | Environment, secret, and key management helpers for ZinTrust projects. |
-| 2026-12-09 10:02:45 | [zintrust.zintrust-trace-runtime-debugger](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-trace-runtime-debugger) | ZinTrust Trace + Runtime Debugger | 0.0.2 | Trace, plugin, and runtime diagnostic tooling for ZinTrust projects. |
-| 2026-12-09 10:02:48 | [zintrust.zintrust-upgrade-assistant](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-upgrade-assistant) | ZinTrust Upgrade Assistant | 0.0.2 | Upgrade planning, config drift detection, and migration guidance for ZinTrust p… |
-| 2026-12-09 10:02:51 | [zintrust.zintrust-workers-queue-console](https://marketplace.visualstudio.com/items?itemName=zintrust.zintrust-workers-queue-console) | ZinTrust Workers + Queue Console | 0.0.2 | Worker, queue, schedule, and recovery controls for ZinTrust projects. |
+| 2026-12-09 10:23:00 | [ShashidharYadala.mobile-automation-agent](https://marketplace.visualstudio.com/items?itemName=ShashidharYadala.mobile-automation-agent) | Mobile Automation Agent | 0.10.9 | Turns your existing test cases into Java + Appium mobile automation: understand… |
+| 2026-12-09 10:23:15 | [AbdelfatahAbuhelal.helal-adhkar](https://marketplace.visualstudio.com/items?itemName=AbdelfatahAbuhelal.helal-adhkar) | Adhkar by Helal | 2.3.0 | Receive a rotating selection of Quranic verses, duas, and adhkar while coding. |
+| 2026-12-09 10:24:08 | [Jamesliu.claude-subscription-usage](https://marketplace.visualstudio.com/items?itemName=Jamesliu.claude-subscription-usage) | Claude Usage (Jamesliu) | 0.1.2 | 在 VS Code 狀態列顯示 Claude Code 訂閱的 5 小時與 7 日額度（支援 statusLine 快照與 OAuth 即時查詢）。 |
+| 2026-12-09 10:32:34 | [ShukrulloNurmatov.ai-switch-status](https://marketplace.visualstudio.com/items?itemName=ShukrulloNurmatov.ai-switch-status) | AI Switch Status | 1.0.1 | Claude Code, Codex, Copilot and Cursor usage limits from the AI Switch app, in… |
+| 2026-12-09 10:36:36 | [Havishteja.codechatter](https://marketplace.visualstudio.com/items?itemName=Havishteja.codechatter) | CodeChatter | 0.1.0 | Code changes explained by their author: Copilot records plain-language notes wh… |
+| 2026-12-09 10:36:47 | [uipath.apps](https://marketplace.visualstudio.com/items?itemName=uipath.apps) | UiPath Apps | 1.0.0 | Build, preview and deploy UiPath Coded Apps in your IDE |
+| 2026-12-09 10:37:53 | [niubie.niubie-java-code-helper](https://marketplace.visualstudio.com/items?itemName=niubie.niubie-java-code-helper) | Maven Java Code Checker | 0.1.0 | Hỗ trợ rà soát và chỉnh sửa mã Java bằng các snippets tham khảo. |
+| 2026-12-09 10:43:34 | [AlphaSystemBR.shellmark](https://marketplace.visualstudio.com/items?itemName=AlphaSystemBR.shellmark) | Shellmark | 0.4.0 | Save shell commands, run them from the editor or from any folder, and run them… |
+| 2026-12-09 10:49:58 | [SunMengStudio.tokencosts-ai-pricing](https://marketplace.visualstudio.com/items?itemName=SunMengStudio.tokencosts-ai-pricing) | TokenCosts AI Pricing | 0.1.0 | Look up two direct OpenAI model prices and estimate token costs offline. |
+| 2026-12-09 10:50:06 | [arink-neko.markdown-minimap-editor](https://marketplace.visualstudio.com/items?itemName=arink-neko.markdown-minimap-editor) | MD Minimap | 1.0.1 | A clean native-styled Markdown editor with a resizable floating scaled-page min… |
+| 2026-12-09 10:53:42 | [noe132.vscode-custom-command](https://marketplace.visualstudio.com/items?itemName=noe132.vscode-custom-command) | Toggle Git Diff | 0.0.1 | Switch between the active file and its Git diff with a single command. |
+| 2026-12-09 10:57:47 | [bmhive.bmhive](https://marketplace.visualstudio.com/items?itemName=bmhive.bmhive) | BMHive IDE | 0.0.1 | Agentic IDE powered by Python backend |
+| 2026-12-09 11:00:37 | [kya-dev.boss-key](https://marketplace.visualstudio.com/items?itemName=kya-dev.boss-key) | Boss Key | 0.2.0 | Une touche qui cache vos extensions de détente (jeux, chat, Codagotchi ou n'imp… |
+| 2026-12-09 11:00:56 | [kya-dev.codagotchi](https://marketplace.visualstudio.com/items?itemName=kya-dev.codagotchi) | Codagotchi | 0.2.0 | Un tamagotchi qui vit de votre code : vos lignes le nourrissent, vos erreurs le… |
+| 2026-12-09 11:02:09 | [delnegend.polycarbonchat](https://marketplace.visualstudio.com/items?itemName=delnegend.polycarbonchat) | PolycarbonChat | 0.1.0 | A clean, fast chat client for any Agent Client Protocol (ACP) coding agent, ins… |
+| 2026-12-09 11:02:11 | [delnegend.polycarbonchat-companion](https://marketplace.visualstudio.com/items?itemName=delnegend.polycarbonchat-companion) | PolycarbonChat Companion | 0.1.0 | Plays PolycarbonChat's notification sounds, shows its desktop notifications, an… |
+| 2026-12-09 11:02:26 | [PythonArabic.arab-lang-pythonarabic](https://marketplace.visualstudio.com/items?itemName=PythonArabic.arab-lang-pythonarabic) | عرب • ARAB Programming Language | 1.1.4 | عرب ARAB — اكتب بالعربية، شغّل في الطرفية، وحلّل النصوص والبيانات محلياً مع الف… |
+| 2026-12-09 11:05:32 | [HarryTech.harrytech-ai](https://marketplace.visualstudio.com/items?itemName=HarryTech.harrytech-ai) | HarryTech AI Assistant by Harrison | 1.0.0 | An AI-powered coding assistant that explains code, helps debug errors, and impr… |
 
 ## Data source
 

@@ -1,0 +1,19 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T10:23:00.28Z,ShashidharYadala.mobile-automation-agent,ShashidharYadala,Mobile Automation Agent,0.10.9,"Turns your existing test cases into Java + Appium mobile automation: understands your current framework, finds screen elements, generates scripts, runs them. Uses your existing GitHub Copilot."
+2026-12-09T10:23:15.91Z,AbdelfatahAbuhelal.helal-adhkar,AbdelfatahAbuhelal,Adhkar by Helal,2.3.0,"Receive a rotating selection of Quranic verses, duas, and adhkar while coding."
+2026-12-09T10:24:08.97Z,Jamesliu.claude-subscription-usage,Jamesliu,Claude Usage (Jamesliu),0.1.2,在 VS Code 狀態列顯示 Claude Code 訂閱的 5 小時與 7 日額度（支援 statusLine 快照與 OAuth 即時查詢）。
+2026-12-09T10:32:34.843Z,ShukrulloNurmatov.ai-switch-status,ShukrulloNurmatov,AI Switch Status,1.0.1,"Claude Code, Codex, Copilot and Cursor usage limits from the AI Switch app, in the VS Code status bar."
+2026-12-09T10:36:36.68Z,Havishteja.codechatter,Havishteja,CodeChatter,0.1.0,"Code changes explained by their author: Copilot records plain-language notes while it writes the code, and reviewers read them next to the diff."
+2026-12-09T10:36:47.133Z,uipath.apps,uipath,UiPath Apps,1.0.0,"Build, preview and deploy UiPath Coded Apps in your IDE"
+2026-12-09T10:37:53.08Z,niubie.niubie-java-code-helper,niubie,Maven Java Code Checker,0.1.0,Hỗ trợ rà soát và chỉnh sửa mã Java bằng các snippets tham khảo.
+2026-12-09T10:43:34.473Z,AlphaSystemBR.shellmark,AlphaSystemBR,Shellmark,0.4.0,"Save shell commands, run them from the editor or from any folder, and run them on a schedule."
+2026-12-09T10:49:58.61Z,SunMengStudio.tokencosts-ai-pricing,SunMengStudio,TokenCosts AI Pricing,0.1.0,Look up two direct OpenAI model prices and estimate token costs offline.
+2026-12-09T10:50:06.413Z,arink-neko.markdown-minimap-editor,arink-neko,MD Minimap,1.0.1,"A clean native-styled Markdown editor with a resizable floating scaled-page minimap, inline table editing, crisp dark Mermaid diagrams, and WPS-style word count."
+2026-12-09T10:53:42.297Z,noe132.vscode-custom-command,noe132,Toggle Git Diff,0.0.1,Switch between the active file and its Git diff with a single command.
+2026-12-09T10:57:47.047Z,bmhive.bmhive,bmhive,BMHive IDE,0.0.1,Agentic IDE powered by Python backend
+2026-12-09T11:00:37.523Z,kya-dev.boss-key,kya-dev,Boss Key,0.2.0,"Une touche qui cache vos extensions de détente (jeux, chat, Codagotchi ou n'importe quelle autre) et remet votre code au premier plan. Touche, noms et comportement personnalisables."
+2026-12-09T11:00:56.57Z,kya-dev.codagotchi,kya-dev,Codagotchi,0.2.0,"Un tamagotchi qui vit de votre code : vos lignes le nourrissent, vos erreurs le salissent, il réclame des pauses et évolue selon votre langage favori."
+2026-12-09T11:02:09.537Z,delnegend.polycarbonchat,delnegend,PolycarbonChat,0.1.0,"A clean, fast chat client for any Agent Client Protocol (ACP) coding agent, inside VS Code."
+2026-12-09T11:02:11.503Z,delnegend.polycarbonchat-companion,delnegend,PolycarbonChat Companion,0.1.0,"Plays PolycarbonChat's notification sounds, shows its desktop notifications, and drives VS Code's integrated browser for its agents, on your own computer when you use PolycarbonChat over Remote SSH, in a dev container or in WSL."
+2026-12-09T11:02:26.7Z,PythonArabic.arab-lang-pythonarabic,PythonArabic,عرب • ARAB Programming Language,1.1.4,عرب ARAB — اكتب بالعربية، شغّل في الطرفية، وحلّل النصوص والبيانات محلياً مع الفاروق. إصدار معاينة يعتمد على CPython.
+2026-12-09T11:05:32.83Z,HarryTech.harrytech-ai,HarryTech,HarryTech AI Assistant by Harrison,1.0.0,"An AI-powered coding assistant that explains code, helps debug errors, and improves developer productivity directly inside VS Code."
