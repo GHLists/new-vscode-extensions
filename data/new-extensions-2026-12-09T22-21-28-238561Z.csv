@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T21:18:56.093Z,FinkyAgents.finkydeck,FinkyAgents,FinkyDeck,0.3.0,"Queue Claude Code tasks across repositories, review changes with Codex, and decide what ships from VS Code."
+2026-12-09T21:21:56.657Z,MohammadAsadi.link-to-server,MohammadAsadi,LinkToServer,0.9.0,"SSH terminal, SFTP, Smart Sync, server monitoring, Docker, logs, deployments and backups — direct from VS Code to your servers. No account needed."
+2026-12-09T21:31:40.407Z,BROKEN-codedev.kubectl-namespace-health,BROKEN-codedev,Kubernetes Namespace Health,0.1.1,"Summarize pod readiness, restarts and warnings from a Kubernetes namespace or a demo snapshot."
+2026-12-09T21:49:15.833Z,jlj-lab.shipfuse,jlj-lab,"JLJ ShipFuse — AI Security, Supabase RLS, Stripe & Bill-Shock Guard",0.1.0,"Pre-Launch Circuit Breaker for Cursor, Windsurf, Antigravity & VS Code. Catch Supabase RLS leaks, Stripe webhook flaws, exposed secrets & runaway OpenAI/Anthropic bill-shock offline with zero telemetry."
+2026-12-09T22:08:55.12Z,aaishika.possumden,aaishika,Dave the Possum,0.4.3,"An 8-bit editor pet who hisses at broken builds, eats retired TODOs, and shows how much quota your coding agent has left."
+2026-12-09T22:14:09.127Z,ammmae0x.asyncvet,ammmae0x,AsyncVet — Async Python Static Analyzer & Call Graph,0.5.0,"Zero-dependency inter-procedural async Python static analysis, blocking call-graph visualization, inlay hints, rule explanations, and safe auto-fixes powered by asyncvet."
