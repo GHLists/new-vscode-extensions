@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T08:13:28.097Z,mdadnanengg.notoak,mdadnanengg,Notoak,0.1.0,"Notes beside your work, as plain text files you own."
+2026-12-09T08:24:34.05Z,ashishakkumar.claude-session-calendar,ashishakkumar,Claude Session Calendar,0.1.1,"Calendar view of Claude Code sessions (VS Code and CLI) with per-day drill-down, Tokens consumed and estimated cost."
+2026-12-09T08:38:07.08Z,fhrzn.pdfannot,fhrzn,pdfannot,0.1.1,"Annotate academic PDFs in VS Code, together with an AI assistant. Highlights and notes are saved as standard PDF annotations."
+2026-12-09T08:52:00.17Z,LakesideDigital.nginx-conf-tools,LakesideDigital,"NGINX Config: Lint, Format, Hover Docs & Route Tester",1.0.0,"nginx.conf language support: syntax highlighting, safe formatter, linter (missing semicolons, wrong context, unknown directives), hover docs for 840+ directives, completion, snippets, outline. Pro: location route tester, security checks, include-aware linting."
+2026-12-09T08:59:02.65Z,frama21.tmux-workspace,frama21,tmux Workspace,1.0.0,"Manage tmux sessions and windows from the VS Code sidebar, each window in its own terminal"
+2026-12-09T09:06:44.963Z,alnlabs.cursor-account-switcher-usage,alnlabs,Cursor Account Switcher and Usage,1.0.0,"Save your own Cursor logins, switch between them, and see each plan period, usage, and models in one tab."
+2026-12-09T09:09:31.107Z,nathan-0910.ftl-dev-freemarker,nathan-0910,ftl-dev (freemarker),2.2.4,"Editor tools for Apache FreeMarker templates in Visual Studio Code. While you type, ftl-dev can insert closing tags and adjust indentation."
