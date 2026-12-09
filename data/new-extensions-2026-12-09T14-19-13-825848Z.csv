@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T13:14:25.723Z,commentkit.commentkit,commentkit,CommentKit,0.1.0,"Consistent, signed, and fast code comments with smart function suggestions."
+2026-12-09T13:28:54.83Z,SridharNathani.file-watch,SridharNathani,File Watch,1.1.9,"Watches a day's jobs and their files from a VS Code tab: import the rows from any sheet, choose the columns its scanners read and fill, and it looks for each row's inbound and outbound files around its time, asks your database for its status, colours the late and failed ones, and keeps a history wit"
+2026-12-09T13:34:20.26Z,jasperrosales.tether-web-ai,jasperrosales,Tether: Free Web AI Agent for VS Code,0.1.2,"Turn a free ChatGPT, Claude or Gemini chat into a coding agent for your workspace. It reads, edits and runs commands while you approve every change in a diff."
+2026-12-09T13:36:47.593Z,an-dev.an-tfs-lens,an-dev,AN-TFS Lens — Annotation Node for TFS,1.0.0,"Supercharge TFS & TFVC in VS Code and Antigravity — inline line blame, rich changeset hovers, file history, CodeLens, and side-by-side revision diffs."
+2026-12-09T13:42:50.827Z,livdroid.solid-codex,livdroid,Code Design Review,0.11.3,"Review the active file for design principles, contracts, lifecycle, testability, API clarity and CRAP change risk."
+2026-12-09T13:42:58.753Z,livdroid.swiftui-codex,livdroid,SwiftUI Review,0.3.2,"Review SwiftUI view design, state, accessibility and performance with Instruments profiling suggestions."
+2026-12-09T13:43:16.303Z,davtax.svg-backdrop,davtax,SVG Backdrop – Preview SVGs on Any Background,0.0.1,"Preview SVG files with a switchable background (checker, light, dark or custom), zoom and a crosshair, without opening the source."
+2026-12-09T13:43:45.977Z,livdroid.architecture-codex,livdroid,Architecture Review,0.5.2,Review a folder recursively for dependencies and design principles.
+2026-12-09T13:43:51.3Z,livdroid.flutter-ui-codex,livdroid,Flutter Widget Review,0.6.2,"Review Flutter widget design, lifecycle, Dart idioms and performance opportunities."
+2026-12-09T13:44:54.177Z,fairyan.splash-vscode,fairyan,Splash for VSCode,0.8.0,Connect VS Code Chat to a local splash model server.
+2026-12-09T13:55:52.327Z,SDasaka.storymint,SDasaka,StoryMint — AI User Story & QA Co-Pilot,0.1.0,"Turn rough requirements, Word specs, Excel sheets, screenshots and Figma frames into bilingual (English → Japanese) User Stories, Acceptance Criteria and Test Cases — then publish to Azure DevOps or Jira, or export to PDF and Markdown."
+2026-12-09T13:59:54.937Z,AndrewNageh.readwell,AndrewNageh,Readwell,0.2.1,"Read your project's docs the way they're meant to be read: Markdown, Mermaid diagrams, PDFs and CSV tables in one searchable sidebar, previewed by default."
+2026-12-09T14:03:03.917Z,mahyar-moghadam.json-scope,mahyar-moghadam,JSON Scope - Fast JSON & JSONL Viewer,0.1.0,Open large JSON and JSONL files in a fast tree and table view with search and JSONPath.
+2026-12-09T14:03:30.833Z,rufp.rufp-plugin,rufp,RUFP — AI-кодинг агент,1.0.0,"AI-кодинг агент класса Claude Code и Codex в VS Code. Опишите задачу: RUFP спланирует, напишет код и соберёт рабочий результат."
+2026-12-09T14:10:50.907Z,lazerg.vscode-dark-purple-theme,lazerg,Dark Purple Revived,1.0.0,"A dark theme in purple tones, kept up to date for current Visual Studio Code."
+2026-12-09T14:11:21.737Z,kem-a.theme-catalina-classic,kem-a,Catalina Classic: macOS Theme,1.0.0,"Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina's system palette."

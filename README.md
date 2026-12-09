@@ -12,21 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 13:18 UTC
+## Latest list — 2026-12-09 14:19 UTC
 
-New extensions published between 2026-12-09 11:18 UTC and 2026-12-09 13:18 UTC.
+New extensions published between 2026-12-09 12:19 UTC and 2026-12-09 14:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T13-18-56-177147Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T14-19-13-825848Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 12:15:07 | [taskade.taskade](https://marketplace.visualstudio.com/items?itemName=taskade.taskade) | Taskade | 0.1.0 | Add the hosted Taskade MCP server, create Taskade tasks from selected text, and… |
-| 2026-12-09 12:17:59 | [AllenSu0808.ai-cli-usage-status-bar](https://marketplace.visualstudio.com/items?itemName=AllenSu0808.ai-cli-usage-status-bar) | AI CLI Usage Status Bar | 0.1.4 | 在狀態列顯示 Claude Code、Codex CLI 與 Antigravity CLI 的 5 小時用量與重置倒數 |
-| 2026-12-09 12:19:12 | [MariuszCzyrnek.wincc-classic-import](https://marketplace.visualstudio.com/items?itemName=MariuszCzyrnek.wincc-classic-import) | CMsoft Import for WinCC classic | 1.3.0 | Import, edit, export and compile SIMATIC WinCC V8.1 (classic) projects - screen… |
-| 2026-12-09 12:30:59 | [farcall.farcall](https://marketplace.visualstudio.com/items?itemName=farcall.farcall) | Farcall: continue on your phone | 0.1.0 | Keep your editor and your agent. Send the Claude Code or Codex chat you are in… |
-| 2026-12-09 12:36:58 | [toshinamura.alltokens-copilot-provider](https://marketplace.visualstudio.com/items?itemName=toshinamura.alltokens-copilot-provider) | AllTokens Copilot Provider | 0.4.0 | OpenAI-compatible language model provider for AllTokens: add models from the ca… |
-| 2026-12-09 12:59:44 | [DeepakGandhi.avengers-assemble-themes](https://marketplace.visualstudio.com/items?itemName=DeepakGandhi.avengers-assemble-themes) | Avengers Assemble — Hero Themes | 1.2.0 | 18 superhero colour themes in one pack — Spider-Man, Iron Man, Hulk, Thor, Capt… |
-| 2026-12-09 13:04:47 | [7e3677d5-e3f8-4576-8d09-fa629a02ce92.my-first-extention](https://marketplace.visualstudio.com/items?itemName=7e3677d5-e3f8-4576-8d09-fa629a02ce92.my-first-extention) | my name is pedram | 0.0.1 | Adds a greeting command to VS Code. |
+| 2026-12-09 13:14:25 | [commentkit.commentkit](https://marketplace.visualstudio.com/items?itemName=commentkit.commentkit) | CommentKit | 0.1.0 | Consistent, signed, and fast code comments with smart function suggestions. |
+| 2026-12-09 13:28:54 | [SridharNathani.file-watch](https://marketplace.visualstudio.com/items?itemName=SridharNathani.file-watch) | File Watch | 1.1.9 | Watches a day's jobs and their files from a VS Code tab: import the rows from a… |
+| 2026-12-09 13:34:20 | [jasperrosales.tether-web-ai](https://marketplace.visualstudio.com/items?itemName=jasperrosales.tether-web-ai) | Tether: Free Web AI Agent for VS Code | 0.1.2 | Turn a free ChatGPT, Claude or Gemini chat into a coding agent for your workspa… |
+| 2026-12-09 13:36:47 | [an-dev.an-tfs-lens](https://marketplace.visualstudio.com/items?itemName=an-dev.an-tfs-lens) | AN-TFS Lens — Annotation Node for TFS | 1.0.0 | Supercharge TFS & TFVC in VS Code and Antigravity — inline line blame, rich cha… |
+| 2026-12-09 13:42:50 | [livdroid.solid-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.solid-codex) | Code Design Review | 0.11.3 | Review the active file for design principles, contracts, lifecycle, testability… |
+| 2026-12-09 13:42:58 | [livdroid.swiftui-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.swiftui-codex) | SwiftUI Review | 0.3.2 | Review SwiftUI view design, state, accessibility and performance with Instrumen… |
+| 2026-12-09 13:43:16 | [davtax.svg-backdrop](https://marketplace.visualstudio.com/items?itemName=davtax.svg-backdrop) | SVG Backdrop – Preview SVGs on Any Back… | 0.0.1 | Preview SVG files with a switchable background (checker, light, dark or custom)… |
+| 2026-12-09 13:43:45 | [livdroid.architecture-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.architecture-codex) | Architecture Review | 0.5.2 | Review a folder recursively for dependencies and design principles. |
+| 2026-12-09 13:43:51 | [livdroid.flutter-ui-codex](https://marketplace.visualstudio.com/items?itemName=livdroid.flutter-ui-codex) | Flutter Widget Review | 0.6.2 | Review Flutter widget design, lifecycle, Dart idioms and performance opportunit… |
+| 2026-12-09 13:44:54 | [fairyan.splash-vscode](https://marketplace.visualstudio.com/items?itemName=fairyan.splash-vscode) | Splash for VSCode | 0.8.0 | Connect VS Code Chat to a local splash model server. |
+| 2026-12-09 13:55:52 | [SDasaka.storymint](https://marketplace.visualstudio.com/items?itemName=SDasaka.storymint) | StoryMint — AI User Story & QA Co-Pilot | 0.1.0 | Turn rough requirements, Word specs, Excel sheets, screenshots and Figma frames… |
+| 2026-12-09 13:59:54 | [AndrewNageh.readwell](https://marketplace.visualstudio.com/items?itemName=AndrewNageh.readwell) | Readwell | 0.2.1 | Read your project's docs the way they're meant to be read: Markdown, Mermaid di… |
+| 2026-12-09 14:03:03 | [mahyar-moghadam.json-scope](https://marketplace.visualstudio.com/items?itemName=mahyar-moghadam.json-scope) | JSON Scope - Fast JSON & JSONL Viewer | 0.1.0 | Open large JSON and JSONL files in a fast tree and table view with search and J… |
+| 2026-12-09 14:03:30 | [rufp.rufp-plugin](https://marketplace.visualstudio.com/items?itemName=rufp.rufp-plugin) | RUFP — AI-кодинг агент | 1.0.0 | AI-кодинг агент класса Claude Code и Codex в VS Code. Опишите задачу: RUFP спла… |
+| 2026-12-09 14:10:50 | [lazerg.vscode-dark-purple-theme](https://marketplace.visualstudio.com/items?itemName=lazerg.vscode-dark-purple-theme) | Dark Purple Revived | 1.0.0 | A dark theme in purple tones, kept up to date for current Visual Studio Code. |
+| 2026-12-09 14:11:21 | [kem-a.theme-catalina-classic](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic) | Catalina Classic: macOS Theme | 1.0.0 | Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina… |
 
 ## Data source
 
