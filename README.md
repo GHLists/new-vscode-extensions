@@ -12,19 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 07:19 UTC
+## Latest list — 2026-12-09 08:20 UTC
 
-New extensions published between 2026-12-09 05:19 UTC and 2026-12-09 07:19 UTC.
+New extensions published between 2026-12-09 06:20 UTC and 2026-12-09 08:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T07-19-59-705319Z.csv)
+[Full CSV](data/new-extensions-2026-12-09T08-20-41-331861Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 06:22:36 | [rmulukuntla.xencode](https://marketplace.visualstudio.com/items?itemName=rmulukuntla.xencode) | XenCode | 0.1.0 | Local AI coding assistant: chat, explain, review and fix code with your own Xen… |
-| 2026-12-09 06:27:18 | [rachnalabs.branch-navigator](https://marketplace.visualstudio.com/items?itemName=rachnalabs.branch-navigator) | Branch Navigator | 0.5.4 | The Android Studio branches popup and Branches pane, for VS Code, across every… |
-| 2026-12-09 06:48:32 | [LakesideDigital.gcode-toolpath-viewer](https://marketplace.visualstudio.com/items?itemName=LakesideDigital.gcode-toolpath-viewer) | G-Code Viewer & Editor: 3D Toolpath, CN… | 1.0.0 | G-code viewer and editor for CNC and 3D printers: syntax highlighting, G/M code… |
-| 2026-12-09 07:06:00 | [mnswba.urdt-pd](https://marketplace.visualstudio.com/items?itemName=mnswba.urdt-pd) | URDT-PD | 0.3.0 | United Research Design Team · Product Development: 8 named veteran engineers (R… |
-| 2026-12-09 07:14:34 | [damaohub.selection-reference-terminal](https://marketplace.visualstudio.com/items?itemName=damaohub.selection-reference-terminal) | Selection Reference to Terminal | 0.1.2 | Send the active editor selection's file and line reference to a VS Code integra… |
+| 2026-12-09 07:22:38 | [Bharani-Dev.bhtype](https://marketplace.visualstudio.com/items?itemName=Bharani-Dev.bhtype) | BHType | 0.1.0 | Type code from your own project while Claude Code works on your task. |
+| 2026-12-09 07:24:41 | [zhanglucas.etf-watch](https://marketplace.visualstudio.com/items?itemName=zhanglucas.etf-watch) | ETF 自选行情 | 0.1.0 | 在 VS Code 侧边栏实时查看自选 ETF / 股票行情，数据来自东方财富公开接口 |
+| 2026-12-09 07:43:33 | [ritrix.ritrix-kt](https://marketplace.visualstudio.com/items?itemName=ritrix.ritrix-kt) | KT — Knowledge Transfer Docs | 0.2.0 | Auto-written, code-verified knowledge-transfer docs for every merged PR. Search… |
+| 2026-12-09 07:54:19 | [KhalidShabbir.nova-themes](https://marketplace.visualstudio.com/items?itemName=KhalidShabbir.nova-themes) | Nova Neon Theme | 1.0.0 | A warm, vivid dark color theme for VS Code with six variants. |
+| 2026-12-09 07:59:12 | [hasbati.hasbati-hijri-date](https://marketplace.visualstudio.com/items?itemName=hasbati.hasbati-hijri-date) | Hasbati Hijri Date — التاريخ الهجري | 1.0.0 | Hijri (Islamic) date in VS Code: Umm al-Qura date in the status bar, insert it… |
+| 2026-12-09 08:01:14 | [arc-studio.arc-studio-theme](https://marketplace.visualstudio.com/items?itemName=arc-studio.arc-studio-theme) | ARC Studio Theme | 0.1.0 | Warm, calm light and dark themes from the ARC identity. Cream paper, ink type,… |
+| 2026-12-09 08:06:54 | [RadwanAlmsora.cloudflare-tools](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.cloudflare-tools) | Cloudflare Tools | 0.1.0 | Manage Cloudflare DNS, SSL/TLS, cache, Workers, Pages, KV, D1 and R2 — and depl… |
+| 2026-12-09 08:07:13 | [kartlani.moshia](https://marketplace.visualstudio.com/items?itemName=kartlani.moshia) | Moshia | 0.1.1 | Language support for Moshia themes. |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T07:22:38.593Z,Bharani-Dev.bhtype,Bharani-Dev,BHType,0.1.0,Type code from your own project while Claude Code works on your task.
+2026-12-09T07:24:41.287Z,zhanglucas.etf-watch,zhanglucas,ETF 自选行情,0.1.0,在 VS Code 侧边栏实时查看自选 ETF / 股票行情，数据来自东方财富公开接口
+2026-12-09T07:43:33.63Z,ritrix.ritrix-kt,ritrix,KT — Knowledge Transfer Docs,0.2.0,"Auto-written, code-verified knowledge-transfer docs for every merged PR. Search them in plain English, jump to the exact code, mirror to Notion."
+2026-12-09T07:54:19.507Z,KhalidShabbir.nova-themes,KhalidShabbir,Nova Neon Theme,1.0.0,"A warm, vivid dark color theme for VS Code with six variants."
+2026-12-09T07:59:12.13Z,hasbati.hasbati-hijri-date,hasbati,Hasbati Hijri Date — التاريخ الهجري,1.0.0,"Hijri (Islamic) date in VS Code: Umm al-Qura date in the status bar, insert it in 6 formats, convert Gregorian ⇄ Hijri on selection or hover. التاريخ الهجري وتحويل التاريخ داخل المحرر."
+2026-12-09T08:01:14.22Z,arc-studio.arc-studio-theme,arc-studio,ARC Studio Theme,0.1.0,"Warm, calm light and dark themes from the ARC identity. Cream paper, ink type, one vermilion accent."
+2026-12-09T08:06:54.523Z,RadwanAlmsora.cloudflare-tools,RadwanAlmsora,Cloudflare Tools,0.1.0,"Manage Cloudflare DNS, SSL/TLS, cache, Workers, Pages, KV, D1 and R2 — and deploy with Wrangler — without leaving VS Code. (Unofficial)"
+2026-12-09T08:07:13.72Z,kartlani.moshia,kartlani,Moshia,0.1.1,Language support for Moshia themes.
