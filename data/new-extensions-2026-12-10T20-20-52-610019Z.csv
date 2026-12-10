@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T19:14:11.75Z,anicke.jj-vscode,anicke,Jujutsu (jj) Source Control,0.1.0,Source control support for the Jujutsu (jj) version control system.
+2026-12-10T19:22:47.193Z,Olevenbaum.gcode-companion,Olevenbaum,G-Code Companion,1.0.0,"G-Code language support for CNC milling, turning and 3D printing: syntax highlighting, autocomplete, hover docs and a machine-aware code dictionary"
+2026-12-10T19:27:59.5Z,fleitao.tiap-code-tool,fleitao,TIAP-Code-Tool,0.1.1,"Offline SimaticML XML summarizer (03_XML_Summaries/), validator and normalizer (04_to_tia/) for TIA Portal projects, with optional Openness extractor integration."
+2026-12-10T19:34:03.66Z,jeking-illinois.illinois-splunk,jeking-illinois,Illinois Splunk,0.1.3,Illinois Splunk Cloud MCP server and Splunk agent skills for GitHub Copilot Chat.
+2026-12-10T19:40:26.343Z,REFATHHOSSAIN.xyrus-ai-studio,REFATHHOSSAIN,Xyrus AI Studio,1.0.3,"100% local, private AI codebase RAG assistant, editable Studio, inline single & multi-file diffs with auto syntax verification, Talk Mode, and live CPU/RAM/GPU telemetry powered by Ollama."
+2026-12-10T19:43:31.49Z,alireza-yaghouti.syncforge-remote-webelite,alireza-yaghouti,SyncForge Remote File Transfer,0.3.4,"A VS Code-native FTP, FTPS and SFTP profile manager with secure credentials and file transfers."
+2026-12-10T19:45:30.177Z,WispTooling.wisp-helm,WispTooling,Wisp Helm (Experimental),0.1.10,Wisp leader-key navigation for the VS Code Agents Window.
+2026-12-10T19:58:25.413Z,melvinquick.markdown-checklist-progress-bar,melvinquick,Markdown Checklist Progress Bar,0.1.0,Checklist progress bar for Markdown files.
