@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T06:20:46.487Z,siyuanwang.qoder-chat-history,siyuanwang,Qoder Chat History,1.3.11,"Browse, search, pin, and reopen local AI chat sessions in Qoder CN IDE. A left-side timeline next to the editor—private, offline, and easy to resume."
+2026-12-10T06:22:04.69Z,ker945.opencode-tui-helper,ker945,OpenCode TUI Helper,0.0.2,Send the selected code reference to the OpenCode TUI prompt in the integrated terminal.
+2026-12-10T06:22:08.083Z,git-trace.git-trace,git-trace,Git Trace,0.1.0,"A fast Git panel: a commit graph that stays quick on long histories, a branch tree, staging and committing, stashes, a worktree board, plus diff, blame and three-way merge tabs."
+2026-12-10T06:24:35.533Z,cavalcante-willian.inlinelens,cavalcante-willian,InlineLens,1.0.0,"Mostra erros, avisos e demais diagnósticos do editor na própria linha do código."
+2026-12-10T06:38:15.43Z,HanifAbdur.ambalang-javanese,HanifAbdur,Ambalang Javanese Language Support by HanifAbdur,0.1.27,"Smart Ambalang syntax, completion, diagnostics, and hover for VS Code"
+2026-12-10T06:45:55.697Z,sugiyamatadamasa.ai-review-deck,sugiyamatadamasa,AI Review Deck,0.5.0,"Card-based human review of AI-generated implementation, API flows and code changes in VS Code."
+2026-12-10T06:56:35.43Z,DSLab.lecture-control-tower-student,DSLab,Lecture Control Tower - Student,0.0.1,Lecture Control Tower 수강생용 VS Code 확장 프로그램
+2026-12-10T06:56:50.803Z,frolad.terminals-deck,frolad,Terminals Deck,0.0.2,"Every VS Code window and its terminals in one list in the side bar, on Windows and in WSL alike: show, rename or kill a terminal, or open one, in whichever window it is."
+2026-12-10T06:57:31.737Z,gotanel1.team-sftp,gotanel1,Team SFTP,0.1.0,SFTP upload/download for teams: detects conflicts before upload so nobody overwrites a teammate's work
+2026-12-10T07:00:15.797Z,hybridcloudworks.code-conductor-vscode,hybridcloudworks,Architect Code Conductor,0.2.0,VS Code cockpit for the cloud-architect-first Architect Code Conductor workflow.
+2026-12-10T07:11:37.86Z,smdsbz.herdr-core-sidebar,smdsbz,herdr-core sidebar,0.0.1,Pick a herdr-core terminal in the sidebar and enter it as a VS Code terminal.
+2026-12-10T07:13:11.407Z,inkmap.shipshield-vscode,inkmap,"Code Security, SAST & SBOM · ShipShield",0.1.0,"Pre-flight code security, redacted secret scanning, AI slopsquatting supply-chain gate, CWE SAST, and CycloneDX SBOM compliance across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity, 100% locally."

@@ -12,24 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 06:20 UTC
+## Latest list — 2026-12-10 07:19 UTC
 
-New extensions published between 2026-12-10 04:20 UTC and 2026-12-10 06:20 UTC.
+New extensions published between 2026-12-10 05:19 UTC and 2026-12-10 07:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T06-20-55-187972Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T07-19-51-654887Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 05:15:58 | [gdiaxhub.ollama-side](https://marketplace.visualstudio.com/items?itemName=gdiaxhub.ollama-side) | Ollama Side | 0.2.1 | 로컬 Ollama 모델(qwen3.6 등)로 코딩과 글쓰기를 돕는 사이드바 에이전트 — 파일 읽기·편집, 명령 실행, 권한 확인 |
-| 2026-12-10 05:17:17 | [csharp-runner.csharp-launch-settings](https://marketplace.visualstudio.com/items?itemName=csharp-runner.csharp-launch-settings) | C# Launch Settings | 0.4.1 | Run or debug C# and web launch profiles, and start a web dev server from the Co… |
-| 2026-12-10 05:17:22 | [harsh-patches.data-plotter](https://marketplace.visualstudio.com/items?itemName=harsh-patches.data-plotter) | Data Plotter | 0.4.0 | Open a CSV file as a plot: first column is X, the rest are Y. |
-| 2026-12-10 05:38:19 | [HanifAbdur.ambalang-language](https://marketplace.visualstudio.com/items?itemName=HanifAbdur.ambalang-language) | Ambalang Javanese Language Support | 0.1.27 | Smart Ambalang syntax, completion, diagnostics, and hover for VS Code |
-| 2026-12-10 05:48:16 | [KabiRajBhatt.modelling-computation](https://marketplace.visualstudio.com/items?itemName=KabiRajBhatt.modelling-computation) | Modelling Computation Visualizer | 1.0.0 | Interactive grammars, derivation trees, finite-state machines, Moore/Mealy mach… |
-| 2026-12-10 06:02:06 | [zetsuog.zetsu-java](https://marketplace.visualstudio.com/items?itemName=zetsuog.zetsu-java) | Zetsu Java | 1.0.1 | Mobile Computing practical notes |
-| 2026-12-10 06:02:20 | [jukki.stockpulse](https://marketplace.visualstudio.com/items?itemName=jukki.stockpulse) | StockPulse | 1.1.0 | 국장·미장 관심 종목을 그룹으로 묶어 보는 시세 확장 (K-Market Watch 포크) |
-| 2026-12-10 06:06:07 | [scope-sidebar-tools.scope-sidebar](https://marketplace.visualstudio.com/items?itemName=scope-sidebar-tools.scope-sidebar) | Scope Sidebar | 0.1.0 | Keep React state, refs, and variables in sight while editing JavaScript or Type… |
-| 2026-12-10 06:07:53 | [ZydenoStudio.spanlume](https://marketplace.visualstudio.com/items?itemName=ZydenoStudio.spanlume) | Spanlume — HAR Viewer, Analyzer & Compa… | 1.0.0 | HAR viewer and analyzer: open .har files on a timing waterfall, compare two run… |
-| 2026-12-10 06:09:32 | [zht.diff-tracker-zh](https://marketplace.visualstudio.com/items?itemName=zht.diff-tracker-zh) | 差异追踪 中文版（Diff Tracker CN） | 0.6.0 | 基于 DiffTracker（MIT）修改的中文版：自动记录、只显示外部写入（AI 改动）、全中文界面 |
+| 2026-12-10 06:20:46 | [siyuanwang.qoder-chat-history](https://marketplace.visualstudio.com/items?itemName=siyuanwang.qoder-chat-history) | Qoder Chat History | 1.3.11 | Browse, search, pin, and reopen local AI chat sessions in Qoder CN IDE. A left-… |
+| 2026-12-10 06:22:04 | [ker945.opencode-tui-helper](https://marketplace.visualstudio.com/items?itemName=ker945.opencode-tui-helper) | OpenCode TUI Helper | 0.0.2 | Send the selected code reference to the OpenCode TUI prompt in the integrated t… |
+| 2026-12-10 06:22:08 | [git-trace.git-trace](https://marketplace.visualstudio.com/items?itemName=git-trace.git-trace) | Git Trace | 0.1.0 | A fast Git panel: a commit graph that stays quick on long histories, a branch t… |
+| 2026-12-10 06:24:35 | [cavalcante-willian.inlinelens](https://marketplace.visualstudio.com/items?itemName=cavalcante-willian.inlinelens) | InlineLens | 1.0.0 | Mostra erros, avisos e demais diagnósticos do editor na própria linha do código. |
+| 2026-12-10 06:38:15 | [HanifAbdur.ambalang-javanese](https://marketplace.visualstudio.com/items?itemName=HanifAbdur.ambalang-javanese) | Ambalang Javanese Language Support by H… | 0.1.27 | Smart Ambalang syntax, completion, diagnostics, and hover for VS Code |
+| 2026-12-10 06:45:55 | [sugiyamatadamasa.ai-review-deck](https://marketplace.visualstudio.com/items?itemName=sugiyamatadamasa.ai-review-deck) | AI Review Deck | 0.5.0 | Card-based human review of AI-generated implementation, API flows and code chan… |
+| 2026-12-10 06:56:35 | [DSLab.lecture-control-tower-student](https://marketplace.visualstudio.com/items?itemName=DSLab.lecture-control-tower-student) | Lecture Control Tower - Student | 0.0.1 | Lecture Control Tower 수강생용 VS Code 확장 프로그램 |
+| 2026-12-10 06:56:50 | [frolad.terminals-deck](https://marketplace.visualstudio.com/items?itemName=frolad.terminals-deck) | Terminals Deck | 0.0.2 | Every VS Code window and its terminals in one list in the side bar, on Windows… |
+| 2026-12-10 06:57:31 | [gotanel1.team-sftp](https://marketplace.visualstudio.com/items?itemName=gotanel1.team-sftp) | Team SFTP | 0.1.0 | SFTP upload/download for teams: detects conflicts before upload so nobody overw… |
+| 2026-12-10 07:00:15 | [hybridcloudworks.code-conductor-vscode](https://marketplace.visualstudio.com/items?itemName=hybridcloudworks.code-conductor-vscode) | Architect Code Conductor | 0.2.0 | VS Code cockpit for the cloud-architect-first Architect Code Conductor workflow. |
+| 2026-12-10 07:11:37 | [smdsbz.herdr-core-sidebar](https://marketplace.visualstudio.com/items?itemName=smdsbz.herdr-core-sidebar) | herdr-core sidebar | 0.0.1 | Pick a herdr-core terminal in the sidebar and enter it as a VS Code terminal. |
+| 2026-12-10 07:13:11 | [inkmap.shipshield-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.shipshield-vscode) | Code Security, SAST & SBOM · ShipShield | 0.1.0 | Pre-flight code security, redacted secret scanning, AI slopsquatting supply-cha… |
 
 ## Data source
 
