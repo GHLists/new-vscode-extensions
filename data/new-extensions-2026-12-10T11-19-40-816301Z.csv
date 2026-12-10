@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T10:17:44.903Z,jezmck.switch-editor-theme,jezmck,Switch Editor Theme,0.1.0,"Pick a theme for the editor, separate from the rest of VS Code."
+2026-12-10T10:21:17.72Z,Ayad.kaggle-remote-kernel,Ayad,Kaggle Remote Kernel,0.1.0,"Run local VS Code notebooks on Kaggle cloud kernels (CPU, GPU, TPU) with optional Remote-SSH access."
+2026-12-10T10:39:03.243Z,morijiu.muse-vscode-bridge,morijiu,Muse Bridge for VS Code,0.6.0,"Let your Muse personal assistant work inside your local VS Code workspace via a relay you control — read-only tools, plus file writes that you approve one by one in a local diff (off by default)."
+2026-12-10T10:40:37.4Z,IlyaMashkov.ppfd,IlyaMashkov,ppfd,0.1.0,"Syntax highlighting, errors as you type and completion for ppfd, the language for Dataverse solutions."
+2026-12-10T10:42:58.723Z,artemkolba321-spec.wwscript-language,artemkolba321-spec,WWScript,0.1.0,Language support for WWScript (.wws) files.
+2026-12-10T10:43:28.373Z,snipe.snipe-vscode,snipe,"snipe - Rules for AI Agents: Lint, Format, Spell",0.6.2,"snipe in the editor: diagnostics, quick fixes, fix-on-save and formatting for JS, TS, Python, JSON, YAML, TOML, Markdown, CSS, SCSS and HTML, from the project's own snipe."
+2026-12-10T10:44:26.773Z,RaianIbnFaiz.playcode,RaianIbnFaiz,playcode,0.0.1,"Remove extra spaces and blank lines, and stay focused with a timer."
+2026-12-10T10:47:22.823Z,lilinhuang.mauve-catalogue-theme,lilinhuang,Mauve Catalogue Theme,1.0.0,"Eight mauve colour cards as eight VS Code variants: Plum Sheet, Mauve Sample, Plum Prism, Mauve Spectrum, Mauve Swatch, Plum Atlas, Plum Studio and Mauve Sheet."
+2026-12-10T10:52:43.357Z,SentinAILab.sentincast-enterprise,SentinAILab,SentinCast-Enterprise,1.0.10,"Understand code, review security risks, write and run unit tests, and retain audit evidence directly in VS Code."
+2026-12-10T10:58:44.447Z,vedikaudgir.terminal-activity-recorder,vedikaudgir,Terminal Activity Recorder,0.0.1,"Approved-user terminal history recording, search, favorites, and command reuse."
+2026-12-10T11:07:57.457Z,Plagdoc.plagdoc-mcp,Plagdoc,PlagDoc MCP Server,1.0.0,Check text for plagiarism and AI-generated writing from GitHub Copilot Chat with your PlagDoc account.
+2026-12-10T11:12:00.96Z,lilinhuang.camellia-folio-theme,lilinhuang,Camellia & Folio Theme,1.0.0,"Eight rose and burgundy colour cards as eight VS Code variants: Ballet Slipper, Claret Note, Mulberry Ink, Rose Chorus, Camellia Note, Berry Valentine, Vintage Port and Burgundy File."
