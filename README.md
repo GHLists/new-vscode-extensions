@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 09:20 UTC
+## Latest list — 2026-12-10 10:18 UTC
 
-New extensions published between 2026-12-10 07:20 UTC and 2026-12-10 09:20 UTC.
+New extensions published between 2026-12-10 08:18 UTC and 2026-12-10 10:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T09-20-28-860628Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T10-18-52-410477Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 08:16:19 | [gext.shareer](https://marketplace.visualstudio.com/items?itemName=gext.shareer) | Shareer | 0.1.0 | Edit a file together, live, over your local network. |
-| 2026-12-10 08:28:21 | [lenik.vibe-themes-vscode](https://marketplace.visualstudio.com/items?itemName=lenik.vibe-themes-vscode) | Vibe Themes | 1.0.15 | VS Code color themes in three groups: Persona, Vibe (atmosphere), and Country (… |
-| 2026-12-10 08:52:53 | [chaliidesigns.chalii-themes](https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes) | Chalii Themes | 1.1.0 | Premium light and dark themes for VS Code with warm orange accents and excellen… |
-| 2026-12-10 08:53:15 | [chaliidesigns.chalii-icons](https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons) | Chalii Icons | 1.2.1 | Multi-style icon themes for VS Code by Makinda Jackson. File icons + product ic… |
-| 2026-12-10 08:55:25 | [ashishakkumar.agent-tool-usage-heatmap](https://marketplace.visualstudio.com/items?itemName=ashishakkumar.agent-tool-usage-heatmap) | Agent Tool Usage Heatmap | 0.0.1 | Live heat map of tool usage per agent. Copilot sessions (VS Code Chat, Copilot… |
-| 2026-12-10 09:06:00 | [aoao-works.aleron](https://marketplace.visualstudio.com/items?itemName=aoao-works.aleron) | Aleron | 0.1.1 | File icon, syntax highlighting and editing support for the Aleron language (.al… |
+| 2026-12-10 09:17:58 | [Gimle.glitnirvs](https://marketplace.visualstudio.com/items?itemName=Gimle.glitnirvs) | Glitnir Notebooks | 1.0.2 | Read, explore and check Lean notebooks beside their source. |
+| 2026-12-10 09:20:59 | [OneAi-BD.oneai-agent](https://marketplace.visualstudio.com/items?itemName=OneAi-BD.oneai-agent) | OneAI Agent | 0.3.0 | Coding agent for VS Code powered by OneAI. Uses GPT, Gemini and Claude models b… |
+| 2026-12-10 09:31:14 | [davydepauw.theme-nara](https://marketplace.visualstudio.com/items?itemName=davydepauw.theme-nara) | Nara | 1.0.0 | A cool dusk color theme inspired by temple stone, pond teal, and lantern gold. |
+| 2026-12-10 09:51:14 | [NakulTyagi.tri-al-reviewer](https://marketplace.visualstudio.com/items?itemName=NakulTyagi.tri-al-reviewer) | TRI AL Reviewer | 1.0.0 | AL code review, symbol exploration, dependency analysis and developer-assisted… |
+| 2026-12-10 10:00:44 | [RobinLenaerts.iis-manager](https://marketplace.visualstudio.com/items?itemName=RobinLenaerts.iis-manager) | IIS Manager | 0.0.1 | Monitor and control local IIS websites and application pools from VS Code. |
+| 2026-12-10 10:04:53 | [ahmed7code.charlie-morningstar-light](https://marketplace.visualstudio.com/items?itemName=ahmed7code.charlie-morningstar-light) | Charlie Morningstar Light | 1.0.0 | A warm, vibrant, and eye-friendly light theme inspired by Charlie Morningstar f… |
 
 ## Data source
 
