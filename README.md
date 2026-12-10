@@ -12,26 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 07:19 UTC
+## Latest list — 2026-12-10 08:21 UTC
 
-New extensions published between 2026-12-10 05:19 UTC and 2026-12-10 07:19 UTC.
+New extensions published between 2026-12-10 06:21 UTC and 2026-12-10 08:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T07-19-51-654887Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T08-21-42-599598Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 06:20:46 | [siyuanwang.qoder-chat-history](https://marketplace.visualstudio.com/items?itemName=siyuanwang.qoder-chat-history) | Qoder Chat History | 1.3.11 | Browse, search, pin, and reopen local AI chat sessions in Qoder CN IDE. A left-… |
-| 2026-12-10 06:22:04 | [ker945.opencode-tui-helper](https://marketplace.visualstudio.com/items?itemName=ker945.opencode-tui-helper) | OpenCode TUI Helper | 0.0.2 | Send the selected code reference to the OpenCode TUI prompt in the integrated t… |
-| 2026-12-10 06:22:08 | [git-trace.git-trace](https://marketplace.visualstudio.com/items?itemName=git-trace.git-trace) | Git Trace | 0.1.0 | A fast Git panel: a commit graph that stays quick on long histories, a branch t… |
-| 2026-12-10 06:24:35 | [cavalcante-willian.inlinelens](https://marketplace.visualstudio.com/items?itemName=cavalcante-willian.inlinelens) | InlineLens | 1.0.0 | Mostra erros, avisos e demais diagnósticos do editor na própria linha do código. |
-| 2026-12-10 06:38:15 | [HanifAbdur.ambalang-javanese](https://marketplace.visualstudio.com/items?itemName=HanifAbdur.ambalang-javanese) | Ambalang Javanese Language Support by H… | 0.1.27 | Smart Ambalang syntax, completion, diagnostics, and hover for VS Code |
-| 2026-12-10 06:45:55 | [sugiyamatadamasa.ai-review-deck](https://marketplace.visualstudio.com/items?itemName=sugiyamatadamasa.ai-review-deck) | AI Review Deck | 0.5.0 | Card-based human review of AI-generated implementation, API flows and code chan… |
-| 2026-12-10 06:56:35 | [DSLab.lecture-control-tower-student](https://marketplace.visualstudio.com/items?itemName=DSLab.lecture-control-tower-student) | Lecture Control Tower - Student | 0.0.1 | Lecture Control Tower 수강생용 VS Code 확장 프로그램 |
-| 2026-12-10 06:56:50 | [frolad.terminals-deck](https://marketplace.visualstudio.com/items?itemName=frolad.terminals-deck) | Terminals Deck | 0.0.2 | Every VS Code window and its terminals in one list in the side bar, on Windows… |
-| 2026-12-10 06:57:31 | [gotanel1.team-sftp](https://marketplace.visualstudio.com/items?itemName=gotanel1.team-sftp) | Team SFTP | 0.1.0 | SFTP upload/download for teams: detects conflicts before upload so nobody overw… |
-| 2026-12-10 07:00:15 | [hybridcloudworks.code-conductor-vscode](https://marketplace.visualstudio.com/items?itemName=hybridcloudworks.code-conductor-vscode) | Architect Code Conductor | 0.2.0 | VS Code cockpit for the cloud-architect-first Architect Code Conductor workflow. |
-| 2026-12-10 07:11:37 | [smdsbz.herdr-core-sidebar](https://marketplace.visualstudio.com/items?itemName=smdsbz.herdr-core-sidebar) | herdr-core sidebar | 0.0.1 | Pick a herdr-core terminal in the sidebar and enter it as a VS Code terminal. |
-| 2026-12-10 07:13:11 | [inkmap.shipshield-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.shipshield-vscode) | Code Security, SAST & SBOM · ShipShield | 0.1.0 | Pre-flight code security, redacted secret scanning, AI slopsquatting supply-cha… |
+| 2026-12-10 07:12:49 | [inkmap.proofstage-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.proofstage-vscode) | Visual QA, E2E & Regression · ProofStage | 0.1.0 | Local visual regression diffing, Playwright user-journey compilation, DOM selec… |
+| 2026-12-10 07:13:00 | [inkmap.glotgrid-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.glotgrid-vscode) | i18n Ally Matrix & Locale Sync · GlotGr… | 0.1.0 | Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for… |
+| 2026-12-10 07:28:42 | [inkmap.domcraft-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.domcraft-vscode) | Visual UI Editor & Design System · DomC… | 0.1.0 | Visual UI craft linter, exact sRGB WCAG contrast auditor, HTML/JSX/Vue/CSS sour… |
+| 2026-12-10 07:30:44 | [agent-context-memory.acm-memory-viewer](https://marketplace.visualstudio.com/items?itemName=agent-context-memory.acm-memory-viewer) | ACM Memory Viewer | 0.6.0 | Browse and manage Agent Context Memory (tasks, patterns, ADRs) from the VS Code… |
+| 2026-12-10 07:36:46 | [wangxdmm.wangxdmm-dark-2026](https://marketplace.visualstudio.com/items?itemName=wangxdmm.wangxdmm-dark-2026) | Dark 2026 by wangxdmm | 0.0.1 | VS Code 2026 Dark theme, maintained by wangxdmm with the original colors preser… |
+| 2026-12-10 07:38:28 | [hasan.maintainer-lens](https://marketplace.visualstudio.com/items?itemName=hasan.maintainer-lens) | Maintainer Lens | 0.4.1 | Inspect npm advisory findings, supply-chain cautions, and dependency paths from… |
+| 2026-12-10 07:43:45 | [acc15.git-compare-ref](https://marketplace.visualstudio.com/items?itemName=acc15.git-compare-ref) | Git Compare File with Any Ref | 1.0.1 | Diff the active file against its version in any Git branch, tag or commit — one… |
+| 2026-12-10 07:50:52 | [huaiyanchen.idea-git-workbench](https://marketplace.visualstudio.com/items?itemName=huaiyanchen.idea-git-workbench) | IDEA Git Workbench | 1.0.2 | 完整复刻 IntelliJ IDEA Git 工作流与操作习惯 — Commit(多Changelist/块级提交/Amend) / Git Log(矢量分叉… |
+| 2026-12-10 07:54:58 | [arnottjwr.claude-qol](https://marketplace.visualstudio.com/items?itemName=arnottjwr.claude-qol) | Claude QoL | 1.1.0 | Small additions to Claude Code in VS Code: a Sessions view of every live sessio… |
+| 2026-12-10 07:55:35 | [cpforge.cp-forge](https://marketplace.visualstudio.com/items?itemName=cpforge.cp-forge) | CP Forge | 0.5.0 | Competitive programming judge for VS Code: run & judge testcases, import proble… |
+| 2026-12-10 07:57:47 | [AILaboratories.flowfoundry-code-chat](https://marketplace.visualstudio.com/items?itemName=AILaboratories.flowfoundry-code-chat) | FlowFoundry | 1.0.0 | Your own Coder from FlowFoundry, in a chat panel of your editor: it works on yo… |
+| 2026-12-10 08:02:16 | [ninjabuilder.agent-brief-snippets](https://marketplace.visualstudio.com/items?itemName=ninjabuilder.agent-brief-snippets) | Agent Brief Snippets | 0.1.0 | Snippets for writing short, clear briefs for AI coding agents (Claude Code, Cod… |
+| 2026-12-10 08:03:13 | [Intellixon.docstudio-pro](https://marketplace.visualstudio.com/items?itemName=Intellixon.docstudio-pro) | DocStudio Pro | 1.0.0 | Free All-in-One File & Document Studio: View PDF, Excel, Word, PowerPoint, EPUB… |
+| 2026-12-10 08:10:49 | [KabamaruS13.testelligent-test-manager](https://marketplace.visualstudio.com/items?itemName=KabamaruS13.testelligent-test-manager) | Testelligent: Test Manager | 0.1.1 | A Unit Tests window for .NET (xUnit, NUnit, MSTest, Reqnroll) in the style of J… |
 
 ## Data source
 
