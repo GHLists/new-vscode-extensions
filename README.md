@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 01:20 UTC
+## Latest list — 2026-12-10 02:19 UTC
 
-New extensions published between 2026-12-09 23:20 UTC and 2026-12-10 01:20 UTC.
+New extensions published between 2026-12-10 00:19 UTC and 2026-12-10 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T01-20-58-34757Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T02-19-38-195792Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 00:20:22 | [vik-ingram.canned-prompts](https://marketplace.visualstudio.com/items?itemName=vik-ingram.canned-prompts) | Canned Prompts | 0.1.0 | Canned, per-repo-overridable prompts for Claude Code, Copilot Chat, editors and… |
-| 2026-12-10 00:24:21 | [caizefeng18.visual-cue](https://marketplace.visualstudio.com/items?itemName=caizefeng18.visual-cue) | Visual Cue: Sketch & Annotate for Claud… | 0.2.0 | Draw arrows, boxes, pen strokes and comment boxes on images, PDF pages (includi… |
-| 2026-12-10 00:28:55 | [tchbn-atsk.autastic](https://marketplace.visualstudio.com/items?itemName=tchbn-atsk.autastic) | [Au]tastic | 0.1.0 | new minimalistic theme |
-| 2026-12-10 00:44:32 | [dipser.balkon-laravel-addon](https://marketplace.visualstudio.com/items?itemName=dipser.balkon-laravel-addon) | Balkon - Laravel Addon | 1.0.0 | Companion to the official Laravel extension: only what it doesn't do, nothing t… |
-| 2026-12-10 00:48:36 | [pairwithme.pairwithme](https://marketplace.visualstudio.com/items?itemName=pairwithme.pairwithme) | Pair With Me | 0.1.0 | Real-time pair programming across VS Code and IntelliJ-platform IDEs. |
-| 2026-12-10 01:04:31 | [doosik71.avocet](https://marketplace.visualstudio.com/items?itemName=doosik71.avocet) | Avocet | 0.0.3 | Official Avocet language support for VS Code and Cursor with syntax highlightin… |
+| 2026-12-10 01:29:50 | [wahl.aigitmuse](https://marketplace.visualstudio.com/items?itemName=wahl.aigitmuse) | AIGitMuse | 0.1.4 | Lightweight, native AI Git Commit assistant supporting OpenAI Chat Completions,… |
+| 2026-12-10 01:30:08 | [antoniormrzz.npmstats](https://marketplace.visualstudio.com/items?itemName=antoniormrzz.npmstats) | npmstats — package.json npm Information… | 1.0.1 | Enriches package.json dependency hovers with weekly downloads, license badges,… |
+| 2026-12-10 01:35:51 | [snappa-alex.snappa-dark-pastel](https://marketplace.visualstudio.com/items?itemName=snappa-alex.snappa-dark-pastel) | Snappa Dark Pastel | 1.0.0 | Soft pastel accents on a neutral #1a1a1a background, with a matching terminal p… |
+| 2026-12-10 01:44:25 | [swedishembedded.sven-vscode](https://marketplace.visualstudio.com/items?itemName=swedishembedded.sven-vscode) | Sven - VSCode | 1.2.2 | The sven agent in VS Code: the same conversations as the sven web app, run by s… |
+| 2026-12-10 01:47:28 | [dongkai.ciboule-de-chine](https://marketplace.visualstudio.com/items?itemName=dongkai.ciboule-de-chine) | 韭菜日记 (Ciboule de Chine) | 0.1.0 | 在 VS Code 中记录你的韭菜人生：查看公开股票行情、管理自选股、看分时与 K 线趋势图 |
+| 2026-12-10 02:03:10 | [liutao365.markdown-blueprint-preview](https://marketplace.visualstudio.com/items?itemName=liutao365.markdown-blueprint-preview) | Markdown Webpreview | 0.1.9 | 蓝图纸感 Markdown 预览：markdown-it + highlight.js + KaTeX + Mermaid 全部在 Webview 内浏览器端… |
 
 ## Data source
 

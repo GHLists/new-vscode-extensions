@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T01:29:50.58Z,wahl.aigitmuse,wahl,AIGitMuse,0.1.4,"Lightweight, native AI Git Commit assistant supporting OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, dual prompts, custom proxies, and selective JSON config sync."
+2026-12-10T01:30:08.383Z,antoniormrzz.npmstats,antoniormrzz,npmstats — package.json npm Information and link,1.0.1,"Enriches package.json dependency hovers with weekly downloads, license badges, unpacked size, dependency counts, npm and npmstats.info links."
+2026-12-10T01:35:51.367Z,snappa-alex.snappa-dark-pastel,snappa-alex,Snappa Dark Pastel,1.0.0,"Soft pastel accents on a neutral #1a1a1a background, with a matching terminal palette."
+2026-12-10T01:44:25.803Z,swedishembedded.sven-vscode,swedishembedded,Sven - VSCode,1.2.2,"The sven agent in VS Code: the same conversations as the sven web app, run by sven on your machine with your editor's tools."
+2026-12-10T01:47:28.517Z,dongkai.ciboule-de-chine,dongkai,韭菜日记 (Ciboule de Chine),0.1.0,在 VS Code 中记录你的韭菜人生：查看公开股票行情、管理自选股、看分时与 K 线趋势图
+2026-12-10T02:03:10.687Z,liutao365.markdown-blueprint-preview,liutao365,Markdown Webpreview,0.1.9,蓝图纸感 Markdown 预览：markdown-it + highlight.js + KaTeX + Mermaid 全部在 Webview 内浏览器端渲染。
