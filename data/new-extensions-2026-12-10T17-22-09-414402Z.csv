@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T16:18:22.633Z,LokiPrathvi.axiom-intelligence,LokiPrathvi,AXIOM Code Intelligence,2.1.2,Inline failure-risk scoring and blast-radius prediction powered by AXIOM
+2026-12-10T16:19:35.817Z,3mmarx3.cv-3d-snippets,3mmarx3,CV & 3D Snippets,0.0.1,Code snippets for 3D graphics and Computer Vision
+2026-12-10T16:37:26.193Z,lyn-framework.lyn-vscode,lyn-framework,Lyn,0.5.0,"Language support for Lyn (.lyn) components: PHP+JSX highlighting, project-wide diagnostics, go to definition, hover, snippets, breakpoints in .lyn files, and a dev server with pushed hot reloading."
+2026-12-10T16:40:52.903Z,ahmed7code.hazbin-theme-switcher,ahmed7code,Hazbin Theme Switcher,1.0.0,Switch between Alastor Dark and Charlie Light themes with one click.
+2026-12-10T16:42:59.893Z,gabriel-seabra-04.trio-dark-themes,gabriel-seabra-04,Trio Dark Themes,1.0.0,"Three dark color themes: Sunset, Dusk and Crimson."
+2026-12-10T16:45:19.783Z,wire-lang.wire,wire-lang,Wire,0.1.0,The Wire hardware description language: highlighting and the `wire lsp` language server.
+2026-12-10T16:47:39.453Z,arvidev.varia,arvidev,varia,0.0.3,"Create, browse and protect toggleable feature variants (v1, v2, v3…) for Dart and Flutter."
+2026-12-10T16:53:02.127Z,SaeedHosseini.claude-code-persian-arabic-rtl,SaeedHosseini,"RTL for Claude Code: Persian, Arabic, Hebrew, Urdu",0.2.1,"Right-to-left support for the Claude Code chat panel: each paragraph, list and table gets its own direction (Persian/Farsi, Arabic, Hebrew, Urdu, Pashto, Kurdish, Sindhi, Uyghur, Yiddish, Dhivehi, Syriac), plus RTL-friendly fonts, mermaid diagrams and SVG previews."
+2026-12-10T16:57:19.213Z,miyabitones.kumie,miyabitones,Kumie,0.3.1000039,[Canary(preview)] Git worktree orchestrator for humans and AI agents (VS Code extension and Node.js CLI)
+2026-12-10T17:12:05.2Z,WilliamSmithE.openps,WilliamSmithE,OpenPS,1.0.0,"Fast, zero-dependency PowerShell 5.1 through 7.5 IntelliSense, refactoring, formatting, Pester testing, debugging, and module explorer for VS Code."
