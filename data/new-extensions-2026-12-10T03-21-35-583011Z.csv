@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T02:38:07.15Z,rereno.rereno-todomark,rereno,Rereno TodoScope,1.0.0,Rereno TodoScope: categorized workspace TODOs with editor highlights and a sidebar file tree.
+2026-12-10T02:41:06.343Z,ichir0roie.alldiffer,ichir0roie,AllDiffer,0.6.0,"Git diff between two branches, commits, working trees or worktrees in every repository and submodule under a folder, with an MCP server for AI agents"
+2026-12-10T03:01:37.687Z,goddie9x.tfirefox-port,goddie9x,TFirefoxPort — Chromium to Firefox,0.1.0,"Port Chromium extensions to Firefox: manifest transforms, code scan, lint, and diagnostics for Chrome-only APIs."
+2026-12-10T03:10:00.907Z,megasu.png-to-plist,megasu,png to plist,1.1.2,在 VS Code 中预览精灵图集、按网格分帧或合成 PNG 序列，并生成 Cocos Creator PLIST。

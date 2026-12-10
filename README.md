@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 02:19 UTC
+## Latest list — 2026-12-10 03:21 UTC
 
-New extensions published between 2026-12-10 00:19 UTC and 2026-12-10 02:19 UTC.
+New extensions published between 2026-12-10 01:21 UTC and 2026-12-10 03:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T02-19-38-195792Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T03-21-35-583011Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 01:29:50 | [wahl.aigitmuse](https://marketplace.visualstudio.com/items?itemName=wahl.aigitmuse) | AIGitMuse | 0.1.4 | Lightweight, native AI Git Commit assistant supporting OpenAI Chat Completions,… |
-| 2026-12-10 01:30:08 | [antoniormrzz.npmstats](https://marketplace.visualstudio.com/items?itemName=antoniormrzz.npmstats) | npmstats — package.json npm Information… | 1.0.1 | Enriches package.json dependency hovers with weekly downloads, license badges,… |
-| 2026-12-10 01:35:51 | [snappa-alex.snappa-dark-pastel](https://marketplace.visualstudio.com/items?itemName=snappa-alex.snappa-dark-pastel) | Snappa Dark Pastel | 1.0.0 | Soft pastel accents on a neutral #1a1a1a background, with a matching terminal p… |
-| 2026-12-10 01:44:25 | [swedishembedded.sven-vscode](https://marketplace.visualstudio.com/items?itemName=swedishembedded.sven-vscode) | Sven - VSCode | 1.2.2 | The sven agent in VS Code: the same conversations as the sven web app, run by s… |
-| 2026-12-10 01:47:28 | [dongkai.ciboule-de-chine](https://marketplace.visualstudio.com/items?itemName=dongkai.ciboule-de-chine) | 韭菜日记 (Ciboule de Chine) | 0.1.0 | 在 VS Code 中记录你的韭菜人生：查看公开股票行情、管理自选股、看分时与 K 线趋势图 |
-| 2026-12-10 02:03:10 | [liutao365.markdown-blueprint-preview](https://marketplace.visualstudio.com/items?itemName=liutao365.markdown-blueprint-preview) | Markdown Webpreview | 0.1.9 | 蓝图纸感 Markdown 预览：markdown-it + highlight.js + KaTeX + Mermaid 全部在 Webview 内浏览器端… |
+| 2026-12-10 02:38:07 | [rereno.rereno-todomark](https://marketplace.visualstudio.com/items?itemName=rereno.rereno-todomark) | Rereno TodoScope | 1.0.0 | Rereno TodoScope: categorized workspace TODOs with editor highlights and a side… |
+| 2026-12-10 02:41:06 | [ichir0roie.alldiffer](https://marketplace.visualstudio.com/items?itemName=ichir0roie.alldiffer) | AllDiffer | 0.6.0 | Git diff between two branches, commits, working trees or worktrees in every rep… |
+| 2026-12-10 03:01:37 | [goddie9x.tfirefox-port](https://marketplace.visualstudio.com/items?itemName=goddie9x.tfirefox-port) | TFirefoxPort — Chromium to Firefox | 0.1.0 | Port Chromium extensions to Firefox: manifest transforms, code scan, lint, and… |
+| 2026-12-10 03:10:00 | [megasu.png-to-plist](https://marketplace.visualstudio.com/items?itemName=megasu.png-to-plist) | png to plist | 1.1.2 | 在 VS Code 中预览精灵图集、按网格分帧或合成 PNG 序列，并生成 Cocos Creator PLIST。 |
 
 ## Data source
 
