@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T04:34:49.703Z,clootee.clootee,clootee,Clootee: Make Claude Code / Codex Easy To Use,3.1.58,"Open-source visual workbench for Claude Code and Codex inside VS Code: one-click engine install, sign-in, multi-session task queues, full tool-call transparency. No Node, npm or terminal setup."
+2026-12-10T05:14:37.92Z,huaqinlu.linesprout,huaqinlu,LineSprout — AI Inline Completion,0.1.4,使用自己的 ChatGPT 账号，通过本机 Codex 获得行内代码建议。支持近期编辑上下文与 Tab 接受。第三方预览扩展。
