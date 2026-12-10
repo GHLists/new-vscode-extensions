@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T17:15:52.637Z,havelund.tasksat,havelund,TaskSAT,0.1.1,"Edit, verify and inspect TaskNet (.tn) scheduling models with the TaskSAT SMT verifier."
+2026-12-10T17:20:32.1Z,koloq.koloq-vscode,koloq,Koloq,0.20.0,"Visual Studio Code support for Koloq: syntax highlighting, LSP language server, build integration, and debugging."
+2026-12-10T17:30:31.483Z,PrakashSewani.whoprompted,PrakashSewani,WhoPrompted,1.0.0,"See which AI agent, model and session wrote each line of code. GitLens, but for agents."
+2026-12-10T17:42:30.9Z,Capitoline.kodr,Capitoline,Kodr,0.1.0,"Minimal local-first inline autocomplete. Ghost text from LM Studio, Ollama, or llama.cpp — no chat panel, no cloud telemetry."
+2026-12-10T18:06:04.733Z,usemyapp.mergelane,usemyapp,MergeLane – 3-Way Merge Conflict Resolver,1.0.0,"3-way git merge conflict resolver: conflict list, side-by-side Yours | Result | Theirs view with >> << buttons, bulk apply and magic resolve."
