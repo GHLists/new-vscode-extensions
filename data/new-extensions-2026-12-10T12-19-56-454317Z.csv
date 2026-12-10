@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T11:12:43.38Z,footholdindex.numpy-array-viewer,footholdindex,"NumPy Array Viewer: NPY & NPZ, large files",0.1.0,"Open NumPy .npy and .npz files as a table with statistics and a heatmap. Reads only the bytes on screen, so multi-gigabyte arrays open at once, also over Remote-SSH."
+2026-12-10T11:16:12.177Z,ZydenoStudio.glossweft,ZydenoStudio,Glossweft — RESX Editor & RESW Localization,1.0.0,"RESX and RESW resource editor for .NET localization. Compare translations, find missing keys and format argument issues, and preview XML changes."
+2026-12-10T11:18:06.26Z,zeroDtree.comonad-local,zeroDtree,Comonad Local Model Host,0.1.0,Local credential and HTTP bridge for Comonad in remote windows.
+2026-12-10T11:18:08.233Z,zeroDtree.comonad-extension-pack,zeroDtree,Comonad Extension Pack,0.7.2,Install the Comonad workspace extension and its local model host together.
+2026-12-10T11:18:11.093Z,Femn0X.payjar-language,Femn0X,Payjar (.pj),1.1.0,Payjar language support and native project commands for Visual Studio Code
+2026-12-10T11:22:16.947Z,esliph.eralith-color-theme,esliph,Eralith Color Theme,1.2.0,Visual dark theme for Visual Studio Code
+2026-12-10T11:27:19.437Z,Levity.levity,Levity,Levity,0.2.0,"A beautiful agentic chat for the Antigravity CLI (agy): session manager in the sidebar, full chat in the editor."
+2026-12-10T11:32:03.977Z,lilinhuang.buttermilk-thicket-theme,lilinhuang,Buttermilk & Thicket Theme,1.0.0,"Three colour cards as three coordinated VS Code variants: buttermilk cream, deep thicket green and a cool berry plate."
+2026-12-10T11:43:30.373Z,ranexlabs.codepolish-formatter,ranexlabs,CodePolish - Format & Organize,0.1.0,"Format documents, organize imports, and improve code consistency across PHP, Laravel Blade, Java, Rust, JavaScript, TypeScript, React, Next.js, Python, Go, C/C++, HTML, CSS, SQL, Vue, JSON and more."
+2026-12-10T11:47:31.87Z,KadirGkselGndz.evren-playground,KadirGkselGndz,EVREN Playground (resmi değil),0.1.0,"EVREN modellerini VS Code sohbetinde ve ajan modunda kullanın; Playground arayüzü, kota ve kredi göstergesi. Resmi değildir."
+2026-12-10T11:47:37.743Z,Bin47.coding-harness-v1,Bin47,Coding Harness V1,0.9.8,"A tool harness for VS Code: file create/edit/search, shell commands and MCP tools, with context about the environment and workspace. Project instructions come from your agent.md files."
+2026-12-10T11:59:16.737Z,Parastechindustires.cognixx-lm-provider,Parastechindustires,Cognixx AI Models for VS Code,1.0.0,Use Cognixx AI models—including the new Cognixx 9 Series—directly inside VS Code Chat and Agent Mode with full streaming and tool calling.
+2026-12-10T12:05:49.843Z,biondohod.tokyo-hata,biondohod,Tokyo Hata,1.0.0,"Tokyo Night Gogh syntax colors on the calm classic Tokyo Night UI, with Monokai-style italics for this, declarations and parameters."
+2026-12-10T12:10:20.017Z,qshield-security.qshield-pqc,qshield-security,QShield — Offline Post-Quantum Cryptography (PQC) & CBOM Scanner,0.2.0,"100% offline PQC readiness diagnostics, Chrome March 2027 P-256 CA checks, NIST FIPS 203/204/205 remediation, and CycloneDX 1.6 CBOM generation."
+2026-12-10T12:12:19.417Z,RomiC.vscode-imgdiff,RomiC,ImgDiff,1.0.0,"Image comparisons with side-by-side, blend, split and transparent pixel-diff views."
