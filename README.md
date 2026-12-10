@@ -12,19 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 22:20 UTC
+## Latest list — 2026-12-10 23:21 UTC
 
-New extensions published between 2026-12-10 20:20 UTC and 2026-12-10 22:20 UTC.
+New extensions published between 2026-12-10 21:21 UTC and 2026-12-10 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T22-20-53-828236Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T23-21-36-935256Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 21:27:15 | [useitalics.open-in-italics](https://marketplace.visualstudio.com/items?itemName=useitalics.open-in-italics) | Italics: Open Markdown in Italics | 1.0.0 | Open Markdown files in the Italics desktop app with one click. |
-| 2026-12-10 21:35:32 | [aaban.git-changes-explorer](https://marketplace.visualstudio.com/items?itemName=aaban.git-changes-explorer) | Git Changes Explorer | 0.1.0 | A file explorer that shows only the files you changed in Git, inside their fold… |
-| 2026-12-10 21:58:08 | [PRONIC.serial-master-pro](https://marketplace.visualstudio.com/items?itemName=PRONIC.serial-master-pro) | PRONIC Pronic Serial Master(HM) | 1.1.0 | Modern serial monitor for STM32, ESP32, Arduino and embedded devices |
-| 2026-12-10 21:59:06 | [AkramElsaidy.diff-viewer-for-claude-code](https://marketplace.visualstudio.com/items?itemName=AkramElsaidy.diff-viewer-for-claude-code) | Diff Viewer for Claude Code | 0.2.1 | Review every file Claude Code changed, as diffs against the content before Clau… |
-| 2026-12-10 22:05:30 | [pegkosa.xedoc-voice](https://marketplace.visualstudio.com/items?itemName=pegkosa.xedoc-voice) | Xedoc Voice | 0.1.0 | The microphone for Xedoc: speak your message instead of typing it. It only reco… |
+| 2026-12-10 22:30:30 | [SaitYavuz.seppia-runner](https://marketplace.visualstudio.com/items?itemName=SaitYavuz.seppia-runner) | Seppia Runner | 0.5.8 | Start and control the local Seppia inference server with quick settings for dra… |
+| 2026-12-10 22:31:50 | [struck-lang.struck](https://marketplace.visualstudio.com/items?itemName=struck-lang.struck) | Struck | 0.0.3 | Struck language support: highlighting, diagnostics through the struck language… |
+| 2026-12-10 22:38:11 | [m-va.stl-diff-viewer](https://marketplace.visualstudio.com/items?itemName=m-va.stl-diff-viewer) | STL Diff Viewer | 0.1.0 | Git Graph / Git の差分表示で STL ファイルの変更箇所を色分けして 3D 表示します (3D STL diff viewer for Git… |
+| 2026-12-10 23:09:46 | [ekenesecurity.prefreeze-vscode](https://marketplace.visualstudio.com/items?itemName=ekenesecurity.prefreeze-vscode) | Prefreeze — Audit Readiness Kit | 1.0.0 | Score your Foundry or Hardhat repository against P01-P07 audit readiness checks… |
 
 ## Data source
 

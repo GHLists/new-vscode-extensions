@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T22:30:30.657Z,SaitYavuz.seppia-runner,SaitYavuz,Seppia Runner,0.5.8,"Start and control the local Seppia inference server with quick settings for drafter, context size, and more."
+2026-12-10T22:31:50.45Z,struck-lang.struck,struck-lang,Struck,0.0.3,"Struck language support: highlighting, diagnostics through the struck language server, tests, and tasks to check, build and run"
+2026-12-10T22:38:11.647Z,m-va.stl-diff-viewer,m-va,STL Diff Viewer,0.1.0,Git Graph / Git の差分表示で STL ファイルの変更箇所を色分けして 3D 表示します (3D STL diff viewer for Git Graph and Git)
+2026-12-10T23:09:46.563Z,ekenesecurity.prefreeze-vscode,ekenesecurity,Prefreeze — Audit Readiness Kit,1.0.0,Score your Foundry or Hardhat repository against P01-P07 audit readiness checks directly inside VS Code.
