@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T15:16:28.76Z,NeuroLang.neuro-language-toolkit,NeuroLang,Neuro Language Toolkit,2.0.0,"Neuro for VS Code: syntax highlighting, compiler diagnostics, outline, completion, snippets, and run/test commands for .nr files."
+2026-12-10T15:18:49.2Z,mmorsel.openspec-helper,mmorsel,OpenSpec Helper,0.1.48,OpenSpec Helper: changes and specs as a tree; folder actions run in the integrated terminal via a CLI coding agent.
+2026-12-10T15:21:57.477Z,xtclang.xtc-language,xtclang,Ecstasy Language Support,0.5.0,"Visual Studio Code support for the Ecstasy programming language (also known by its file extension and informal short-form, XTC). Source files use the .x extension. Includes syntax highlighting, LSP-based language features (hover, completion, go-to-definition), debugging via DAP, snippets, and projec"
+2026-12-10T15:22:18.767Z,alcovra.cdisc-xpt-lint,alcovra,CDISC Dataset-JSON & SAS V5 .xpt Inspector,1.0.0,"Inspect binary SAS V5 .xpt transport files and CDISC Dataset-JSON v1.0/v1.1 inside VS Code & Positron, and catch 8-byte, 40-byte, and 200-byte FDA submission violations before eCTD packaging."
+2026-12-10T15:26:48.523Z,animapix.snescs,animapix,SnesCS,0.1.1,Builds a SnesCS game and runs it in the Super NES emulator of your choice.
+2026-12-10T15:39:57.33Z,WilliamSmithE.opencsharp,WilliamSmithE,OpenCSharp,1.0.0,"Fast, MIT-licensed C# and .NET language intelligence, debugging, testing, and profiling for VS Code, with zero third-party runtime dependencies."
+2026-12-10T15:41:20.09Z,Sirenia.lucala,Sirenia,Lucala,0.14.2,"Language support and debugging for Manatee flow files (completions, hover documentation, diagnostics, breakpoints and stepping), powered by lucala."
+2026-12-10T16:07:57.29Z,stone-br.vela-vscode,stone-br,Vela Code,0.15.0,"O Vela Code (agente da Stone) dentro do VS Code: chat, edição de código com revisão de diff, conversas e contexto do editor."
+2026-12-10T16:09:04.007Z,asyncode.asyncode-vscode,asyncode,Asyncode — Cloud AI Engineering Team,0.1.0,Connect VS Code to your Asyncode cloud AI engineering team.
