@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T13:27:39.847Z,philsherry.gender-decoder-continued,philsherry,Gender Decoder (Continued),0.1.0,Highlight masculine-coded and feminine-coded words in your writing
+2026-12-10T13:40:22.41Z,RenesasElectronicsCorporation.renesas-memory-image-viewer,RenesasElectronicsCorporation,Renesas Memory Image Viewer,1.1.0,View target memory as an image (raw camera formats or BMP/PNG/JPG) using only standard Debug Adapter Protocol memory requests.
+2026-12-10T14:02:38.423Z,LuanZun.fonts-for-pendev,LuanZun,Fonts for Pen.dev,0.1.0,"Adds a System Fonts tab to pen.dev — use all locally installed fonts with zero network downloads, plus configurable UI font mapping. 为 pen.dev 新增「系统字体」标签页，零联网使用本机全部字体，并支持界面字体映射配置。"
+2026-12-10T14:12:29.68Z,hyperskill.hyperskill-academy,hyperskill,Hyperskill Academy,0.0.1,"Solve Hyperskill topics, code problems and projects in VS Code."

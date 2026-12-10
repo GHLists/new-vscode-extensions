@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 13:20 UTC
+## Latest list — 2026-12-10 14:21 UTC
 
-New extensions published between 2026-12-10 11:20 UTC and 2026-12-10 13:20 UTC.
+New extensions published between 2026-12-10 12:21 UTC and 2026-12-10 14:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T13-20-41-559811Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T14-21-46-871388Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 12:15:05 | [R2.vs-partner](https://marketplace.visualstudio.com/items?itemName=R2.vs-partner) | VS Partner — Anime Companions | 0.1.0 | Cute & stylish 48x48 hi-bit pixel-art anime companions living in your VS Code c… |
-| 2026-12-10 12:26:56 | [rzfzr.git-tree-explorer](https://marketplace.visualstudio.com/items?itemName=rzfzr.git-tree-explorer) | Git Tree Explorer | 0.7.0 | Explorer and Source Control in one tab: browse every repo as a file tree, diff,… |
-| 2026-12-10 12:33:40 | [amitnarw.mobile-screenshot](https://marketplace.visualstudio.com/items?itemName=amitnarw.mobile-screenshot) | Mobile Screenshot | 0.1.0 | Take screenshots from a connected phone and see them in VS Code. |
-| 2026-12-10 12:38:34 | [Ikasforge.ikasforge-classroom](https://marketplace.visualstudio.com/items?itemName=Ikasforge.ikasforge-classroom) | IkasForge Aula | 0.1.0 | Biblioteca y lección real de IkasForge en VS Code. Adaptador TypeScript del Cor… |
-| 2026-12-10 12:41:05 | [evg.comments-only](https://marketplace.visualstudio.com/items?itemName=evg.comments-only) | Comments only | 0.0.1 | A light theme with green comments and monochrome code |
-| 2026-12-10 12:48:40 | [GenItaSR.fedita-1-utils](https://marketplace.visualstudio.com/items?itemName=GenItaSR.fedita-1-utils) | FEDITA_1_Utils | 1.0.2 | Crea progetti Java per il corso FEDITA 1 e importa la libreria GenerationUtil. |
-| 2026-12-10 13:05:43 | [anticompletionist.kybernetik](https://marketplace.visualstudio.com/items?itemName=anticompletionist.kybernetik) | Kybernetik | 1.0.0 | Monochrome 80s terminal theme: black, white, 1px lines, no color. Schwarz-weiße… |
+| 2026-12-10 13:27:39 | [philsherry.gender-decoder-continued](https://marketplace.visualstudio.com/items?itemName=philsherry.gender-decoder-continued) | Gender Decoder (Continued) | 0.1.0 | Highlight masculine-coded and feminine-coded words in your writing |
+| 2026-12-10 13:40:22 | [RenesasElectronicsCorporation.renesas-memory-image-viewer](https://marketplace.visualstudio.com/items?itemName=RenesasElectronicsCorporation.renesas-memory-image-viewer) | Renesas Memory Image Viewer | 1.1.0 | View target memory as an image (raw camera formats or BMP/PNG/JPG) using only s… |
+| 2026-12-10 14:02:38 | [LuanZun.fonts-for-pendev](https://marketplace.visualstudio.com/items?itemName=LuanZun.fonts-for-pendev) | Fonts for Pen.dev | 0.1.0 | Adds a System Fonts tab to pen.dev — use all locally installed fonts with zero… |
+| 2026-12-10 14:12:29 | [hyperskill.hyperskill-academy](https://marketplace.visualstudio.com/items?itemName=hyperskill.hyperskill-academy) | Hyperskill Academy | 0.0.1 | Solve Hyperskill topics, code problems and projects in VS Code. |
 
 ## Data source
 
