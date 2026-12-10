@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T21:27:15.337Z,useitalics.open-in-italics,useitalics,Italics: Open Markdown in Italics,1.0.0,Open Markdown files in the Italics desktop app with one click.
+2026-12-10T21:35:32.453Z,aaban.git-changes-explorer,aaban,Git Changes Explorer,0.1.0,"A file explorer that shows only the files you changed in Git, inside their folder tree. Works with multi-root workspaces."
+2026-12-10T21:58:08.647Z,PRONIC.serial-master-pro,PRONIC,PRONIC Pronic Serial Master(HM),1.1.0,"Modern serial monitor for STM32, ESP32, Arduino and embedded devices"
+2026-12-10T21:59:06.66Z,AkramElsaidy.diff-viewer-for-claude-code,AkramElsaidy,Diff Viewer for Claude Code,0.2.1,"Review every file Claude Code changed, as diffs against the content before Claude first touched it. Works in and outside git repos."
+2026-12-10T22:05:30.633Z,pegkosa.xedoc-voice,pegkosa,Xedoc Voice,0.1.0,"The microphone for Xedoc: speak your message instead of typing it. It only records, and only while you dictate; Xedoc turns the speech into text."
