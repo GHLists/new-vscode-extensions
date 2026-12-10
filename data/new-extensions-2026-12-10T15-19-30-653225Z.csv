@@ -1,0 +1,20 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T14:21:02.31Z,ante-lang.ante,ante-lang,Ante,0.3.3,Ante language support for Visual Studio Code
+2026-12-10T14:27:34.687Z,AvethAI.aveth-code,AvethAI,Aveth Code: memory for coding agents,0.2.0,"Why is this code here? Your repository's decisions and their exact reasons from git history and pull requests, rules learned from your coding agent's mistakes, and an MCP server for Copilot, Claude Code and Cursor. Local, free, no API key."
+2026-12-10T14:29:20.323Z,NathanCollins.gitlab-mr-for-vscode,NathanCollins,GitLab MR for VS Code,0.1.0,"Create GitLab merge requests from native Source Control, with optional AI-assisted content."
+2026-12-10T14:42:18.07Z,ahamed.fulera,ahamed,Fulera,1.0.1,"Dark and light color themes drawn from a sunlit field of zinnias, marigolds and petunias, tuned for WCAG AAA contrast."
+2026-12-10T14:42:20.11Z,ahamed.filament,ahamed,Filament,1.0.1,"A dark color theme of colored LED bulb filaments glowing against a deep green-black, tuned for WCAG AAA contrast."
+2026-12-10T14:42:30.17Z,GMTX.tg-toolbox,GMTX,TG Toolbox,1.2.0,综合工具箱：工作区管理、一键分屏终端、透明外观、目录直达 VS Code 与资源管理器。
+2026-12-10T14:45:01.827Z,Andrameleck.curia,Andrameleck,CUR.IA,0.1.1,"CUR.IA — a curia of AI agents: orchestrator chat, team, token quotas and a readable forum"
+2026-12-10T14:46:50.15Z,zsoltromhanyi.pr-review-board,zsoltromhanyi,PR Review Board,1.3.2,"Open pull requests ordered by what still needs your review, via the gh CLI."
+2026-12-10T14:46:57.653Z,wwylon.llm-localizator,wwylon,LLM Localizator,0.1.0,Run llm-localizator checks from the editor and open the local review UI.
+2026-12-10T14:50:13.447Z,devforge-labs.mcp-guard,devforge-labs,"MCP Guard — MCP Inspector, Token Cost Auditor & Security Scanner",1.2.0,"Audit MCP context tokens & 100-turn USD costs across 474 models, catch tool poisoning, tool name collisions & stdio stdout corruption, switch profiles, and test tools live."
+2026-12-10T14:50:56.48Z,GhostScanner.ghost-scanner,GhostScanner,Ghost Scanner,1.1.4,"Scan the project you have open with Project Ghost and see every finding inside VS Code, with file and line."
+2026-12-10T14:51:16.137Z,devforge-labs.ctx-forge,devforge-labs,"CtxForge — AI Rules Linter (AGENTS.md), Hybrid Context & Token Counter",1.2.0,"Lint AGENTS.md/CLAUDE.md drift, shadowing traps & dead commands, bundle hybrid Full+Skeleton code context with exact BPE & USD costs, and auto-redact secrets."
+2026-12-10T14:51:24.633Z,ahamed.nebula-pillars,ahamed,Nebula Pillars,0.1.0,"Dark and light color themes drawn from the Eagle Nebula's Pillars of Creation, tuned for WCAG AA contrast."
+2026-12-10T14:54:37.99Z,guafguaf-company.bacus-studio,guafguaf-company,Bacus Studio,0.1.0,Herramienta de desarrollo y creación de paquetes binarios BP para Bacus.
+2026-12-10T14:57:17.863Z,ahmed7code.hizben-hotel-switcher,ahmed7code,hizben hotel Switcher,1.0.1,Quickly switch between Alastor Dark and Charlie Light themes in VS Code.
+2026-12-10T14:57:59.877Z,somilbhat01.mockpulse,somilbhat01,MockPulse — Local API Mock Server & Webhook Inspector,0.2.0,"Spin up a local API mock server, inspect live webhooks, inject latency/chaos faults, and export Go/Node/cURL stubs right inside VS Code."
+2026-12-10T15:00:47.127Z,OpenFrameLabs.polarslens,OpenFrameLabs,PolarsLens,0.0.41,"Polars notebook, native Python script and Parquet inspection with bounded previews and explicit owned-session cleanup."
+2026-12-10T15:05:42.69Z,PyramAIAgents.pyram-ai-agents,PyramAIAgents,PyramAIAgents,1.0.0,"Organigrammi di agent per Claude Code: crea, modifica e usa più team di subagent"
+2026-12-10T15:10:20.103Z,intel-corporation.vtune-lite,intel-corporation,VTune™ Lite VScode Extension,0.8.2,Browse VTune Lite profiling results and build profiler commands from within VS Code.
