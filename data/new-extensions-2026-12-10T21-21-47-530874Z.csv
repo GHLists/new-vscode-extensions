@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T20:36:31.32Z,Devvy.devvy-net-perf,Devvy,Devvy Net Perf: speed test & HTTP timing,0.1.0,"Internet speed test (download, upload, latency, jitter, bufferbloat) and curl-style HTTP timing (DNS, connect, TLS, TTFB, transfer) with statistics, jitter and a waterfall, inside VS Code. No telemetry."
+2026-12-10T20:40:56.423Z,AkashHalderTechnologia.aksha-diagrams-studio,AkashHalderTechnologia,Aksha Diagrams Studio,1.0.0,"Create, edit, validate, and preview publication-quality scientific, anatomical, statistical, and technical diagrams (.ad) directly in VS Code, Markdown, and HTML."
+2026-12-10T20:41:51.273Z,PavloGEST.TheBestBookmarks,PavloGEST,The Best Bookmarks,0.0.1,The Best Bookmarks
+2026-12-10T20:46:02.293Z,avinash-karmjit.revision-ruler,avinash-karmjit,Revision Ruler,1.0.0,"Fast, Eclipse-style Git revision ruler beside line numbers with color-by-author/age/commit, rich hover cards, and realtime worker-thread diff mapping."
+2026-12-10T20:52:24.367Z,mohedwa1234-rgb.ai-code-security-gate,mohedwa1234-rgb,AI Code Security Gate,0.1.0,Pre-merge security scanner for AI-generated code. Scans the current file or workspace for leaked secrets and prompt injections and returns a PASS / WARN / FAIL verdict before you merge.
+2026-12-10T20:58:46.86Z,AlexSpinu.sourceshot,AlexSpinu,SourceShot,0.1.0,"Turn source code into clean, shareable PNG snapshots straight to your clipboard."
+2026-12-10T21:07:23.027Z,Onyx-Host.onyx-vsc,Onyx-Host,Onyx Panel,0.1.1,افتح ملفات سيرفرات Onyx جوه VS Code، عدّل، واضغط Ctrl+S — بيتحفظ على الهوست مباشرة. / Edit Onyx hosting files in VS Code; Ctrl+S saves straight to the host.
+2026-12-10T21:07:25.93Z,hmpl-language.hmpl-vscode,hmpl-language,HMPL (Official),0.0.1,New official HMPL language support for VS Code
+2026-12-10T21:09:50.957Z,NickSumner.multi-treeviews,NickSumner,Multi TreeViews,0.0.2,"Independent, configurable file explorer views for your workspace."
+2026-12-10T21:10:07.187Z,zeriq.zeriq,zeriq,Zeriq,0.1.0,"Zeriq in VS Code, Cursor and VSCodium: ask about your code, build with AI agents with plan approval and live progress, review every change as a diff, and run commands you approve."
