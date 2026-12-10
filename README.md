@@ -12,15 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 23:20 UTC
+## Latest list — 2026-12-10 00:21 UTC
 
-New extensions published between 2026-12-09 21:20 UTC and 2026-12-09 23:20 UTC.
+New extensions published between 2026-12-09 22:21 UTC and 2026-12-10 00:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-09T23-20-04-353098Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T00-21-13-108719Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 22:19:33 | [Ameva.claude-git-commit-message](https://marketplace.visualstudio.com/items?itemName=Ameva.claude-git-commit-message) | Claude Commit Writer | 2026.12.2 | No API key: uses your Claude subscription. Writes git commit messages for chang… |
+| 2026-12-09 23:31:37 | [lars-derichter.scribbler-theme](https://marketplace.visualstudio.com/items?itemName=lars-derichter.scribbler-theme) | Scribbler Theme | 0.1.0 | Quiet color themes for writing prose, after the typescript look of scribbler.md… |
+| 2026-12-09 23:33:28 | [SkywereIndustries.s8box-support](https://marketplace.visualstudio.com/items?itemName=SkywereIndustries.s8box-support) | S&box Support | 0.1.9 | Define constants, file directives, and assembly references for S&box scripts. |
+| 2026-12-09 23:46:32 | [dipser.balkon](https://marketplace.visualstudio.com/items?itemName=dipser.balkon) | Balkon – Laravel Addon | 1.0.0 | Companion to the official Laravel extension: only what it doesn't do, nothing t… |
 
 ## Data source
 

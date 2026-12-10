@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-09T23:31:37.81Z,lars-derichter.scribbler-theme,lars-derichter,Scribbler Theme,0.1.0,"Quiet color themes for writing prose, after the typescript look of scribbler.md: bond paper, black ink and a red ribbon."
+2026-12-09T23:33:28.573Z,SkywereIndustries.s8box-support,SkywereIndustries,S&box Support,0.1.9,"Define constants, file directives, and assembly references for S&box scripts."
+2026-12-09T23:46:32.45Z,dipser.balkon,dipser,Balkon – Laravel Addon,1.0.0,"Companion to the official Laravel extension: only what it doesn't do, nothing twice. Navigation, Blade, Livewire, .env and Eloquent tools."
