@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T08:16:19.943Z,gext.shareer,gext,Shareer,0.1.0,"Edit a file together, live, over your local network."
+2026-12-10T08:28:21.123Z,lenik.vibe-themes-vscode,lenik,Vibe Themes,1.0.15,"VS Code color themes in three groups: Persona, Vibe (atmosphere), and Country (cultural palettes)."
+2026-12-10T08:52:53.303Z,chaliidesigns.chalii-themes,chaliidesigns,Chalii Themes,1.1.0,Premium light and dark themes for VS Code with warm orange accents and excellent readability
+2026-12-10T08:53:15.383Z,chaliidesigns.chalii-icons,chaliidesigns,Chalii Icons,1.2.1,Multi-style icon themes for VS Code by Makinda Jackson. File icons + product icons.
+2026-12-10T08:55:25.073Z,ashishakkumar.agent-tool-usage-heatmap,ashishakkumar,Agent Tool Usage Heatmap,0.0.1,"Live heat map of tool usage per agent. Copilot sessions (VS Code Chat, Copilot CLI) are measured in AI credits (AIC); Claude Code sessions in USD cost, shown in cents."
+2026-12-10T09:06:00.83Z,aoao-works.aleron,aoao-works,Aleron,0.1.1,"File icon, syntax highlighting and editing support for the Aleron language (.ale)"
