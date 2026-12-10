@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T00:20:22.47Z,vik-ingram.canned-prompts,vik-ingram,Canned Prompts,0.1.0,"Canned, per-repo-overridable prompts for Claude Code, Copilot Chat, editors and the terminal: right-click menu, hotkey picker and trigger-character completion."
+2026-12-10T00:24:21.31Z,caizefeng18.visual-cue,caizefeng18,Visual Cue: Sketch & Annotate for Claude Code,0.2.0,"Draw arrows, boxes, pen strokes and comment boxes on images, PDF pages (including the LaTeX Workshop viewer) or a blank canvas, then hand the annotated PNG plus structured notes to Claude Code by path. Works over Remote-SSH."
+2026-12-10T00:28:55.44Z,tchbn-atsk.autastic,tchbn-atsk,[Au]tastic,0.1.0,new minimalistic theme
+2026-12-10T00:44:32.96Z,dipser.balkon-laravel-addon,dipser,Balkon - Laravel Addon,1.0.0,"Companion to the official Laravel extension: only what it doesn't do, nothing twice. Navigation, Blade, Livewire, .env and Eloquent tools."
+2026-12-10T00:48:36.93Z,pairwithme.pairwithme,pairwithme,Pair With Me,0.1.0,Real-time pair programming across VS Code and IntelliJ-platform IDEs.
+2026-12-10T01:04:31.057Z,doosik71.avocet,doosik71,Avocet,0.0.3,"Official Avocet language support for VS Code and Cursor with syntax highlighting, built-in LSP, AI quick fixes, inline testing, code formatting, and seamless MCP integration."

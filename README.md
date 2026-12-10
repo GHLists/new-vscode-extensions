@@ -12,17 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 00:21 UTC
+## Latest list — 2026-12-10 01:20 UTC
 
-New extensions published between 2026-12-09 22:21 UTC and 2026-12-10 00:21 UTC.
+New extensions published between 2026-12-09 23:20 UTC and 2026-12-10 01:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T00-21-13-108719Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T01-20-58-34757Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-09 23:31:37 | [lars-derichter.scribbler-theme](https://marketplace.visualstudio.com/items?itemName=lars-derichter.scribbler-theme) | Scribbler Theme | 0.1.0 | Quiet color themes for writing prose, after the typescript look of scribbler.md… |
-| 2026-12-09 23:33:28 | [SkywereIndustries.s8box-support](https://marketplace.visualstudio.com/items?itemName=SkywereIndustries.s8box-support) | S&box Support | 0.1.9 | Define constants, file directives, and assembly references for S&box scripts. |
-| 2026-12-09 23:46:32 | [dipser.balkon](https://marketplace.visualstudio.com/items?itemName=dipser.balkon) | Balkon – Laravel Addon | 1.0.0 | Companion to the official Laravel extension: only what it doesn't do, nothing t… |
+| 2026-12-10 00:20:22 | [vik-ingram.canned-prompts](https://marketplace.visualstudio.com/items?itemName=vik-ingram.canned-prompts) | Canned Prompts | 0.1.0 | Canned, per-repo-overridable prompts for Claude Code, Copilot Chat, editors and… |
+| 2026-12-10 00:24:21 | [caizefeng18.visual-cue](https://marketplace.visualstudio.com/items?itemName=caizefeng18.visual-cue) | Visual Cue: Sketch & Annotate for Claud… | 0.2.0 | Draw arrows, boxes, pen strokes and comment boxes on images, PDF pages (includi… |
+| 2026-12-10 00:28:55 | [tchbn-atsk.autastic](https://marketplace.visualstudio.com/items?itemName=tchbn-atsk.autastic) | [Au]tastic | 0.1.0 | new minimalistic theme |
+| 2026-12-10 00:44:32 | [dipser.balkon-laravel-addon](https://marketplace.visualstudio.com/items?itemName=dipser.balkon-laravel-addon) | Balkon - Laravel Addon | 1.0.0 | Companion to the official Laravel extension: only what it doesn't do, nothing t… |
+| 2026-12-10 00:48:36 | [pairwithme.pairwithme](https://marketplace.visualstudio.com/items?itemName=pairwithme.pairwithme) | Pair With Me | 0.1.0 | Real-time pair programming across VS Code and IntelliJ-platform IDEs. |
+| 2026-12-10 01:04:31 | [doosik71.avocet](https://marketplace.visualstudio.com/items?itemName=doosik71.avocet) | Avocet | 0.0.3 | Official Avocet language support for VS Code and Cursor with syntax highlightin… |
 
 ## Data source
 
