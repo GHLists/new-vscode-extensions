@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T03:16:07.383Z,Zafkiel.svnex,Zafkiel,SVNEX - SVN Source Control,0.0.1,Modern Apache Subversion (SVN) Source Control sidebar & integration for VS Code and Antigravity IDE with Gemini AI commit generation and TortoiseSVN quick actions.
+2026-12-10T03:31:10.033Z,coolrukshan.claude-code-account-switcher-coolrukshan,coolrukshan,Claude Code Account Switcher – Per Folder,0.2.0,"Switch between Claude Code accounts and map project folders to the right account, with a status bar indicator and mismatch warnings."
+2026-12-10T03:35:32.637Z,dongkai.garlic-chives,dongkai,韭菜日记 (Garlic Chives),0.2.3,在 VS Code 中记录你的韭菜人生：查看公开股票行情、管理自选股、看分时与 K 线趋势图
+2026-12-10T03:36:10.277Z,open-harness.multi-harness-hub,open-harness,Multi-Harness Hub (Antigravity · Codex · Claude),2.0.0,"Unified VS Code AI workbench for Antigravity, Codex, and Claude Code: real-time synced Projects, Conversations & per-chat Code Files, Compact Bento Multi-Agent Flight Deck, and Global AI Briefing with 1-click Deep-Read."
+2026-12-10T03:55:02.99Z,canvapp.canvapp,canvapp,canvapp,1.0.0,"Visor de diseños .cvpn de canvapp: frames por página, clic para ubicar cada nodo en el JSON, validación con el esquema y comparación con git"
+2026-12-10T04:03:00.643Z,devbark.json-studio-vscode,devbark,JSON Studio for VS Code,1.0.0,"Offline JSON editor, data tools, code generation and mock data for VS Code Desktop."
+2026-12-10T04:05:02.207Z,Gradi0us.vigil-agent-hub,Gradi0us,"Vigil — AI Agent Hub for Claude, Codex & Gemini",0.4.2,"One dashboard for Claude Code, Codex (ChatGPT) and Gemini CLI sessions across all your projects: status, tasks, files and .md they produce."
+2026-12-10T04:05:48.69Z,PRYSKY-Studio.ai-agent-pack,PRYSKY-Studio,"Claude, Codex & Copilot Pack",1.0.0,"5-in-1 AI coding suite for VS Code: phone remote, 5h usage quota, shared multi-model chat, voice mic & slim token saver."
+2026-12-10T04:11:59.737Z,nick-rose-gh.openinline,nick-rose-gh,OpenInline – Fast Local AI Autocomplete,0.1.0,"Inline code completion for Go with local models, optional gopls context and support for oMLX, llama.cpp and other OpenAI-compatible FIM servers."

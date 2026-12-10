@@ -12,18 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:21 UTC
+## Latest list — 2026-12-10 04:19 UTC
 
-New extensions published between 2026-12-10 01:21 UTC and 2026-12-10 03:21 UTC.
+New extensions published between 2026-12-10 02:19 UTC and 2026-12-10 04:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T03-21-35-583011Z.csv)
+[Full CSV](data/new-extensions-2026-12-10T04-19-44-287854Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 02:38:07 | [rereno.rereno-todomark](https://marketplace.visualstudio.com/items?itemName=rereno.rereno-todomark) | Rereno TodoScope | 1.0.0 | Rereno TodoScope: categorized workspace TODOs with editor highlights and a side… |
-| 2026-12-10 02:41:06 | [ichir0roie.alldiffer](https://marketplace.visualstudio.com/items?itemName=ichir0roie.alldiffer) | AllDiffer | 0.6.0 | Git diff between two branches, commits, working trees or worktrees in every rep… |
-| 2026-12-10 03:01:37 | [goddie9x.tfirefox-port](https://marketplace.visualstudio.com/items?itemName=goddie9x.tfirefox-port) | TFirefoxPort — Chromium to Firefox | 0.1.0 | Port Chromium extensions to Firefox: manifest transforms, code scan, lint, and… |
-| 2026-12-10 03:10:00 | [megasu.png-to-plist](https://marketplace.visualstudio.com/items?itemName=megasu.png-to-plist) | png to plist | 1.1.2 | 在 VS Code 中预览精灵图集、按网格分帧或合成 PNG 序列，并生成 Cocos Creator PLIST。 |
+| 2026-12-10 03:16:07 | [Zafkiel.svnex](https://marketplace.visualstudio.com/items?itemName=Zafkiel.svnex) | SVNEX - SVN Source Control | 0.0.1 | Modern Apache Subversion (SVN) Source Control sidebar & integration for VS Code… |
+| 2026-12-10 03:31:10 | [coolrukshan.claude-code-account-switcher-coolrukshan](https://marketplace.visualstudio.com/items?itemName=coolrukshan.claude-code-account-switcher-coolrukshan) | Claude Code Account Switcher – Per Fold… | 0.2.0 | Switch between Claude Code accounts and map project folders to the right accoun… |
+| 2026-12-10 03:35:32 | [dongkai.garlic-chives](https://marketplace.visualstudio.com/items?itemName=dongkai.garlic-chives) | 韭菜日记 (Garlic Chives) | 0.2.3 | 在 VS Code 中记录你的韭菜人生：查看公开股票行情、管理自选股、看分时与 K 线趋势图 |
+| 2026-12-10 03:36:10 | [open-harness.multi-harness-hub](https://marketplace.visualstudio.com/items?itemName=open-harness.multi-harness-hub) | Multi-Harness Hub (Antigravity · Codex… | 2.0.0 | Unified VS Code AI workbench for Antigravity, Codex, and Claude Code: real-time… |
+| 2026-12-10 03:55:02 | [canvapp.canvapp](https://marketplace.visualstudio.com/items?itemName=canvapp.canvapp) | canvapp | 1.0.0 | Visor de diseños .cvpn de canvapp: frames por página, clic para ubicar cada nod… |
+| 2026-12-10 04:03:00 | [devbark.json-studio-vscode](https://marketplace.visualstudio.com/items?itemName=devbark.json-studio-vscode) | JSON Studio for VS Code | 1.0.0 | Offline JSON editor, data tools, code generation and mock data for VS Code Desk… |
+| 2026-12-10 04:05:02 | [Gradi0us.vigil-agent-hub](https://marketplace.visualstudio.com/items?itemName=Gradi0us.vigil-agent-hub) | Vigil — AI Agent Hub for Claude, Codex… | 0.4.2 | One dashboard for Claude Code, Codex (ChatGPT) and Gemini CLI sessions across a… |
+| 2026-12-10 04:05:48 | [PRYSKY-Studio.ai-agent-pack](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-agent-pack) | Claude, Codex & Copilot Pack | 1.0.0 | 5-in-1 AI coding suite for VS Code: phone remote, 5h usage quota, shared multi-… |
+| 2026-12-10 04:11:59 | [nick-rose-gh.openinline](https://marketplace.visualstudio.com/items?itemName=nick-rose-gh.openinline) | OpenInline – Fast Local AI Autocomplete | 0.1.0 | Inline code completion for Go with local models, optional gopls context and sup… |
 
 ## Data source
 
