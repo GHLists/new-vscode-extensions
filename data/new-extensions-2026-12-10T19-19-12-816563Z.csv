@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-10T18:12:29.827Z,Maxel.maxel,Maxel,Maxel,9.2.0,"Maxel is a Multi-Agent eXecution Layer for AI-assisted coding, chat, completion, review, and codebase-aware workflows."
+2026-12-10T18:19:58.517Z,sattyamjjain.agent-audit-kit,sattyamjjain,AgentAuditKit,0.7.2,Security scanner for MCP-connected AI agent pipelines
+2026-12-10T18:31:53.24Z,tangkong.pydantic-yaml-validator,tangkong,Pydantic YAML Validator,1.0.0,"Validate YAML files against a Pydantic model in your own Python environment, including field and model validators."
+2026-12-10T18:52:17.787Z,thunkle.supabase-rls-check,thunkle,Supabase RLS and Key Check,0.1.0,"Flags Supabase tables without Row Level Security, policies that let anyone in, and secret keys in code. Runs locally, sends nothing."
+2026-12-10T18:54:17.213Z,envspecstudio.envspec-local-guardian,envspecstudio,EnvSpec Local Guardian — .env Secret Scanner & Schema Generator,1.0.0,"100% local .env secret scanner, .env.example drift auditor, and Zod, T3 Env, Pydantic, Docker Compose & Kubernetes generator inside VS Code."
+2026-12-10T19:02:35.563Z,chistara.play-with-sound,chistara,Play with Sound,1.3.0,"Watch and hear .mp4, .mov, .mkv, .m4a and other media inside VS Code, with sound. VS Code's built-in player cannot decode AAC or H.264, so this plays a converted copy."
+2026-12-10T19:02:51.563Z,sternisha.simple-light-pink-theme,sternisha,Simple Light Pink Theme,0.6.0,Yet another simple light pink theme.
+2026-12-10T19:07:03.393Z,EugeneK.jinja-tools,EugeneK,Jinja Tools,1.0.0,"Syntax highlighting, completion, basic error parsing and outline for Jinja templates in Visual Studio Code."
