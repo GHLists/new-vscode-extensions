@@ -12,24 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 18:19 UTC
+## Latest list — 2026-12-11 19:20 UTC
 
-New extensions published between 2026-12-11 16:19 UTC and 2026-12-11 18:19 UTC.
+New extensions published between 2026-12-11 17:20 UTC and 2026-12-11 19:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T18-19-35-144923Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T19-20-29-254577Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 17:16:45 | [g-t-georgiev.vectorforge-svg-studio](https://marketplace.visualstudio.com/items?itemName=g-t-georgiev.vectorforge-svg-studio) | VectorForge SVG Studio | 1.4.0 | Unified split-pane SVG live preview, real-time XML editor, and AST optimizer fo… |
-| 2026-12-11 17:27:50 | [thomas-walter-theodo.debug-that](https://marketplace.visualstudio.com/items?itemName=thomas-walter-theodo.debug-that) | debug-that: Debug with Your Agent | 0.1.0 | Debug the same program as your AI agent: its breakpoints show in your editor, y… |
-| 2026-12-11 17:34:57 | [Inferoid.inferoid-code](https://marketplace.visualstudio.com/items?itemName=Inferoid.inferoid-code) | Inferoid Code | 0.1.1 | A private coding agent in VS Code that runs on your own model. Your code never… |
-| 2026-12-11 17:42:09 | [bumkom.cad-autolisp-preview](https://marketplace.visualstudio.com/items?itemName=bumkom.cad-autolisp-preview) | CAD & AutoLISP Preview | 0.1.0 | Preview DXF drawings (layers, blocks, entities) and work with AutoLISP: syntax… |
-| 2026-12-11 17:47:02 | [nicoboou.sphinx-latex-hover](https://marketplace.visualstudio.com/items?itemName=nicoboou.sphinx-latex-hover) | Sphinx LaTeX Hover | 0.1.1 | Render LaTeX equations directly on hover in Python docstrings, comments, Markdo… |
-| 2026-12-11 18:00:10 | [baltaio.balta-theme](https://marketplace.visualstudio.com/items?itemName=baltaio.balta-theme) | balta | 0.1.0 | Temas claro e escuro do balta para o VS Code, com base no design system da marc… |
-| 2026-12-11 18:05:45 | [WilliamSmithE.opencss](https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.opencss) | OpenCSS | 1.0.0 | Fast, MIT-licensed CSS, SCSS, Less, CSS Modules, PostCSS, and Tailwind CSS lang… |
-| 2026-12-11 18:05:45 | [mukhi-theme.mukhi-theme](https://marketplace.visualstudio.com/items?itemName=mukhi-theme.mukhi-theme) | Mukhi Theme | 1.0.0 | Six carefully balanced VS Code themes for focused, comfortable coding. |
-| 2026-12-11 18:07:06 | [agenticworks.agentic-works-audio](https://marketplace.visualstudio.com/items?itemName=agenticworks.agentic-works-audio) | Agentic Works Audio | 1.0.0 | Microphone capture and, on a machine with a GPU, speech-to-text for Agentic Wor… |
-| 2026-12-11 18:13:02 | [rzhao271.echo-hi](https://marketplace.visualstudio.com/items?itemName=rzhao271.echo-hi) | echo-hi | 0.0.1 |  |
+| 2026-12-11 18:14:33 | [codexpert.codexpert](https://marketplace.visualstudio.com/items?itemName=codexpert.codexpert) | Code Xpert | 0.1.0 | A lightweight AI coding assistant for VS Code, connecting local and hosted Open… |
+| 2026-12-11 18:17:35 | [Timexo.txl-language](https://marketplace.visualstudio.com/items?itemName=Timexo.txl-language) | TXL Syntax Tools | 0.10.1 | Syntax highlighting and editor support for Timexo Language |
+| 2026-12-11 18:18:26 | [haja-kutbudeen.maestro-ai-orchestrate](https://marketplace.visualstudio.com/items?itemName=haja-kutbudeen.maestro-ai-orchestrate) | Maestro - AI Orchestrate | 1.0.0 | See every open Claude Code chat, and your recent Codex chats, as boxes, or as d… |
+| 2026-12-11 18:22:51 | [Itszuvalex.darkfiber](https://marketplace.visualstudio.com/items?itemName=Itszuvalex.darkfiber) | Darkfiber | 0.1.0 | Seven hues on a Nord gray ground, each with a dark and a light mode. |
+| 2026-12-11 18:35:35 | [ables3000.ai-party-bar](https://marketplace.visualstudio.com/items?itemName=ables3000.ai-party-bar) | AI Party Bar | 0.1.0 | Zero-footprint Status Bar micro-RPG for VS Code — adventure with Claude Code &… |
+| 2026-12-11 18:59:58 | [gluons.opencode-go-usage-tracker](https://marketplace.visualstudio.com/items?itemName=gluons.opencode-go-usage-tracker) | OpenCode Go Usage Tracker | 0.0.1 | Display OpenCode Go usage in the VS Code sidebar. |
+| 2026-12-11 19:00:57 | [Osan-Soft.osterm-link](https://marketplace.visualstudio.com/items?itemName=Osan-Soft.osterm-link) | OSTerm Link | 0.5.1 | Follow the files Claude Code edits in OSTerm as a diff (added in green, removed… |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T18:14:33.1Z,codexpert.codexpert,codexpert,Code Xpert,0.1.0,"A lightweight AI coding assistant for VS Code, connecting local and hosted OpenAI-compatible language models."
+2026-12-11T18:17:35.873Z,Timexo.txl-language,Timexo,TXL Syntax Tools,0.10.1,Syntax highlighting and editor support for Timexo Language
+2026-12-11T18:18:26.163Z,haja-kutbudeen.maestro-ai-orchestrate,haja-kutbudeen,Maestro - AI Orchestrate,1.0.0,"See every open Claude Code chat, and your recent Codex chats, as boxes, or as desks in an office, on one board. Group Claude Code chats into folders, each a team of one reviewer and its executors, watch each one work, and click a box or a desk to jump into that chat."
+2026-12-11T18:22:51.09Z,Itszuvalex.darkfiber,Itszuvalex,Darkfiber,0.1.0,"Seven hues on a Nord gray ground, each with a dark and a light mode."
+2026-12-11T18:35:35.847Z,ables3000.ai-party-bar,ables3000,AI Party Bar,0.1.0,Zero-footprint Status Bar micro-RPG for VS Code — adventure with Claude Code & Antigravity as your AI party teammates.
+2026-12-11T18:59:58.027Z,gluons.opencode-go-usage-tracker,gluons,OpenCode Go Usage Tracker,0.0.1,Display OpenCode Go usage in the VS Code sidebar.
+2026-12-11T19:00:57.947Z,Osan-Soft.osterm-link,Osan-Soft,OSTerm Link,0.5.1,"Follow the files Claude Code edits in OSTerm as a diff (added in green, removed in red): files on this computer are read-only while it works and editable when it is done; files on a server reached through an OSTerm SSH pane are always read-only."
