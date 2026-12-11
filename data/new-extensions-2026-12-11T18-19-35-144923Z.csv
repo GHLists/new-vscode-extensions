@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T17:16:45.773Z,g-t-georgiev.vectorforge-svg-studio,g-t-georgiev,VectorForge SVG Studio,1.4.0,"Unified split-pane SVG live preview, real-time XML editor, and AST optimizer for VS Code."
+2026-12-11T17:27:50.37Z,thomas-walter-theodo.debug-that,thomas-walter-theodo,debug-that: Debug with Your Agent,0.1.0,"Debug the same program as your AI agent: its breakpoints show in your editor, your steps show in its debugger."
+2026-12-11T17:34:57.503Z,Inferoid.inferoid-code,Inferoid,Inferoid Code,0.1.1,A private coding agent in VS Code that runs on your own model. Your code never leaves your machine.
+2026-12-11T17:42:09.807Z,bumkom.cad-autolisp-preview,bumkom,CAD & AutoLISP Preview,0.1.0,"Preview DXF drawings (layers, blocks, entities) and work with AutoLISP: syntax highlighting, function outline, hover docs, snippets and diagnostics. 100% offline."
+2026-12-11T17:47:02.73Z,nicoboou.sphinx-latex-hover,nicoboou,Sphinx LaTeX Hover,0.1.1,"Render LaTeX equations directly on hover in Python docstrings, comments, Markdown and reStructuredText."
+2026-12-11T18:00:10.697Z,baltaio.balta-theme,baltaio,balta,0.1.0,"Temas claro e escuro do balta para o VS Code, com base no design system da marca."
+2026-12-11T18:05:45.073Z,WilliamSmithE.opencss,WilliamSmithE,OpenCSS,1.0.0,"Fast, MIT-licensed CSS, SCSS, Less, CSS Modules, PostCSS, and Tailwind CSS language intelligence, Design Tokens Explorer, CSS Color 4 picker, specificity calculator, and formatter with zero runtime dependencies."
+2026-12-11T18:05:45.24Z,mukhi-theme.mukhi-theme,mukhi-theme,Mukhi Theme,1.0.0,"Six carefully balanced VS Code themes for focused, comfortable coding."
+2026-12-11T18:07:06.23Z,agenticworks.agentic-works-audio,agenticworks,Agentic Works Audio,1.0.0,"Microphone capture and, on a machine with a GPU, speech-to-text for Agentic Works' dictation. Runs on your local machine, so it works when the workspace is remote."
+2026-12-11T18:13:02.32Z,rzhao271.echo-hi,rzhao271,echo-hi,0.0.1,

@@ -12,25 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 17:20 UTC
+## Latest list — 2026-12-11 18:19 UTC
 
-New extensions published between 2026-12-11 15:20 UTC and 2026-12-11 17:20 UTC.
+New extensions published between 2026-12-11 16:19 UTC and 2026-12-11 18:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T17-20-12-798421Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T18-19-35-144923Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 16:11:30 | [DanMoisan.drm-harness](https://marketplace.visualstudio.com/items?itemName=DanMoisan.drm-harness) | drm-harness | 2.0.5 | Repository automation, customization publishing, and MCP bridge for drm-harness… |
-| 2026-12-11 16:13:27 | [krispachi.marco](https://marketplace.visualstudio.com/items?itemName=krispachi.marco) | Marco: Markdown Converter | 0.1.0 | Convert Markdown to PDF, Word (DOCX), HTML and images with full control over st… |
-| 2026-12-11 16:14:35 | [oatcat.jdtour](https://marketplace.visualstudio.com/items?itemName=oatcat.jdtour) | JDTour | 1.0.0 | Mvnin' JDT build output out of target/ |
-| 2026-12-11 16:18:52 | [sunneeyang.grove-git](https://marketplace.visualstudio.com/items?itemName=sunneeyang.grove-git) | Grove — Git & Worktree Workbench | 0.5.0 | Multi-repo & Worktree control plane, rich Table/Image/Semantic AST diffs, Commi… |
-| 2026-12-11 16:19:27 | [aiti-ai.aiti-devtools-vscode](https://marketplace.visualstudio.com/items?itemName=aiti-ai.aiti-devtools-vscode) | aiti-devtools (vscode) | 0.3.5 | The last mile of aiti-devtools: one-click dev server proxy injection + aiti-bri… |
-| 2026-12-11 16:27:59 | [yotsuda.soro](https://marketplace.visualstudio.com/items?itemName=yotsuda.soro) | Soro CSV and Log Spreadsheet | 0.1.0 | A spreadsheet for CSV files of any size, which reads logs too (text lines, JSON… |
-| 2026-12-11 16:32:38 | [ElijahRose.kazi-coder](https://marketplace.visualstudio.com/items?itemName=ElijahRose.kazi-coder) | Kazi Coder — AI Assistant | 2.8.0 | Cody, a Bring Your Own Key (BYOK) AI coding agent. Use your own Anthropic Claud… |
-| 2026-12-11 16:38:33 | [norecov.norecov-lab](https://marketplace.visualstudio.com/items?itemName=norecov.norecov-lab) | NORECOV Lab | 0.1.0 | Consulta el estado de NORECOV y las evidencias de recuperacion de bases de dato… |
-| 2026-12-11 16:40:48 | [nandipati-rishikesh-reddy.live-guard-python-llm](https://marketplace.visualstudio.com/items?itemName=nandipati-rishikesh-reddy.live-guard-python-llm) | Live Guard for Python | 1.3.0 | Review Python integrations with OpenAI, Anthropic and Gemini. Trace prompt flow… |
-| 2026-12-11 16:43:33 | [NabilPathan.DCSPL-BC-commit-reminder](https://marketplace.visualstudio.com/items?itemName=NabilPathan.DCSPL-BC-commit-reminder) | DCSPL - BC Commit Reminder | 0.0.4 | Send Remainder for Commit |
-| 2026-12-11 17:02:01 | [GilbertZenner.albus-lang](https://marketplace.visualstudio.com/items?itemName=GilbertZenner.albus-lang) | Albus - plain English language | 0.1.0 | Syntax colors, snippets, run button and error marking for Albus (.alb), a small… |
+| 2026-12-11 17:16:45 | [g-t-georgiev.vectorforge-svg-studio](https://marketplace.visualstudio.com/items?itemName=g-t-georgiev.vectorforge-svg-studio) | VectorForge SVG Studio | 1.4.0 | Unified split-pane SVG live preview, real-time XML editor, and AST optimizer fo… |
+| 2026-12-11 17:27:50 | [thomas-walter-theodo.debug-that](https://marketplace.visualstudio.com/items?itemName=thomas-walter-theodo.debug-that) | debug-that: Debug with Your Agent | 0.1.0 | Debug the same program as your AI agent: its breakpoints show in your editor, y… |
+| 2026-12-11 17:34:57 | [Inferoid.inferoid-code](https://marketplace.visualstudio.com/items?itemName=Inferoid.inferoid-code) | Inferoid Code | 0.1.1 | A private coding agent in VS Code that runs on your own model. Your code never… |
+| 2026-12-11 17:42:09 | [bumkom.cad-autolisp-preview](https://marketplace.visualstudio.com/items?itemName=bumkom.cad-autolisp-preview) | CAD & AutoLISP Preview | 0.1.0 | Preview DXF drawings (layers, blocks, entities) and work with AutoLISP: syntax… |
+| 2026-12-11 17:47:02 | [nicoboou.sphinx-latex-hover](https://marketplace.visualstudio.com/items?itemName=nicoboou.sphinx-latex-hover) | Sphinx LaTeX Hover | 0.1.1 | Render LaTeX equations directly on hover in Python docstrings, comments, Markdo… |
+| 2026-12-11 18:00:10 | [baltaio.balta-theme](https://marketplace.visualstudio.com/items?itemName=baltaio.balta-theme) | balta | 0.1.0 | Temas claro e escuro do balta para o VS Code, com base no design system da marc… |
+| 2026-12-11 18:05:45 | [WilliamSmithE.opencss](https://marketplace.visualstudio.com/items?itemName=WilliamSmithE.opencss) | OpenCSS | 1.0.0 | Fast, MIT-licensed CSS, SCSS, Less, CSS Modules, PostCSS, and Tailwind CSS lang… |
+| 2026-12-11 18:05:45 | [mukhi-theme.mukhi-theme](https://marketplace.visualstudio.com/items?itemName=mukhi-theme.mukhi-theme) | Mukhi Theme | 1.0.0 | Six carefully balanced VS Code themes for focused, comfortable coding. |
+| 2026-12-11 18:07:06 | [agenticworks.agentic-works-audio](https://marketplace.visualstudio.com/items?itemName=agenticworks.agentic-works-audio) | Agentic Works Audio | 1.0.0 | Microphone capture and, on a machine with a GPU, speech-to-text for Agentic Wor… |
+| 2026-12-11 18:13:02 | [rzhao271.echo-hi](https://marketplace.visualstudio.com/items?itemName=rzhao271.echo-hi) | echo-hi | 0.0.1 |  |
 
 ## Data source
 
