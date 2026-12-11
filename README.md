@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 05:19 UTC
+## Latest list — 2026-12-11 06:18 UTC
 
-New extensions published between 2026-12-11 03:19 UTC and 2026-12-11 05:19 UTC.
+New extensions published between 2026-12-11 04:18 UTC and 2026-12-11 06:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T05-19-52-024831Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T06-18-47-171121Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 04:18:42 | [codetin.codex-vscode-diff](https://marketplace.visualstudio.com/items?itemName=codetin.codex-vscode-diff) | Codex VSCode Diff | 1.0.2 | 在 VS Code 原生多文件差异编辑器里查看 Codex 当轮修改。首次启用会备份并修改本机 Codex 扩展入口，支持恢复。 |
-| 2026-12-11 04:29:03 | [KIRANGOWDAD.codexa-ai](https://marketplace.visualstudio.com/items?itemName=KIRANGOWDAD.codexa-ai) | Codexa AI | 0.0.1 | Understand your code and explore better alternatives with Gemini. |
-| 2026-12-11 04:31:41 | [dktech.agent-cli-restore](https://marketplace.visualstudio.com/items?itemName=dktech.agent-cli-restore) | Agent CLI Restore (Claude Code · Codex… | 0.2.0 | Reopen your claude / codex / agy terminal tabs on the session they were running… |
-| 2026-12-11 04:41:42 | [hermes-labs-ai.lintlang](https://marketplace.visualstudio.com/items?itemName=hermes-labs-ai.lintlang) | LintLang | 0.9.2 | Review agent instruction files with the local LintLang CLI. |
-| 2026-12-11 04:59:47 | [keshifu-dev.mdcraft](https://marketplace.visualstudio.com/items?itemName=keshifu-dev.mdcraft) | MDCraft | 2.3.1 | 将 Markdown 转换为 PDF、HTML、PNG、JPEG 的 VS Code 扩展 |
-| 2026-12-11 05:03:12 | [LxStudio.issuetriage-lx](https://marketplace.visualstudio.com/items?itemName=LxStudio.issuetriage-lx) | IssueTriage — GitHub Issue Triage | 1.0.0 | Triage GitHub issues locally with your own AI key: labels, priority, repro step… |
-| 2026-12-11 05:03:19 | [siyuanwang.qoder-sessions](https://marketplace.visualstudio.com/items?itemName=siyuanwang.qoder-sessions) | Qoder Sessions | 1.3.18 | Browse, search, pin, and reopen local AI chat sessions in Qoder CN IDE. A left-… |
-| 2026-12-11 05:07:41 | [nexsim.nexsim-vhdl](https://marketplace.visualstudio.com/items?itemName=nexsim.nexsim-vhdl) | Nexsim VHDL | 0.2.94 | VHDL language support powered by nex-lsp |
-| 2026-12-11 05:11:32 | [r-spring.copy-code-buttons](https://marketplace.visualstudio.com/items?itemName=r-spring.copy-code-buttons) | Copy Code for Claude Code | 1.0.1 | Copy and run buttons under Claude Code's replies: one click copies a piece of i… |
+| 2026-12-11 05:14:12 | [ProudIndian.live-devpulse](https://marketplace.visualstudio.com/items?itemName=ProudIndian.live-devpulse) | Live DevPulse | 1.0.2 | Live DevPulse is a modern, lightweight frontend development toolkit for Visual… |
+| 2026-12-11 05:44:49 | [naimur-rahman.nextjs-fast-creator](https://marketplace.visualstudio.com/items?itemName=naimur-rahman.nextjs-fast-creator) | Next.js Project Creator | 0.1.1 | Create a Next.js project fast from a simple sidebar UI — no terminal prompts. |
+| 2026-12-11 05:47:44 | [rubens-moreno.stlens](https://marketplace.visualstudio.com/items?itemName=rubens-moreno.stlens) | STLens for CODESYS | 0.2.0 | Tooltips, autocomplete, parameter help and colours for IEC 61131-3 Structured T… |
+| 2026-12-11 05:58:34 | [kumarharsh2210.cpp-dry-run-visualizer](https://marketplace.visualstudio.com/items?itemName=kumarharsh2210.cpp-dry-run-visualizer) | C++ Dry Run Visualizer | 0.1.0 | Dry-run your C++ solutions to LeetCode-style problems step by step: arrays, map… |
+| 2026-12-11 06:01:46 | [SteveLabz.lc3tools-vscode](https://marketplace.visualstudio.com/items?itemName=SteveLabz.lc3tools-vscode) | LC3Tools for VS Code | 0.1.10 | Edit, assemble and simulate LC-3 programs inside VS Code. |
+| 2026-12-11 06:02:18 | [baistiac.pinlens](https://marketplace.visualstudio.com/items?itemName=baistiac.pinlens) | PinLens — GitHub Actions SHA Pinning | 0.1.0 | Inspect, pin, and upgrade GitHub Actions SHA refs with inline CodeLens, Hover,… |
+| 2026-12-11 06:03:35 | [LxStudio.releaseforge-lx](https://marketplace.visualstudio.com/items?itemName=LxStudio.releaseforge-lx) | ReleaseForge — Release Notes Generator | 1.0.0 | Generate release notes from git history (Conventional Commits grouping). Local,… |
 
 ## Data source
 
