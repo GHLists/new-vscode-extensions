@@ -12,18 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 15:19 UTC
+## Latest list — 2026-12-11 16:19 UTC
 
-New extensions published between 2026-12-11 13:19 UTC and 2026-12-11 15:19 UTC.
+New extensions published between 2026-12-11 14:19 UTC and 2026-12-11 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T15-19-05-779394Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T16-19-44-393228Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 14:40:40 | [intel-corporation.simics-target-debug](https://marketplace.visualstudio.com/items?itemName=intel-corporation.simics-target-debug) | Simics Target Debug | 0.7.0 | Debug targets through a Target Communication Framework (TCF) agent, such as the… |
-| 2026-12-11 14:58:52 | [TheAIVault.ai-vault-assistant](https://marketplace.visualstudio.com/items?itemName=TheAIVault.ai-vault-assistant) | Vault Code | 0.9.0 | Vault Code with AI Vault sign-in, Fast Cerebras and Complex Muse Wonder. |
-| 2026-12-11 15:11:30 | [visnjicm.effort-level-switcher](https://marketplace.visualstudio.com/items?itemName=visnjicm.effort-level-switcher) | Effort Level Switcher | 0.1.0 | Switch the Effort Level (reasoning effort, thinking level) of your GitHub Copil… |
-| 2026-12-11 15:12:05 | [wakamiya0315.cfd-viewer](https://marketplace.visualstudio.com/items?itemName=wakamiya0315.cfd-viewer) | CFD Viewer | 0.1.0 | View CFD results and meshes (VTK, OpenFOAM, pycatalyticFoam) in 3D inside VS Co… |
+| 2026-12-11 15:44:53 | [lintokmm.nvm-layout](https://marketplace.visualstudio.com/items?itemName=lintokmm.nvm-layout) | NVM Layout | 0.1.1 | Visualize and validate flash/EEPROM layouts |
+| 2026-12-11 15:50:31 | [mcarvin8.sf-clean-retrieve-vscode](https://marketplace.visualstudio.com/items?itemName=mcarvin8.sf-clean-retrieve-vscode) | SF Clean Retrieve | 0.1.0 | Right-click a folder or package.xml to retrieve Salesforce metadata without lea… |
+| 2026-12-11 15:55:25 | [http-explorer.http-explorer](https://marketplace.visualstudio.com/items?itemName=http-explorer.http-explorer) | HTTP Explorer | 0.1.0 | API client for .http/.rest files: visual request editor, WebSocket/SSE/gRPC/MQT… |
+| 2026-12-11 15:56:00 | [spongbobbiebob.i-need-a-notepad-theme](https://marketplace.visualstudio.com/items?itemName=spongbobbiebob.i-need-a-notepad-theme) | i need a new theme ! | 1.4.6 | Soft colours. Matching icons. Your cosy coding space. |
+| 2026-12-11 15:57:45 | [marc-bq.webobjects-tools](https://marketplace.visualstudio.com/items?itemName=marc-bq.webobjects-tools) | WebObjects Tools | 0.1.0 | WebObjects and Project Wonder support: component navigation and split layout, k… |
+| 2026-12-11 16:00:49 | [NotaVibeCoder.not-a-vibe-coder](https://marketplace.visualstudio.com/items?itemName=NotaVibeCoder.not-a-vibe-coder) | Not a Vibe Coder | 0.1.0 | Learn what your agent just built: short lessons, quizzes and a summary for your… |
+| 2026-12-11 16:02:37 | [nvartolomei.theme-costa-calma](https://marketplace.visualstudio.com/items?itemName=nvartolomei.theme-costa-calma) | Costa Calma Theme | 0.1.0 | A minimal light theme with warm off-white backgrounds, based on Alabaster. |
 
 ## Data source
 

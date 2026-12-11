@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T15:44:53.027Z,lintokmm.nvm-layout,lintokmm,NVM Layout,0.1.1,Visualize and validate flash/EEPROM layouts
+2026-12-11T15:50:31.76Z,mcarvin8.sf-clean-retrieve-vscode,mcarvin8,SF Clean Retrieve,0.1.0,Right-click a folder or package.xml to retrieve Salesforce metadata without leaving stale files behind. Runs the sf-clean-retrieve CLI plugin with a dry-run preview first.
+2026-12-11T15:55:25.323Z,http-explorer.http-explorer,http-explorer,HTTP Explorer,0.1.0,"API client for .http/.rest files: visual request editor, WebSocket/SSE/gRPC/MQTT, Faker.js data, code export, and an MCP server for AI agents."
+2026-12-11T15:56:00.277Z,spongbobbiebob.i-need-a-notepad-theme,spongbobbiebob,i need a new theme !,1.4.6,Soft colours. Matching icons. Your cosy coding space.
+2026-12-11T15:57:45.077Z,marc-bq.webobjects-tools,marc-bq,WebObjects Tools,0.1.0,"WebObjects and Project Wonder support: component navigation and split layout, key path completion, template checks, launch and debug, and visual EOModel and API editors."
+2026-12-11T16:00:49.547Z,NotaVibeCoder.not-a-vibe-coder,NotaVibeCoder,Not a Vibe Coder,0.1.0,"Learn what your agent just built: short lessons, quizzes and a summary for your boss."
+2026-12-11T16:02:37.47Z,nvartolomei.theme-costa-calma,nvartolomei,Costa Calma Theme,0.1.0,"A minimal light theme with warm off-white backgrounds, based on Alabaster."
