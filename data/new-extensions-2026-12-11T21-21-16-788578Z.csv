@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T20:15:23.557Z,orgitpo.orange-gitpod-theme,orgitpo,Orange Gitpod Theme,0.0.2,Oragne Gitpod Theme for VS Code
+2026-12-11T20:22:43.507Z,tnejmandev.bare-nodiscard,tnejmandev,Bare nodiscard,0.0.1,Completes [[nodiscard]] without the (Message) argument clangd inserts
+2026-12-11T20:22:45.507Z,tnejmandev.busy-light,tnejmandev,Busy Light,0.0.1,Red/green status-bar light: red while anything is loading.
+2026-12-11T20:22:47.233Z,tnejmandev.claude-autofocus,tnejmandev,Claude Code Autofocus,0.0.1,Focus the Claude Code prompt input when a new Claude tab opens.
+2026-12-11T20:22:49.103Z,tnejmandev.claude-reopen-empty-tab,tnejmandev,Claude Code: Reopen Empty Tab,0.0.1,Lets Ctrl/Cmd+Shift+T reopen closed Claude Code tabs that had no session yet.
+2026-12-11T20:22:50.8Z,tnejmandev.claude-unlock-groups,tnejmandev,Claude Unlock Groups,0.0.1,Unlocks editor groups locked by Claude Code once their last Claude tab closes.
+2026-12-11T20:22:52.68Z,tnejmandev.cmake-lang,tnejmandev,CMake Language,0.0.1,"CMake syntax highlighting, completion, hover docs from your cmake, go to definition, references, outline, folding, formatting and diagnostics."
+2026-12-11T20:22:54.613Z,tnejmandev.editable-diff,tnejmandev,Editable Diff Right Side,0.0.1,"When a diff's read-only right side (git/GitLens revision) matches the current file, swap it for the real, editable file."
+2026-12-11T20:30:12.277Z,reylo.reylo,reylo,Reylo,0.0.1,"SQL errors, inferred types, completion and go-to-definition from your database"
+2026-12-11T20:35:25.833Z,sbaiahmed1.dockside-rn,sbaiahmed1,Dockside for React Native,0.4.0,"React Native and Expo in VS Code: the simulator or emulator beside your code, with run, logs and inspection tools."
+2026-12-11T20:43:34.327Z,KeshavTM.kes-schema-visualizer,KeshavTM,KES Schema Visualizer — SQL-First ERD & Database Engineering,1.0.0,"SQL-first database engineering workbench & ERD visualizer for .kes, SQL, and ORM schemas with Effective Permission Analysis, TS Drift, MCP Server & CI CLI"
+2026-12-11T20:45:54.217Z,mirrotex.mirrotex,mirrotex,Mirrotex,0.1.0,"Mirror, control, screenshot and record Android, iPhone and web/Flutter apps inside VS Code, Antigravity, Cursor and other VS Code-based IDEs."

@@ -12,21 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:21 UTC
+## Latest list — 2026-12-11 21:21 UTC
 
-New extensions published between 2026-12-11 18:21 UTC and 2026-12-11 20:21 UTC.
+New extensions published between 2026-12-11 19:21 UTC and 2026-12-11 21:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T20-21-46-038102Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T21-21-16-788578Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 19:26:39 | [Plumbs.plumbs-vscode](https://marketplace.visualstudio.com/items?itemName=Plumbs.plumbs-vscode) | Plumbs | 0.2.0 | Shared context for AI agents: daemon status, supervisor timeline, claim approva… |
-| 2026-12-11 19:48:35 | [egraphs-good.egglog](https://marketplace.visualstudio.com/items?itemName=egraphs-good.egglog) | Egglog | 0.1.1 | egglog language support for VSCode |
-| 2026-12-11 19:53:46 | [JasonStepp.vscode-refresh-start-menu-icon](https://marketplace.visualstudio.com/items?itemName=JasonStepp.vscode-refresh-start-menu-icon) | Refresh Start Menu Icon | 1.0.1 | Refreshes the VS Code Start menu tile after an update so Windows does not show… |
-| 2026-12-11 20:02:43 | [MohsinRaza.code-sprout](https://marketplace.visualstudio.com/items?itemName=MohsinRaza.code-sprout) | Code Sprout | 0.1.1 | Watch art grow while you code. Set a daily goal, pick one of 14 animations (pla… |
-| 2026-12-11 20:04:43 | [gitdesk.gitdesk](https://marketplace.visualstudio.com/items?itemName=gitdesk.gitdesk) | GitDesk — Git Client, Diff, 3-Way Merge… | 0.8.0 | JetBrains-style Git workspace: commit window, editable side-by-side diff, 3-way… |
-| 2026-12-11 20:12:49 | [aswnsnkr.branch-call-map](https://marketplace.visualstudio.com/items?itemName=aswnsnkr.branch-call-map) | Call Map – Branch-Aware Call Graph | 0.2.0 | Interactive, branch-aware function call map. Click a function to expand what it… |
-| 2026-12-11 20:13:40 | [DFV.colab-style-forms](https://marketplace.visualstudio.com/items?itemName=DFV.colab-style-forms) | Colab-Style Forms | 0.3.0 | Colab-compatible # @param forms for Jupyter notebooks, with sliders, dropdowns,… |
+| 2026-12-11 20:15:23 | [orgitpo.orange-gitpod-theme](https://marketplace.visualstudio.com/items?itemName=orgitpo.orange-gitpod-theme) | Orange Gitpod Theme | 0.0.2 | Oragne Gitpod Theme for VS Code |
+| 2026-12-11 20:22:43 | [tnejmandev.bare-nodiscard](https://marketplace.visualstudio.com/items?itemName=tnejmandev.bare-nodiscard) | Bare nodiscard | 0.0.1 | Completes [[nodiscard]] without the (Message) argument clangd inserts |
+| 2026-12-11 20:22:45 | [tnejmandev.busy-light](https://marketplace.visualstudio.com/items?itemName=tnejmandev.busy-light) | Busy Light | 0.0.1 | Red/green status-bar light: red while anything is loading. |
+| 2026-12-11 20:22:47 | [tnejmandev.claude-autofocus](https://marketplace.visualstudio.com/items?itemName=tnejmandev.claude-autofocus) | Claude Code Autofocus | 0.0.1 | Focus the Claude Code prompt input when a new Claude tab opens. |
+| 2026-12-11 20:22:49 | [tnejmandev.claude-reopen-empty-tab](https://marketplace.visualstudio.com/items?itemName=tnejmandev.claude-reopen-empty-tab) | Claude Code: Reopen Empty Tab | 0.0.1 | Lets Ctrl/Cmd+Shift+T reopen closed Claude Code tabs that had no session yet. |
+| 2026-12-11 20:22:50 | [tnejmandev.claude-unlock-groups](https://marketplace.visualstudio.com/items?itemName=tnejmandev.claude-unlock-groups) | Claude Unlock Groups | 0.0.1 | Unlocks editor groups locked by Claude Code once their last Claude tab closes. |
+| 2026-12-11 20:22:52 | [tnejmandev.cmake-lang](https://marketplace.visualstudio.com/items?itemName=tnejmandev.cmake-lang) | CMake Language | 0.0.1 | CMake syntax highlighting, completion, hover docs from your cmake, go to defini… |
+| 2026-12-11 20:22:54 | [tnejmandev.editable-diff](https://marketplace.visualstudio.com/items?itemName=tnejmandev.editable-diff) | Editable Diff Right Side | 0.0.1 | When a diff's read-only right side (git/GitLens revision) matches the current f… |
+| 2026-12-11 20:30:12 | [reylo.reylo](https://marketplace.visualstudio.com/items?itemName=reylo.reylo) | Reylo | 0.0.1 | SQL errors, inferred types, completion and go-to-definition from your database |
+| 2026-12-11 20:35:25 | [sbaiahmed1.dockside-rn](https://marketplace.visualstudio.com/items?itemName=sbaiahmed1.dockside-rn) | Dockside for React Native | 0.4.0 | React Native and Expo in VS Code: the simulator or emulator beside your code, w… |
+| 2026-12-11 20:43:34 | [KeshavTM.kes-schema-visualizer](https://marketplace.visualstudio.com/items?itemName=KeshavTM.kes-schema-visualizer) | KES Schema Visualizer — SQL-First ERD &… | 1.0.0 | SQL-first database engineering workbench & ERD visualizer for .kes, SQL, and OR… |
+| 2026-12-11 20:45:54 | [mirrotex.mirrotex](https://marketplace.visualstudio.com/items?itemName=mirrotex.mirrotex) | Mirrotex | 0.1.0 | Mirror, control, screenshot and record Android, iPhone and web/Flutter apps ins… |
 
 ## Data source
 
