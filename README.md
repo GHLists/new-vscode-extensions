@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 14:20 UTC
+## Latest list — 2026-12-11 15:19 UTC
 
-New extensions published between 2026-12-11 12:20 UTC and 2026-12-11 14:20 UTC.
+New extensions published between 2026-12-11 13:19 UTC and 2026-12-11 15:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T14-20-35-258716Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T15-19-05-779394Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 13:17:46 | [hanifmianjee.claude-switchboard](https://marketplace.visualstudio.com/items?itemName=hanifmianjee.claude-switchboard) | Claude Switchboard: Multiple Claude Cod… | 0.3.1 | Use multiple Claude Code accounts in VS Code at the same time. Switch between w… |
-| 2026-12-11 13:18:34 | [mohede.mohede](https://marketplace.visualstudio.com/items?itemName=mohede.mohede) | Mohede | 1.1.0 | Dukungan resmi bahasa pemrograman Mohede (.mhd) v1.1.0 di VS Code — terinspiras… |
-| 2026-12-11 13:26:05 | [stackverselabs.csvier](https://marketplace.visualstudio.com/items?itemName=stackverselabs.csvier) | CSVier — CSV editor | 0.6.1 | Fast, git-friendly grid editor for CSV/TSV: filter, sort, search, data checks,… |
-| 2026-12-11 13:30:02 | [Conite002.tokenbridge-chat](https://marketplace.visualstudio.com/items?itemName=Conite002.tokenbridge-chat) | TokenBridge Chat | 0.2.0 | Chat with the AI on your main PC from any computer. Uses the subscription alrea… |
-| 2026-12-11 13:41:31 | [ChristosChronis.fossbot-classroom](https://marketplace.visualstudio.com/items?itemName=ChristosChronis.fossbot-classroom) | FOSSBot Classroom | 0.11.2 | Run FOSSBot Python lessons in a Gazebo simulation with ROS 2 Jazzy. |
-| 2026-12-11 13:50:45 | [phucnguyenquang.costlens-vscode](https://marketplace.visualstudio.com/items?itemName=phucnguyenquang.costlens-vscode) | CostLens — AI Coding Spend & Token Trac… | 1.0.0 | Local-first AI spend, token counter, cache efficiency & expense report tracker… |
+| 2026-12-11 14:40:40 | [intel-corporation.simics-target-debug](https://marketplace.visualstudio.com/items?itemName=intel-corporation.simics-target-debug) | Simics Target Debug | 0.7.0 | Debug targets through a Target Communication Framework (TCF) agent, such as the… |
+| 2026-12-11 14:58:52 | [TheAIVault.ai-vault-assistant](https://marketplace.visualstudio.com/items?itemName=TheAIVault.ai-vault-assistant) | Vault Code | 0.9.0 | Vault Code with AI Vault sign-in, Fast Cerebras and Complex Muse Wonder. |
+| 2026-12-11 15:11:30 | [visnjicm.effort-level-switcher](https://marketplace.visualstudio.com/items?itemName=visnjicm.effort-level-switcher) | Effort Level Switcher | 0.1.0 | Switch the Effort Level (reasoning effort, thinking level) of your GitHub Copil… |
+| 2026-12-11 15:12:05 | [wakamiya0315.cfd-viewer](https://marketplace.visualstudio.com/items?itemName=wakamiya0315.cfd-viewer) | CFD Viewer | 0.1.0 | View CFD results and meshes (VTK, OpenFOAM, pycatalyticFoam) in 3D inside VS Co… |
 
 ## Data source
 
