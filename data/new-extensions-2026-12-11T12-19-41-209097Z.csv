@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T11:08:30.933Z,brightcone.codeops,brightcone,Code Ops,0.1.0,"Checks every commit for what it could break, and which tests cover it, without leaving VS Code."
+2026-12-11T11:14:08.063Z,mewisme.codemcp,mewisme,CodeMCP,0.1.0,"Let MCP clients read, edit, run and debug your VS Code workspace, with your approval."
+2026-12-11T11:14:30.02Z,Thewenneur.vfl,Thewenneur,vfl: VHDL and Verilog formatter and linter,0.21.0,"Formatting, linting, navigation and syntax highlighting for VHDL, Verilog and SystemVerilog, powered by the vfl language server."
+2026-12-11T11:37:10.33Z,rezbouchabou.php-dev-server,rezbouchabou,PHP Dev Server,0.1.0,Start and stop PHP's built-in development server from VS Code.
+2026-12-11T11:57:14.867Z,rufat.antigravity-chats-browser,rufat,Antigravity Chats Browser,0.3.1,"Browse, search, filter, and read all local Google Antigravity conversations right in VS Code, Antigravity IDE, and Cursor — no MCP plugin required."
+2026-12-11T11:59:12.99Z,I20.realbird-vscode,I20,Realbird,0.0.2,"Manage Realbird code push for Flutter from VS Code: sign in, releases, patches, rollback, live status."
+2026-12-11T11:59:45.31Z,ai-wrap.ai-wrap-vscode,ai-wrap,ai-wrap,0.9.2,"Status bar, proxy-free dashboard webview, routing presets, rate-limit cooldown controls, capability-gated local model pickers, and handoff/resume actions for ai-wrap."
+2026-12-11T12:00:26.117Z,TabishAliMughal.entity-api-client,TabishAliMughal,Entity API Client,26.12.11,"API client for VS Code: requests saved as files in your project, curl for every request, environments, assertions and a runner. No account, no telemetry. Imports Postman collections."
+2026-12-11T12:06:45.573Z,k-lab.zunda-code,k-lab,Zunda Code,0.1.0,A cozy VS Code theme and animated pixel-art companion inspired by Zundamon.

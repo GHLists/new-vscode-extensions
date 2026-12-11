@@ -12,20 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 11:18 UTC
+## Latest list — 2026-12-11 12:19 UTC
 
-New extensions published between 2026-12-11 09:18 UTC and 2026-12-11 11:18 UTC.
+New extensions published between 2026-12-11 10:19 UTC and 2026-12-11 12:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T11-18-55-979417Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T12-19-41-209097Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 10:16:16 | [arvtekearn.bash-debug-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.bash-debug-maintained) | Bash Debug (Maintained) | 1.0.0 | Bash debugger for VS Code: breakpoints, step, watch, hover, and the Variables p… |
-| 2026-12-11 10:16:39 | [arvtekearn.codemetrics-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.codemetrics-maintained) | CodeMetrics (Maintained) | 1.27.0 | Complexity of every function as a code lens, in TypeScript, JavaScript, Vue, Sv… |
-| 2026-12-11 10:20:56 | [orinasako.orinasako-dev-tools](https://marketplace.visualstudio.com/items?itemName=orinasako.orinasako-dev-tools) | Orinasako Dev Tools | 4.24.2 | Versionnement par composant, validation locale et releases sélectives Orinasako. |
-| 2026-12-11 10:32:35 | [ColinHan-1998.crystal-violet](https://marketplace.visualstudio.com/items?itemName=ColinHan-1998.crystal-violet) | Crystal Violet | 0.1.0 | Near-black dark theme inspired by the chemical dye Crystal Violet (龙胆紫), with c… |
-| 2026-12-11 10:44:41 | [inefficientworker.open-quecpython-vscode](https://marketplace.visualstudio.com/items?itemName=inefficientworker.open-quecpython-vscode) | Open QuecPython | 0.1.2 | Cross-platform QuecPython development extension for Quectel cellular modules: s… |
-| 2026-12-11 10:51:59 | [esso0428.org-viewer-community](https://marketplace.visualstudio.com/items?itemName=esso0428.org-viewer-community) | Org Viewer Community | 0.5.0 | Unofficial fork of Org Viewer by Joh4nn3s-00. Enhanced live preview for Org-mod… |
+| 2026-12-11 11:08:30 | [brightcone.codeops](https://marketplace.visualstudio.com/items?itemName=brightcone.codeops) | Code Ops | 0.1.0 | Checks every commit for what it could break, and which tests cover it, without… |
+| 2026-12-11 11:14:08 | [mewisme.codemcp](https://marketplace.visualstudio.com/items?itemName=mewisme.codemcp) | CodeMCP | 0.1.0 | Let MCP clients read, edit, run and debug your VS Code workspace, with your app… |
+| 2026-12-11 11:14:30 | [Thewenneur.vfl](https://marketplace.visualstudio.com/items?itemName=Thewenneur.vfl) | vfl: VHDL and Verilog formatter and lin… | 0.21.0 | Formatting, linting, navigation and syntax highlighting for VHDL, Verilog and S… |
+| 2026-12-11 11:37:10 | [rezbouchabou.php-dev-server](https://marketplace.visualstudio.com/items?itemName=rezbouchabou.php-dev-server) | PHP Dev Server | 0.1.0 | Start and stop PHP's built-in development server from VS Code. |
+| 2026-12-11 11:57:14 | [rufat.antigravity-chats-browser](https://marketplace.visualstudio.com/items?itemName=rufat.antigravity-chats-browser) | Antigravity Chats Browser | 0.3.1 | Browse, search, filter, and read all local Google Antigravity conversations rig… |
+| 2026-12-11 11:59:12 | [I20.realbird-vscode](https://marketplace.visualstudio.com/items?itemName=I20.realbird-vscode) | Realbird | 0.0.2 | Manage Realbird code push for Flutter from VS Code: sign in, releases, patches,… |
+| 2026-12-11 11:59:45 | [ai-wrap.ai-wrap-vscode](https://marketplace.visualstudio.com/items?itemName=ai-wrap.ai-wrap-vscode) | ai-wrap | 0.9.2 | Status bar, proxy-free dashboard webview, routing presets, rate-limit cooldown… |
+| 2026-12-11 12:00:26 | [TabishAliMughal.entity-api-client](https://marketplace.visualstudio.com/items?itemName=TabishAliMughal.entity-api-client) | Entity API Client | 26.12.11 | API client for VS Code: requests saved as files in your project, curl for every… |
+| 2026-12-11 12:06:45 | [k-lab.zunda-code](https://marketplace.visualstudio.com/items?itemName=k-lab.zunda-code) | Zunda Code | 0.1.0 | A cozy VS Code theme and animated pixel-art companion inspired by Zundamon. |
 
 ## Data source
 
