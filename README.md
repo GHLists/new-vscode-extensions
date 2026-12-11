@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 10:21 UTC
+## Latest list — 2026-12-11 11:18 UTC
 
-New extensions published between 2026-12-11 08:21 UTC and 2026-12-11 10:21 UTC.
+New extensions published between 2026-12-11 09:18 UTC and 2026-12-11 11:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T10-21-17-576689Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T11-18-55-979417Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 09:19:21 | [nusascript.nusascript](https://marketplace.visualstudio.com/items?itemName=nusascript.nusascript) | NusaScript | 3.0.0 | Dukungan bahasa NusaScript (.ns) untuk VS Code — edisi Native Performance: Baha… |
-| 2026-12-11 09:26:12 | [mana-js.mana-vscode](https://marketplace.visualstudio.com/items?itemName=mana-js.mana-vscode) | Mana JS | 0.2.3 | Highlighting for Mana's single-file components (.mana files) |
-| 2026-12-11 09:43:17 | [fqix.lima-desktop-vscode](https://marketplace.visualstudio.com/items?itemName=fqix.lima-desktop-vscode) | Lima Desktop | 0.1.0 | Manage Lima virtual machines and the Kubernetes clusters built with Lima Deskto… |
-| 2026-12-11 09:57:19 | [r-spring.reload-button](https://marketplace.visualstudio.com/items?itemName=r-spring.reload-button) | Reload Button | 1.0.0 | One button in the status bar that reloads the window. No more typing Developer:… |
-| 2026-12-11 10:00:40 | [bifrost-software.skirnir](https://marketplace.visualstudio.com/items?itemName=bifrost-software.skirnir) | Skírnir | 0.5.0 | Unofficial companion for T3 Code: a chat tab and your threads, and T3's own pag… |
-| 2026-12-11 10:07:08 | [KevalGangani.data-studio](https://marketplace.visualstudio.com/items?itemName=KevalGangani.data-studio) | Data Studio | 1.0.0 | Free, open-source database client for VS Code: browse, query and edit PostgreSQ… |
+| 2026-12-11 10:16:16 | [arvtekearn.bash-debug-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.bash-debug-maintained) | Bash Debug (Maintained) | 1.0.0 | Bash debugger for VS Code: breakpoints, step, watch, hover, and the Variables p… |
+| 2026-12-11 10:16:39 | [arvtekearn.codemetrics-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.codemetrics-maintained) | CodeMetrics (Maintained) | 1.27.0 | Complexity of every function as a code lens, in TypeScript, JavaScript, Vue, Sv… |
+| 2026-12-11 10:20:56 | [orinasako.orinasako-dev-tools](https://marketplace.visualstudio.com/items?itemName=orinasako.orinasako-dev-tools) | Orinasako Dev Tools | 4.24.2 | Versionnement par composant, validation locale et releases sélectives Orinasako. |
+| 2026-12-11 10:32:35 | [ColinHan-1998.crystal-violet](https://marketplace.visualstudio.com/items?itemName=ColinHan-1998.crystal-violet) | Crystal Violet | 0.1.0 | Near-black dark theme inspired by the chemical dye Crystal Violet (龙胆紫), with c… |
+| 2026-12-11 10:44:41 | [inefficientworker.open-quecpython-vscode](https://marketplace.visualstudio.com/items?itemName=inefficientworker.open-quecpython-vscode) | Open QuecPython | 0.1.2 | Cross-platform QuecPython development extension for Quectel cellular modules: s… |
+| 2026-12-11 10:51:59 | [esso0428.org-viewer-community](https://marketplace.visualstudio.com/items?itemName=esso0428.org-viewer-community) | Org Viewer Community | 0.5.0 | Unofficial fork of Org Viewer by Joh4nn3s-00. Enhanced live preview for Org-mod… |
 
 ## Data source
 
