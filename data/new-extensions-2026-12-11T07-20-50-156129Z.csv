@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T06:19:58.153Z,RipoN.jsontom-vscode,RipoN,"JSON TOM — Format, Fix, Sort, Flatten, Redact & Convert JSON",1.0.0,"12 local in-editor JSON tools: Format & Sort, Minify, Auto-Fix Broken JSON, Flatten/Unflatten, Convert Keys (camelCase/snake_case), JSON to TypeScript/CSV, Escape/Unescape, Redact PII, and Decode JWT."
+2026-12-11T06:23:32.45Z,farinamfoghi.data-science-notebook-assist,farinamfoghi,Data Science Notebook Assist,1.3.28,"Python autocomplete, Pandas and Plotly parameter hints, and editable call templates for Jupyter notebooks."
+2026-12-11T06:27:27.497Z,CosmicTechnoid.clipverse,CosmicTechnoid,ClipVerse – Universal Copy & Capture,0.1.1,"If you can see it, you can copy it. Universal content extraction, capture, conversion, and clipboard management for VS Code."
+2026-12-11T06:28:15.757Z,fireinrain.news-pro,fireinrain,每日热点新闻PRO,1.0.2,内置每日热点新闻（18 个板块，纯文字，离线可读）：每板块 10 条公开 RSS 真实新闻，摘要 200–400 字并保留原文链接；另有 30 条真实热搜（合并最近 7 天）、历史保留、日期跳转、全球股市与黄金行情表。
+2026-12-11T06:28:40.4Z,xiaoyongdong.qt-designer,xiaoyongdong,Qt Designer,0.2.40,"Design Qt Widgets forms in VS Code with native Qt previews, drag-and-drop layouts, alignment guides, and a property editor."
+2026-12-11T06:41:46Z,HFYAI.drawio-visual-diff,HFYAI,Drawio Visual Diff,1.0.0,"Review .drawio changes visually: from Source Control, see the old and new diagrams side by side with added, changed and removed shapes marked."
+2026-12-11T06:47:48.763Z,reve-serum.dart-activity-header,reve-serum,Reve's Activity Snippets,0.3.0,"Reve's coding-style snippets for Dart, Java and Angular, plus Reve AI: paste a problem and get code, hints, explanations and reviews in her style."
+2026-12-11T06:59:07.507Z,IndustrialData.infer,IndustrialData,Industrial Data Inference,0.1.19,"Chat, Agent mode and code completions with IDE's AI models, billed to your own IDE account."
