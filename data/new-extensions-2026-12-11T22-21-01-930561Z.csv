@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T21:42:01.507Z,lucasmendesbsantos.astrid-clones,lucasmendesbsantos,Astrid – Detector de Code Clones,0.1.0,"Detecta code clones (T1, T2, T3) no arquivo, na pasta ou no projeto inteiro, em qualquer linguagem."
+2026-12-11T22:03:43.95Z,itwasotecar-cloud.kokos-lang,itwasotecar-cloud,Kokos Language,1.0.0,Kokos programming language
