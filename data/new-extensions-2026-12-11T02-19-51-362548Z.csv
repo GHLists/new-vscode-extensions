@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T01:17:30.663Z,hardcraft.pcbcraft,hardcraft,PCBCraft,0.1.0,"A KiCad board in a tab beside your code and your AI: drawn again in 3D whenever the file is written, its check in the Problems panel, what changed since a commit, the bill of materials, the schematic, and a printed box for it."
+2026-12-11T01:35:53.76Z,PinakaLabs.smart-guide,PinakaLabs,Smart Guide,1.0.0,"From a Jira ticket (or a plain prompt) to a reviewed GitLab merge request or GitHub pull request for Web, Mobile and Backend work, following your team's own conventions. Powered by your own Claude Code, Codex or ChatGPT."
+2026-12-11T01:38:24.317Z,qy.vtt,qy,VTT,1.1.0,VTT：把选中文本或剪贴板中的 JSON / JSONC / JS 对象字面量转换成 TypeScript 类型，可配置数组写法、嵌套类型、注释、枚举推演、替换/新增类型与保存位置。
+2026-12-11T01:40:14.843Z,Duraxis.duraxis-theme,Duraxis,Duraxis Theme,1.0.1,"The official Duraxis dark theme. A minimal, flat interface with crimson accents and peppermint strings."
+2026-12-11T02:14:15.77Z,r-spring.codex-chat-organizer,r-spring,Codex Chats,0.2.1,"Organize official Codex conversations by VS Code workspace, with project groups, search, pins and local names."
