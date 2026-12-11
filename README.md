@@ -12,19 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 02:19 UTC
+## Latest list — 2026-12-11 03:21 UTC
 
-New extensions published between 2026-12-11 00:19 UTC and 2026-12-11 02:19 UTC.
+New extensions published between 2026-12-11 01:21 UTC and 2026-12-11 03:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T02-19-51-362548Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T03-21-40-325467Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 01:17:30 | [hardcraft.pcbcraft](https://marketplace.visualstudio.com/items?itemName=hardcraft.pcbcraft) | PCBCraft | 0.1.0 | A KiCad board in a tab beside your code and your AI: drawn again in 3D whenever… |
-| 2026-12-11 01:35:53 | [PinakaLabs.smart-guide](https://marketplace.visualstudio.com/items?itemName=PinakaLabs.smart-guide) | Smart Guide | 1.0.0 | From a Jira ticket (or a plain prompt) to a reviewed GitLab merge request or Gi… |
-| 2026-12-11 01:38:24 | [qy.vtt](https://marketplace.visualstudio.com/items?itemName=qy.vtt) | VTT | 1.1.0 | VTT：把选中文本或剪贴板中的 JSON / JSONC / JS 对象字面量转换成 TypeScript 类型，可配置数组写法、嵌套类型、注释、枚举推演、替… |
-| 2026-12-11 01:40:14 | [Duraxis.duraxis-theme](https://marketplace.visualstudio.com/items?itemName=Duraxis.duraxis-theme) | Duraxis Theme | 1.0.1 | The official Duraxis dark theme. A minimal, flat interface with crimson accents… |
-| 2026-12-11 02:14:15 | [r-spring.codex-chat-organizer](https://marketplace.visualstudio.com/items?itemName=r-spring.codex-chat-organizer) | Codex Chats | 0.2.1 | Organize official Codex conversations by VS Code workspace, with project groups… |
+| 2026-12-11 02:08:33 | [velomodel.velomodel-code](https://marketplace.visualstudio.com/items?itemName=velomodel.velomodel-code) | VeloModel Code | 2.0.0 | Autonomous coding agent for VS Code and Cursor powered by the VeloModel gateway… |
+| 2026-12-11 02:17:51 | [fabenejr.deplens-insights](https://marketplace.visualstudio.com/items?itemName=fabenejr.deplens-insights) | deplens — Dependency Insights | 0.1.1 | Find version drift, peer dependency issues, deprecated packages and undeclared… |
+| 2026-12-11 02:24:09 | [r-spring.call-recorder](https://marketplace.visualstudio.com/items?itemName=r-spring.call-recorder) | Call Recorder | 1.0.0 | Record both sides of a call on Windows from a button in the status bar, then ge… |
+| 2026-12-11 02:52:30 | [mariozaizar.email](https://marketplace.visualstudio.com/items?itemName=mariozaizar.email) | Email Toolkit | 1.0.2 | Feature-rich email support for Visual Studio Code and Open VSX |
+| 2026-12-11 03:06:58 | [millieramoss.bts-pixel-icons-shooky-cookie](https://marketplace.visualstudio.com/items?itemName=millieramoss.bts-pixel-icons-shooky-cookie) | BTS Pixel Icons - Shooky & Cookie | 1.0.1 | Cute pink pixel-art file and folder icons with BT21 Shooky and Cooky, a capybar… |
+| 2026-12-11 03:09:17 | [jgarverick.apim-local](https://marketplace.visualstudio.com/items?itemName=jgarverick.apim-local) | APIM Local | 1.0.0 | Run, inspect, and debug a local Azure API Management gateway built from your AP… |
+| 2026-12-11 03:16:43 | [bang-lang.bang-language](https://marketplace.visualstudio.com/items?itemName=bang-lang.bang-language) | Bang | 0.3.1 | Editor and runtime integration for the Bang programming language |
 
 ## Data source
 
