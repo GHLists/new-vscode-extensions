@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 19:20 UTC
+## Latest list — 2026-12-11 20:21 UTC
 
-New extensions published between 2026-12-11 17:20 UTC and 2026-12-11 19:20 UTC.
+New extensions published between 2026-12-11 18:21 UTC and 2026-12-11 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T19-20-29-254577Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T20-21-46-038102Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 18:14:33 | [codexpert.codexpert](https://marketplace.visualstudio.com/items?itemName=codexpert.codexpert) | Code Xpert | 0.1.0 | A lightweight AI coding assistant for VS Code, connecting local and hosted Open… |
-| 2026-12-11 18:17:35 | [Timexo.txl-language](https://marketplace.visualstudio.com/items?itemName=Timexo.txl-language) | TXL Syntax Tools | 0.10.1 | Syntax highlighting and editor support for Timexo Language |
-| 2026-12-11 18:18:26 | [haja-kutbudeen.maestro-ai-orchestrate](https://marketplace.visualstudio.com/items?itemName=haja-kutbudeen.maestro-ai-orchestrate) | Maestro - AI Orchestrate | 1.0.0 | See every open Claude Code chat, and your recent Codex chats, as boxes, or as d… |
-| 2026-12-11 18:22:51 | [Itszuvalex.darkfiber](https://marketplace.visualstudio.com/items?itemName=Itszuvalex.darkfiber) | Darkfiber | 0.1.0 | Seven hues on a Nord gray ground, each with a dark and a light mode. |
-| 2026-12-11 18:35:35 | [ables3000.ai-party-bar](https://marketplace.visualstudio.com/items?itemName=ables3000.ai-party-bar) | AI Party Bar | 0.1.0 | Zero-footprint Status Bar micro-RPG for VS Code — adventure with Claude Code &… |
-| 2026-12-11 18:59:58 | [gluons.opencode-go-usage-tracker](https://marketplace.visualstudio.com/items?itemName=gluons.opencode-go-usage-tracker) | OpenCode Go Usage Tracker | 0.0.1 | Display OpenCode Go usage in the VS Code sidebar. |
-| 2026-12-11 19:00:57 | [Osan-Soft.osterm-link](https://marketplace.visualstudio.com/items?itemName=Osan-Soft.osterm-link) | OSTerm Link | 0.5.1 | Follow the files Claude Code edits in OSTerm as a diff (added in green, removed… |
+| 2026-12-11 19:26:39 | [Plumbs.plumbs-vscode](https://marketplace.visualstudio.com/items?itemName=Plumbs.plumbs-vscode) | Plumbs | 0.2.0 | Shared context for AI agents: daemon status, supervisor timeline, claim approva… |
+| 2026-12-11 19:48:35 | [egraphs-good.egglog](https://marketplace.visualstudio.com/items?itemName=egraphs-good.egglog) | Egglog | 0.1.1 | egglog language support for VSCode |
+| 2026-12-11 19:53:46 | [JasonStepp.vscode-refresh-start-menu-icon](https://marketplace.visualstudio.com/items?itemName=JasonStepp.vscode-refresh-start-menu-icon) | Refresh Start Menu Icon | 1.0.1 | Refreshes the VS Code Start menu tile after an update so Windows does not show… |
+| 2026-12-11 20:02:43 | [MohsinRaza.code-sprout](https://marketplace.visualstudio.com/items?itemName=MohsinRaza.code-sprout) | Code Sprout | 0.1.1 | Watch art grow while you code. Set a daily goal, pick one of 14 animations (pla… |
+| 2026-12-11 20:04:43 | [gitdesk.gitdesk](https://marketplace.visualstudio.com/items?itemName=gitdesk.gitdesk) | GitDesk — Git Client, Diff, 3-Way Merge… | 0.8.0 | JetBrains-style Git workspace: commit window, editable side-by-side diff, 3-way… |
+| 2026-12-11 20:12:49 | [aswnsnkr.branch-call-map](https://marketplace.visualstudio.com/items?itemName=aswnsnkr.branch-call-map) | Call Map – Branch-Aware Call Graph | 0.2.0 | Interactive, branch-aware function call map. Click a function to expand what it… |
+| 2026-12-11 20:13:40 | [DFV.colab-style-forms](https://marketplace.visualstudio.com/items?itemName=DFV.colab-style-forms) | Colab-Style Forms | 0.3.0 | Colab-compatible # @param forms for Jupyter notebooks, with sliders, dropdowns,… |
 
 ## Data source
 

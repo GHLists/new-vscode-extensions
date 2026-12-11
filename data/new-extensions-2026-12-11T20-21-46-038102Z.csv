@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T19:26:39.657Z,Plumbs.plumbs-vscode,Plumbs,Plumbs,0.2.0,"Shared context for AI agents: daemon status, supervisor timeline, claim approvals."
+2026-12-11T19:48:35.217Z,egraphs-good.egglog,egraphs-good,Egglog,0.1.1,egglog language support for VSCode
+2026-12-11T19:53:46.71Z,JasonStepp.vscode-refresh-start-menu-icon,JasonStepp,Refresh Start Menu Icon,1.0.1,Refreshes the VS Code Start menu tile after an update so Windows does not show it blank.
+2026-12-11T20:02:43.41Z,MohsinRaza.code-sprout,MohsinRaza,Code Sprout,0.1.1,"Watch art grow while you code. Set a daily goal, pick one of 14 animations (plants, galaxies, oceans, cities and more), and it grows as you type, pausing when you stop."
+2026-12-11T20:04:43.9Z,gitdesk.gitdesk,gitdesk,"GitDesk — Git Client, Diff, 3-Way Merge & Undo",0.8.0,"JetBrains-style Git workspace: commit window, editable side-by-side diff, 3-way merge, Git log graph, changelists, stash & Undo for Git"
+2026-12-11T20:12:49.08Z,aswnsnkr.branch-call-map,aswnsnkr,Call Map – Branch-Aware Call Graph,0.2.0,"Interactive, branch-aware function call map. Click a function to expand what it calls or who calls it."
+2026-12-11T20:13:40.887Z,DFV.colab-style-forms,DFV,Colab-Style Forms,0.3.0,"Colab-compatible # @param forms for Jupyter notebooks, with sliders, dropdowns, and run timers. Dock Colab Forms on the right for side-by-side editing."
