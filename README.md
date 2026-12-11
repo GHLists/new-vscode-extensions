@@ -12,19 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:21 UTC
+## Latest list — 2026-12-11 10:21 UTC
 
-New extensions published between 2026-12-11 07:21 UTC and 2026-12-11 09:21 UTC.
+New extensions published between 2026-12-11 08:21 UTC and 2026-12-11 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T09-21-06-46273Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T10-21-17-576689Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 08:10:43 | [vrtc.sun-coder](https://marketplace.visualstudio.com/items?itemName=vrtc.sun-coder) | Sun Coder: AI Coding Agent | 1.1.0 | Independent open-source AI coding agent for VS Code with chat, Agent Manager, i… |
-| 2026-12-11 08:23:52 | [StarryWorks.marker-ui-design-canvas](https://marketplace.visualstudio.com/items?itemName=StarryWorks.marker-ui-design-canvas) | Marker: UI Design Canvas | 0.1.0 | Design UI on a canvas inside VS Code, with an MCP server so Claude can read and… |
-| 2026-12-11 08:25:06 | [predorock.vscode-ssh-group-listing](https://marketplace.visualstudio.com/items?itemName=predorock.vscode-ssh-group-listing) | SSH Group Listing | 0.1.0 | Browse your SSH hosts in a sidebar tree, grouped by path comments in your ~/.ss… |
-| 2026-12-11 08:29:41 | [junesdata.zaxis](https://marketplace.visualstudio.com/items?itemName=junesdata.zaxis) | Z-Axis: find code on the web | 0.1.0 | Ask a coding question and pick from code people published on Stack Overflow, do… |
-| 2026-12-11 09:15:13 | [awaui.vscode-awaui](https://marketplace.visualstudio.com/items?itemName=awaui.vscode-awaui) | AwAUI | 0.2.4 | Full IDE tooling for AwAUI (.awaui): syntax highlighting, Roslyn/CSS4/Tailwind… |
+| 2026-12-11 09:19:21 | [nusascript.nusascript](https://marketplace.visualstudio.com/items?itemName=nusascript.nusascript) | NusaScript | 3.0.0 | Dukungan bahasa NusaScript (.ns) untuk VS Code — edisi Native Performance: Baha… |
+| 2026-12-11 09:26:12 | [mana-js.mana-vscode](https://marketplace.visualstudio.com/items?itemName=mana-js.mana-vscode) | Mana JS | 0.2.3 | Highlighting for Mana's single-file components (.mana files) |
+| 2026-12-11 09:43:17 | [fqix.lima-desktop-vscode](https://marketplace.visualstudio.com/items?itemName=fqix.lima-desktop-vscode) | Lima Desktop | 0.1.0 | Manage Lima virtual machines and the Kubernetes clusters built with Lima Deskto… |
+| 2026-12-11 09:57:19 | [r-spring.reload-button](https://marketplace.visualstudio.com/items?itemName=r-spring.reload-button) | Reload Button | 1.0.0 | One button in the status bar that reloads the window. No more typing Developer:… |
+| 2026-12-11 10:00:40 | [bifrost-software.skirnir](https://marketplace.visualstudio.com/items?itemName=bifrost-software.skirnir) | Skírnir | 0.5.0 | Unofficial companion for T3 Code: a chat tab and your threads, and T3's own pag… |
+| 2026-12-11 10:07:08 | [KevalGangani.data-studio](https://marketplace.visualstudio.com/items?itemName=KevalGangani.data-studio) | Data Studio | 1.0.0 | Free, open-source database client for VS Code: browse, query and edit PostgreSQ… |
 
 ## Data source
 

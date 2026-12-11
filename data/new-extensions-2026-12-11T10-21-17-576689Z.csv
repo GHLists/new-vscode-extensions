@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T09:19:21.53Z,nusascript.nusascript,nusascript,NusaScript,3.0.0,"Dukungan bahasa NusaScript (.ns) untuk VS Code — edisi Native Performance: Bahasa Indonesia murni (buat/tetap/tugas/ulangi/coba), backend Layanan, Tampilan, BasisData, Permainan, dan build .exe native."
+2026-12-11T09:26:12.367Z,mana-js.mana-vscode,mana-js,Mana JS,0.2.3,Highlighting for Mana's single-file components (.mana files)
+2026-12-11T09:43:17.287Z,fqix.lima-desktop-vscode,fqix,Lima Desktop,0.1.0,"Manage Lima virtual machines and the Kubernetes clusters built with Lima Desktop: start and stop them, open a shell, and connect with Remote - SSH."
+2026-12-11T09:57:19.927Z,r-spring.reload-button,r-spring,Reload Button,1.0.0,One button in the status bar that reloads the window. No more typing Developer: Reload Window.
+2026-12-11T10:00:40.053Z,bifrost-software.skirnir,bifrost-software,Skírnir,0.5.0,"Unofficial companion for T3 Code: a chat tab and your threads, and T3's own page in VS Code's browser."
+2026-12-11T10:07:08.303Z,KevalGangani.data-studio,KevalGangani,Data Studio,1.0.0,"Free, open-source database client for VS Code: browse, query and edit PostgreSQL, MySQL/MariaDB and SQLite with ER diagrams, execution plans, import/export, data compare, monitoring and more."
