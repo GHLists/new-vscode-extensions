@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T03:24:20.7Z,millieramoss.bts-pixel-icons-shooky-cooky,millieramoss,BTS Pixel Icons - Shooky & Cooky,1.0.0,"Cute pink pixel-art file and folder icons with BT21 Shooky and Cooky, a capybara, a star, a bow and more. Fan-made."
+2026-12-11T03:25:04.937Z,keshifu-dev.md-render-craftsman,keshifu-dev,md渲染匠,2.3.0,将 Markdown 转换为 PDF、HTML、PNG、JPEG 的 VS Code 扩展
+2026-12-11T03:36:36.387Z,mahmoudnader150.visual-docker,mahmoudnader150,Visual Docker,1.0.1,"See your local Docker images, containers, networks and volumes as a live map, right in VS Code. Read-only, built for beginners."
+2026-12-11T03:39:43.95Z,apolloron.vscode-poron,apolloron,Poron Language Support by Apolloron,0.1.0,"Syntax highlighting, snippets, and a Language Server for the Poron programming language (.pn)"
+2026-12-11T03:43:45.523Z,tuanminhit.velmori-theme,tuanminhit,Velmori,0.0.15,JavaScript-first Deep and Quiet Light-based color themes with vivid syntax colors and italic identifiers.
+2026-12-11T03:50:16.583Z,TarsierHub.explorer-folder-insights,TarsierHub,Explorer Folder Insights,0.2.0,"Folder sizes, file counts and usage bars in an Explorer-style tree, plus size tooltips in the built-in Explorer."
+2026-12-11T03:54:48.897Z,ShunsukeF.python-xray,ShunsukeF,PYTHON-X-RAY,0.1.0,"Deterministic Python coding context, impact analysis, and self-healing verification gate for AI agents."
+2026-12-11T03:55:29.76Z,cbnsndwch.erden-vscode-icons,cbnsndwch,Erden Icons for vscode-icons,0.1.1,"Erden icons for the vscode-icons theme: the .erden folder, erden.config.*, erden.lock, and .erdenignore"
+2026-12-11T03:59:12.577Z,adamward459.vscode-tsrs,adamward459,TypeScript (tsrs),0.1.0,"Replace the TypeScript language server in VS Code with tsrs, the Rust port of TypeScript 7."
+2026-12-11T04:07:23.773Z,OudomKhav.laravel-flow-diagram,OudomKhav,Laravel Flow Diagram,0.2.1,"Visualize the request process of Laravel routes as flowcharts: from the route start through middleware, validation, controllers, services, queries, mails, events and jobs to every place it stops."
+2026-12-11T04:11:30.413Z,blanchexxxxxx.agent-dingdingdong,blanchexxxxxx,Agent DingDingDong,0.1.1,"Plays a sound when Claude Code finishes or is waiting for you — works with the VS Code native Claude Code panel on Windows, macOS and Linux. Zero config, zero dependencies, custom sounds."
