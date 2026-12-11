@@ -12,23 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 12:19 UTC
+## Latest list — 2026-12-11 13:19 UTC
 
-New extensions published between 2026-12-11 10:19 UTC and 2026-12-11 12:19 UTC.
+New extensions published between 2026-12-11 11:19 UTC and 2026-12-11 13:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T12-19-41-209097Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T13-19-57-96904Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 11:08:30 | [brightcone.codeops](https://marketplace.visualstudio.com/items?itemName=brightcone.codeops) | Code Ops | 0.1.0 | Checks every commit for what it could break, and which tests cover it, without… |
-| 2026-12-11 11:14:08 | [mewisme.codemcp](https://marketplace.visualstudio.com/items?itemName=mewisme.codemcp) | CodeMCP | 0.1.0 | Let MCP clients read, edit, run and debug your VS Code workspace, with your app… |
-| 2026-12-11 11:14:30 | [Thewenneur.vfl](https://marketplace.visualstudio.com/items?itemName=Thewenneur.vfl) | vfl: VHDL and Verilog formatter and lin… | 0.21.0 | Formatting, linting, navigation and syntax highlighting for VHDL, Verilog and S… |
-| 2026-12-11 11:37:10 | [rezbouchabou.php-dev-server](https://marketplace.visualstudio.com/items?itemName=rezbouchabou.php-dev-server) | PHP Dev Server | 0.1.0 | Start and stop PHP's built-in development server from VS Code. |
-| 2026-12-11 11:57:14 | [rufat.antigravity-chats-browser](https://marketplace.visualstudio.com/items?itemName=rufat.antigravity-chats-browser) | Antigravity Chats Browser | 0.3.1 | Browse, search, filter, and read all local Google Antigravity conversations rig… |
-| 2026-12-11 11:59:12 | [I20.realbird-vscode](https://marketplace.visualstudio.com/items?itemName=I20.realbird-vscode) | Realbird | 0.0.2 | Manage Realbird code push for Flutter from VS Code: sign in, releases, patches,… |
-| 2026-12-11 11:59:45 | [ai-wrap.ai-wrap-vscode](https://marketplace.visualstudio.com/items?itemName=ai-wrap.ai-wrap-vscode) | ai-wrap | 0.9.2 | Status bar, proxy-free dashboard webview, routing presets, rate-limit cooldown… |
-| 2026-12-11 12:00:26 | [TabishAliMughal.entity-api-client](https://marketplace.visualstudio.com/items?itemName=TabishAliMughal.entity-api-client) | Entity API Client | 26.12.11 | API client for VS Code: requests saved as files in your project, curl for every… |
-| 2026-12-11 12:06:45 | [k-lab.zunda-code](https://marketplace.visualstudio.com/items?itemName=k-lab.zunda-code) | Zunda Code | 0.1.0 | A cozy VS Code theme and animated pixel-art companion inspired by Zundamon. |
+| 2026-12-11 12:20:55 | [laurentOngaro.fastexensionswitcher](https://marketplace.visualstudio.com/items?itemName=laurentOngaro.fastexensionswitcher) | Fast Extension Switcher - disable/react… | 0.1.0 | Disable and reactivate the heavy VS Code AI extensions (GitHub Copilot, Google… |
+| 2026-12-11 12:23:26 | [VladoVrbanec.vsc-ftp-mirror](https://marketplace.visualstudio.com/items?itemName=VladoVrbanec.vsc-ftp-mirror) | FTP Mirror | 0.1.4 | FTP/SFTP mirror to a persistent folder, workspace or a given local folder |
+| 2026-12-11 12:41:38 | [SemenTian.1c-mate](https://marketplace.visualstudio.com/items?itemName=SemenTian.1c-mate) | 1С:Кент | 0.3.0 | 1C:Mate (1С:Кент) — AI-помощник для разработки на языке 1С (BSL / OneScript) в… |
+| 2026-12-11 12:49:53 | [otaqq.vscode-container-checks](https://marketplace.visualstudio.com/items?itemName=otaqq.vscode-container-checks) | Container Checks | 0.1.1 | Run tests, linters and formatter checks inside your containers (Docker, Kuberne… |
+| 2026-12-11 12:59:06 | [adadaacom.adadaa-qwen-ai](https://marketplace.visualstudio.com/items?itemName=adadaacom.adadaa-qwen-ai) | Adadaa Qwen AI | 1.0.1 | AI chat for VS Code powered by Qwen models on Alibaba Cloud Model Studio. Plan,… |
 
 ## Data source
 
