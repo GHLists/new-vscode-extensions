@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-11T00:28:49.44Z,powernukkitx.pnx-tools,powernukkitx,PNX Tools — PowerNukkitX Plugin Generator,1.1.1,"Create a ready-to-build PowerNukkitX plugin in seconds: Java or Kotlin, Gradle or Maven, any PNX version, Java 21 or 25."
+2026-12-11T00:44:25.06Z,jgaltidor.wildj,jgaltidor,wildj: Generalize Types with Wildcards,1.2.0,"Adds or generalizes use-site wildcards (? extends, ? super, ?) in Java code, where that makes it more reusable without breaking compilation, with a preview of every edit."
+2026-12-11T01:08:49.187Z,gabrielfernandes-tech.diagram-presenter,gabrielfernandes-tech,DiagramPresenter,0.17.0,Select. Sequence. Present. Visualização e apresentação local de diagramas Draw.io.
+2026-12-11T01:15:10.703Z,MazAPI.mazapi-scanner,MazAPI,MazAPI Scanner,1.2.0,"Find API vulnerabilities, hardcoded secrets and PII leaks as you code, and run OWASP API Top 10 scans from VS Code. Local-first, no telemetry."

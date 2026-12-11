@@ -12,16 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 00:21 UTC
+## Latest list — 2026-12-11 01:21 UTC
 
-New extensions published between 2026-12-10 22:21 UTC and 2026-12-11 00:21 UTC.
+New extensions published between 2026-12-10 23:21 UTC and 2026-12-11 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T00-21-36-076232Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T01-21-47-096451Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 23:36:41 | [snappa-alex.snappa-pastel](https://marketplace.visualstudio.com/items?itemName=snappa-alex.snappa-pastel) | Snappa Pastel | 1.1.0 | Pastel color themes for VS Code: five dark and two light, named after cat coats… |
-| 2026-12-11 00:13:09 | [paul-murray.vscode-comment-syntax](https://marketplace.visualstudio.com/items?itemName=paul-murray.vscode-comment-syntax) | Comment-Based Syntax Highlighter | 0.0.2 | Theme-aware highlighting for comment-tagged template literals in JavaScript and… |
+| 2026-12-11 00:28:49 | [powernukkitx.pnx-tools](https://marketplace.visualstudio.com/items?itemName=powernukkitx.pnx-tools) | PNX Tools — PowerNukkitX Plugin Generat… | 1.1.1 | Create a ready-to-build PowerNukkitX plugin in seconds: Java or Kotlin, Gradle… |
+| 2026-12-11 00:44:25 | [jgaltidor.wildj](https://marketplace.visualstudio.com/items?itemName=jgaltidor.wildj) | wildj: Generalize Types with Wildcards | 1.2.0 | Adds or generalizes use-site wildcards (? extends, ? super, ?) in Java code, wh… |
+| 2026-12-11 01:08:49 | [gabrielfernandes-tech.diagram-presenter](https://marketplace.visualstudio.com/items?itemName=gabrielfernandes-tech.diagram-presenter) | DiagramPresenter | 0.17.0 | Select. Sequence. Present. Visualização e apresentação local de diagramas Draw.… |
+| 2026-12-11 01:15:10 | [MazAPI.mazapi-scanner](https://marketplace.visualstudio.com/items?itemName=MazAPI.mazapi-scanner) | MazAPI Scanner | 1.2.0 | Find API vulnerabilities, hardcoded secrets and PII leaks as you code, and run… |
 
 ## Data source
 
