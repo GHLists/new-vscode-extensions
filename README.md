@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 07:20 UTC
+## Latest list — 2026-12-11 08:21 UTC
 
-New extensions published between 2026-12-11 05:20 UTC and 2026-12-11 07:20 UTC.
+New extensions published between 2026-12-11 06:21 UTC and 2026-12-11 08:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T07-20-50-156129Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T08-21-24-441593Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 06:19:58 | [RipoN.jsontom-vscode](https://marketplace.visualstudio.com/items?itemName=RipoN.jsontom-vscode) | JSON TOM — Format, Fix, Sort, Flatten,… | 1.0.0 | 12 local in-editor JSON tools: Format & Sort, Minify, Auto-Fix Broken JSON, Fla… |
-| 2026-12-11 06:23:32 | [farinamfoghi.data-science-notebook-assist](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) | Data Science Notebook Assist | 1.3.28 | Python autocomplete, Pandas and Plotly parameter hints, and editable call templ… |
-| 2026-12-11 06:27:27 | [CosmicTechnoid.clipverse](https://marketplace.visualstudio.com/items?itemName=CosmicTechnoid.clipverse) | ClipVerse – Universal Copy & Capture | 0.1.1 | If you can see it, you can copy it. Universal content extraction, capture, conv… |
-| 2026-12-11 06:28:15 | [fireinrain.news-pro](https://marketplace.visualstudio.com/items?itemName=fireinrain.news-pro) | 每日热点新闻PRO | 1.0.2 | 内置每日热点新闻（18 个板块，纯文字，离线可读）：每板块 10 条公开 RSS 真实新闻，摘要 200–400 字并保留原文链接；另有 30 条真实热搜（合… |
-| 2026-12-11 06:28:40 | [xiaoyongdong.qt-designer](https://marketplace.visualstudio.com/items?itemName=xiaoyongdong.qt-designer) | Qt Designer | 0.2.40 | Design Qt Widgets forms in VS Code with native Qt previews, drag-and-drop layou… |
-| 2026-12-11 06:41:46 | [HFYAI.drawio-visual-diff](https://marketplace.visualstudio.com/items?itemName=HFYAI.drawio-visual-diff) | Drawio Visual Diff | 1.0.0 | Review .drawio changes visually: from Source Control, see the old and new diagr… |
-| 2026-12-11 06:47:48 | [reve-serum.dart-activity-header](https://marketplace.visualstudio.com/items?itemName=reve-serum.dart-activity-header) | Reve's Activity Snippets | 0.3.0 | Reve's coding-style snippets for Dart, Java and Angular, plus Reve AI: paste a… |
-| 2026-12-11 06:59:07 | [IndustrialData.infer](https://marketplace.visualstudio.com/items?itemName=IndustrialData.infer) | Industrial Data Inference | 0.1.19 | Chat, Agent mode and code completions with IDE's AI models, billed to your own… |
+| 2026-12-11 07:30:15 | [sanjai4334.claude-aws-provider-switcher](https://marketplace.visualstudio.com/items?itemName=sanjai4334.claude-aws-provider-switcher) | Claude AWS Provider Switcher | 0.1.0 | Switch Claude Code extension between Claude Subscription and AWS Bedrock with a… |
+| 2026-12-11 07:32:14 | [anshulll84.axle-language](https://marketplace.visualstudio.com/items?itemName=anshulll84.axle-language) | Axle Language | 0.1.2 | Syntax highlighting, code completions, and source debugging for Axle |
+| 2026-12-11 07:35:33 | [h2y.h2y-vscode-plugin-antigravity-quota](https://marketplace.visualstudio.com/items?itemName=h2y.h2y-vscode-plugin-antigravity-quota) | h2y-antigravity-quota | 0.1.2 | agy CLI 기반으로 계정별 Antigravity Gemini 남은 쿼터를 Activity Bar와 Status Bar에 초심플하게 표시하는… |
+| 2026-12-11 07:52:51 | [zz-zhi54.sideread](https://marketplace.visualstudio.com/items?itemName=zz-zhi54.sideread) | SideRead | 3.1.2 | This extension helps developers translate comments, strings, code hints, error… |
+| 2026-12-11 07:58:55 | [tolgakurtulus.claude-usage-gauge-bar](https://marketplace.visualstudio.com/items?itemName=tolgakurtulus.claude-usage-gauge-bar) | Claude Usage Gauge Bar | 0.1.0 | See your Claude Code plan limits (5-hour session and weekly) in the status bar… |
 
 ## Data source
 
