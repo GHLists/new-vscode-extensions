@@ -12,21 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 16:19 UTC
+## Latest list — 2026-12-11 17:20 UTC
 
-New extensions published between 2026-12-11 14:19 UTC and 2026-12-11 16:19 UTC.
+New extensions published between 2026-12-11 15:20 UTC and 2026-12-11 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T16-19-44-393228Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T17-20-12-798421Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 15:44:53 | [lintokmm.nvm-layout](https://marketplace.visualstudio.com/items?itemName=lintokmm.nvm-layout) | NVM Layout | 0.1.1 | Visualize and validate flash/EEPROM layouts |
-| 2026-12-11 15:50:31 | [mcarvin8.sf-clean-retrieve-vscode](https://marketplace.visualstudio.com/items?itemName=mcarvin8.sf-clean-retrieve-vscode) | SF Clean Retrieve | 0.1.0 | Right-click a folder or package.xml to retrieve Salesforce metadata without lea… |
-| 2026-12-11 15:55:25 | [http-explorer.http-explorer](https://marketplace.visualstudio.com/items?itemName=http-explorer.http-explorer) | HTTP Explorer | 0.1.0 | API client for .http/.rest files: visual request editor, WebSocket/SSE/gRPC/MQT… |
-| 2026-12-11 15:56:00 | [spongbobbiebob.i-need-a-notepad-theme](https://marketplace.visualstudio.com/items?itemName=spongbobbiebob.i-need-a-notepad-theme) | i need a new theme ! | 1.4.6 | Soft colours. Matching icons. Your cosy coding space. |
-| 2026-12-11 15:57:45 | [marc-bq.webobjects-tools](https://marketplace.visualstudio.com/items?itemName=marc-bq.webobjects-tools) | WebObjects Tools | 0.1.0 | WebObjects and Project Wonder support: component navigation and split layout, k… |
-| 2026-12-11 16:00:49 | [NotaVibeCoder.not-a-vibe-coder](https://marketplace.visualstudio.com/items?itemName=NotaVibeCoder.not-a-vibe-coder) | Not a Vibe Coder | 0.1.0 | Learn what your agent just built: short lessons, quizzes and a summary for your… |
-| 2026-12-11 16:02:37 | [nvartolomei.theme-costa-calma](https://marketplace.visualstudio.com/items?itemName=nvartolomei.theme-costa-calma) | Costa Calma Theme | 0.1.0 | A minimal light theme with warm off-white backgrounds, based on Alabaster. |
+| 2026-12-11 16:11:30 | [DanMoisan.drm-harness](https://marketplace.visualstudio.com/items?itemName=DanMoisan.drm-harness) | drm-harness | 2.0.5 | Repository automation, customization publishing, and MCP bridge for drm-harness… |
+| 2026-12-11 16:13:27 | [krispachi.marco](https://marketplace.visualstudio.com/items?itemName=krispachi.marco) | Marco: Markdown Converter | 0.1.0 | Convert Markdown to PDF, Word (DOCX), HTML and images with full control over st… |
+| 2026-12-11 16:14:35 | [oatcat.jdtour](https://marketplace.visualstudio.com/items?itemName=oatcat.jdtour) | JDTour | 1.0.0 | Mvnin' JDT build output out of target/ |
+| 2026-12-11 16:18:52 | [sunneeyang.grove-git](https://marketplace.visualstudio.com/items?itemName=sunneeyang.grove-git) | Grove — Git & Worktree Workbench | 0.5.0 | Multi-repo & Worktree control plane, rich Table/Image/Semantic AST diffs, Commi… |
+| 2026-12-11 16:19:27 | [aiti-ai.aiti-devtools-vscode](https://marketplace.visualstudio.com/items?itemName=aiti-ai.aiti-devtools-vscode) | aiti-devtools (vscode) | 0.3.5 | The last mile of aiti-devtools: one-click dev server proxy injection + aiti-bri… |
+| 2026-12-11 16:27:59 | [yotsuda.soro](https://marketplace.visualstudio.com/items?itemName=yotsuda.soro) | Soro CSV and Log Spreadsheet | 0.1.0 | A spreadsheet for CSV files of any size, which reads logs too (text lines, JSON… |
+| 2026-12-11 16:32:38 | [ElijahRose.kazi-coder](https://marketplace.visualstudio.com/items?itemName=ElijahRose.kazi-coder) | Kazi Coder — AI Assistant | 2.8.0 | Cody, a Bring Your Own Key (BYOK) AI coding agent. Use your own Anthropic Claud… |
+| 2026-12-11 16:38:33 | [norecov.norecov-lab](https://marketplace.visualstudio.com/items?itemName=norecov.norecov-lab) | NORECOV Lab | 0.1.0 | Consulta el estado de NORECOV y las evidencias de recuperacion de bases de dato… |
+| 2026-12-11 16:40:48 | [nandipati-rishikesh-reddy.live-guard-python-llm](https://marketplace.visualstudio.com/items?itemName=nandipati-rishikesh-reddy.live-guard-python-llm) | Live Guard for Python | 1.3.0 | Review Python integrations with OpenAI, Anthropic and Gemini. Trace prompt flow… |
+| 2026-12-11 16:43:33 | [NabilPathan.DCSPL-BC-commit-reminder](https://marketplace.visualstudio.com/items?itemName=NabilPathan.DCSPL-BC-commit-reminder) | DCSPL - BC Commit Reminder | 0.0.4 | Send Remainder for Commit |
+| 2026-12-11 17:02:01 | [GilbertZenner.albus-lang](https://marketplace.visualstudio.com/items?itemName=GilbertZenner.albus-lang) | Albus - plain English language | 0.1.0 | Syntax colors, snippets, run button and error marking for Albus (.alb), a small… |
 
 ## Data source
 
