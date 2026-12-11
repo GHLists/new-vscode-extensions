@@ -12,19 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 08:21 UTC
+## Latest list — 2026-12-11 09:21 UTC
 
-New extensions published between 2026-12-11 06:21 UTC and 2026-12-11 08:21 UTC.
+New extensions published between 2026-12-11 07:21 UTC and 2026-12-11 09:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T08-21-24-441593Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T09-21-06-46273Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 07:30:15 | [sanjai4334.claude-aws-provider-switcher](https://marketplace.visualstudio.com/items?itemName=sanjai4334.claude-aws-provider-switcher) | Claude AWS Provider Switcher | 0.1.0 | Switch Claude Code extension between Claude Subscription and AWS Bedrock with a… |
-| 2026-12-11 07:32:14 | [anshulll84.axle-language](https://marketplace.visualstudio.com/items?itemName=anshulll84.axle-language) | Axle Language | 0.1.2 | Syntax highlighting, code completions, and source debugging for Axle |
-| 2026-12-11 07:35:33 | [h2y.h2y-vscode-plugin-antigravity-quota](https://marketplace.visualstudio.com/items?itemName=h2y.h2y-vscode-plugin-antigravity-quota) | h2y-antigravity-quota | 0.1.2 | agy CLI 기반으로 계정별 Antigravity Gemini 남은 쿼터를 Activity Bar와 Status Bar에 초심플하게 표시하는… |
-| 2026-12-11 07:52:51 | [zz-zhi54.sideread](https://marketplace.visualstudio.com/items?itemName=zz-zhi54.sideread) | SideRead | 3.1.2 | This extension helps developers translate comments, strings, code hints, error… |
-| 2026-12-11 07:58:55 | [tolgakurtulus.claude-usage-gauge-bar](https://marketplace.visualstudio.com/items?itemName=tolgakurtulus.claude-usage-gauge-bar) | Claude Usage Gauge Bar | 0.1.0 | See your Claude Code plan limits (5-hour session and weekly) in the status bar… |
+| 2026-12-11 08:10:43 | [vrtc.sun-coder](https://marketplace.visualstudio.com/items?itemName=vrtc.sun-coder) | Sun Coder: AI Coding Agent | 1.1.0 | Independent open-source AI coding agent for VS Code with chat, Agent Manager, i… |
+| 2026-12-11 08:23:52 | [StarryWorks.marker-ui-design-canvas](https://marketplace.visualstudio.com/items?itemName=StarryWorks.marker-ui-design-canvas) | Marker: UI Design Canvas | 0.1.0 | Design UI on a canvas inside VS Code, with an MCP server so Claude can read and… |
+| 2026-12-11 08:25:06 | [predorock.vscode-ssh-group-listing](https://marketplace.visualstudio.com/items?itemName=predorock.vscode-ssh-group-listing) | SSH Group Listing | 0.1.0 | Browse your SSH hosts in a sidebar tree, grouped by path comments in your ~/.ss… |
+| 2026-12-11 08:29:41 | [junesdata.zaxis](https://marketplace.visualstudio.com/items?itemName=junesdata.zaxis) | Z-Axis: find code on the web | 0.1.0 | Ask a coding question and pick from code people published on Stack Overflow, do… |
+| 2026-12-11 09:15:13 | [awaui.vscode-awaui](https://marketplace.visualstudio.com/items?itemName=awaui.vscode-awaui) | AwAUI | 0.2.4 | Full IDE tooling for AwAUI (.awaui): syntax highlighting, Roslyn/CSS4/Tailwind… |
 
 ## Data source
 
