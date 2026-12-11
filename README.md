@@ -12,18 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 23:21 UTC
+## Latest list — 2026-12-11 00:21 UTC
 
-New extensions published between 2026-12-10 21:21 UTC and 2026-12-10 23:21 UTC.
+New extensions published between 2026-12-10 22:21 UTC and 2026-12-11 00:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-10T23-21-36-935256Z.csv)
+[Full CSV](data/new-extensions-2026-12-11T00-21-36-076232Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-10 22:30:30 | [SaitYavuz.seppia-runner](https://marketplace.visualstudio.com/items?itemName=SaitYavuz.seppia-runner) | Seppia Runner | 0.5.8 | Start and control the local Seppia inference server with quick settings for dra… |
-| 2026-12-10 22:31:50 | [struck-lang.struck](https://marketplace.visualstudio.com/items?itemName=struck-lang.struck) | Struck | 0.0.3 | Struck language support: highlighting, diagnostics through the struck language… |
-| 2026-12-10 22:38:11 | [m-va.stl-diff-viewer](https://marketplace.visualstudio.com/items?itemName=m-va.stl-diff-viewer) | STL Diff Viewer | 0.1.0 | Git Graph / Git の差分表示で STL ファイルの変更箇所を色分けして 3D 表示します (3D STL diff viewer for Git… |
-| 2026-12-10 23:09:46 | [ekenesecurity.prefreeze-vscode](https://marketplace.visualstudio.com/items?itemName=ekenesecurity.prefreeze-vscode) | Prefreeze — Audit Readiness Kit | 1.0.0 | Score your Foundry or Hardhat repository against P01-P07 audit readiness checks… |
+| 2026-12-10 23:36:41 | [snappa-alex.snappa-pastel](https://marketplace.visualstudio.com/items?itemName=snappa-alex.snappa-pastel) | Snappa Pastel | 1.1.0 | Pastel color themes for VS Code: five dark and two light, named after cat coats… |
+| 2026-12-11 00:13:09 | [paul-murray.vscode-comment-syntax](https://marketplace.visualstudio.com/items?itemName=paul-murray.vscode-comment-syntax) | Comment-Based Syntax Highlighter | 0.0.2 | Theme-aware highlighting for comment-tagged template literals in JavaScript and… |
 
 ## Data source
 
