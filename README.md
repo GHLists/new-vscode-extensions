@@ -12,21 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 09:20 UTC
+## Latest list — 2026-12-12 10:21 UTC
 
-New extensions published between 2026-12-12 07:20 UTC and 2026-12-12 09:20 UTC.
+New extensions published between 2026-12-12 08:21 UTC and 2026-12-12 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T09-20-05-321886Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T10-21-38-623349Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 08:45:38 | [Albert26193.albert-gruber](https://marketplace.visualstudio.com/items?itemName=Albert26193.albert-gruber) | Albert Gruber | 0.1.0 | Gruber Darker background and yellow keywords with One Monokai's semantic colors… |
-| 2026-12-12 08:46:46 | [StefanVK.image-tensor-watch](https://marketplace.visualstudio.com/items?itemName=StefanVK.image-tensor-watch) | Image & Tensor Watch | 0.1.2 | Image Watch-style viewer for images and tensors while debugging C++ and Python:… |
-| 2026-12-12 08:47:32 | [invar.invar](https://marketplace.visualstudio.com/items?itemName=invar.invar) | Invar | 0.4.1 | An Invar sidebar: Plans with their state, the decision log, outputs and context… |
-| 2026-12-12 08:53:10 | [NabilPathan.dcspl-git-jugaad](https://marketplace.visualstudio.com/items?itemName=NabilPathan.dcspl-git-jugaad) | DCSPL - Git Jugaad | 0.0.5 | Warns you before you close VS Code with uncommitted changes, and when you work… |
-| 2026-12-12 08:58:31 | [SixteenBridges.bubbles](https://marketplace.visualstudio.com/items?itemName=SixteenBridges.bubbles) | Sixteen Bridges: bubbles for Copilot | 1.0.0 | Bubbles in VS Code: context you save once (a project brief, your preferences, a… |
-| 2026-12-12 08:59:47 | [noahsz.apercu-contraste](https://marketplace.visualstudio.com/items?itemName=noahsz.apercu-contraste) | Aperçu du contraste | 0.1.0 | Sélectionne deux couleurs dans ton code et vois tout de suite leur contraste et… |
-| 2026-12-12 09:05:24 | [danilopeixoto.claude-code-tasks](https://marketplace.visualstudio.com/items?itemName=danilopeixoto.claude-code-tasks) | Claude Code Tasks | 0.1.0 | Minimalist Kanban board for Claude Code. |
+| 2026-12-12 09:14:34 | [Niranjan266.md-viewer-pdf](https://marketplace.visualstudio.com/items?itemName=Niranjan266.md-viewer-pdf) | MD Viewer: Markdown Preview & PDF | 0.1.3 | MD viewer for VS Code: open any .md file as a clean GitHub-style Markdown previ… |
+| 2026-12-12 09:24:23 | [nekorimnas.motion-flow-editor](https://marketplace.visualstudio.com/items?itemName=nekorimnas.motion-flow-editor) | Motion Flow - Editor Motion | 1.1.0 | Directional motion blur and smooth keyboard scrolling for desktop VS Code, with… |
+| 2026-12-12 09:34:55 | [DanielVerse.danielverse-creator-template-packs](https://marketplace.visualstudio.com/items?itemName=DanielVerse.danielverse-creator-template-packs) | DanielVerse Creator Template Packs | 1.0.0 | 58 animated cards, hooks, charts and timelines for creators, teachers and facel… |
+| 2026-12-12 09:38:47 | [gjessing.termnook-sync](https://marketplace.visualstudio.com/items?itemName=gjessing.termnook-sync) | Termnook Sync | 0.5.0 | Companion to the Termnook SSH app for Android. Open the hosts you synced from y… |
+| 2026-12-12 09:40:16 | [gradii.vscode-gx](https://marketplace.visualstudio.com/items?itemName=gradii.vscode-gx) | gx — Godot 4.8 Signal UI (.gx) | 0.1.1 | Language support for github.com/gradii/gx .gx single-file components: 4-zone sy… |
+| 2026-12-12 09:46:29 | [toyirov.gravion-lang](https://marketplace.visualstudio.com/items?itemName=toyirov.gravion-lang) | Gravion Language | 1.0.0 | Syntax highlighting, snippets, and one-click simulation runner for Gravion (.gr… |
+| 2026-12-12 09:51:05 | [toolforge.toolforge-vscode](https://marketplace.visualstudio.com/items?itemName=toolforge.toolforge-vscode) | ToolForge Developer Tools | 0.1.1 | ToolForge's developer and utility tools inside the editor. |
+| 2026-12-12 09:51:32 | [pit000.whitespaces-counters](https://marketplace.visualstudio.com/items?itemName=pit000.whitespaces-counters) | Whitespaces Counters | 1.6.0 | A bunch of whitespace decorators options |
+| 2026-12-12 09:55:51 | [Palyo.flutter-toolbox](https://marketplace.visualstudio.com/items?itemName=Palyo.flutter-toolbox) | Flutter Toolbox | 1.5.1 | One panel for the Flutter commands you use all day: run on any device or simula… |
+| 2026-12-12 10:04:44 | [dllew.github-chatgpt-dark](https://marketplace.visualstudio.com/items?itemName=dllew.github-chatgpt-dark) | GitHub Dark × ChatGPT | 1.0.1 | ChatGPT-inspired dark theme |
+| 2026-12-12 10:11:54 | [Niranjan266.ditto-mobile-preview](https://marketplace.visualstudio.com/items?itemName=Niranjan266.ditto-mobile-preview) | Ditto: Mobile & Tablet Preview | 0.1.0 | See your local site on iPhone, Galaxy S24, Google Pixel and tablet screens, sid… |
 
 ## Data source
 

@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T09:14:34.46Z,Niranjan266.md-viewer-pdf,Niranjan266,MD Viewer: Markdown Preview & PDF,0.1.3,"MD viewer for VS Code: open any .md file as a clean GitHub-style Markdown preview with live updates, code highlighting and PDF export."
+2026-12-12T09:24:23.14Z,nekorimnas.motion-flow-editor,nekorimnas,Motion Flow - Editor Motion,1.1.0,"Directional motion blur and smooth keyboard scrolling for desktop VS Code, with optional typing and mouse selection effects. Requires Custom CSS and JS Loader."
+2026-12-12T09:34:55.247Z,DanielVerse.danielverse-creator-template-packs,DanielVerse,DanielVerse Creator Template Packs,1.0.0,"58 animated cards, hooks, charts and timelines for creators, teachers and faceless channels. Insert creator-card blocks or copy standalone HTML for OBS and screen recording."
+2026-12-12T09:38:47.893Z,gjessing.termnook-sync,gjessing,Termnook Sync,0.5.0,Companion to the Termnook SSH app for Android. Open the hosts you synced from your phone in VS Code. Requires a Termnook Sync subscription.
+2026-12-12T09:40:16.527Z,gradii.vscode-gx,gradii,gx — Godot 4.8 Signal UI (.gx),0.1.1,"Language support for github.com/gradii/gx .gx single-file components: 4-zone syntax highlighting, gx lsp (completion, hover, diagnostics, GX1001–GX1008 quick fixes, formatting, color swatches), companion file navigation, and .gx source-level debugging in gxtest and Godot 4.8."
+2026-12-12T09:46:29.643Z,toyirov.gravion-lang,toyirov,Gravion Language,1.0.0,"Syntax highlighting, snippets, and one-click simulation runner for Gravion (.grv) 2D rigid-body physics scripts."
+2026-12-12T09:51:05.467Z,toolforge.toolforge-vscode,toolforge,ToolForge Developer Tools,0.1.1,ToolForge's developer and utility tools inside the editor.
+2026-12-12T09:51:32.913Z,pit000.whitespaces-counters,pit000,Whitespaces Counters,1.6.0,A bunch of whitespace decorators options
+2026-12-12T09:55:51.75Z,Palyo.flutter-toolbox,Palyo,Flutter Toolbox,1.5.1,"One panel for the Flutter commands you use all day: run on any device or simulator, build IPA/APK/AAB with version sync, upload to the App Store, pub get, clean, pods, build_runner and more."
+2026-12-12T10:04:44.453Z,dllew.github-chatgpt-dark,dllew,GitHub Dark × ChatGPT,1.0.1,ChatGPT-inspired dark theme
+2026-12-12T10:11:54.4Z,Niranjan266.ditto-mobile-preview,Niranjan266,Ditto: Mobile & Tablet Preview,0.1.0,"See your local site on iPhone, Galaxy S24, Google Pixel and tablet screens, side by side in the editor."
