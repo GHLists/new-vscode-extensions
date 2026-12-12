@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T16:18:12.55Z,amahallawy.jawab,amahallawy,Jawab,0.4.0,"Send HTTP and GraphQL requests from VS Code: collections in the sidebar, environments, variables, history and cURL."
+2026-12-12T16:24:08.373Z,SubhadipSarkar.sub-lang,SubhadipSarkar,SUB-LANG,1.3.0,"Official VS Code extension & LSP 3.17 Language Server (sub-lsp) for SUB: IntelliSense, hover docs, signature help, go-to-definition, references, rename, semantic tokens, inlay hints, live compiler diagnostics, quick fixes, formatting, and native cross-compilation."
+2026-12-12T16:27:24.733Z,PouriaAlmassi.vscode-xcode-file-filter,PouriaAlmassi,Xcode File Filter,0.0.1,An Xcode-style file navigator with a live filter field.
+2026-12-12T16:37:51.31Z,c8bic.orcadev,c8bic,OrcaDev,0.6.0,"AI coding agent panel for VS Code: streaming chat, file and shell tools, diff previews and per-action approvals. Bring your own Anthropic API key."
+2026-12-12T16:39:11.07Z,pozsarzs.corelab-scriptembly,pozsarzs,CoreLAB scriptembly,0.0.1,Control language for CoreLAB application
+2026-12-12T16:42:15.623Z,devchew.chgame-emulator,devchew,CHGame Emulator,0.1.0,"Run CHGame (CH32X035 RISC-V handheld) games inside VS Code, with auto-reload after every build. Based on joyrider3774/chgame_emulator."
+2026-12-12T17:01:53.813Z,dishan-dev.codedna-vscode,dishan-dev,CodeDNA App Flows,0.3.0,"See every flow in your Next.js app, follow it through the code, and see whether it works."
+2026-12-12T17:07:08.15Z,Nemreaper.nem-obsidian,Nemreaper,Nem Obsidian,1.0.0,High-contrast Dark (burnished bronze on matte obsidian) and Anti-Obsidian Light (obsidian ink and dark shards on crisp white) themes for VS Code.
+2026-12-12T17:07:43.513Z,snehakaruturi.owlwatch,snehakaruturi,OwlWatch,0.5.2,"Code notes that live on the line, follow your branch, and remind you of open tasks before you commit."
+2026-12-12T17:10:56.82Z,AmitGodara.amit-shellmate,AmitGodara,Amit ShellMate,2.0.0,"Local, project-aware AI Terminal Copilot with NLP command discovery, error diagnosis, and human-approved execution."
+2026-12-12T17:12:29.08Z,AceBesmonte.abyssal-template,AceBesmonte,Abyssal-Template,0.1.0,"Syntax highlighting for HTML inside `template: \`...\`` strings, including {{ }}, :bind, @event and a-* directives."

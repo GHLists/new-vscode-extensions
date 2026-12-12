@@ -12,25 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 16:20 UTC
+## Latest list — 2026-12-12 17:19 UTC
 
-New extensions published between 2026-12-12 14:20 UTC and 2026-12-12 16:20 UTC.
+New extensions published between 2026-12-12 15:19 UTC and 2026-12-12 17:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T16-20-22-364284Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T17-19-56-640362Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 15:30:50 | [Pallattu.pallattu-flow-markdown](https://marketplace.visualstudio.com/items?itemName=Pallattu.pallattu-flow-markdown) | Pallattu Flow Markdown Preview | 1.4.0 | Renders fenced pallattu-flow, pflow, and pallattu-flow-json code blocks live in… |
-| 2026-12-12 15:36:41 | [AmashShafiJami.bytelite](https://marketplace.visualstudio.com/items?itemName=AmashShafiJami.bytelite) | ByteLite | 1.3.0 | Full language support for ByteLite (.byt): vibrant highlighting, IntelliSense,… |
-| 2026-12-12 15:58:14 | [ahamed.rickshaw-art](https://marketplace.visualstudio.com/items?itemName=ahamed.rickshaw-art) | Rickshaw | 1.0.0 | A vibrant dark color theme drawn from Bangladeshi rickshaw art, with every text… |
-| 2026-12-12 15:58:15 | [ahamed.jaipur-doors](https://marketplace.visualstudio.com/items?itemName=ahamed.jaipur-doors) | Jaipur Doors | 1.0.0 | A vibrant dark color theme drawn from Rajasthani painted doors, with every text… |
-| 2026-12-12 15:58:16 | [ahamed.koi-maple](https://marketplace.visualstudio.com/items?itemName=ahamed.koi-maple) | Koi Maple | 1.0.0 | A vibrant dark color theme drawn from a Japanese koi pond in autumn, with every… |
-| 2026-12-12 15:58:16 | [ahamed.reef-glass](https://marketplace.visualstudio.com/items?itemName=ahamed.reef-glass) | Reef Glass | 1.0.0 | A vibrant dark color theme drawn from a coral reef under shallow water, with ev… |
-| 2026-12-12 15:58:17 | [ahamed.saffron-souk](https://marketplace.visualstudio.com/items?itemName=ahamed.saffron-souk) | Saffron Souk | 1.0.0 | A vibrant dark color theme drawn from a Moroccan spice market at dusk, with eve… |
-| 2026-12-12 15:58:17 | [ahamed.aurora-cabin](https://marketplace.visualstudio.com/items?itemName=ahamed.aurora-cabin) | Aurora Cabin | 1.0.0 | A vibrant dark color theme drawn from northern lights over a snowy cabin, with… |
-| 2026-12-12 16:01:41 | [NikolayChernuha.agent-lupe](https://marketplace.visualstudio.com/items?itemName=NikolayChernuha.agent-lupe) | Agent Lupe | 1.0.0 | A read-only magnifier for Claude Code sessions on this machine and over SSH: se… |
-| 2026-12-12 16:03:05 | [3mmarx3.cv-3d-ghost-typer](https://marketplace.visualstudio.com/items?itemName=3mmarx3.cv-3d-ghost-typer) | CV 3D Snippets Ghost Typer | 0.0.5 | Type OpenGL 3D snippets character-by-character from a barely-visible ghost char… |
-| 2026-12-12 16:04:19 | [azhar22k.sorcerer-supreme-theme](https://marketplace.visualstudio.com/items?itemName=azhar22k.sorcerer-supreme-theme) | Sorcerer Supreme Theme | 0.2.0 | Full Doctor Strange / Sorcerer Supreme VS Code experience: Astral Sanctum (Dark… |
+| 2026-12-12 16:18:12 | [amahallawy.jawab](https://marketplace.visualstudio.com/items?itemName=amahallawy.jawab) | Jawab | 0.4.0 | Send HTTP and GraphQL requests from VS Code: collections in the sidebar, enviro… |
+| 2026-12-12 16:24:08 | [SubhadipSarkar.sub-lang](https://marketplace.visualstudio.com/items?itemName=SubhadipSarkar.sub-lang) | SUB-LANG | 1.3.0 | Official VS Code extension & LSP 3.17 Language Server (sub-lsp) for SUB: Intell… |
+| 2026-12-12 16:27:24 | [PouriaAlmassi.vscode-xcode-file-filter](https://marketplace.visualstudio.com/items?itemName=PouriaAlmassi.vscode-xcode-file-filter) | Xcode File Filter | 0.0.1 | An Xcode-style file navigator with a live filter field. |
+| 2026-12-12 16:37:51 | [c8bic.orcadev](https://marketplace.visualstudio.com/items?itemName=c8bic.orcadev) | OrcaDev | 0.6.0 | AI coding agent panel for VS Code: streaming chat, file and shell tools, diff p… |
+| 2026-12-12 16:39:11 | [pozsarzs.corelab-scriptembly](https://marketplace.visualstudio.com/items?itemName=pozsarzs.corelab-scriptembly) | CoreLAB scriptembly | 0.0.1 | Control language for CoreLAB application |
+| 2026-12-12 16:42:15 | [devchew.chgame-emulator](https://marketplace.visualstudio.com/items?itemName=devchew.chgame-emulator) | CHGame Emulator | 0.1.0 | Run CHGame (CH32X035 RISC-V handheld) games inside VS Code, with auto-reload af… |
+| 2026-12-12 17:01:53 | [dishan-dev.codedna-vscode](https://marketplace.visualstudio.com/items?itemName=dishan-dev.codedna-vscode) | CodeDNA App Flows | 0.3.0 | See every flow in your Next.js app, follow it through the code, and see whether… |
+| 2026-12-12 17:07:08 | [Nemreaper.nem-obsidian](https://marketplace.visualstudio.com/items?itemName=Nemreaper.nem-obsidian) | Nem Obsidian | 1.0.0 | High-contrast Dark (burnished bronze on matte obsidian) and Anti-Obsidian Light… |
+| 2026-12-12 17:07:43 | [snehakaruturi.owlwatch](https://marketplace.visualstudio.com/items?itemName=snehakaruturi.owlwatch) | OwlWatch | 0.5.2 | Code notes that live on the line, follow your branch, and remind you of open ta… |
+| 2026-12-12 17:10:56 | [AmitGodara.amit-shellmate](https://marketplace.visualstudio.com/items?itemName=AmitGodara.amit-shellmate) | Amit ShellMate | 2.0.0 | Local, project-aware AI Terminal Copilot with NLP command discovery, error diag… |
+| 2026-12-12 17:12:29 | [AceBesmonte.abyssal-template](https://marketplace.visualstudio.com/items?itemName=AceBesmonte.abyssal-template) | Abyssal-Template | 0.1.0 | Syntax highlighting for HTML inside `template: \`...\`` strings, including {{ }… |
 
 ## Data source
 
