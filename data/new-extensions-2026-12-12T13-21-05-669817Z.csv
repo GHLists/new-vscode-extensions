@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T12:33:01.87Z,pit000.one-dark-pro-magenta-theme,pit000,One Dark Pro Magenta Theme,1.0.4,One Dark Pro Magenta Theme
+2026-12-12T12:34:42.397Z,Knworks.csharp-file-structure,Knworks,C# File Structure,0.9.0,"Browse, search, and navigate the outline of C#, XAML, and XML files, and edit C# regions."
+2026-12-12T12:35:27.187Z,FlorianDresler.win32-hover,FlorianDresler,Win32 Hover,0.1.0,Offline Windows API documentation
+2026-12-12T12:41:39.73Z,vr-mechatronics.token-saver,vr-mechatronics,Token Saver — Continuous Chat,0.1.1,"Keeps one Claude Code chat per project going indefinitely: planned hand-over notes instead of auto-compaction, and prompt-cache keep-alive. Works with Claude Code."
+2026-12-12T12:41:57.18Z,PRYSKY-Studio.ai-agent-remote-control-zh,PRYSKY-Studio,"Claude, Codex & Copilot 手机远程控制",2.0.21,在 VS Code 中开启移动端语音编程与掌上审批（同机联动 Gemini、Grok、Cursor 与 Antigravity）：端到端加密锁屏通知、离线任务队列与扫码即连。
+2026-12-12T12:48:08.86Z,PlumbsAI.plumbs-ai,PlumbsAI,Plums.AI,0.2.1,"Shared context for AI agents: daemon status, supervisor timeline, claim approvals."
+2026-12-12T12:49:04.23Z,PRYSKY-Studio.gemini-voice-mic-zh,PRYSKY-Studio,"Claude, Codex & Copilot 语音输入",1.2.8,VS Code国内直连无需VPN的AI语音编程听写：支持硅基流动SenseVoice、阿里云百炼千问与Gemini，中英混说保留camelCase变量名，自动优化标点，一键插入Grok、Cline与Cursor聊天框，Key不出本机。
+2026-12-12T12:50:02.357Z,JAG.project-diagram,JAG,Project Diagram,0.6.19,"Architecture diagrams for C#/.NET, HLSL and Unity projects, shared as context with AI agents."
+2026-12-12T12:51:03.493Z,PuriKMSimulato.ardono-sim,PuriKMSimulato,Puri KM Simulator,0.6.2,"จำลองวงจร Arduino และ Raspberry Pi Pico ใน VS Code / Arduino and Raspberry Pi Pico circuit simulator, in Thai and English"
+2026-12-12T12:56:15.233Z,PRYSKY-Studio.token-limits-monitor-zh,PRYSKY-Studio,"Claude, Copilot & DeepSeek 用量与额度",1.1.20,VS Code 实时查询 Kimi、硅基流动人民币(¥)余额，监控 Codex、Gemini、Grok 及 Cursor、Antigravity 5小时限额与重置倒计时。Key不出本机，零封号。
+2026-12-12T13:03:04.08Z,PRYSKY-Studio.ai-multi-chat-zh,PRYSKY-Studio,"Claude, Codex & DeepSeek 多智能体聊天",1.1.15,VS Code 多模型协作室（直连通义千问 Qwen/百炼、Kimi、智谱 GLM、硅基流动，并协同 Copilot、Gemini 与本地 Ollama）：共享记忆、5小时限额耗尽自动接力与一键交叉审查，Key 不出本机。
+2026-12-12T13:12:53.77Z,plutosw.PlutoPHP-vscode,plutosw,PlutoPHP Developer Tools,0.7.4,"PlutoPHP project explorer, routes, views, templates and framework tooling"
+2026-12-12T13:16:22.837Z,Duwebs.duwebso,Duwebs,Duwebs Obsidian,1.0.0,"A deep matte-black, zero-glare VS Code color theme engineered for long coding sessions with crisp syntax hierarchy."
+2026-12-12T13:18:02.237Z,rduvql.gitmonocle,rduvql,GitMonocle,1.0.0,Browse Git stashes and inspect commits from VS Code.

@@ -12,28 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:20 UTC
+## Latest list — 2026-12-12 13:21 UTC
 
-New extensions published between 2026-12-12 10:20 UTC and 2026-12-12 12:20 UTC.
+New extensions published between 2026-12-12 11:21 UTC and 2026-12-12 13:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T12-20-00-927407Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T13-21-05-669817Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 11:16:02 | [RahulChaube.blyx-embedding-reindex](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-embedding-reindex) | Embedding Reindex for Blyx | 0.3.1 | Build and verify a new embedding index without routing queries to partially ing… |
-| 2026-12-12 11:16:09 | [RahulChaube.blyx-fd-adagrad-step](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adagrad-step) | Blyx Adagrad Step (Flightdeck) | 0.4.0 | Accumulate squared gradients and normalize each parameter update by its own his… |
-| 2026-12-12 11:16:12 | [RahulChaube.blyx-fd-adaptive-clip](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adaptive-clip) | Blyx Adaptive Clip (Flightdeck) | 0.4.0 | Clip a gradient relative to the parameter-row norm. Supply a positive clipping… |
-| 2026-12-12 11:16:14 | [RahulChaube.blyx-fd-affine-quantize](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-affine-quantize) | Blyx Affine Quantize (Flightdeck) | 0.4.0 | Simulate 8-bit asymmetric activation quantization with zero included in the ran… |
-| 2026-12-12 11:21:43 | [Microshepherd.mshprd-vsc-plugin](https://marketplace.visualstudio.com/items?itemName=Microshepherd.mshprd-vsc-plugin) | MSHPRD SBOM | 0.1.0 | Generate and review SBOMs for STM32/CMSIS firmware projects from VS Code, via t… |
-| 2026-12-12 11:25:09 | [wesearch.wesearch](https://marketplace.visualstudio.com/items?itemName=wesearch.wesearch) | WeSearch | 0.0.2 | 先定范围、再搜内容的搜索面板：单文件 / 多选文件 / 目录（含子目录），结果留在底部面板，点击直接跳转到对应行。 |
-| 2026-12-12 11:39:03 | [aliaghasizadeh.session-tabs-companion](https://marketplace.visualstudio.com/items?itemName=aliaghasizadeh.session-tabs-companion) | Session Tabs Companion | 0.3.1 | Browse local Codex sessions, find unread replies, and check your usage limits i… |
-| 2026-12-12 11:40:54 | [timeofanarchy.runfader](https://marketplace.visualstudio.com/items?itemName=timeofanarchy.runfader) | Runfader — Agent Task Console | 0.12.1 | See which dev servers and tasks your coding agents started. Read their logs and… |
-| 2026-12-12 11:46:01 | [hoshizorag.mon-ia-perso](https://marketplace.visualstudio.com/items?itemName=hoshizorag.mon-ia-perso) | Mon IA Perso | 1.0.2 | Chat IA privé connecté à mon serveur |
-| 2026-12-12 11:51:45 | [erpollo07.run-it-quick-commands](https://marketplace.visualstudio.com/items?itemName=erpollo07.run-it-quick-commands) | Run It - Quick Commands | 1.0.0 | Save the commands you run every day and launch them with one click |
-| 2026-12-12 11:59:13 | [autonomous-antig.mcp-workbench](https://marketplace.visualstudio.com/items?itemName=autonomous-antig.mcp-workbench) | MCP Workbench — Multi-IDE Config Manage… | 0.1.0 | Auto-discover MCP server configs across VS Code, Cursor, Claude, Windsurf & Ant… |
-| 2026-12-12 12:08:40 | [novian.dotnetprove](https://marketplace.visualstudio.com/items?itemName=novian.dotnetprove) | DotNetProve | 0.1.0 | Check C# and F# Code Contracts in the background with DotNetProve and Z3. |
-| 2026-12-12 12:12:23 | [tolgakurtulus.claude-usage-bar-by-claude](https://marketplace.visualstudio.com/items?itemName=tolgakurtulus.claude-usage-bar-by-claude) | Claude Usage Bar by Claude | 0.2.0 | See your Claude Code plan limits (5-hour session and weekly) in the status bar… |
-| 2026-12-12 12:13:37 | [quantviyan.quant-terminal](https://marketplace.visualstudio.com/items?itemName=quantviyan.quant-terminal) | Quant Terminal | 0.1.0 | Financial research and quantitative analytics workstation for VS Code: markets,… |
+| 2026-12-12 12:33:01 | [pit000.one-dark-pro-magenta-theme](https://marketplace.visualstudio.com/items?itemName=pit000.one-dark-pro-magenta-theme) | One Dark Pro Magenta Theme | 1.0.4 | One Dark Pro Magenta Theme |
+| 2026-12-12 12:34:42 | [Knworks.csharp-file-structure](https://marketplace.visualstudio.com/items?itemName=Knworks.csharp-file-structure) | C# File Structure | 0.9.0 | Browse, search, and navigate the outline of C#, XAML, and XML files, and edit C… |
+| 2026-12-12 12:35:27 | [FlorianDresler.win32-hover](https://marketplace.visualstudio.com/items?itemName=FlorianDresler.win32-hover) | Win32 Hover | 0.1.0 | Offline Windows API documentation |
+| 2026-12-12 12:41:39 | [vr-mechatronics.token-saver](https://marketplace.visualstudio.com/items?itemName=vr-mechatronics.token-saver) | Token Saver — Continuous Chat | 0.1.1 | Keeps one Claude Code chat per project going indefinitely: planned hand-over no… |
+| 2026-12-12 12:41:57 | [PRYSKY-Studio.ai-agent-remote-control-zh](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-agent-remote-control-zh) | Claude, Codex & Copilot 手机远程控制 | 2.0.21 | 在 VS Code 中开启移动端语音编程与掌上审批（同机联动 Gemini、Grok、Cursor 与 Antigravity）：端到端加密锁屏通知、离线任务… |
+| 2026-12-12 12:48:08 | [PlumbsAI.plumbs-ai](https://marketplace.visualstudio.com/items?itemName=PlumbsAI.plumbs-ai) | Plums.AI | 0.2.1 | Shared context for AI agents: daemon status, supervisor timeline, claim approva… |
+| 2026-12-12 12:49:04 | [PRYSKY-Studio.gemini-voice-mic-zh](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.gemini-voice-mic-zh) | Claude, Codex & Copilot 语音输入 | 1.2.8 | VS Code国内直连无需VPN的AI语音编程听写：支持硅基流动SenseVoice、阿里云百炼千问与Gemini，中英混说保留camelCase变量名，自动… |
+| 2026-12-12 12:50:02 | [JAG.project-diagram](https://marketplace.visualstudio.com/items?itemName=JAG.project-diagram) | Project Diagram | 0.6.19 | Architecture diagrams for C#/.NET, HLSL and Unity projects, shared as context w… |
+| 2026-12-12 12:51:03 | [PuriKMSimulato.ardono-sim](https://marketplace.visualstudio.com/items?itemName=PuriKMSimulato.ardono-sim) | Puri KM Simulator | 0.6.2 | จำลองวงจร Arduino และ Raspberry Pi Pico ใน VS Code / Arduino and Raspberry Pi P… |
+| 2026-12-12 12:56:15 | [PRYSKY-Studio.token-limits-monitor-zh](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.token-limits-monitor-zh) | Claude, Copilot & DeepSeek 用量与额度 | 1.1.20 | VS Code 实时查询 Kimi、硅基流动人民币(¥)余额，监控 Codex、Gemini、Grok 及 Cursor、Antigravity 5小时限额与… |
+| 2026-12-12 13:03:04 | [PRYSKY-Studio.ai-multi-chat-zh](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-multi-chat-zh) | Claude, Codex & DeepSeek 多智能体聊天 | 1.1.15 | VS Code 多模型协作室（直连通义千问 Qwen/百炼、Kimi、智谱 GLM、硅基流动，并协同 Copilot、Gemini 与本地 Ollama）：共… |
+| 2026-12-12 13:12:53 | [plutosw.PlutoPHP-vscode](https://marketplace.visualstudio.com/items?itemName=plutosw.PlutoPHP-vscode) | PlutoPHP Developer Tools | 0.7.4 | PlutoPHP project explorer, routes, views, templates and framework tooling |
+| 2026-12-12 13:16:22 | [Duwebs.duwebso](https://marketplace.visualstudio.com/items?itemName=Duwebs.duwebso) | Duwebs Obsidian | 1.0.0 | A deep matte-black, zero-glare VS Code color theme engineered for long coding s… |
+| 2026-12-12 13:18:02 | [rduvql.gitmonocle](https://marketplace.visualstudio.com/items?itemName=rduvql.gitmonocle) | GitMonocle | 1.0.0 | Browse Git stashes and inspect commits from VS Code. |
 
 ## Data source
 
