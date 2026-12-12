@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T13:34:38.817Z,alderkiln.alderkiln-env-vault,alderkiln,AlderKiln Env Vault — Local .env Secret Guard,1.1.0,"Detect leaked API keys in .env/source files locally, auto-generate masked .env.example files, diff multi-env matrices & guard git commits."
+2026-12-12T13:34:40.557Z,raiden-171.langbridge,raiden-171,Langbridge — Offline Code Converter,0.1.0,Local code conversion for seven language subsets. Seven-day Pro trial; USD 9.99 once for lifetime access. Review conversion warnings.
+2026-12-12T13:46:59.043Z,naimur-rahman.niconhub-intellisense,naimur-rahman,NIconHub IntelliSense,0.1.1,"Search ~592,000 icons inside VS Code with live IntelliSense suggestions, previews, auto-import, favorites, and a visual icon browser."
+2026-12-12T13:49:22.453Z,dronzaya.waspagent,dronzaya,WaspAgent,0.3.5,"Local-first autonomous AI coding agent in VS Code powered by llama.cpp and the mini-swe-agent Python runtime, with end-to-end encrypted WaspLink Android remote control."
+2026-12-12T14:04:46.543Z,EMedWare.vscode-lq,EMedWare,linq.ts — LQ DSL,0.1.0,"Syntax highlighting, diagnostics, hover, and completion for linq.ts LQ queries in TypeScript and JavaScript."
+2026-12-12T14:16:19.09Z,machadodecastro.bunker-private-ai,machadodecastro,Bunker - Private AI Coding Assistant,0.1.2,"Free, local and privacy-first AI coding assistant powered by Ollama. Generate, edit and understand source code without cloud inference or token fees."
