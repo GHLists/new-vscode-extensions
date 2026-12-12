@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T14:20:35.883Z,SmartMachinesLab.the-orchestrator,SmartMachinesLab,The Orchestrator,0.6.0,"Run your Claude Code agents from The Orchestrator macropad: each agent's state on SW1-SW6, the keys switch agents and dictate, the encoder sets effort and the joystick the model."
+2026-12-12T14:35:09.787Z,stefanhaller.vscode-lazygit,stefanhaller,Lazygit,0.1.0,Use lazygit in an editor tab
+2026-12-12T14:36:33.397Z,CrystalClusters.ccmake-language-support,CrystalClusters,CCMake MC/MK Language Tools,1.0.0,VS Code language support for the CCMake MC configuration and MK build-script languages.
+2026-12-12T14:37:34.47Z,codecureteam.codecure,codecureteam,CodeCure: Autonomous Code Diagnosis & Self-Healing,1.0.0,"Diagnoses, heals, and verifies C, C++, Java, and Python errors directly inside VS Code."
+2026-12-12T14:52:50.303Z,erpollo07.runit-quick-commands,erpollo07,RunIt - Quick Commands,1.0.0,Save the commands you run every day and launch them with one click
+2026-12-12T14:58:56.53Z,MarioCorp.vb6dbg,MarioCorp,VB6 COM+ Debugger (vb6dbg),1.0.0,"Debug Visual Basic 6 COM+ components from VS Code, with or without AI. Set a breakpoint in a .cls or .bas file, press F5, call the component, and stop on the VB6 line with the call stack, Me, arguments, locals, arrays and watch decoded from live memory. Conditional, hit-count, function and logpoint"
