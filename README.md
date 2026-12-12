@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 19:20 UTC
+## Latest list — 2026-12-12 20:20 UTC
 
-New extensions published between 2026-12-12 17:20 UTC and 2026-12-12 19:20 UTC.
+New extensions published between 2026-12-12 18:20 UTC and 2026-12-12 20:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T19-20-40-468077Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T20-20-46-47322Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 18:35:05 | [gtumedei.orca-theme](https://marketplace.visualstudio.com/items?itemName=gtumedei.orca-theme) | Orca Theme | 1.0.0 | Yet another dark VSCode theme. |
-| 2026-12-12 18:37:07 | [yamo-lang.yazik-moya](https://marketplace.visualstudio.com/items?itemName=yamo-lang.yazik-moya) | Язык МОЯ (Moya Language) | 0.3.0 | Подсветка синтаксиса, сниппеты и иконка для языка программирования МОЯ с кирилл… |
-| 2026-12-12 18:40:33 | [maestro7it.lavender-shades](https://marketplace.visualstudio.com/items?itemName=maestro7it.lavender-shades) | Lavender Shades | 1.0.1 | A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom (light pur… |
-| 2026-12-12 18:40:53 | [chiragjoshi24.scope-live-grep](https://marketplace.visualstudio.com/items?itemName=chiragjoshi24.scope-live-grep) | Scope Live Grep | 0.4.0 | Telescope-style live grep for VS Code, in the native picker, with Vim-style ins… |
-| 2026-12-12 18:45:13 | [innovayse.sonik](https://marketplace.visualstudio.com/items?itemName=innovayse.sonik) | Sonik AI | 0.11.81 | Sonik AI coding agent in your editor |
-| 2026-12-12 18:47:15 | [pouria123123.rtl-markdown-toggle](https://marketplace.visualstudio.com/items?itemName=pouria123123.rtl-markdown-toggle) | RTL Markdown Toggle | 0.1.0 | Edit Persian and Arabic Markdown with a reversible RTL/LTR toggle and left-to-r… |
-| 2026-12-12 19:12:11 | [Banana889.find-in-math](https://marketplace.visualstudio.com/items?itemName=Banana889.find-in-math) | Find in Math | 0.5.2 | Find text inside LaTeX and Markdown formulas, with exact source jumps. |
-| 2026-12-12 19:14:23 | [chithudas.nvicopilot](https://marketplace.visualstudio.com/items?itemName=chithudas.nvicopilot) | nvicopilot | 0.1.0 | Codex-style AI coding assistant and chat sidebar powered by NVIDIA NIM models (… |
-| 2026-12-12 19:16:44 | [eesawazir.branchdeck](https://marketplace.visualstudio.com/items?itemName=eesawazir.branchdeck) | BranchDeck: Multi-Repo Branch Switcher | 0.2.3 | Switch several git repositories to the branches of a named project in one or tw… |
+| 2026-12-12 19:17:45 | [ManuC.mysql-connection](https://marketplace.visualstudio.com/items?itemName=ManuC.mysql-connection) | MySQL Connection | 0.1.0 | A lightweight MySQL client for Visual Studio Code. |
+| 2026-12-12 19:32:52 | [Vantrilex.vanora-notes](https://marketplace.visualstudio.com/items?itemName=Vantrilex.vanora-notes) | Vanora-Notes | 1.0.0 | A quiet side panel for notes, drafts, and attached files. |
+| 2026-12-12 19:35:47 | [nalyphon.nalyphon-aether-math](https://marketplace.visualstudio.com/items?itemName=nalyphon.nalyphon-aether-math) | AETHER Math by nAlyphon | 0.1.3 | Mathematical and probabilistic programming with AETHER. |
+| 2026-12-12 19:51:02 | [yeyaansh.permmover](https://marketplace.visualstudio.com/items?itemName=yeyaansh.permmover) | PermMover: Copy Profiles & Permission S… | 1.0.0 | Compare and migrate Salesforce Profiles, Permission Sets, and Permission Set Gr… |
+| 2026-12-12 20:01:19 | [enthali.jarvis-pim-outlook-com](https://marketplace.visualstudio.com/items?itemName=enthali.jarvis-pim-outlook-com) | Jarvis PIM — Outlook COM | 0.42.0 | EXPERIMENTAL — Classic Outlook COM category, task, and Actor mail providers for… |
+| 2026-12-12 20:10:06 | [drealform.contrepoint](https://marketplace.visualstudio.com/items?itemName=drealform.contrepoint) | Contrepoint | 1.0.0 | Connects VS Code to the Contrepoint app: it reads your workspace and applies th… |
+| 2026-12-12 20:12:30 | [AbdurRafay.kerneldoc-vscode](https://marketplace.visualstudio.com/items?itemName=AbdurRafay.kerneldoc-vscode) | KernelDoc for Jupyter | 0.1.0 | Plain-English Python & Jupyter notebook environment compatibility checker right… |
 
 ## Data source
 
