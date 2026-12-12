@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T11:16:02.473Z,RahulChaube.blyx-embedding-reindex,RahulChaube,Embedding Reindex for Blyx,0.3.1,Build and verify a new embedding index without routing queries to partially ingested vectors.
+2026-12-12T11:16:09.923Z,RahulChaube.blyx-fd-adagrad-step,RahulChaube,Blyx Adagrad Step (Flightdeck),0.4.0,Accumulate squared gradients and normalize each parameter update by its own history.
+2026-12-12T11:16:12.207Z,RahulChaube.blyx-fd-adaptive-clip,RahulChaube,Blyx Adaptive Clip (Flightdeck),0.4.0,Clip a gradient relative to the parameter-row norm. Supply a positive clipping factor fixed within the row.
+2026-12-12T11:16:14.127Z,RahulChaube.blyx-fd-affine-quantize,RahulChaube,Blyx Affine Quantize (Flightdeck),0.4.0,Simulate 8-bit asymmetric activation quantization with zero included in the range and integer zero point. Outputs use FP32 storage.
+2026-12-12T11:21:43.117Z,Microshepherd.mshprd-vsc-plugin,Microshepherd,MSHPRD SBOM,0.1.0,"Generate and review SBOMs for STM32/CMSIS firmware projects from VS Code, via the MSHPRD SBOM Toolkit."
+2026-12-12T11:25:09.74Z,wesearch.wesearch,wesearch,WeSearch,0.0.2,先定范围、再搜内容的搜索面板：单文件 / 多选文件 / 目录（含子目录），结果留在底部面板，点击直接跳转到对应行。
+2026-12-12T11:39:03.74Z,aliaghasizadeh.session-tabs-companion,aliaghasizadeh,Session Tabs Companion,0.3.1,"Browse local Codex sessions, find unread replies, and check your usage limits in VS Code."
+2026-12-12T11:40:54.4Z,timeofanarchy.runfader,timeofanarchy,Runfader — Agent Task Console,0.12.1,"See which dev servers and tasks your coding agents started. Read their logs and manage the same runs from VS Code, the CLI, or MCP."
+2026-12-12T11:46:01.957Z,hoshizorag.mon-ia-perso,hoshizorag,Mon IA Perso,1.0.2,Chat IA privé connecté à mon serveur
+2026-12-12T11:51:45.787Z,erpollo07.run-it-quick-commands,erpollo07,Run It - Quick Commands,1.0.0,Save the commands you run every day and launch them with one click
+2026-12-12T11:59:13.477Z,autonomous-antig.mcp-workbench,autonomous-antig,"MCP Workbench — Multi-IDE Config Manager, Secret Guard & Tool Tester",0.1.0,"Auto-discover MCP server configs across VS Code, Cursor, Claude, Windsurf & Antigravity, audit hardcoded secrets, run live JSON-RPC handshakes, and test tools in a unified workbench."
+2026-12-12T12:08:40.47Z,novian.dotnetprove,novian,DotNetProve,0.1.0,Check C# and F# Code Contracts in the background with DotNetProve and Z3.
+2026-12-12T12:12:23.387Z,tolgakurtulus.claude-usage-bar-by-claude,tolgakurtulus,Claude Usage Bar by Claude,0.2.0,See your Claude Code plan limits (5-hour session and weekly) in the status bar instead of typing /usage. Unofficial; not affiliated with Anthropic.
+2026-12-12T12:13:37.19Z,quantviyan.quant-terminal,quantviyan,Quant Terminal,0.1.0,"Financial research and quantitative analytics workstation for VS Code: markets, company research, portfolio risk, fixed income, macro, FX, commodities, quant models, backtesting, screeners and an AI research assistant. Research only — no trading or order execution."

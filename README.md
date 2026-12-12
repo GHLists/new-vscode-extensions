@@ -12,23 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 11:19 UTC
+## Latest list — 2026-12-12 12:20 UTC
 
-New extensions published between 2026-12-12 09:19 UTC and 2026-12-12 11:19 UTC.
+New extensions published between 2026-12-12 10:20 UTC and 2026-12-12 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T11-19-51-027656Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T12-20-00-927407Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 10:21:05 | [jhhtaylor.ariadne](https://marketplace.visualstudio.com/items?itemName=jhhtaylor.ariadne) | Ariadne: Review AI Agent Code Changes | 0.5.0 | Review what your coding agent wrote as a guided walkthrough. Claude Code, Copil… |
-| 2026-12-12 10:22:34 | [GilbertZenner.import-pyramid](https://marketplace.visualstudio.com/items?itemName=GilbertZenner.import-pyramid) | Import Pyramid | 0.1.1 | Sort imports by length, shortest first, then alphabetical. One command turns yo… |
-| 2026-12-12 10:30:20 | [SpecialDesigns.contract-designer-vscode](https://marketplace.visualstudio.com/items?itemName=SpecialDesigns.contract-designer-vscode) | Contract Designer JSON Editor | 1.0.23 | Offline schema-driven JSON forms with native VS Code saving, undo and file sync… |
-| 2026-12-12 10:55:09 | [ahmed7code.ramadan-theme](https://marketplace.visualstudio.com/items?itemName=ahmed7code.ramadan-theme) | Ramadan Emerald Night | 0.0.1 | A calm Ramadan-inspired dark theme with deep emerald and gold accents. |
-| 2026-12-12 10:59:58 | [monoshiri.markmono](https://marketplace.visualstudio.com/items?itemName=monoshiri.markmono) | MarkMono — Markdown Editor | 0.0.1 | Edit AI-written Markdown in the shape you read it: live styling in place, no pr… |
-| 2026-12-12 11:02:47 | [feddelegrand7.sicher-vscode](https://marketplace.visualstudio.com/items?itemName=feddelegrand7.sicher-vscode) | sicher: Types for R | 0.1.0 | Type checking for R code. |
-| 2026-12-12 11:06:58 | [maochadung.c-toolkit-vscode](https://marketplace.visualstudio.com/items?itemName=maochadung.c-toolkit-vscode) | C Toolkit for Visual Studio Code (MISRA… | 1.3.0 | C Rule Checker(MISRA C · CERT C · CWE 검사)와 C Code Navigator(관계 창)를 하나로 합친 VS Co… |
-| 2026-12-12 11:16:05 | [RahulChaube.blyx-exchange-stock](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-exchange-stock) | Exchange Stock for Blyx | 0.2.0 | Keep a replacement item reserved until receipt of the matching returned item. |
-| 2026-12-12 11:16:07 | [RahulChaube.blyx-fd-adadelta-step](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adadelta-step) | Blyx Adadelta Step (Flightdeck) | 0.2.0 | Track gradient and update energies for AdaDelta with decay 0.95. Return both hi… |
+| 2026-12-12 11:16:02 | [RahulChaube.blyx-embedding-reindex](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-embedding-reindex) | Embedding Reindex for Blyx | 0.3.1 | Build and verify a new embedding index without routing queries to partially ing… |
+| 2026-12-12 11:16:09 | [RahulChaube.blyx-fd-adagrad-step](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adagrad-step) | Blyx Adagrad Step (Flightdeck) | 0.4.0 | Accumulate squared gradients and normalize each parameter update by its own his… |
+| 2026-12-12 11:16:12 | [RahulChaube.blyx-fd-adaptive-clip](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adaptive-clip) | Blyx Adaptive Clip (Flightdeck) | 0.4.0 | Clip a gradient relative to the parameter-row norm. Supply a positive clipping… |
+| 2026-12-12 11:16:14 | [RahulChaube.blyx-fd-affine-quantize](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-affine-quantize) | Blyx Affine Quantize (Flightdeck) | 0.4.0 | Simulate 8-bit asymmetric activation quantization with zero included in the ran… |
+| 2026-12-12 11:21:43 | [Microshepherd.mshprd-vsc-plugin](https://marketplace.visualstudio.com/items?itemName=Microshepherd.mshprd-vsc-plugin) | MSHPRD SBOM | 0.1.0 | Generate and review SBOMs for STM32/CMSIS firmware projects from VS Code, via t… |
+| 2026-12-12 11:25:09 | [wesearch.wesearch](https://marketplace.visualstudio.com/items?itemName=wesearch.wesearch) | WeSearch | 0.0.2 | 先定范围、再搜内容的搜索面板：单文件 / 多选文件 / 目录（含子目录），结果留在底部面板，点击直接跳转到对应行。 |
+| 2026-12-12 11:39:03 | [aliaghasizadeh.session-tabs-companion](https://marketplace.visualstudio.com/items?itemName=aliaghasizadeh.session-tabs-companion) | Session Tabs Companion | 0.3.1 | Browse local Codex sessions, find unread replies, and check your usage limits i… |
+| 2026-12-12 11:40:54 | [timeofanarchy.runfader](https://marketplace.visualstudio.com/items?itemName=timeofanarchy.runfader) | Runfader — Agent Task Console | 0.12.1 | See which dev servers and tasks your coding agents started. Read their logs and… |
+| 2026-12-12 11:46:01 | [hoshizorag.mon-ia-perso](https://marketplace.visualstudio.com/items?itemName=hoshizorag.mon-ia-perso) | Mon IA Perso | 1.0.2 | Chat IA privé connecté à mon serveur |
+| 2026-12-12 11:51:45 | [erpollo07.run-it-quick-commands](https://marketplace.visualstudio.com/items?itemName=erpollo07.run-it-quick-commands) | Run It - Quick Commands | 1.0.0 | Save the commands you run every day and launch them with one click |
+| 2026-12-12 11:59:13 | [autonomous-antig.mcp-workbench](https://marketplace.visualstudio.com/items?itemName=autonomous-antig.mcp-workbench) | MCP Workbench — Multi-IDE Config Manage… | 0.1.0 | Auto-discover MCP server configs across VS Code, Cursor, Claude, Windsurf & Ant… |
+| 2026-12-12 12:08:40 | [novian.dotnetprove](https://marketplace.visualstudio.com/items?itemName=novian.dotnetprove) | DotNetProve | 0.1.0 | Check C# and F# Code Contracts in the background with DotNetProve and Z3. |
+| 2026-12-12 12:12:23 | [tolgakurtulus.claude-usage-bar-by-claude](https://marketplace.visualstudio.com/items?itemName=tolgakurtulus.claude-usage-bar-by-claude) | Claude Usage Bar by Claude | 0.2.0 | See your Claude Code plan limits (5-hour session and weekly) in the status bar… |
+| 2026-12-12 12:13:37 | [quantviyan.quant-terminal](https://marketplace.visualstudio.com/items?itemName=quantviyan.quant-terminal) | Quant Terminal | 0.1.0 | Financial research and quantitative analytics workstation for VS Code: markets,… |
 
 ## Data source
 
