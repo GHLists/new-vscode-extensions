@@ -12,20 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 00:21 UTC
+## Latest list — 2026-12-12 01:21 UTC
 
-New extensions published between 2026-12-11 22:21 UTC and 2026-12-12 00:21 UTC.
+New extensions published between 2026-12-11 23:21 UTC and 2026-12-12 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T00-21-43-951573Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T01-21-17-343439Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 23:30:31 | [sharpscratch.sharp-scratch](https://marketplace.visualstudio.com/items?itemName=sharpscratch.sharp-scratch) | Sharp Scratch: Live C# Scratchpad | 0.2.2 | Type C# and see every line's value instantly, right in the editor. No project,… |
-| 2026-12-11 23:30:54 | [mohamedbenayed.greenline](https://marketplace.visualstudio.com/items?itemName=mohamedbenayed.greenline) | Greenline – Continuous Testing for .NET | 0.1.0 | Continuous unit testing for .NET in VS Code. |
-| 2026-12-11 23:56:18 | [adamsaul314.remora](https://marketplace.visualstudio.com/items?itemName=adamsaul314.remora) | Remora | 0.1.0 | Stops secrets leaking into AI chats: checks pastes and prompts for Copilot Chat… |
-| 2026-12-12 00:03:04 | [Kinyugo.serpentine-dark](https://marketplace.visualstudio.com/items?itemName=Kinyugo.serpentine-dark) | Serpentine Dark Theme | 0.20.14 | A dark theme for reading code. Colour shows what a name is; brightness shows wh… |
-| 2026-12-12 00:05:16 | [davetothek.ish](https://marketplace.visualstudio.com/items?itemName=davetothek.ish) | ish: search code by meaning | 0.2.0 | Semantic code search for a workspace, through the resident ish-mcp server. |
-| 2026-12-12 00:05:51 | [dexmond-technologies.dexmond-security](https://marketplace.visualstudio.com/items?itemName=dexmond-technologies.dexmond-security) | Dexmond Security Gate (RLSGuard, DLP, C… | 1.1.0 | Zero-dependency VS Code, Cursor & Windsurf security scanner with 1-click Supaba… |
+| 2026-12-12 00:55:58 | [xingleq.moyu-chapter-reader](https://marketplace.visualstudio.com/items?itemName=xingleq.moyu-chapter-reader) | MoYu Reader | 1.0.0 | 在 VS Code 侧栏阅读本地 TXT/EPUB，支持右键划线与想法、老板键多模板伪装，以及可选的微信读书热门划线与书友想法融合。 |
+| 2026-12-12 01:01:49 | [AmelitaDelaTorre.aestwave-lofi-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-lofi-theme) | Aestwave Lo-fi Theme | 0.0.1 | A muted, desaturated lo-fi VS Code theme — soft lavender, sage and dusty pink,… |
+| 2026-12-12 01:10:47 | [MikeChau.intended-vscode](https://marketplace.visualstudio.com/items?itemName=MikeChau.intended-vscode) | Intended | 0.1.0 | Run, debug and measure coverage of Intended tests in VS Code, down to each give… |
 
 ## Data source
 

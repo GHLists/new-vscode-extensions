@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T00:55:58.633Z,xingleq.moyu-chapter-reader,xingleq,MoYu Reader,1.0.0,在 VS Code 侧栏阅读本地 TXT/EPUB，支持右键划线与想法、老板键多模板伪装，以及可选的微信读书热门划线与书友想法融合。
+2026-12-12T01:01:49.723Z,AmelitaDelaTorre.aestwave-lofi-theme,AmelitaDelaTorre,Aestwave Lo-fi Theme,0.0.1,"A muted, desaturated lo-fi VS Code theme — soft lavender, sage and dusty pink, easy on the eyes for long coding sessions."
+2026-12-12T01:10:47.28Z,MikeChau.intended-vscode,MikeChau,Intended,0.1.0,"Run, debug and measure coverage of Intended tests in VS Code, down to each given/when/then step, with an explorer by feature, a shared steps library and a failure inspector."
