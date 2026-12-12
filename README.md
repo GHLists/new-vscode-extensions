@@ -12,19 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 08:21 UTC
+## Latest list — 2026-12-12 09:20 UTC
 
-New extensions published between 2026-12-12 06:21 UTC and 2026-12-12 08:21 UTC.
+New extensions published between 2026-12-12 07:20 UTC and 2026-12-12 09:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T08-21-53-675288Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T09-20-05-321886Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 07:18:29 | [Parastechindustires.paras-box-cloud](https://marketplace.visualstudio.com/items?itemName=Parastechindustires.paras-box-cloud) | Paras Box Cloud — 1 TB Free Cloud Stora… | 1.0.0 | Back up, sync, and re-download your VS Code projects anytime with 1 TB (1024 GB… |
-| 2026-12-12 07:20:38 | [mirscript-tools.mirscript-tools](https://marketplace.visualstudio.com/items?itemName=mirscript-tools.mirscript-tools) | MirScript Tools 传奇脚本工具箱 | 1.1.46 | 独立实现的传奇脚本编辑器增强：着色、补全、悬浮、参数提示、跳转、大纲、变量查询/备注、M2重载、数据库、爆率管理等。数据取自传奇引擎公开脚本规范。 |
-| 2026-12-12 07:46:38 | [seelworks.rdp-syntax](https://marketplace.visualstudio.com/items?itemName=seelworks.rdp-syntax) | RDP Syntax Highlighter | 0.1.0 | Syntax highlighting for Remote Desktop Protocol (.rdp) files. |
-| 2026-12-12 08:06:53 | [AllisterBeharry.qclr-toolkit](https://marketplace.visualstudio.com/items?itemName=AllisterBeharry.qclr-toolkit) | QCLR Toolkit | 0.1.0 | Build, run and debug C# programs on QNX targets with QCLR |
-| 2026-12-12 08:10:55 | [moya.moya-lang](https://marketplace.visualstudio.com/items?itemName=moya.moya-lang) | Moya Language | 0.2.0 | Подсветка синтаксиса и сниппеты для языка программирования Moya |
+| 2026-12-12 08:45:38 | [Albert26193.albert-gruber](https://marketplace.visualstudio.com/items?itemName=Albert26193.albert-gruber) | Albert Gruber | 0.1.0 | Gruber Darker background and yellow keywords with One Monokai's semantic colors… |
+| 2026-12-12 08:46:46 | [StefanVK.image-tensor-watch](https://marketplace.visualstudio.com/items?itemName=StefanVK.image-tensor-watch) | Image & Tensor Watch | 0.1.2 | Image Watch-style viewer for images and tensors while debugging C++ and Python:… |
+| 2026-12-12 08:47:32 | [invar.invar](https://marketplace.visualstudio.com/items?itemName=invar.invar) | Invar | 0.4.1 | An Invar sidebar: Plans with their state, the decision log, outputs and context… |
+| 2026-12-12 08:53:10 | [NabilPathan.dcspl-git-jugaad](https://marketplace.visualstudio.com/items?itemName=NabilPathan.dcspl-git-jugaad) | DCSPL - Git Jugaad | 0.0.5 | Warns you before you close VS Code with uncommitted changes, and when you work… |
+| 2026-12-12 08:58:31 | [SixteenBridges.bubbles](https://marketplace.visualstudio.com/items?itemName=SixteenBridges.bubbles) | Sixteen Bridges: bubbles for Copilot | 1.0.0 | Bubbles in VS Code: context you save once (a project brief, your preferences, a… |
+| 2026-12-12 08:59:47 | [noahsz.apercu-contraste](https://marketplace.visualstudio.com/items?itemName=noahsz.apercu-contraste) | Aperçu du contraste | 0.1.0 | Sélectionne deux couleurs dans ton code et vois tout de suite leur contraste et… |
+| 2026-12-12 09:05:24 | [danilopeixoto.claude-code-tasks](https://marketplace.visualstudio.com/items?itemName=danilopeixoto.claude-code-tasks) | Claude Code Tasks | 0.1.0 | Minimalist Kanban board for Claude Code. |
 
 ## Data source
 

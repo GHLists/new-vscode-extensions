@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T08:45:38.06Z,Albert26193.albert-gruber,Albert26193,Albert Gruber,0.1.0,"Gruber Darker background and yellow keywords with One Monokai's semantic colors, tuned in OKLCH"
+2026-12-12T08:46:46.833Z,StefanVK.image-tensor-watch,StefanVK,Image & Tensor Watch,0.1.2,"Image Watch-style viewer for images and tensors while debugging C++ and Python: OpenCV cv::Mat, your own types via natvis, libtorch / PyTorch tensors, linked views, pixel values when zoomed in."
+2026-12-12T08:47:32.11Z,invar.invar,invar,Invar,0.4.1,"An Invar sidebar: Plans with their state, the decision log, outputs and context, with buttons for review and pull request comments. Shows a Plan, its criteria with case tables and diagrams, and its locked tests. Decides nothing."
+2026-12-12T08:53:10.317Z,NabilPathan.dcspl-git-jugaad,NabilPathan,DCSPL - Git Jugaad,0.0.5,"Warns you before you close VS Code with uncommitted changes, and when you work directly on the main branch."
+2026-12-12T08:58:31.763Z,SixteenBridges.bubbles,SixteenBridges,Sixteen Bridges: bubbles for Copilot,1.0.0,"Bubbles in VS Code: context you save once (a project brief, your preferences, a skill, a saved chat) and use in Copilot, ChatGPT, Claude, Gemini, Grok, Perplexity and Cursor."
+2026-12-12T08:59:47.97Z,noahsz.apercu-contraste,noahsz,Aperçu du contraste,0.1.0,Sélectionne deux couleurs dans ton code et vois tout de suite leur contraste et si le texte est lisible (règles WCAG).
+2026-12-12T09:05:24.033Z,danilopeixoto.claude-code-tasks,danilopeixoto,Claude Code Tasks,0.1.0,Minimalist Kanban board for Claude Code.
