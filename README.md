@@ -12,23 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 18:20 UTC
+## Latest list — 2026-12-12 19:20 UTC
 
-New extensions published between 2026-12-12 16:20 UTC and 2026-12-12 18:20 UTC.
+New extensions published between 2026-12-12 17:20 UTC and 2026-12-12 19:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T18-20-05-777176Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T19-20-40-468077Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 17:22:17 | [parquetdiff.parquetdiff-studio](https://marketplace.visualstudio.com/items?itemName=parquetdiff.parquetdiff-studio) | ParquetDiff Studio — Parquet, Arrow & F… | 1.0.1 | Zero-egress, instant footer-streaming Parquet, Arrow & Feather viewer (<40ms on… |
-| 2026-12-12 17:24:52 | [xmheilong.mermaid-mcp-canvas](https://marketplace.visualstudio.com/items?itemName=xmheilong.mermaid-mcp-canvas) | Mermaid MCP Canvas | 1.8.0 | Edit Mermaid diagrams on a canvas, with two-way sync to the text — in a .mmd fi… |
-| 2026-12-12 17:27:30 | [AceBesmonte.js-html-template](https://marketplace.visualstudio.com/items?itemName=AceBesmonte.js-html-template) | JS HTML Template | 0.1.0 | Syntax highlighting for HTML inside `template: \`...\`` strings, including {{ }… |
-| 2026-12-12 17:31:19 | [mykulyak.api-genie](https://marketplace.visualstudio.com/items?itemName=mykulyak.api-genie) | API Genie | 0.1.0 | Browse, document, try out and edit OpenAPI 3.x and AsyncAPI 3 APIs without leav… |
-| 2026-12-12 17:33:16 | [pluma-lang.pluma-lang](https://marketplace.visualstudio.com/items?itemName=pluma-lang.pluma-lang) | Pluma Language Support | 0.0.1 | Language support for the Pluma programming language |
-| 2026-12-12 17:47:13 | [pagalpanti.pagalpanti-ai](https://marketplace.visualstudio.com/items?itemName=pagalpanti.pagalpanti-ai) | PagalPanti AI | 1.0.0 | PagalPanti AI coding agent for VS Code: it reads your project, edits files, run… |
-| 2026-12-12 18:02:04 | [KeepPlain.keepplain](https://marketplace.visualstudio.com/items?itemName=KeepPlain.keepplain) | KeepPlain: Claude Code, Codex & Cursor… | 0.1.0 | Search the session history of Claude Code, Codex, Cursor, Pi and other coding a… |
-| 2026-12-12 18:10:52 | [AtlasOMNIS.atlas-omnis](https://marketplace.visualstudio.com/items?itemName=AtlasOMNIS.atlas-omnis) | ATLAS OMNIS | 1.0.0 | Universal AI Ecosystem - Your central AI workspace for coding, design, research… |
-| 2026-12-12 18:11:55 | [smolt.smolt](https://marketplace.visualstudio.com/items?itemName=smolt.smolt) | Smolt | 0.1.0 | Smolt scripts: colouring, completion, problems, navigation, rename and formatti… |
+| 2026-12-12 18:35:05 | [gtumedei.orca-theme](https://marketplace.visualstudio.com/items?itemName=gtumedei.orca-theme) | Orca Theme | 1.0.0 | Yet another dark VSCode theme. |
+| 2026-12-12 18:37:07 | [yamo-lang.yazik-moya](https://marketplace.visualstudio.com/items?itemName=yamo-lang.yazik-moya) | Язык МОЯ (Moya Language) | 0.3.0 | Подсветка синтаксиса, сниппеты и иконка для языка программирования МОЯ с кирилл… |
+| 2026-12-12 18:40:33 | [maestro7it.lavender-shades](https://marketplace.visualstudio.com/items?itemName=maestro7it.lavender-shades) | Lavender Shades | 1.0.1 | A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom (light pur… |
+| 2026-12-12 18:40:53 | [chiragjoshi24.scope-live-grep](https://marketplace.visualstudio.com/items?itemName=chiragjoshi24.scope-live-grep) | Scope Live Grep | 0.4.0 | Telescope-style live grep for VS Code, in the native picker, with Vim-style ins… |
+| 2026-12-12 18:45:13 | [innovayse.sonik](https://marketplace.visualstudio.com/items?itemName=innovayse.sonik) | Sonik AI | 0.11.81 | Sonik AI coding agent in your editor |
+| 2026-12-12 18:47:15 | [pouria123123.rtl-markdown-toggle](https://marketplace.visualstudio.com/items?itemName=pouria123123.rtl-markdown-toggle) | RTL Markdown Toggle | 0.1.0 | Edit Persian and Arabic Markdown with a reversible RTL/LTR toggle and left-to-r… |
+| 2026-12-12 19:12:11 | [Banana889.find-in-math](https://marketplace.visualstudio.com/items?itemName=Banana889.find-in-math) | Find in Math | 0.5.2 | Find text inside LaTeX and Markdown formulas, with exact source jumps. |
+| 2026-12-12 19:14:23 | [chithudas.nvicopilot](https://marketplace.visualstudio.com/items?itemName=chithudas.nvicopilot) | nvicopilot | 0.1.0 | Codex-style AI coding assistant and chat sidebar powered by NVIDIA NIM models (… |
+| 2026-12-12 19:16:44 | [eesawazir.branchdeck](https://marketplace.visualstudio.com/items?itemName=eesawazir.branchdeck) | BranchDeck: Multi-Repo Branch Switcher | 0.2.3 | Switch several git repositories to the branches of a named project in one or tw… |
 
 ## Data source
 
