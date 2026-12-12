@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T03:30:37.863Z,AmanOkuba.workspace-switcher-overlay,AmanOkuba,Workspace Switcher Overlay,0.2.1,Switch to open VS Code workspaces and browse their project folders with a native macOS overlay.
+2026-12-12T03:38:57.697Z,AmelitaDelaTorre.aestwave-summer-theme,AmelitaDelaTorre,Aestwave Summer Theme,0.0.1,"A bright tropical summer VS Code theme in dark and light — sunset orange, tropical teal, palm green, sky blue and sunshine yellow."
+2026-12-12T04:04:20.64Z,Zen.api-response-inspector,Zen,API Response Inspector,0.1.0,"Preview Release: send HTTP requests and inspect, diff and validate API responses inside VS Code. Includes JSON Schema and OpenAPI contract checks, TypeScript type generation, environments and performance timing."
+2026-12-12T04:13:49.517Z,mohemedkhedr.cv-3d,mohemedkhedr,CV 3D,1.0.0,Code snippets for 3D graphics and Computer Vision

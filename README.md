@@ -12,18 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 03:20 UTC
+## Latest list — 2026-12-12 04:18 UTC
 
-New extensions published between 2026-12-12 01:20 UTC and 2026-12-12 03:20 UTC.
+New extensions published between 2026-12-12 02:18 UTC and 2026-12-12 04:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T03-20-07-603355Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T04-18-41-49729Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 02:16:36 | [r-spring.decompilator](https://marketplace.visualstudio.com/items?itemName=r-spring.decompilator) | Decompilator | 0.4.1 | Identify unknown files and decompile them inside VS Code: Java and Android, .NE… |
-| 2026-12-12 02:39:35 | [AmelitaDelaTorre.aestwave-strawberry-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-strawberry-theme) | Aestwave Strawberry Milk Theme | 0.0.1 | A sweet strawberry milk VS Code theme in dark and light — strawberry pink, leaf… |
-| 2026-12-12 02:47:43 | [CPQConsultant.cpq-devkit-p](https://marketplace.visualstudio.com/items?itemName=CPQConsultant.cpq-devkit-p) | CPQ DevKit™ for PROS | 2.10.0 | CPQ DevKit™ for PROS: Smart CPQ BRC macro and COL language tooling, named OAuth… |
-| 2026-12-12 03:02:25 | [AmelitaDelaTorre.aestwave-legends-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-legends-theme) | Aestwave Legends Theme | 0.0.1 | A battle-ready MOBA-inspired VS Code theme — royal gold, mana blue, jungle gree… |
+| 2026-12-12 03:30:37 | [AmanOkuba.workspace-switcher-overlay](https://marketplace.visualstudio.com/items?itemName=AmanOkuba.workspace-switcher-overlay) | Workspace Switcher Overlay | 0.2.1 | Switch to open VS Code workspaces and browse their project folders with a nativ… |
+| 2026-12-12 03:38:57 | [AmelitaDelaTorre.aestwave-summer-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-summer-theme) | Aestwave Summer Theme | 0.0.1 | A bright tropical summer VS Code theme in dark and light — sunset orange, tropi… |
+| 2026-12-12 04:04:20 | [Zen.api-response-inspector](https://marketplace.visualstudio.com/items?itemName=Zen.api-response-inspector) | API Response Inspector | 0.1.0 | Preview Release: send HTTP requests and inspect, diff and validate API response… |
+| 2026-12-12 04:13:49 | [mohemedkhedr.cv-3d](https://marketplace.visualstudio.com/items?itemName=mohemedkhedr.cv-3d) | CV 3D | 1.0.0 | Code snippets for 3D graphics and Computer Vision |
 
 ## Data source
 
