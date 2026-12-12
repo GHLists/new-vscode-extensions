@@ -12,19 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 23:20 UTC
+## Latest list — 2026-12-12 00:21 UTC
 
-New extensions published between 2026-12-11 21:20 UTC and 2026-12-11 23:20 UTC.
+New extensions published between 2026-12-11 22:21 UTC and 2026-12-12 00:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-11T23-20-17-028641Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T00-21-43-951573Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-11 22:39:16 | [moriyama-dev.vscode-claude-code-sign-in-keeper](https://marketplace.visualstudio.com/items?itemName=moriyama-dev.vscode-claude-code-sign-in-keeper) | Sign-in Keeper for Claude Code | 0.1.0 | See when Claude Code's sign-in ends on each machine you connect to, and renew i… |
-| 2026-12-11 22:48:56 | [bojordan.erdfox](https://marketplace.visualstudio.com/items?itemName=bojordan.erdfox) | Erdfox | 0.1.0 | Nordfox, but with earthen tones. Low-contrast dark themes in Sage and Desert. |
-| 2026-12-11 22:58:32 | [Kinyugo.serpentine-theme](https://marketplace.visualstudio.com/items?itemName=Kinyugo.serpentine-theme) | Serpentine Dark | 0.20.12 | A dark theme for reading code. Colour shows what a name is; brightness shows wh… |
-| 2026-12-11 23:01:26 | [GilbertJuniorDev.devstory-wrapped](https://marketplace.visualstudio.com/items?itemName=GilbertJuniorDev.devstory-wrapped) | DevStory | 0.0.1 | Turn your local Git commits into a Spotify Wrapped-style weekly, monthly, and 2… |
-| 2026-12-11 23:10:01 | [TheMettleProject.mettle](https://marketplace.visualstudio.com/items?itemName=TheMettleProject.mettle) | Mettle | 1.1.0 | Mettle in VS Code: compiler errors as you type, navigation, completion, tests a… |
+| 2026-12-11 23:30:31 | [sharpscratch.sharp-scratch](https://marketplace.visualstudio.com/items?itemName=sharpscratch.sharp-scratch) | Sharp Scratch: Live C# Scratchpad | 0.2.2 | Type C# and see every line's value instantly, right in the editor. No project,… |
+| 2026-12-11 23:30:54 | [mohamedbenayed.greenline](https://marketplace.visualstudio.com/items?itemName=mohamedbenayed.greenline) | Greenline – Continuous Testing for .NET | 0.1.0 | Continuous unit testing for .NET in VS Code. |
+| 2026-12-11 23:56:18 | [adamsaul314.remora](https://marketplace.visualstudio.com/items?itemName=adamsaul314.remora) | Remora | 0.1.0 | Stops secrets leaking into AI chats: checks pastes and prompts for Copilot Chat… |
+| 2026-12-12 00:03:04 | [Kinyugo.serpentine-dark](https://marketplace.visualstudio.com/items?itemName=Kinyugo.serpentine-dark) | Serpentine Dark Theme | 0.20.14 | A dark theme for reading code. Colour shows what a name is; brightness shows wh… |
+| 2026-12-12 00:05:16 | [davetothek.ish](https://marketplace.visualstudio.com/items?itemName=davetothek.ish) | ish: search code by meaning | 0.2.0 | Semantic code search for a workspace, through the resident ish-mcp server. |
+| 2026-12-12 00:05:51 | [dexmond-technologies.dexmond-security](https://marketplace.visualstudio.com/items?itemName=dexmond-technologies.dexmond-security) | Dexmond Security Gate (RLSGuard, DLP, C… | 1.1.0 | Zero-dependency VS Code, Cursor & Windsurf security scanner with 1-click Supaba… |
 
 ## Data source
 
