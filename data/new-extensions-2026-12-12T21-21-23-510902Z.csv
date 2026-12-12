@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T20:16:39.5Z,Geha-Projects.dicto-lang,Geha-Projects,Dicto,0.8.1,"Dicto for VS Code: syntax highlighting, errors while you type, formatting and hover."
+2026-12-12T20:33:50.277Z,hexratcc.rat-syntax-highlighting,hexratcc,rat compiler suite syntax highlighting,0.0.2,Syntax highlighting for the rat compiler suite
+2026-12-12T20:37:52.027Z,grimaldi89.branch-lineage,grimaldi89,Branch Lineage,0.2.0,"See where every branch forked from, which branches were merged back (even deleted ones), and whether a hotfix has reached every release."
+2026-12-12T20:52:18.53Z,MichaelSolati.draftr,MichaelSolati,draftr,0.0.2,"Language support, syntax highlighting, and architecture linting for draftr (.draftr) files"
+2026-12-12T20:58:58.337Z,WilliamRowan.hearth-themes,WilliamRowan,Hearth Themes,1.0.0,"Warm, homey themes: cream paper by day, charcoal and wood smoke by night, with burnt orange and midori green."

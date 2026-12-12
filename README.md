@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 20:20 UTC
+## Latest list — 2026-12-12 21:21 UTC
 
-New extensions published between 2026-12-12 18:20 UTC and 2026-12-12 20:20 UTC.
+New extensions published between 2026-12-12 19:21 UTC and 2026-12-12 21:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T20-20-46-47322Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T21-21-23-510902Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 19:17:45 | [ManuC.mysql-connection](https://marketplace.visualstudio.com/items?itemName=ManuC.mysql-connection) | MySQL Connection | 0.1.0 | A lightweight MySQL client for Visual Studio Code. |
-| 2026-12-12 19:32:52 | [Vantrilex.vanora-notes](https://marketplace.visualstudio.com/items?itemName=Vantrilex.vanora-notes) | Vanora-Notes | 1.0.0 | A quiet side panel for notes, drafts, and attached files. |
-| 2026-12-12 19:35:47 | [nalyphon.nalyphon-aether-math](https://marketplace.visualstudio.com/items?itemName=nalyphon.nalyphon-aether-math) | AETHER Math by nAlyphon | 0.1.3 | Mathematical and probabilistic programming with AETHER. |
-| 2026-12-12 19:51:02 | [yeyaansh.permmover](https://marketplace.visualstudio.com/items?itemName=yeyaansh.permmover) | PermMover: Copy Profiles & Permission S… | 1.0.0 | Compare and migrate Salesforce Profiles, Permission Sets, and Permission Set Gr… |
-| 2026-12-12 20:01:19 | [enthali.jarvis-pim-outlook-com](https://marketplace.visualstudio.com/items?itemName=enthali.jarvis-pim-outlook-com) | Jarvis PIM — Outlook COM | 0.42.0 | EXPERIMENTAL — Classic Outlook COM category, task, and Actor mail providers for… |
-| 2026-12-12 20:10:06 | [drealform.contrepoint](https://marketplace.visualstudio.com/items?itemName=drealform.contrepoint) | Contrepoint | 1.0.0 | Connects VS Code to the Contrepoint app: it reads your workspace and applies th… |
-| 2026-12-12 20:12:30 | [AbdurRafay.kerneldoc-vscode](https://marketplace.visualstudio.com/items?itemName=AbdurRafay.kerneldoc-vscode) | KernelDoc for Jupyter | 0.1.0 | Plain-English Python & Jupyter notebook environment compatibility checker right… |
+| 2026-12-12 20:16:39 | [Geha-Projects.dicto-lang](https://marketplace.visualstudio.com/items?itemName=Geha-Projects.dicto-lang) | Dicto | 0.8.1 | Dicto for VS Code: syntax highlighting, errors while you type, formatting and h… |
+| 2026-12-12 20:33:50 | [hexratcc.rat-syntax-highlighting](https://marketplace.visualstudio.com/items?itemName=hexratcc.rat-syntax-highlighting) | rat compiler suite syntax highlighting | 0.0.2 | Syntax highlighting for the rat compiler suite |
+| 2026-12-12 20:37:52 | [grimaldi89.branch-lineage](https://marketplace.visualstudio.com/items?itemName=grimaldi89.branch-lineage) | Branch Lineage | 0.2.0 | See where every branch forked from, which branches were merged back (even delet… |
+| 2026-12-12 20:52:18 | [MichaelSolati.draftr](https://marketplace.visualstudio.com/items?itemName=MichaelSolati.draftr) | draftr | 0.0.2 | Language support, syntax highlighting, and architecture linting for draftr (.dr… |
+| 2026-12-12 20:58:58 | [WilliamRowan.hearth-themes](https://marketplace.visualstudio.com/items?itemName=WilliamRowan.hearth-themes) | Hearth Themes | 1.0.0 | Warm, homey themes: cream paper by day, charcoal and wood smoke by night, with… |
 
 ## Data source
 
