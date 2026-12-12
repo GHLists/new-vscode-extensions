@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T06:29:19.12Z,suntao-china.fund-personnel-query,suntao-china,基金从业人员资料查询,1.0.0,在 VS Code 桌面端离线查询本地基金从业人员资料。
+2026-12-12T06:33:19.19Z,zcw.vscode-markdown-live-editor,zcw,Markdown Live Editor for Visual Studio Code,0.2.1,An Obsidian-like Live Preview Markdown editor for VS Code with ordinary Markdown as the source of truth.
+2026-12-12T06:35:18.967Z,nbkdevs.bjs-meal-totaler,nbkdevs,BJ's Meal Totaler,1.0.1,"Offline BJ's Restaurant meal totaler for VS Code: filter 183 menu items by calories, protein, sodium and allergens, build a meal and see live calorie, protein, carb, fat and sodium totals. Missing values are flagged, never guessed."
+2026-12-12T06:37:12.253Z,bhushanzade.devxbox-api-client,bhushanzade,DevXbox API Client,0.1.0,"DevXbox API Client — Sleek, fast Postman-like REST & CRUD API client inside VS Code with collections, environments, and git-friendly JSON storage."
+2026-12-12T06:37:16.943Z,moya.moya-language,moya,МОЯ — язык программирования,0.1.0,Подсветка синтаксиса и поддержка языка МОЯ
+2026-12-12T06:44:02.587Z,abhishekojha.codepulse-viz,abhishekojha,CodePulse Viz,0.1.0,"Real-time, multi-zoom architectural and logical visualizer with deterministic AST parsing and AI co-developer annotations."
+2026-12-12T06:52:17.593Z,daveclar.cloud360-chat-with-your-data,daveclar,"Cloud360 AI Dashboard & SQL Cost Checker — Snowflake, dbt, Databricks, CSV",0.5.0,"Scan SQL/dbt, PySpark, Airflow and Terraform for expensive patterns offline — no account, checker code never leaves your machine. Optionally upload a file you approve and tell Cloud360 AI what report or dashboard to build."
