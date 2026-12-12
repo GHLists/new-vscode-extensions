@@ -12,18 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 02:18 UTC
+## Latest list — 2026-12-12 03:20 UTC
 
-New extensions published between 2026-12-12 00:18 UTC and 2026-12-12 02:18 UTC.
+New extensions published between 2026-12-12 01:20 UTC and 2026-12-12 03:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T02-18-52-164234Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T03-20-07-603355Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 01:17:54 | [AmelitaDelaTorre.aestwave-ube-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-ube-theme) | Aestwave Ube Theme | 0.0.1 | A sweet halo-halo inspired VS Code theme — ube purple, leche flan gold, pandan… |
-| 2026-12-12 01:48:47 | [danieleciattaglia.chattrail](https://marketplace.visualstudio.com/items?itemName=danieleciattaglia.chattrail) | ChatTrail | 0.1.0 | Find, organize and resume every AI chat across all your assistants: Claude Code… |
-| 2026-12-12 02:05:15 | [OsleyZorrilla.claude-voz](https://marketplace.visualstudio.com/items?itemName=OsleyZorrilla.claude-voz) | Voz — Voice for Claude Code | 0.17.1 | Talk to Claude Code hands-free, in English or Spanish: it listens, answers alou… |
-| 2026-12-12 02:14:23 | [seedance3ai.seedance-3-0](https://marketplace.visualstudio.com/items?itemName=seedance3ai.seedance-3-0) | Seedance 3.0 AI Video Prompt Helper | 1.0.0 | Quickly insert structured Seedance 3.0 AI video generation prompts (text-to-vid… |
+| 2026-12-12 02:16:36 | [r-spring.decompilator](https://marketplace.visualstudio.com/items?itemName=r-spring.decompilator) | Decompilator | 0.4.1 | Identify unknown files and decompile them inside VS Code: Java and Android, .NE… |
+| 2026-12-12 02:39:35 | [AmelitaDelaTorre.aestwave-strawberry-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-strawberry-theme) | Aestwave Strawberry Milk Theme | 0.0.1 | A sweet strawberry milk VS Code theme in dark and light — strawberry pink, leaf… |
+| 2026-12-12 02:47:43 | [CPQConsultant.cpq-devkit-p](https://marketplace.visualstudio.com/items?itemName=CPQConsultant.cpq-devkit-p) | CPQ DevKit™ for PROS | 2.10.0 | CPQ DevKit™ for PROS: Smart CPQ BRC macro and COL language tooling, named OAuth… |
+| 2026-12-12 03:02:25 | [AmelitaDelaTorre.aestwave-legends-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-legends-theme) | Aestwave Legends Theme | 0.0.1 | A battle-ready MOBA-inspired VS Code theme — royal gold, mana blue, jungle gree… |
 
 ## Data source
 
