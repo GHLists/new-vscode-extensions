@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T22:29:56.617Z,monryte.ios-debug-studio,monryte,iOS Debug Studio,2.1.0,"Debug iPhone Safari and WKWebView from Windows over USB: console, network, elements, JS debugger and live screen mirror. No Mac."
+2026-12-12T22:30:17.57Z,ramonsantos.rails-workbench,ramonsantos,Rails Workbench,0.1.0,"Rails tools for VS Code/Cursor: partials, schema columns, URL helpers, model associations, method visibility, and migrations."
+2026-12-12T22:36:34.017Z,nardi.presmod,nardi,presmod,0.1.0,Shows module posters and their changes next to the editor and reports presmod rule violations.
+2026-12-12T22:36:51.547Z,benitolinito.multicode,benitolinito,MultiCode,0.5.0,"Pair-program through one shared Codex or Claude coding-agent session with live prompts, approvals, diffs, and encrypted workspace previews."
+2026-12-12T22:38:14.273Z,DiegoPalumbo.diego-dark,DiegoPalumbo,Diego Dark,1.1.0,"A pure black, high-contrast dark theme designed for readability, with astigmatism and presbyopia in mind"
+2026-12-12T22:39:21.777Z,vulnguard-ai.vulnguard-local-scanner,vulnguard-ai,VulnGuard Local Security Scanner,0.2.2,"Scan Git changes for security issues locally. Review staged files, export SARIF reports and optionally assess findings with Ollama."
+2026-12-12T22:57:22.32Z,Emko443.eco-frontend-optimizer,Emko443,Eco Frontend Optimizer,0.1.0,Outil d'aide à la décision et d'écoconception frontend : détection et conversion proactive des médias en WebP
+2026-12-12T23:05:29.833Z,aymendev.code-weather-forecast,aymendev,Code Weather Forecast,0.1.1,"A weather forecast for your code: ☀️ clean, 🌧️ getting messy, ⛈️ nobody touch this. Complexity + git churn, right above every function."
+2026-12-12T23:08:02.023Z,qwalora.nuxari,qwalora,Nuxari,1.0.0,"Drift and cloud findings on the Terraform, Bicep, CloudFormation and Kubernetes lines that declare them."
+2026-12-12T23:10:03.237Z,mykoza.polana-theme,mykoza,Polana,1.0.0,Polana theme for VS Code.
+2026-12-12T23:12:38.62Z,vaws.vaws-vscode-extension,vaws,VAWS,0.1.0,"VAWS XML language support, SVG/Markdown preview, and structural diff"
+2026-12-12T23:15:47.633Z,aymendev.keyboard-drama-queen,aymendev,Keyboard Drama Queen,0.1.0,"Your keys have feelings. Spam Backspace: ""I can't take this anymore."" Too many console.logs: ""console.log has filed a complaint."" A whole cast of dramatic keys, a mood meter and the Drama Diaries."
