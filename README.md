@@ -12,18 +12,15 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 04:18 UTC
+## Latest list — 2026-12-12 05:19 UTC
 
-New extensions published between 2026-12-12 02:18 UTC and 2026-12-12 04:18 UTC.
+New extensions published between 2026-12-12 03:19 UTC and 2026-12-12 05:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T04-18-41-49729Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T05-19-26-935375Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 03:30:37 | [AmanOkuba.workspace-switcher-overlay](https://marketplace.visualstudio.com/items?itemName=AmanOkuba.workspace-switcher-overlay) | Workspace Switcher Overlay | 0.2.1 | Switch to open VS Code workspaces and browse their project folders with a nativ… |
-| 2026-12-12 03:38:57 | [AmelitaDelaTorre.aestwave-summer-theme](https://marketplace.visualstudio.com/items?itemName=AmelitaDelaTorre.aestwave-summer-theme) | Aestwave Summer Theme | 0.0.1 | A bright tropical summer VS Code theme in dark and light — sunset orange, tropi… |
-| 2026-12-12 04:04:20 | [Zen.api-response-inspector](https://marketplace.visualstudio.com/items?itemName=Zen.api-response-inspector) | API Response Inspector | 0.1.0 | Preview Release: send HTTP requests and inspect, diff and validate API response… |
-| 2026-12-12 04:13:49 | [mohemedkhedr.cv-3d](https://marketplace.visualstudio.com/items?itemName=mohemedkhedr.cv-3d) | CV 3D | 1.0.0 | Code snippets for 3D graphics and Computer Vision |
+| 2026-12-12 05:03:03 | [AbolfazlQaderi.fazl-language](https://marketplace.visualstudio.com/items?itemName=AbolfazlQaderi.fazl-language) | زبان فضل | 0.2.0 | پشتیبانی از زبان برنامه‌نویسی فضل |
 
 ## Data source
 
