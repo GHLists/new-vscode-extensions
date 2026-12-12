@@ -12,20 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 15:19 UTC
+## Latest list — 2026-12-12 16:20 UTC
 
-New extensions published between 2026-12-12 13:19 UTC and 2026-12-12 15:19 UTC.
+New extensions published between 2026-12-12 14:20 UTC and 2026-12-12 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T15-19-44-058644Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T16-20-22-364284Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 14:20:35 | [SmartMachinesLab.the-orchestrator](https://marketplace.visualstudio.com/items?itemName=SmartMachinesLab.the-orchestrator) | The Orchestrator | 0.6.0 | Run your Claude Code agents from The Orchestrator macropad: each agent's state… |
-| 2026-12-12 14:35:09 | [stefanhaller.vscode-lazygit](https://marketplace.visualstudio.com/items?itemName=stefanhaller.vscode-lazygit) | Lazygit | 0.1.0 | Use lazygit in an editor tab |
-| 2026-12-12 14:36:33 | [CrystalClusters.ccmake-language-support](https://marketplace.visualstudio.com/items?itemName=CrystalClusters.ccmake-language-support) | CCMake MC/MK Language Tools | 1.0.0 | VS Code language support for the CCMake MC configuration and MK build-script la… |
-| 2026-12-12 14:37:34 | [codecureteam.codecure](https://marketplace.visualstudio.com/items?itemName=codecureteam.codecure) | CodeCure: Autonomous Code Diagnosis & S… | 1.0.0 | Diagnoses, heals, and verifies C, C++, Java, and Python errors directly inside… |
-| 2026-12-12 14:52:50 | [erpollo07.runit-quick-commands](https://marketplace.visualstudio.com/items?itemName=erpollo07.runit-quick-commands) | RunIt - Quick Commands | 1.0.0 | Save the commands you run every day and launch them with one click |
-| 2026-12-12 14:58:56 | [MarioCorp.vb6dbg](https://marketplace.visualstudio.com/items?itemName=MarioCorp.vb6dbg) | VB6 COM+ Debugger (vb6dbg) | 1.0.0 | Debug Visual Basic 6 COM+ components from VS Code, with or without AI. Set a br… |
+| 2026-12-12 15:30:50 | [Pallattu.pallattu-flow-markdown](https://marketplace.visualstudio.com/items?itemName=Pallattu.pallattu-flow-markdown) | Pallattu Flow Markdown Preview | 1.4.0 | Renders fenced pallattu-flow, pflow, and pallattu-flow-json code blocks live in… |
+| 2026-12-12 15:36:41 | [AmashShafiJami.bytelite](https://marketplace.visualstudio.com/items?itemName=AmashShafiJami.bytelite) | ByteLite | 1.3.0 | Full language support for ByteLite (.byt): vibrant highlighting, IntelliSense,… |
+| 2026-12-12 15:58:14 | [ahamed.rickshaw-art](https://marketplace.visualstudio.com/items?itemName=ahamed.rickshaw-art) | Rickshaw | 1.0.0 | A vibrant dark color theme drawn from Bangladeshi rickshaw art, with every text… |
+| 2026-12-12 15:58:15 | [ahamed.jaipur-doors](https://marketplace.visualstudio.com/items?itemName=ahamed.jaipur-doors) | Jaipur Doors | 1.0.0 | A vibrant dark color theme drawn from Rajasthani painted doors, with every text… |
+| 2026-12-12 15:58:16 | [ahamed.koi-maple](https://marketplace.visualstudio.com/items?itemName=ahamed.koi-maple) | Koi Maple | 1.0.0 | A vibrant dark color theme drawn from a Japanese koi pond in autumn, with every… |
+| 2026-12-12 15:58:16 | [ahamed.reef-glass](https://marketplace.visualstudio.com/items?itemName=ahamed.reef-glass) | Reef Glass | 1.0.0 | A vibrant dark color theme drawn from a coral reef under shallow water, with ev… |
+| 2026-12-12 15:58:17 | [ahamed.saffron-souk](https://marketplace.visualstudio.com/items?itemName=ahamed.saffron-souk) | Saffron Souk | 1.0.0 | A vibrant dark color theme drawn from a Moroccan spice market at dusk, with eve… |
+| 2026-12-12 15:58:17 | [ahamed.aurora-cabin](https://marketplace.visualstudio.com/items?itemName=ahamed.aurora-cabin) | Aurora Cabin | 1.0.0 | A vibrant dark color theme drawn from northern lights over a snowy cabin, with… |
+| 2026-12-12 16:01:41 | [NikolayChernuha.agent-lupe](https://marketplace.visualstudio.com/items?itemName=NikolayChernuha.agent-lupe) | Agent Lupe | 1.0.0 | A read-only magnifier for Claude Code sessions on this machine and over SSH: se… |
+| 2026-12-12 16:03:05 | [3mmarx3.cv-3d-ghost-typer](https://marketplace.visualstudio.com/items?itemName=3mmarx3.cv-3d-ghost-typer) | CV 3D Snippets Ghost Typer | 0.0.5 | Type OpenGL 3D snippets character-by-character from a barely-visible ghost char… |
+| 2026-12-12 16:04:19 | [azhar22k.sorcerer-supreme-theme](https://marketplace.visualstudio.com/items?itemName=azhar22k.sorcerer-supreme-theme) | Sorcerer Supreme Theme | 0.2.0 | Full Doctor Strange / Sorcerer Supreme VS Code experience: Astral Sanctum (Dark… |
 
 ## Data source
 
