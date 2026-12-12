@@ -12,25 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 10:21 UTC
+## Latest list — 2026-12-12 11:19 UTC
 
-New extensions published between 2026-12-12 08:21 UTC and 2026-12-12 10:21 UTC.
+New extensions published between 2026-12-12 09:19 UTC and 2026-12-12 11:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-12T10-21-38-623349Z.csv)
+[Full CSV](data/new-extensions-2026-12-12T11-19-51-027656Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 09:14:34 | [Niranjan266.md-viewer-pdf](https://marketplace.visualstudio.com/items?itemName=Niranjan266.md-viewer-pdf) | MD Viewer: Markdown Preview & PDF | 0.1.3 | MD viewer for VS Code: open any .md file as a clean GitHub-style Markdown previ… |
-| 2026-12-12 09:24:23 | [nekorimnas.motion-flow-editor](https://marketplace.visualstudio.com/items?itemName=nekorimnas.motion-flow-editor) | Motion Flow - Editor Motion | 1.1.0 | Directional motion blur and smooth keyboard scrolling for desktop VS Code, with… |
-| 2026-12-12 09:34:55 | [DanielVerse.danielverse-creator-template-packs](https://marketplace.visualstudio.com/items?itemName=DanielVerse.danielverse-creator-template-packs) | DanielVerse Creator Template Packs | 1.0.0 | 58 animated cards, hooks, charts and timelines for creators, teachers and facel… |
-| 2026-12-12 09:38:47 | [gjessing.termnook-sync](https://marketplace.visualstudio.com/items?itemName=gjessing.termnook-sync) | Termnook Sync | 0.5.0 | Companion to the Termnook SSH app for Android. Open the hosts you synced from y… |
-| 2026-12-12 09:40:16 | [gradii.vscode-gx](https://marketplace.visualstudio.com/items?itemName=gradii.vscode-gx) | gx — Godot 4.8 Signal UI (.gx) | 0.1.1 | Language support for github.com/gradii/gx .gx single-file components: 4-zone sy… |
-| 2026-12-12 09:46:29 | [toyirov.gravion-lang](https://marketplace.visualstudio.com/items?itemName=toyirov.gravion-lang) | Gravion Language | 1.0.0 | Syntax highlighting, snippets, and one-click simulation runner for Gravion (.gr… |
-| 2026-12-12 09:51:05 | [toolforge.toolforge-vscode](https://marketplace.visualstudio.com/items?itemName=toolforge.toolforge-vscode) | ToolForge Developer Tools | 0.1.1 | ToolForge's developer and utility tools inside the editor. |
-| 2026-12-12 09:51:32 | [pit000.whitespaces-counters](https://marketplace.visualstudio.com/items?itemName=pit000.whitespaces-counters) | Whitespaces Counters | 1.6.0 | A bunch of whitespace decorators options |
-| 2026-12-12 09:55:51 | [Palyo.flutter-toolbox](https://marketplace.visualstudio.com/items?itemName=Palyo.flutter-toolbox) | Flutter Toolbox | 1.5.1 | One panel for the Flutter commands you use all day: run on any device or simula… |
-| 2026-12-12 10:04:44 | [dllew.github-chatgpt-dark](https://marketplace.visualstudio.com/items?itemName=dllew.github-chatgpt-dark) | GitHub Dark × ChatGPT | 1.0.1 | ChatGPT-inspired dark theme |
-| 2026-12-12 10:11:54 | [Niranjan266.ditto-mobile-preview](https://marketplace.visualstudio.com/items?itemName=Niranjan266.ditto-mobile-preview) | Ditto: Mobile & Tablet Preview | 0.1.0 | See your local site on iPhone, Galaxy S24, Google Pixel and tablet screens, sid… |
+| 2026-12-12 10:21:05 | [jhhtaylor.ariadne](https://marketplace.visualstudio.com/items?itemName=jhhtaylor.ariadne) | Ariadne: Review AI Agent Code Changes | 0.5.0 | Review what your coding agent wrote as a guided walkthrough. Claude Code, Copil… |
+| 2026-12-12 10:22:34 | [GilbertZenner.import-pyramid](https://marketplace.visualstudio.com/items?itemName=GilbertZenner.import-pyramid) | Import Pyramid | 0.1.1 | Sort imports by length, shortest first, then alphabetical. One command turns yo… |
+| 2026-12-12 10:30:20 | [SpecialDesigns.contract-designer-vscode](https://marketplace.visualstudio.com/items?itemName=SpecialDesigns.contract-designer-vscode) | Contract Designer JSON Editor | 1.0.23 | Offline schema-driven JSON forms with native VS Code saving, undo and file sync… |
+| 2026-12-12 10:55:09 | [ahmed7code.ramadan-theme](https://marketplace.visualstudio.com/items?itemName=ahmed7code.ramadan-theme) | Ramadan Emerald Night | 0.0.1 | A calm Ramadan-inspired dark theme with deep emerald and gold accents. |
+| 2026-12-12 10:59:58 | [monoshiri.markmono](https://marketplace.visualstudio.com/items?itemName=monoshiri.markmono) | MarkMono — Markdown Editor | 0.0.1 | Edit AI-written Markdown in the shape you read it: live styling in place, no pr… |
+| 2026-12-12 11:02:47 | [feddelegrand7.sicher-vscode](https://marketplace.visualstudio.com/items?itemName=feddelegrand7.sicher-vscode) | sicher: Types for R | 0.1.0 | Type checking for R code. |
+| 2026-12-12 11:06:58 | [maochadung.c-toolkit-vscode](https://marketplace.visualstudio.com/items?itemName=maochadung.c-toolkit-vscode) | C Toolkit for Visual Studio Code (MISRA… | 1.3.0 | C Rule Checker(MISRA C · CERT C · CWE 검사)와 C Code Navigator(관계 창)를 하나로 합친 VS Co… |
+| 2026-12-12 11:16:05 | [RahulChaube.blyx-exchange-stock](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-exchange-stock) | Exchange Stock for Blyx | 0.2.0 | Keep a replacement item reserved until receipt of the matching returned item. |
+| 2026-12-12 11:16:07 | [RahulChaube.blyx-fd-adadelta-step](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-adadelta-step) | Blyx Adadelta Step (Flightdeck) | 0.2.0 | Track gradient and update energies for AdaDelta with decay 0.95. Return both hi… |
 
 ## Data source
 
