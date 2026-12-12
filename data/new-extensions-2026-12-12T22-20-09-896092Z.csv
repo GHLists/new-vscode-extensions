@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T21:19:37.857Z,yigit433.erguvan-theme,yigit433,Erguvan,0.0.1,"A dark theme with deep burgundy accents, inspired by the Judas tree blossom."
+2026-12-12T21:44:26.74Z,webin-studio.webin-mcp-guard,webin-studio,MCP & Agent Config Guard — Validator & Token Cost Estimator,1.0.0,"Real-time validator, hardcoded secret scanner, and multi-model LLM token cost estimator for MCP configs (.vscode/mcp.json, claude_desktop_config.json, .cursor/mcp.json) and OpenAPI agent specs."
+2026-12-12T22:10:02.223Z,EgorKulikov.contest-helper,EgorKulikov,CHelper: Competitive Programming,5.1.1,"Competitive programming in Rust, C++ and Python: tasks from the browser, tests in the Testing view, one file to submit"
