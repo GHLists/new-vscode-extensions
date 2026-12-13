@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T08:14:18.58Z,DonkeyFish.play-touhou-in-vscode,DonkeyFish,play-touhou-in-vscode,1.0.0,"基于eagler-touhou,在vscode中部分游玩TOUHOU系列游戏(的网页移植版)"
+2026-12-13T08:15:27.653Z,PRYSKY-Studio.ai-agent-remote-control-ja,PRYSKY-Studio,"Claude, Codex & Copilot スマホ遠隔操作",2.0.23,VS CodeのClaude Code、Copilot、Codex、Gemini（Cursor・Antigravity連携可）をスマホから遠隔承認・音声指示。PCロック中もE2EE暗号化通知と15秒QR接続。
+2026-12-13T08:22:10.63Z,PRYSKY-Studio.gemini-voice-mic-ja,PRYSKY-Studio,"Claude, Codex & Copilot 音声入力",1.2.10,VS CodeのClaude Code、GitHub Copilot、Codex、Gemini向け高速AI音声入力：日英混在のcamelCase識別子やファイル名を正確に維持しチャット欄へワンクリック自動挿入。
+2026-12-13T08:27:54.553Z,PRYSKY-Studio.token-limits-monitor-ja,PRYSKY-Studio,"Claude, Codex & Copilot 使用量・上限管理",1.1.22,VS CodeでClaude Code、GitHub Copilot、Codex、Gemini（Cursor・Antigravity連携）の5時間制限残り時間と日本円(¥)換算コストをローカル監視。
+2026-12-13T08:28:19.23Z,Jonas4236.arraiwa,Jonas4236,ArRaiWa – API Tester,0.1.2,"A simple local API tester right inside VS Code: requests, history, saved requests and {{variables}}."
+2026-12-13T08:33:41.443Z,PRYSKY-Studio.ai-multi-chat-ja,PRYSKY-Studio,"Claude, Codex & Copilot マルチエージェント",1.1.17,VS Codeの同一ルームにClaude Code、GitHub Copilot、Codex、Gemini、ローカルOllamaを統合：共有メモリ、5時間制限到達時の自動リレー、ワンクリック相互レビュー。
+2026-12-13T08:37:33.703Z,tonytamwk.superj,tonytamwk,SuperJ,1.0.1,"Language support for SuperJ, a stripped-down Java dialect that compiles to native code via LLVM: highlighting, outline, completion, navigation, diagnostics, run, test and debug."
+2026-12-13T08:41:48.42Z,piyushsarkar.vision-theme,piyushsarkar,Vision Theme,0.1.0,Themes for VS Code designed for visual comfort.
+2026-12-13T09:10:41.457Z,rskworld.devkit-developer-toolbox,rskworld,DevKit ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ Developer Toolbox,1.0.0,"A free, offline-first developer toolbox by RSK World: JSON, Base64, UUID, regex, timestamps, and URL utilities."

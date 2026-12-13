@@ -12,19 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 08:20 UTC
+## Latest list — 2026-12-13 09:21 UTC
 
-New extensions published between 2026-12-13 06:20 UTC and 2026-12-13 08:20 UTC.
+New extensions published between 2026-12-13 07:21 UTC and 2026-12-13 09:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T08-20-51-253151Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T09-21-06-703949Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 07:18:35 | [bailey3039.csv-cleaner-lite](https://marketplace.visualstudio.com/items?itemName=bailey3039.csv-cleaner-lite) | CSV Cleaner Lite | 0.1.1 | Clean CSV files in the editor: remove duplicate rows, drop empty rows, trim cel… |
-| 2026-12-13 07:41:07 | [inklet-local.inklet-vscode](https://marketplace.visualstudio.com/items?itemName=inklet-local.inklet-vscode) | Inklet 墨点 | 0.1.15 | 在 VS Code 中可视编辑 Markdown，支持大文档按需表格与紧凑工具条、代码块行号/Diff/美化、提示块与任务列表、公式、Mermaid、结构域正… |
-| 2026-12-13 07:49:19 | [ByteCompilier.bytec-language-support](https://marketplace.visualstudio.com/items?itemName=ByteCompilier.bytec-language-support) | ByteC Language Tools | 0.0.1 | Syntax highlighting and language support for ByteC programming language. |
-| 2026-12-13 08:03:03 | [miaodui.evaldiff-workbench](https://marketplace.visualstudio.com/items?itemName=miaodui.evaldiff-workbench) | EvalDiff — JSONL, Promptfoo & LLM Eval… | 0.5.0 | 100% local, strictly read-only streaming JSONL diff & regression workbench for… |
-| 2026-12-13 08:12:58 | [admesh.gonk](https://marketplace.visualstudio.com/items?itemName=admesh.gonk) | Gonk by AdMesh | 0.1.0 | Optional sponsored cards. Linking and automatic requests send device, offer and… |
+| 2026-12-13 08:14:18 | [DonkeyFish.play-touhou-in-vscode](https://marketplace.visualstudio.com/items?itemName=DonkeyFish.play-touhou-in-vscode) | play-touhou-in-vscode | 1.0.0 | 基于eagler-touhou,在vscode中部分游玩TOUHOU系列游戏(的网页移植版) |
+| 2026-12-13 08:15:27 | [PRYSKY-Studio.ai-agent-remote-control-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-agent-remote-control-ja) | Claude, Codex & Copilot スマホ遠隔操作 | 2.0.23 | VS CodeのClaude Code、Copilot、Codex、Gemini（Cursor・Antigravity連携可）をスマホから遠隔承認・音声指示。… |
+| 2026-12-13 08:22:10 | [PRYSKY-Studio.gemini-voice-mic-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.gemini-voice-mic-ja) | Claude, Codex & Copilot 音声入力 | 1.2.10 | VS CodeのClaude Code、GitHub Copilot、Codex、Gemini向け高速AI音声入力：日英混在のcamelCase識別子やファイ… |
+| 2026-12-13 08:27:54 | [PRYSKY-Studio.token-limits-monitor-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.token-limits-monitor-ja) | Claude, Codex & Copilot 使用量・上限管理 | 1.1.22 | VS CodeでClaude Code、GitHub Copilot、Codex、Gemini（Cursor・Antigravity連携）の5時間制限残り時間… |
+| 2026-12-13 08:28:19 | [Jonas4236.arraiwa](https://marketplace.visualstudio.com/items?itemName=Jonas4236.arraiwa) | ArRaiWa – API Tester | 0.1.2 | A simple local API tester right inside VS Code: requests, history, saved reques… |
+| 2026-12-13 08:33:41 | [PRYSKY-Studio.ai-multi-chat-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-multi-chat-ja) | Claude, Codex & Copilot マルチエージェント | 1.1.17 | VS Codeの同一ルームにClaude Code、GitHub Copilot、Codex、Gemini、ローカルOllamaを統合：共有メモリ、5時間制限… |
+| 2026-12-13 08:37:33 | [tonytamwk.superj](https://marketplace.visualstudio.com/items?itemName=tonytamwk.superj) | SuperJ | 1.0.1 | Language support for SuperJ, a stripped-down Java dialect that compiles to nati… |
+| 2026-12-13 08:41:48 | [piyushsarkar.vision-theme](https://marketplace.visualstudio.com/items?itemName=piyushsarkar.vision-theme) | Vision Theme | 0.1.0 | Themes for VS Code designed for visual comfort. |
+| 2026-12-13 09:10:41 | [rskworld.devkit-developer-toolbox](https://marketplace.visualstudio.com/items?itemName=rskworld.devkit-developer-toolbox) | DevKit ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ Developer Too… | 1.0.0 | A free, offline-first developer toolbox by RSK World: JSON, Base64, UUID, regex… |
 
 ## Data source
 
