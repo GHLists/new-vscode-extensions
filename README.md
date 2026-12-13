@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 21:20 UTC
+## Latest list — 2026-12-13 22:18 UTC
 
-New extensions published between 2026-12-13 19:20 UTC and 2026-12-13 21:20 UTC.
+New extensions published between 2026-12-13 20:18 UTC and 2026-12-13 22:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T21-20-11-369858Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T22-18-49-458643Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 20:18:57 | [gridpin.gridpin-geocoder](https://marketplace.visualstudio.com/items?itemName=gridpin.gridpin-geocoder) | GridPin Offline Geocoder | 0.1.0 | Geocode selected addresses and CSV address columns on your own machine: one dow… |
-| 2026-12-13 20:21:10 | [PRYSKY-Studio.ai-multi-chat-es](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-multi-chat-es) | Claude, Codex & Copilot Chat Multiagente | 1.1.17 | Sala compartida en VS Code para Claude Code, GitHub Copilot, Codex, Gemini y Ol… |
-| 2026-12-13 20:24:46 | [alex88.war3restool](https://marketplace.visualstudio.com/items?itemName=alex88.war3restool) | War3ResTool | 0.8.1 | Preview, compare and edit Warcraft III MDX/MDL models, inspect animations and s… |
-| 2026-12-13 20:31:08 | [aks-lang.aks-lang](https://marketplace.visualstudio.com/items?itemName=aks-lang.aks-lang) | AKS Compiler & Security | 1.2.8 | Official AKS language support: syntax highlighting, native LSP intelligence, DA… |
-| 2026-12-13 20:37:12 | [Mezw.xmas-companion](https://marketplace.visualstudio.com/items?itemName=Mezw.xmas-companion) | Xmas Companion | 0.0.1 | A festive VS Code theme and animated Christmas tree that reacts to your diagnos… |
-| 2026-12-13 21:00:50 | [emanueljfm.opencode-visual](https://marketplace.visualstudio.com/items?itemName=emanueljfm.opencode-visual) | OpenCode Visual | 0.1.0 | Integrate OpenCode into VS Code with a dedicated AI coding chat sidebar and loc… |
-| 2026-12-13 21:05:47 | [sup3rgiu.native-patch-viewer](https://marketplace.visualstudio.com/items?itemName=sup3rgiu.native-patch-viewer) | Native Patch Viewer | 1.0.0 | Review .diff and .patch files in VS Code's native Diff and Multi Diff Editors,… |
-| 2026-12-13 21:08:38 | [Parse.radon-language](https://marketplace.visualstudio.com/items?itemName=Parse.radon-language) | Radon | 1.0.0 |  |
-| 2026-12-13 21:11:03 | [siiron.turbo-pilot](https://marketplace.visualstudio.com/items?itemName=siiron.turbo-pilot) | Turbo Pilot | 0.1.0 | Visual UI for Turborepo monorepos, inspired by NX Console: run tasks with a fla… |
+| 2026-12-13 21:13:52 | [ShivnarenSrinivasan.vscode-ado-workbench](https://marketplace.visualstudio.com/items?itemName=ShivnarenSrinivasan.vscode-ado-workbench) | Azure DevOps Workbench | 0.1.0 | All-in-one Azure DevOps workbench for VS Code: pull requests, code reviews, bra… |
+| 2026-12-13 21:16:54 | [anka-muhendislik.omer-abi-ai](https://marketplace.visualstudio.com/items?itemName=anka-muhendislik.omer-abi-ai) | Ömer Abi AI – Türkçe Yapay Zekâ Kod Asi… | 1.1.2 | Ömer Abi AI: Türkçe konuşan yerli yapay zekâ kod asistanı. Projeni okur, kod ya… |
+| 2026-12-13 21:18:49 | [RobertNeuville.vscode-process-tree-picker](https://marketplace.visualstudio.com/items?itemName=RobertNeuville.vscode-process-tree-picker) | VSCode Process Tree Picker | 0.1.3 | A sortable, hierarchical Webview process picker for VS Code launch.json. |
+| 2026-12-13 21:25:45 | [morrow-lang.morrow](https://marketplace.visualstudio.com/items?itemName=morrow-lang.morrow) | Morrow | 1.1.0 | Morrow language support: syntax highlighting, diagnostics, hover, inlay hints,… |
+| 2026-12-13 21:56:22 | [chakibbelgaid.wattch-energy-tests](https://marketplace.visualstudio.com/items?itemName=chakibbelgaid.wattch-energy-tests) | Wattch Energy & Impact | 0.5.1 | Measure counterfactual whole-package energy impact (wattch-impact) and run ener… |
+| 2026-12-13 22:09:34 | [viway.vicad](https://marketplace.visualstudio.com/items?itemName=viway.vicad) | viCAD — Revit & AutoCAD bridge for AI a… | 0.2.0 | Lets an AI agent in your editor (Claude Code) work in open Revit 2026 and AutoC… |
 
 ## Data source
 
