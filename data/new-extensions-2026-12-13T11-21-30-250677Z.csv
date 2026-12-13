@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T10:36:02.457Z,hariom-nagar.zoomout,hariom-nagar,Zoomout,0.1.0,"See what your AI coding agent changed, on a live map of your codebase."
+2026-12-13T10:36:08.1Z,artllex.python-project-creator,artllex,Python Project Creator,0.9.0,"Create and extend Python projects with uv, Poetry, PDM, Hatch or Conda, optional modules and practical guides."
+2026-12-13T10:41:15.363Z,m-refine.css-clamp-generator,m-refine,CSS Clamp Generator,1.0.0,"Generate fluid CSS clamp() values from a sidebar panel, check them on hover and edit them later."
+2026-12-13T10:47:12.413Z,zhanghongfei.smart-reference,zhanghongfei,SmartReference,0.0.7,在 VS Code 中查找符号引用和文本匹配，按文件、工作区或程序集筛选与分组，适用于 Unity/C# 等项目。
+2026-12-13T10:50:55.22Z,devspace999.pymycelium,devspace999,PyMycelium — Python Code Map,1.0.0,"Map your Python code: call graphs numbered in execution order, class and import maps, import-cycle detection. Click any node to jump to the code. 100% local."
+2026-12-13T10:58:49.807Z,botezgleb.project-class-completion,botezgleb,Project Class Completion,0.1.0,"Autocomplete classes and ids from the whole project (JSX/TSX className, HTML, Vue) in CSS/SCSS/LESS"
+2026-12-13T11:03:03.33Z,Aliqyaan.cookies-and-cream,Aliqyaan,Cookies & Cream,0.2.1,A pair of warm VS Code themes with a one-click switch between cream paper and dark cocoa.
+2026-12-13T11:06:31.61Z,catalonec.oracle-plan-reader,catalonec,Oracle Plan Reader,1.0.0,"Paste or open DBMS_XPLAN output and see what to fix: costly steps, big full table scans and cartesian joins highlighted, hover explanations of every plan operation, and a summary panel. Works offline, no database connection."
+2026-12-13T11:07:38.647Z,Longlan.codex-chime-remote,Longlan,Codex Chime Remote · 远程采集器,1.2.0,Send scoped Codex events from Linux Remote-SSH workspaces to Codex Chime on Windows.

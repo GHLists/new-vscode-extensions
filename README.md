@@ -12,27 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 10:21 UTC
+## Latest list — 2026-12-13 11:21 UTC
 
-New extensions published between 2026-12-13 08:21 UTC and 2026-12-13 10:21 UTC.
+New extensions published between 2026-12-13 09:21 UTC and 2026-12-13 11:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T10-21-46-099098Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T11-21-30-250677Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 09:18:34 | [otaqq.vscode-container-bridge](https://marketplace.visualstudio.com/items?itemName=otaqq.vscode-container-bridge) | Container Bridge | 0.4.0 | Run tests, linters and language servers inside any number of containers (Docker… |
-| 2026-12-13 09:24:28 | [PetruReaboi.vps-pilot](https://marketplace.visualstudio.com/items?itemName=PetruReaboi.vps-pilot) | VPS Pilot | 0.1.0 | Plan, approve and deploy Docker Compose services on your own servers over SSH —… |
-| 2026-12-13 09:25:08 | [7Abdoman7.cliq-lang](https://marketplace.visualstudio.com/items?itemName=7Abdoman7.cliq-lang) | CLIQ | 0.4.0 | CLIQ quantum circuit language (.cliq): syntax highlighting, snippets, diagnosti… |
-| 2026-12-13 09:27:00 | [rskworld.liveme](https://marketplace.visualstudio.com/items?itemName=rskworld.liveme) | LiveMe - Live Development Server | 0.1.2 | Preview HTML, CSS and JavaScript locally in VS Code with a lightweight live dev… |
-| 2026-12-13 09:27:32 | [pokemanion.pokemanion](https://marketplace.visualstudio.com/items?itemName=pokemanion.pokemanion) | Pokemanion | 0.1.0 | Your Pokémon lives beside your coding agent: Claude Code, Codex, Cursor, Gemini… |
-| 2026-12-13 09:31:33 | [Longlan.codex-chime](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime) | Codex Chime · 叮咚 | 1.1.0 | Hear when Codex finishes or needs a reply. Track tasks across VS Code windows w… |
-| 2026-12-13 09:47:07 | [Kria-Labs.krialang](https://marketplace.visualstudio.com/items?itemName=Kria-Labs.krialang) | Kria Programming Language by Kria-Labs | 1.5.0 | Professional IDE features for Kria: syntax highlighting, diagnostics, formattin… |
-| 2026-12-13 09:51:00 | [Doer.mochi-md](https://marketplace.visualstudio.com/items?itemName=Doer.mochi-md) | Mochi Markdown | 1.0.0 | Markdown 阅读器与编辑器：纸面排版、九种主题、TeX 公式、Mermaid 图表、侧边源码对照、大纲与阅读位置记忆，可导出 PDF/图片/HTML。A… |
-| 2026-12-13 09:54:08 | [GitPersona.gitpersona](https://marketplace.visualstudio.com/items?itemName=GitPersona.gitpersona) | GitPersona | 0.2.0 | See and switch the Git identity of every repository you open — never commit wit… |
-| 2026-12-13 09:57:02 | [seudoe.seudocp](https://marketplace.visualstudio.com/items?itemName=seudoe.seudocp) | Competitive Programming Seudoe | 0.1.0 | Browse Codeforces (tags, ratings, contests, CP-31) and CSES problems, read stat… |
-| 2026-12-13 10:00:50 | [KrishnaAgarwal.ideconnect](https://marketplace.visualstudio.com/items?itemName=KrishnaAgarwal.ideconnect) | IDEConnect | 1.1.0 | IDEConnect for VS Code: connect Claude, ChatGPT, Gemini, and other MCP clients… |
-| 2026-12-13 10:05:11 | [abeshahsan.vs-leet](https://marketplace.visualstudio.com/items?itemName=abeshahsan.vs-leet) | VS-Leet - LeetCode Integration | 1.2.0 | Complete LeetCode integration for VS Code - Browse, solve, test, and submit cod… |
-| 2026-12-13 10:07:15 | [OpenPhysics.openphysics](https://marketplace.visualstudio.com/items?itemName=OpenPhysics.openphysics) | OpenPhysics | 1.0.0 | A research environment for theoretical physics where you and LLM agents work on… |
+| 2026-12-13 10:36:02 | [hariom-nagar.zoomout](https://marketplace.visualstudio.com/items?itemName=hariom-nagar.zoomout) | Zoomout | 0.1.0 | See what your AI coding agent changed, on a live map of your codebase. |
+| 2026-12-13 10:36:08 | [artllex.python-project-creator](https://marketplace.visualstudio.com/items?itemName=artllex.python-project-creator) | Python Project Creator | 0.9.0 | Create and extend Python projects with uv, Poetry, PDM, Hatch or Conda, optiona… |
+| 2026-12-13 10:41:15 | [m-refine.css-clamp-generator](https://marketplace.visualstudio.com/items?itemName=m-refine.css-clamp-generator) | CSS Clamp Generator | 1.0.0 | Generate fluid CSS clamp() values from a sidebar panel, check them on hover and… |
+| 2026-12-13 10:47:12 | [zhanghongfei.smart-reference](https://marketplace.visualstudio.com/items?itemName=zhanghongfei.smart-reference) | SmartReference | 0.0.7 | 在 VS Code 中查找符号引用和文本匹配，按文件、工作区或程序集筛选与分组，适用于 Unity/C# 等项目。 |
+| 2026-12-13 10:50:55 | [devspace999.pymycelium](https://marketplace.visualstudio.com/items?itemName=devspace999.pymycelium) | PyMycelium — Python Code Map | 1.0.0 | Map your Python code: call graphs numbered in execution order, class and import… |
+| 2026-12-13 10:58:49 | [botezgleb.project-class-completion](https://marketplace.visualstudio.com/items?itemName=botezgleb.project-class-completion) | Project Class Completion | 0.1.0 | Autocomplete classes and ids from the whole project (JSX/TSX className, HTML, V… |
+| 2026-12-13 11:03:03 | [Aliqyaan.cookies-and-cream](https://marketplace.visualstudio.com/items?itemName=Aliqyaan.cookies-and-cream) | Cookies & Cream | 0.2.1 | A pair of warm VS Code themes with a one-click switch between cream paper and d… |
+| 2026-12-13 11:06:31 | [catalonec.oracle-plan-reader](https://marketplace.visualstudio.com/items?itemName=catalonec.oracle-plan-reader) | Oracle Plan Reader | 1.0.0 | Paste or open DBMS_XPLAN output and see what to fix: costly steps, big full tab… |
+| 2026-12-13 11:07:38 | [Longlan.codex-chime-remote](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime-remote) | Codex Chime Remote · 远程采集器 | 1.2.0 | Send scoped Codex events from Linux Remote-SSH workspaces to Codex Chime on Win… |
 
 ## Data source
 
