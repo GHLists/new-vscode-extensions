@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T13:17:14.247Z,aashish-lang.ash-language,aashish-lang,ACE — Aashish Coding Environment,1.0.0,"Official ACE programming language support for VS Code with syntax highlighting, IntelliSense, snippets, diagnostics, compiler inspector, and automatic ACE compiler integration."
+2026-12-13T13:26:36.7Z,WDX.vhdl-smart-diff,WDX,VHDL Smart Diff,0.4.72,专为 VHDL 打造的代码对比：过滤排版干扰、精准高亮变化、双栏同步对齐，支持右侧编辑、查找替换与原生撤销。
+2026-12-13T13:27:32.343Z,peer4u.peer4u-camino,peer4u,Peer4U: the Path in VS Code,0.1.0,"Work on the code stops of your Peer4U Path in VS Code: their tests, norminette, flake8 and mypy, and send them to Peer4U."
+2026-12-13T13:47:27.363Z,Johnnyease.agent-auto-continue,Johnnyease,Agent Auto Continue,0.3.1,"Waits out Claude Code, Codex, and third-party LLM usage limits and automatically sends ""continue"" when the limit resets."
+2026-12-13T14:15:25.127Z,gapflow.gapflow-analyzer-java,gapflow,GapFlow Analyzer (Java),0.1.0,"Zero-LLM, 100% offline AS-IS Java Menu, Business Concepts & Reverse File-by-File Analyzer for VS Code and CLI: maps L1/L2/L3 menu hierarchies and UI grid columns to E2E stacks across eGov/Spring/Struts/7 Korean SI/Tobesoft/IBLeaders/WebSquare/Grids/Reports, with 6-tab HTML (business concept handbook"
