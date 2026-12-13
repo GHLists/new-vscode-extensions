@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T22:23:46.1Z,paiva01.kanko-git,paiva01,Kanko Git,0.2.0,"Human Attention Protocol for Git commits: secret leak alerts, risk diagnostics, and native review."
+2026-12-13T22:24:08.943Z,learning-studio.adaptive-learning-studio,learning-studio,Learning Studio,0.5.4,"Practise Java in VS Code with guided lessons, local tests, optional AI help and teacher feedback. Hosted classes require an invitation."
+2026-12-13T22:29:54.613Z,byhaskell.pullscope,byhaskell,Pullscope,0.1.2,"See what a git pull brought in: files changed, +/- lines per file, and their diffs."
+2026-12-13T22:32:16.647Z,Verogic.loregic,Verogic,loregic,0.0.2,"Docs as code: sync Markdown to Confluence, GitHub Pages or the wiki, and generate pages from test results, coverage, OpenAPI, Storybook and your source. In VS Code and on CI."

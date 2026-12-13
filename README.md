@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 22:18 UTC
+## Latest list — 2026-12-13 23:20 UTC
 
-New extensions published between 2026-12-13 20:18 UTC and 2026-12-13 22:18 UTC.
+New extensions published between 2026-12-13 21:20 UTC and 2026-12-13 23:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T22-18-49-458643Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T23-20-23-78949Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 21:13:52 | [ShivnarenSrinivasan.vscode-ado-workbench](https://marketplace.visualstudio.com/items?itemName=ShivnarenSrinivasan.vscode-ado-workbench) | Azure DevOps Workbench | 0.1.0 | All-in-one Azure DevOps workbench for VS Code: pull requests, code reviews, bra… |
-| 2026-12-13 21:16:54 | [anka-muhendislik.omer-abi-ai](https://marketplace.visualstudio.com/items?itemName=anka-muhendislik.omer-abi-ai) | Ömer Abi AI – Türkçe Yapay Zekâ Kod Asi… | 1.1.2 | Ömer Abi AI: Türkçe konuşan yerli yapay zekâ kod asistanı. Projeni okur, kod ya… |
-| 2026-12-13 21:18:49 | [RobertNeuville.vscode-process-tree-picker](https://marketplace.visualstudio.com/items?itemName=RobertNeuville.vscode-process-tree-picker) | VSCode Process Tree Picker | 0.1.3 | A sortable, hierarchical Webview process picker for VS Code launch.json. |
-| 2026-12-13 21:25:45 | [morrow-lang.morrow](https://marketplace.visualstudio.com/items?itemName=morrow-lang.morrow) | Morrow | 1.1.0 | Morrow language support: syntax highlighting, diagnostics, hover, inlay hints,… |
-| 2026-12-13 21:56:22 | [chakibbelgaid.wattch-energy-tests](https://marketplace.visualstudio.com/items?itemName=chakibbelgaid.wattch-energy-tests) | Wattch Energy & Impact | 0.5.1 | Measure counterfactual whole-package energy impact (wattch-impact) and run ener… |
-| 2026-12-13 22:09:34 | [viway.vicad](https://marketplace.visualstudio.com/items?itemName=viway.vicad) | viCAD — Revit & AutoCAD bridge for AI a… | 0.2.0 | Lets an AI agent in your editor (Claude Code) work in open Revit 2026 and AutoC… |
+| 2026-12-13 22:23:46 | [paiva01.kanko-git](https://marketplace.visualstudio.com/items?itemName=paiva01.kanko-git) | Kanko Git | 0.2.0 | Human Attention Protocol for Git commits: secret leak alerts, risk diagnostics,… |
+| 2026-12-13 22:24:08 | [learning-studio.adaptive-learning-studio](https://marketplace.visualstudio.com/items?itemName=learning-studio.adaptive-learning-studio) | Learning Studio | 0.5.4 | Practise Java in VS Code with guided lessons, local tests, optional AI help and… |
+| 2026-12-13 22:29:54 | [byhaskell.pullscope](https://marketplace.visualstudio.com/items?itemName=byhaskell.pullscope) | Pullscope | 0.1.2 | See what a git pull brought in: files changed, +/- lines per file, and their di… |
+| 2026-12-13 22:32:16 | [Verogic.loregic](https://marketplace.visualstudio.com/items?itemName=Verogic.loregic) | loregic | 0.0.2 | Docs as code: sync Markdown to Confluence, GitHub Pages or the wiki, and genera… |
 
 ## Data source
 
