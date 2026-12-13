@@ -12,23 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 11:21 UTC
+## Latest list — 2026-12-13 12:21 UTC
 
-New extensions published between 2026-12-13 09:21 UTC and 2026-12-13 11:21 UTC.
+New extensions published between 2026-12-13 10:21 UTC and 2026-12-13 12:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T11-21-30-250677Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T12-21-44-820307Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 10:36:02 | [hariom-nagar.zoomout](https://marketplace.visualstudio.com/items?itemName=hariom-nagar.zoomout) | Zoomout | 0.1.0 | See what your AI coding agent changed, on a live map of your codebase. |
-| 2026-12-13 10:36:08 | [artllex.python-project-creator](https://marketplace.visualstudio.com/items?itemName=artllex.python-project-creator) | Python Project Creator | 0.9.0 | Create and extend Python projects with uv, Poetry, PDM, Hatch or Conda, optiona… |
-| 2026-12-13 10:41:15 | [m-refine.css-clamp-generator](https://marketplace.visualstudio.com/items?itemName=m-refine.css-clamp-generator) | CSS Clamp Generator | 1.0.0 | Generate fluid CSS clamp() values from a sidebar panel, check them on hover and… |
-| 2026-12-13 10:47:12 | [zhanghongfei.smart-reference](https://marketplace.visualstudio.com/items?itemName=zhanghongfei.smart-reference) | SmartReference | 0.0.7 | 在 VS Code 中查找符号引用和文本匹配，按文件、工作区或程序集筛选与分组，适用于 Unity/C# 等项目。 |
-| 2026-12-13 10:50:55 | [devspace999.pymycelium](https://marketplace.visualstudio.com/items?itemName=devspace999.pymycelium) | PyMycelium — Python Code Map | 1.0.0 | Map your Python code: call graphs numbered in execution order, class and import… |
-| 2026-12-13 10:58:49 | [botezgleb.project-class-completion](https://marketplace.visualstudio.com/items?itemName=botezgleb.project-class-completion) | Project Class Completion | 0.1.0 | Autocomplete classes and ids from the whole project (JSX/TSX className, HTML, V… |
-| 2026-12-13 11:03:03 | [Aliqyaan.cookies-and-cream](https://marketplace.visualstudio.com/items?itemName=Aliqyaan.cookies-and-cream) | Cookies & Cream | 0.2.1 | A pair of warm VS Code themes with a one-click switch between cream paper and d… |
-| 2026-12-13 11:06:31 | [catalonec.oracle-plan-reader](https://marketplace.visualstudio.com/items?itemName=catalonec.oracle-plan-reader) | Oracle Plan Reader | 1.0.0 | Paste or open DBMS_XPLAN output and see what to fix: costly steps, big full tab… |
-| 2026-12-13 11:07:38 | [Longlan.codex-chime-remote](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime-remote) | Codex Chime Remote · 远程采集器 | 1.2.0 | Send scoped Codex events from Linux Remote-SSH workspaces to Codex Chime on Win… |
+| 2026-12-13 11:21:30 | [r-spring.battle-royale](https://marketplace.visualstudio.com/items?itemName=r-spring.battle-royale) | Battle Royale | 0.1.1 | Race independent agents in a disposable VM. Pick models, effort and aggression,… |
+| 2026-12-13 11:32:12 | [SilentGuardiannet.devnest](https://marketplace.visualstudio.com/items?itemName=SilentGuardiannet.devnest) | DevNest - Developer Workspace | 1.2.7 | A lightweight workspace companion for Visual Studio Code. Organize and access e… |
+| 2026-12-13 11:33:58 | [maulanaasetiawan.kurostack-manga-theme](https://marketplace.visualstudio.com/items?itemName=maulanaasetiawan.kurostack-manga-theme) | KuroStack Theme - Manga Themes | 0.1.1 | Dark manga theme pack by Kuro Kage for Antigravity IDE and VS Code: 3 high-cont… |
+| 2026-12-13 11:39:11 | [cawokado.materials-exam](https://marketplace.visualstudio.com/items?itemName=cawokado.materials-exam) | Материалы и заказы — учебный шаблон | 1.0.2 | Готовый проект C# WinForms с базой SQL Server, инструкцией и руководством польз… |
+| 2026-12-13 11:54:17 | [PRYSKY-Studio.ai-agent-remote-control-es](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-agent-remote-control-es) | Claude, Codex & Copilot Control Remoto… | 2.0.23 | Controla desde el móvil (celular) Claude Code, Copilot, Codex y Gemini en VS Co… |
+| 2026-12-13 11:56:34 | [sherlockduy.code-flow-canvas](https://marketplace.visualstudio.com/items?itemName=sherlockduy.code-flow-canvas) | Code Flow Canvas | 0.1.0 | Visualize the relationships between classes and functions while reviewing code. |
+| 2026-12-13 11:57:38 | [payam-resan.payam-resan-mcp](https://marketplace.visualstudio.com/items?itemName=payam-resan.payam-resan-mcp) | Payam Resan MCP | 0.1.0 | Connect GitHub Copilot to Payam Resan SMS, voice OTP, contacts and campaigns. |
+| 2026-12-13 11:59:04 | [Balage1551.py-ard-vscode](https://marketplace.visualstudio.com/items?itemName=Balage1551.py-ard-vscode) | py-ard: Python for Arduino | 0.2.0 | Write Arduino sketches in a Python subset; transpile to .ino and compile/upload… |
+| 2026-12-13 12:00:48 | [PRYSKY-Studio.gemini-voice-mic-es](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.gemini-voice-mic-es) | Claude, Codex & Copilot Dictado por Voz | 1.2.10 | Entrada de voz IA en VS Code para Claude Code, GitHub Copilot, Codex y Gemini:… |
+| 2026-12-13 12:02:08 | [huanshan0909.shande-switch](https://marketplace.visualstudio.com/items?itemName=huanshan0909.shande-switch) | Shande Switch — Multi-API Router & Toke… | 0.1.0 | All-in-one multi-API gateway, workspace-isolated router, failover manager, and… |
+| 2026-12-13 12:06:40 | [PRYSKY-Studio.token-limits-monitor-es](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.token-limits-monitor-es) | Claude, Codex & Copilot Consumo y Límit… | 1.1.22 | Monitor local en VS Code de cuota de 5 horas, reinicio y gasto ($) para Claude… |
+| 2026-12-13 12:07:11 | [furesoft.socordia](https://marketplace.visualstudio.com/items?itemName=furesoft.socordia) | Socordia | 0.1.0 | Socordia is focused on language orientated programming |
+| 2026-12-13 12:09:36 | [vitalsoft.auto-keep](https://marketplace.visualstudio.com/items?itemName=vitalsoft.auto-keep) | Auto-Keep for Copilot | 0.1.2 | Automatically keep agent edits in the VS Code editor with a configurable sensit… |
 
 ## Data source
 

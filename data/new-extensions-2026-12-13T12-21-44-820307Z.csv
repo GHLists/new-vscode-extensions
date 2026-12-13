@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T11:21:30.763Z,r-spring.battle-royale,r-spring,Battle Royale,0.1.1,"Race independent agents in a disposable VM. Pick models, effort and aggression, then watch and replay the competition."
+2026-12-13T11:32:12.96Z,SilentGuardiannet.devnest,SilentGuardiannet,DevNest - Developer Workspace,1.2.7,"A lightweight workspace companion for Visual Studio Code. Organize and access essential learning resources, technical documentation, and reference materials directly inside your editor."
+2026-12-13T11:33:58.033Z,maulanaasetiawan.kurostack-manga-theme,maulanaasetiawan,KuroStack Theme - Manga Themes,0.1.1,"Dark manga theme pack by Kuro Kage for Antigravity IDE and VS Code: 3 high-contrast themes, Manga Ink SVG file icons, and a floating click-through Aseprite samurai duel overlay."
+2026-12-13T11:39:11.737Z,cawokado.materials-exam,cawokado,Материалы и заказы — учебный шаблон,1.0.2,"Готовый проект C# WinForms с базой SQL Server, инструкцией и руководством пользователя."
+2026-12-13T11:54:17.47Z,PRYSKY-Studio.ai-agent-remote-control-es,PRYSKY-Studio,"Claude, Codex & Copilot Control Remoto Móvil",2.0.23,"Controla desde el móvil (celular) Claude Code, Copilot, Codex y Gemini en VS Code: notificaciones E2EE, voz y QR en 15s."
+2026-12-13T11:56:34.807Z,sherlockduy.code-flow-canvas,sherlockduy,Code Flow Canvas,0.1.0,Visualize the relationships between classes and functions while reviewing code.
+2026-12-13T11:57:38.29Z,payam-resan.payam-resan-mcp,payam-resan,Payam Resan MCP,0.1.0,"Connect GitHub Copilot to Payam Resan SMS, voice OTP, contacts and campaigns."
+2026-12-13T11:59:04.287Z,Balage1551.py-ard-vscode,Balage1551,py-ard: Python for Arduino,0.2.0,Write Arduino sketches in a Python subset; transpile to .ino and compile/upload with arduino-cli.
+2026-12-13T12:00:48.49Z,PRYSKY-Studio.gemini-voice-mic-es,PRYSKY-Studio,"Claude, Codex & Copilot Dictado por Voz",1.2.10,"Entrada de voz IA en VS Code para Claude Code, GitHub Copilot, Codex y Gemini: conserva camelCase y archivos con 0% CPU."
+2026-12-13T12:02:08.143Z,huanshan0909.shande-switch,huanshan0909,Shande Switch — Multi-API Router & Token DevTools,0.1.0,"All-in-one multi-API gateway, workspace-isolated router, failover manager, and DevTools-grade Token & Agent Session inspector for Claude Code, Codex, and custom API workflows."
+2026-12-13T12:06:40.003Z,PRYSKY-Studio.token-limits-monitor-es,PRYSKY-Studio,"Claude, Codex & Copilot Consumo y Límites",1.1.22,"Monitor local en VS Code de cuota de 5 horas, reinicio y gasto ($) para Claude Code, GitHub Copilot, Codex y Gemini."
+2026-12-13T12:07:11.067Z,furesoft.socordia,furesoft,Socordia,0.1.0,Socordia is focused on language orientated programming
+2026-12-13T12:09:36.537Z,vitalsoft.auto-keep,vitalsoft,Auto-Keep for Copilot,0.1.2,Automatically keep agent edits in the VS Code editor with a configurable sensitivity policy.
