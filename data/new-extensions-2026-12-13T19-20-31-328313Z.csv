@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T18:16:44.52Z,LeonCarpeStudios.qoinvo-vscode,LeonCarpeStudios,Qoinvo,0.2.0,Open your dev server in Qoinvo straight from VS Code.
+2026-12-13T18:25:58.193Z,openmappertools.open-datamapper,openmappertools,Open DataMapper,0.18.2,"Visually map and validate JSON, XML, XSD, X12, EDIFACT, HL7 and flat files in VS Code."
+2026-12-13T18:31:00.533Z,KennethYouens.citehover,KennethYouens,CiteHover — Zotero for Markdown,0.1.1,"Open Zotero items and PDFs from Pandoc citation keys in Markdown and MDX. Choose hover links, highlighting, CodeLens and scrollbar markers independently."
+2026-12-13T18:39:49.8Z,webin-studio.webin-ai-ignore-guard,webin-studio,Webin AI Ignore & Env Leak Guard,1.0.0,"100% offline AI IDE privacy & secret leak guard for Cursor, Claude Code, Windsurf & Copilot. Audits .cursorignore/.claudeignore/.aiignore/.gitignore gaps, catches 25+ hardcoded secrets in templates/CI, removes AI indexing bloat & checks .env drift."
+2026-12-13T18:49:54.093Z,compl-tu-berlin.fop-memory-picture,compl-tu-berlin,FoP Memory Picture,0.5.0,"Shows names, arrows and boxes of a Python program while you step through it with the debugger -- drawn like the slides of Foundations of Programming."
+2026-12-13T18:52:27.197Z,corvinos.corvinos-chat,corvinos,CorvinOS: Chat with Voice Summary,0.1.0,"CorvinOS in your IDE: the full chat with a spoken voice summary of every answer, all slash commands, your editor context, and one-click setup of Corvin projects with knowledge base and tasks."
+2026-12-13T18:59:16.847Z,CurtisWensley.hunkmunk,CurtisWensley,Hunkmunk,0.1.7,"Browse Git history, inspect diffs and stage local changes in one editor."
+2026-12-13T19:07:41.373Z,UnkDev.growth-os-private,UnkDev,Manage Work for Growth OS,0.7.2,"Capture notes with a bundled Windows input helper, manage tasks and search your workspace. Requires an HTTPS Growth OS server and device token."
