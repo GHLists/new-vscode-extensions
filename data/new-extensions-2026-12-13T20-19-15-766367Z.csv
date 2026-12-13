@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T19:17:31.93Z,ExtBleckWolf25.wake-flight-recorder,ExtBleckWolf25,Wake Flight Recorder,1.0.3,A local-first flight recorder and flow cockpit for VSCode.
+2026-12-13T19:38:38.037Z,debugnex.debugnex,debugnex,DEBUGNEX AI Debugger,1.0.0,AI-powered code analysis and safe fix suggestions using DEBUGNEX.
+2026-12-13T19:39:00.863Z,AhmedBouchefra.pin-files,AhmedBouchefra,Pin Files Organizer,0.6.1,"Pin files and folders to a Pinned view in the Explorer, organize them in your own folders, sort by name or date, and let Claude organize them through MCP."
+2026-12-13T19:48:55.77Z,arvtekearn.auto-rename-tag-maintained,arvtekearn,Auto Rename Tag (Maintained),1.0.0,"Rename the closing tag as you rename the opening one, in PHP, Blade, Twig, Svelte, Astro, Vue, XML, Markdown, ERB, Razor, Jinja, Liquid and HTML/JSX. Maintained rewrite of Auto Rename Tag on VS Code's linked editing: undo works, no CPU spikes, multi-line tags, on Open VSX (Cursor, VSCodium, Windsurf"
+2026-12-13T19:59:32.097Z,sarvaiya.codebapu,sarvaiya,CodeBapu,0.1.0,Your Code. Your AI. Your Machine. Offline-first AI coding assistant.
