@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T05:19:19.203Z,zhanqiu-guo.vscode-paseo,zhanqiu-guo,Sidebar for Paseo (Unofficial),0.2.0,"Manage Codex and Claude Code sessions in a VS Code sidebar through the Paseo CLI, including over Remote SSH."
+2026-12-13T05:46:29.253Z,KhadimSoft.jinni-terminal,KhadimSoft,Jinni — a terminal you talk to,0.2.0,"Type what you want in plain English, get a faded ghost command, press → to make it real. Learns your habits, reads your project, runs 100% locally."
+2026-12-13T05:51:37.85Z,Luminous-Valentine.neo-astra,Luminous-Valentine,Neo Astra,0.1.0,"Syntax highlighting, snippets, and the astra language server for Neo Astra (.ns) files."
+2026-12-13T06:16:13.207Z,ahmedhussein22.ayah-wa-waqfa,ahmedhussein22,Ayah Wa Waqfa,0.1.1,Quran verse reminders with Egyptian Arabic reflections and a remind-me-tomorrow action.
+2026-12-13T06:16:36.447Z,ahmedhussein22.islamic-dua,ahmedhussein22,Islamic Dua,0.2.2,Quran and Sunnah supplications with Arabic context and sources.
