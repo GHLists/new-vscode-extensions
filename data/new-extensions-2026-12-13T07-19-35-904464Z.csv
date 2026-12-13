@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T06:16:59.187Z,ahmedhussein22.islamic-adhkar,ahmedhussein22,Islamic Adhkar,0.2.2,Sunnah remembrances with Arabic context and sources.
+2026-12-13T06:33:08.307Z,BnayaEshet.herd,BnayaEshet,Herd,1.0.1,"See every Claude Code agent across your repositories, know at once when one needs you, and choose what Claude can use."
+2026-12-13T06:39:46.95Z,ipiilolz.opencode-for-vscode-gui,ipiilolz,OpenCode for VSCode GUI,1.0.0,"OpenCode chat interface for VSCode, powered by your local opencode server."
+2026-12-13T06:40:49.11Z,footholdindex.safe-pickle-viewer,footholdindex,"Safe Pickle Viewer: PKL files, no Python",0.1.0,"Open Python pickle (.pkl, .pickle) files as a readable tree, with NumPy arrays and pandas DataFrames as tables. Never runs the file, needs no Python, and shows what loading it would import or run."
+2026-12-13T06:43:25.48Z,footholdindex.readonly-spreadsheet-viewer,footholdindex,"Spreadsheet Viewer: Excel XLSX, XLS, ODS & CSV",0.1.0,"Open Excel (.xlsx, .xls, .xlsm, .xlsb), OpenDocument (.ods), CSV and TSV files as a read-only table in VS Code. Free, no ads, fully offline. Large CSV files open at once."
+2026-12-13T06:45:52.903Z,levelupit.containerlab-vnc,levelupit,Containerlab VNC,0.1.0,"Open the screen of a containerlab node over VNC in an editor tab, from Access > VNC in the Containerlab Explorer."
+2026-12-13T06:55:02.483Z,bailey3039.invoicesheet-lite,bailey3039,InvoiceSheet Lite,0.1.1,Check invoice lines in the editor: remove duplicate rows and verify the total of the amount column. Free lite checks up to 50 data rows.
+2026-12-13T07:03:32.613Z,nagakaravadi.repoproof,nagakaravadi,RepoProof — Migrate with proof,0.3.2,"Select code, say the change in plain words — RepoProof classifies intent, reads the whole repo in one Savant pass, critique-loops until complete, verifies every edit, proves with your tests, opens the PR. Three proven presets (rename, deprecation, config cleanup); rest of catalog experimental. Sidel"
+2026-12-13T07:04:07.52Z,One290.tideglass-dark,One290,Tideglass Dark,0.1.1,"A cool, expressive dark theme inspired by Tideglass Dark for JetBrains IDEs."
+2026-12-13T07:06:45.573Z,mirscript-tools.mirsedit,mirscript-tools,Mirs传奇脚本助手,1.1.51,Mirs23｜一款为传奇脚本量身打造的多引擎传奇脚本编辑器，支持 996 / GEE / GOM / V8。
