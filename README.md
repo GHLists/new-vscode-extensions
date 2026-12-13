@@ -12,17 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 03:20 UTC
+## Latest list — 2026-12-13 04:19 UTC
 
-New extensions published between 2026-12-13 01:20 UTC and 2026-12-13 03:20 UTC.
+New extensions published between 2026-12-13 02:19 UTC and 2026-12-13 04:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T03-20-44-785557Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T04-19-29-459171Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 02:31:12 | [Bismxrckz.silver-y2k-product-icons](https://marketplace.visualstudio.com/items?itemName=Bismxrckz.silver-y2k-product-icons) | Silver Y2K Product Icons | 0.6.0 | Product icons in a Y2K tribal blade style, including autocomplete symbol icons. |
-| 2026-12-13 02:34:54 | [accessfy.accessfy-accessibility](https://marketplace.visualstudio.com/items?itemName=accessfy.accessfy-accessibility) | accessfy.ai for VS Code | 0.2.1 | Finds accessibility problems in HTML, JSX/TSX, Vue, Svelte and Astro files and… |
-| 2026-12-13 02:37:14 | [cr1315.theme-playground](https://marketplace.visualstudio.com/items?itemName=cr1315.theme-playground) | Material Playground | 35.0.3 | Material Theme for VS Code, a fork of the Apache-2.0 licensed Material Theme |
+| 2026-12-13 03:23:19 | [Bismxrckz.y2k-chrome-icons](https://marketplace.visualstudio.com/items?itemName=Bismxrckz.y2k-chrome-icons) | Y2K Chrome Icons | 1.0.1 | Photoreal silver, pearl and crystal Y2K file and folder icons. |
+| 2026-12-13 03:37:14 | [nhunter0.setuplens](https://marketplace.visualstudio.com/items?itemName=nhunter0.setuplens) | SetupLens: MSI and Installer Viewer | 1.0.0 | See what an installer can change before you run it. Opens MSI, MSP, MST and MSI… |
+| 2026-12-13 04:00:33 | [nexusprop.nexscript](https://marketplace.visualstudio.com/items?itemName=nexusprop.nexscript) | NexuScript | 0.1.0 | NexuScript (.nxs) for Nexus Trader: syntax colouring, snippets, and a language… |
+| 2026-12-13 04:10:50 | [iamcaominhtien.md-folio](https://marketplace.visualstudio.com/items?itemName=iamcaominhtien.md-folio) | MD Folio | 0.1.0 | Fast, editorial Markdown reader, navigator, and incremental translator for VS C… |
+| 2026-12-13 04:13:57 | [zyscn.pi-for-code](https://marketplace.visualstudio.com/items?itemName=zyscn.pi-for-code) | Pi for Code | 0.3.0 | A native coding workspace for Pi: streaming chat, tool approvals, file context,… |
 
 ## Data source
 
