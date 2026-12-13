@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T12:34:01.19Z,mesutpiskin.tokenizer-studio,mesutpiskin,Tokenizer Studio,1.0.0,"Inspect, search, group, sort, encode, and decode BPE, SentencePiece, and WordPiece vocabulary files."
+2026-12-13T12:58:59.9Z,udonko777.erabasic-analyze,udonko777,erabasic-analyze,0.1.2,Language support for erabasic (.erb / .erh)
+2026-12-13T13:02:21.75Z,cawokado.demfinal-sql,cawokado,DEMFINAL — задание SQL Server,1.0.0,Исходный DEMFINAL.txt со скриптами для SQL Server. Полный текст задания приведён в описании расширения.
