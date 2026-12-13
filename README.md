@@ -12,22 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 17:20 UTC
+## Latest list — 2026-12-13 18:19 UTC
 
-New extensions published between 2026-12-13 15:20 UTC and 2026-12-13 17:20 UTC.
+New extensions published between 2026-12-13 16:19 UTC and 2026-12-13 18:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T17-20-48-113123Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T18-19-16-670685Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 16:17:02 | [lesliebeijing.arazor](https://marketplace.visualstudio.com/items?itemName=lesliebeijing.arazor) | Arazor | 0.10.1 | Arazor in VS Code: syntax highlighting, diagnostics, hover, completion (markup… |
-| 2026-12-13 16:17:27 | [MukeshGupta.mukesh-ocean-blue](https://marketplace.visualstudio.com/items?itemName=MukeshGupta.mukesh-ocean-blue) | Mukesh – Ocean Blue | 1.0.0 | A beautiful dark ocean blue theme for Visual Studio Code. |
-| 2026-12-13 16:36:28 | [gapflow.gapflow-analyzer-pdf](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-pdf) | GapFlow Analyzer (PDF) | 0.1.0 | Zero-LLM, 100% offline PDF to Markdown analyzer and offline HTML manual generat… |
-| 2026-12-13 16:40:26 | [workspace-switcher.native-workspace-switcher](https://marketplace.visualstudio.com/items?itemName=workspace-switcher.native-workspace-switcher) | Native Workspace Switcher | 0.3.34 | Switch existing VS Code windows from the native menu bar or system tray. |
-| 2026-12-13 16:44:48 | [thedevlab.scrollback-for-claude-code](https://marketplace.visualstudio.com/items?itemName=thedevlab.scrollback-for-claude-code) | Scrollback for Claude Code | 0.7.0 | Scroll back through a Claude Code session while Claude is still working: follow… |
-| 2026-12-13 16:55:47 | [hbre.historian-for-git](https://marketplace.visualstudio.com/items?itemName=hbre.historian-for-git) | Historian for Git | 0.1.1 | Git log in the style of TortoiseGit: commit graph, file list and diffs (interna… |
-| 2026-12-13 16:56:35 | [dylanriley.code-shark](https://marketplace.visualstudio.com/items?itemName=dylanriley.code-shark) | Code Shark | 0.1.0 | Watch your AI coding agent swim through your codebase, live. Works with Claude… |
-| 2026-12-13 16:56:53 | [noaclr.pitch-black-vivid](https://marketplace.visualstudio.com/items?itemName=noaclr.pitch-black-vivid) | Pitch Black Vivid | 1.0.0 | True #000000 OLED black VS Code theme with crisp #FFFFFF white UI typography, r… |
+| 2026-12-13 17:42:19 | [Edgemodders.edgemap](https://marketplace.visualstudio.com/items?itemName=Edgemodders.edgemap) | EDGEmap | 0.2.0 | Map making for Cyberpunk 2077: make a new city map from models, markers, distri… |
+| 2026-12-13 17:45:50 | [AlokSingh.timepilot](https://marketplace.visualstudio.com/items?itemName=AlokSingh.timepilot) | TimePilot | 1.0.0 | Code smarter. Stay focused. Pomodoro timer, tasks, automatic coding-time tracki… |
+| 2026-12-13 17:46:41 | [mr-medo-maker.arabic-rtl](https://marketplace.visualstudio.com/items?itemName=mr-medo-maker.arabic-rtl) | Arabic RTL — readable Arabic in Claude… | 1.1.0 | Makes mixed Arabic/English/numbers read correctly in the Claude Code panel and… |
+| 2026-12-13 17:53:38 | [area-tools.kimi-chat-restore](https://marketplace.visualstudio.com/items?itemName=area-tools.kimi-chat-restore) | Kimi Chat Tabs: Restore | 0.1.0 | Unofficial open-source fork for Kimi-compatible chats and VS Code tab restorati… |
+| 2026-12-13 17:57:46 | [nesono.fire-requirements](https://marketplace.visualstudio.com/items?itemName=nesono.fire-requirements) | FIRE Requirements | 0.7.0 | Language server support for FIRE requirement and parameter documents |
+| 2026-12-13 17:59:25 | [Cyga.labview-datalog-viewer](https://marketplace.visualstudio.com/items?itemName=Cyga.labview-datalog-viewer) | LabVIEW Datalog Viewer | 1.0.0 | A community-built VS Code extension for viewing National Instruments LabVIEW Da… |
+| 2026-12-13 18:01:35 | [CPQConsultant.cpq-devkit-c1](https://marketplace.visualstudio.com/items?itemName=CPQConsultant.cpq-devkit-c1) | CPQ DevKit™ for Configure One | 3.0.0 | Review Revalize Configure One product models, pricing equations, rules, Excel i… |
 
 ## Data source
 
