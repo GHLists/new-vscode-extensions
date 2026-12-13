@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 16:19 UTC
+## Latest list — 2026-12-13 17:20 UTC
 
-New extensions published between 2026-12-13 14:19 UTC and 2026-12-13 16:19 UTC.
+New extensions published between 2026-12-13 15:20 UTC and 2026-12-13 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T16-19-35-960116Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T17-20-48-113123Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 15:19:59 | [VnELabs.gpoc](https://marketplace.visualstudio.com/items?itemName=VnELabs.gpoc) | GPOC - Good Part Of Cursor | 0.4.0 | Cursor-style review for Claude Code: see what Claude changed, with removed line… |
-| 2026-12-13 15:26:21 | [BarryTang.vibecanvas](https://marketplace.visualstudio.com/items?itemName=BarryTang.vibecanvas) | VibeCanvas | 0.1.0 | A live block diagram of the system your coding agent is building. Map an existi… |
-| 2026-12-13 15:30:16 | [dvrg.openai-gateway-chat](https://marketplace.visualstudio.com/items?itemName=dvrg.openai-gateway-chat) | AI Gateway Chat (OpenAI-Compatible) | 0.8.1 | Private OpenAI-compatible AI gateway chat sidebar and code actions for Antigrav… |
-| 2026-12-13 15:38:18 | [c4visual.c4visual-vscode](https://marketplace.visualstudio.com/items?itemName=c4visual.c4visual-vscode) | C4visual | 0.4.1 | Language support for .c4v files: highlighting, a language server and a preview… |
-| 2026-12-13 15:42:17 | [PaddeSoftware.aem-jcr-sync](https://marketplace.visualstudio.com/items?itemName=PaddeSoftware.aem-jcr-sync) | AEM JCR Sync | 1.0.1 | Fast bidirectional file, folder, and JCR node synchronization between VS Code a… |
-| 2026-12-13 15:49:22 | [marcpst.deepseek-pricing-monitor](https://marketplace.visualstudio.com/items?itemName=marcpst.deepseek-pricing-monitor) | DeepSeek Pricing Monitor | 1.0.0 | Shows the current DeepSeek API pricing period (PEAK or OFF-PEAK) in the VS Code… |
-| 2026-12-13 15:57:08 | [mcarvin8.sf-flow-coverage-vscode](https://marketplace.visualstudio.com/items?itemName=mcarvin8.sf-flow-coverage-vscode) | SF Flow Coverage | 0.1.0 | See which Salesforce Flows each Apex test method runs, right above the test, an… |
-| 2026-12-13 16:09:04 | [mklkn.gpt-statusbar](https://marketplace.visualstudio.com/items?itemName=mklkn.gpt-statusbar) | GPT limits in status bar | 1.4.0 | ChatGPT and Codex usage limits in the VS Code status bar: 5-hour and weekly win… |
+| 2026-12-13 16:17:02 | [lesliebeijing.arazor](https://marketplace.visualstudio.com/items?itemName=lesliebeijing.arazor) | Arazor | 0.10.1 | Arazor in VS Code: syntax highlighting, diagnostics, hover, completion (markup… |
+| 2026-12-13 16:17:27 | [MukeshGupta.mukesh-ocean-blue](https://marketplace.visualstudio.com/items?itemName=MukeshGupta.mukesh-ocean-blue) | Mukesh – Ocean Blue | 1.0.0 | A beautiful dark ocean blue theme for Visual Studio Code. |
+| 2026-12-13 16:36:28 | [gapflow.gapflow-analyzer-pdf](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-pdf) | GapFlow Analyzer (PDF) | 0.1.0 | Zero-LLM, 100% offline PDF to Markdown analyzer and offline HTML manual generat… |
+| 2026-12-13 16:40:26 | [workspace-switcher.native-workspace-switcher](https://marketplace.visualstudio.com/items?itemName=workspace-switcher.native-workspace-switcher) | Native Workspace Switcher | 0.3.34 | Switch existing VS Code windows from the native menu bar or system tray. |
+| 2026-12-13 16:44:48 | [thedevlab.scrollback-for-claude-code](https://marketplace.visualstudio.com/items?itemName=thedevlab.scrollback-for-claude-code) | Scrollback for Claude Code | 0.7.0 | Scroll back through a Claude Code session while Claude is still working: follow… |
+| 2026-12-13 16:55:47 | [hbre.historian-for-git](https://marketplace.visualstudio.com/items?itemName=hbre.historian-for-git) | Historian for Git | 0.1.1 | Git log in the style of TortoiseGit: commit graph, file list and diffs (interna… |
+| 2026-12-13 16:56:35 | [dylanriley.code-shark](https://marketplace.visualstudio.com/items?itemName=dylanriley.code-shark) | Code Shark | 0.1.0 | Watch your AI coding agent swim through your codebase, live. Works with Claude… |
+| 2026-12-13 16:56:53 | [noaclr.pitch-black-vivid](https://marketplace.visualstudio.com/items?itemName=noaclr.pitch-black-vivid) | Pitch Black Vivid | 1.0.0 | True #000000 OLED black VS Code theme with crisp #FFFFFF white UI typography, r… |
 
 ## Data source
 
