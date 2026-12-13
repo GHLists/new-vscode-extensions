@@ -12,21 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 15:19 UTC
+## Latest list — 2026-12-13 16:19 UTC
 
-New extensions published between 2026-12-13 13:19 UTC and 2026-12-13 15:19 UTC.
+New extensions published between 2026-12-13 14:19 UTC and 2026-12-13 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T15-19-23-08211Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T16-19-35-960116Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 14:15:58 | [gapflow.gapflow-analyzer-python](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-python) | GapFlow Analyzer (Python) | 0.1.0 | Zero-LLM, 100% offline AS-IS Python Menu, Business Concepts, Pipeline/DAG & Rev… |
-| 2026-12-13 14:21:09 | [murpiano.codex-claude-ui](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) | Codex Claude UI | 0.2.3 | Keep Codex chats in editor tabs. Search and organize sessions, attach files, an… |
-| 2026-12-13 14:30:42 | [testingops.testingops-vscode](https://marketplace.visualstudio.com/items?itemName=testingops.testingops-vscode) | TestingOps | 0.2.0 | Find the TestingOps tests a local change reaches, run them against that change,… |
-| 2026-12-13 14:32:26 | [avalon-initiative.pyn](https://marketplace.visualstudio.com/items?itemName=avalon-initiative.pyn) | PYN | 0.1.1 | Version control for code and art: merge what can be merged, lock what shouldn't… |
-| 2026-12-13 15:02:30 | [asnlab.asndt-asn1](https://marketplace.visualstudio.com/items?itemName=asnlab.asndt-asn1) | ASN.1 (asndt) | 3.14.159 | ASN.1 (X.680–X.683) for VS Code: highlighting, diagnostics, outline, go to defi… |
-| 2026-12-13 15:03:14 | [an-dr.commits](https://marketplace.visualstudio.com/items?itemName=an-dr.commits) | Commits – Git Graph | 4.0.0 | A Git graph with visual history, branch actions, and devcontainer support. |
-| 2026-12-13 15:07:42 | [ArifBalik.dtective](https://marketplace.visualstudio.com/items?itemName=ArifBalik.dtective) | dtective | 0.2.2 | Zephyr devicetree problems, hovers and inlay hints from the last build |
+| 2026-12-13 15:19:59 | [VnELabs.gpoc](https://marketplace.visualstudio.com/items?itemName=VnELabs.gpoc) | GPOC - Good Part Of Cursor | 0.4.0 | Cursor-style review for Claude Code: see what Claude changed, with removed line… |
+| 2026-12-13 15:26:21 | [BarryTang.vibecanvas](https://marketplace.visualstudio.com/items?itemName=BarryTang.vibecanvas) | VibeCanvas | 0.1.0 | A live block diagram of the system your coding agent is building. Map an existi… |
+| 2026-12-13 15:30:16 | [dvrg.openai-gateway-chat](https://marketplace.visualstudio.com/items?itemName=dvrg.openai-gateway-chat) | AI Gateway Chat (OpenAI-Compatible) | 0.8.1 | Private OpenAI-compatible AI gateway chat sidebar and code actions for Antigrav… |
+| 2026-12-13 15:38:18 | [c4visual.c4visual-vscode](https://marketplace.visualstudio.com/items?itemName=c4visual.c4visual-vscode) | C4visual | 0.4.1 | Language support for .c4v files: highlighting, a language server and a preview… |
+| 2026-12-13 15:42:17 | [PaddeSoftware.aem-jcr-sync](https://marketplace.visualstudio.com/items?itemName=PaddeSoftware.aem-jcr-sync) | AEM JCR Sync | 1.0.1 | Fast bidirectional file, folder, and JCR node synchronization between VS Code a… |
+| 2026-12-13 15:49:22 | [marcpst.deepseek-pricing-monitor](https://marketplace.visualstudio.com/items?itemName=marcpst.deepseek-pricing-monitor) | DeepSeek Pricing Monitor | 1.0.0 | Shows the current DeepSeek API pricing period (PEAK or OFF-PEAK) in the VS Code… |
+| 2026-12-13 15:57:08 | [mcarvin8.sf-flow-coverage-vscode](https://marketplace.visualstudio.com/items?itemName=mcarvin8.sf-flow-coverage-vscode) | SF Flow Coverage | 0.1.0 | See which Salesforce Flows each Apex test method runs, right above the test, an… |
+| 2026-12-13 16:09:04 | [mklkn.gpt-statusbar](https://marketplace.visualstudio.com/items?itemName=mklkn.gpt-statusbar) | GPT limits in status bar | 1.4.0 | ChatGPT and Codex usage limits in the VS Code status bar: 5-hour and weekly win… |
 
 ## Data source
 
