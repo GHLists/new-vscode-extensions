@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 02:19 UTC
+## Latest list — 2026-12-13 03:20 UTC
 
-New extensions published between 2026-12-13 00:19 UTC and 2026-12-13 02:19 UTC.
+New extensions published between 2026-12-13 01:20 UTC and 2026-12-13 03:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T02-19-15-643366Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T03-20-44-785557Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 01:33:35 | [pink-slime.pink-slime](https://marketplace.visualstudio.com/items?itemName=pink-slime.pink-slime) | Pink Slime Theme | 3.2.1 | A port of my Atom theme |
-| 2026-12-13 01:39:44 | [OliverKucharzewski.braniac](https://marketplace.visualstudio.com/items?itemName=OliverKucharzewski.braniac) | Braniac | 0.0.1 | Braniac turns Claude Code's changes into guided tours in your editor or a brows… |
-| 2026-12-13 01:41:36 | [slatelang.slate-editor](https://marketplace.visualstudio.com/items?itemName=slatelang.slate-editor) | Slate Language | 0.1.1 | Syntax highlighting, snippets and run/test commands for the slate language (.sl… |
-| 2026-12-13 01:43:16 | [onegayi.vsidian-block-renderers](https://marketplace.visualstudio.com/items?itemName=onegayi.vsidian-block-renderers) | Vsidian Block Renderers | 0.1.0 | Render WaveDrom (timing, register, and logic diagrams) and TikZ diagrams in Vsi… |
-| 2026-12-13 02:10:17 | [loomoya.loomoya-vscode](https://marketplace.visualstudio.com/items?itemName=loomoya.loomoya-vscode) | Loomoya 方法论护栏 | 0.2.2 | 把 Loomoya 的方法论护栏接进 VS Code：打开文件即诊断，命令面板可摄取 / 评审 / 执行。 |
+| 2026-12-13 02:31:12 | [Bismxrckz.silver-y2k-product-icons](https://marketplace.visualstudio.com/items?itemName=Bismxrckz.silver-y2k-product-icons) | Silver Y2K Product Icons | 0.6.0 | Product icons in a Y2K tribal blade style, including autocomplete symbol icons. |
+| 2026-12-13 02:34:54 | [accessfy.accessfy-accessibility](https://marketplace.visualstudio.com/items?itemName=accessfy.accessfy-accessibility) | accessfy.ai for VS Code | 0.2.1 | Finds accessibility problems in HTML, JSX/TSX, Vue, Svelte and Astro files and… |
+| 2026-12-13 02:37:14 | [cr1315.theme-playground](https://marketplace.visualstudio.com/items?itemName=cr1315.theme-playground) | Material Playground | 35.0.3 | Material Theme for VS Code, a fork of the Apache-2.0 licensed Material Theme |
 
 ## Data source
 
