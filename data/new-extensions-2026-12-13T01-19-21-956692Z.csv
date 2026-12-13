@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T00:50:04.727Z,miyabitones.lucivo-canary,miyabitones,Lucivo Markdown Presenter Canary,1.4.261213409,"[Canary verification build — do not enable with the official extension] Preview Markdown, Mermaid and PlantUML in Lucivo's exhibition-grade layouts, right inside VS Code."
+2026-12-13T00:57:51.197Z,miyabitones.kumie-canary,miyabitones,Kumie Canary,0.3.261213414,[Canary] Verification build. Use stable Kumie for daily work and do not enable both at the same time. Git worktree orchestrator for humans and AI agents (VS Code extension and Node.js CLI)

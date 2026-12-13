@@ -12,19 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 00:19 UTC
+## Latest list — 2026-12-13 01:19 UTC
 
-New extensions published between 2026-12-12 22:19 UTC and 2026-12-13 00:19 UTC.
+New extensions published between 2026-12-12 23:19 UTC and 2026-12-13 01:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T00-19-19-026675Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T01-19-21-956692Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-12 23:16:21 | [own-themes.own-clock](https://marketplace.visualstudio.com/items?itemName=own-themes.own-clock) | Own Clock | 0.2.0 | Date and time in the status bar, with Intl based formats, 12 or 24 hours and a… |
-| 2026-12-12 23:29:59 | [jannatsamadov.codestick](https://marketplace.visualstudio.com/items?itemName=jannatsamadov.codestick) | CodeStick | 0.5.0 | Drive Claude Code (and the whole desktop) with a game controller. |
-| 2026-12-12 23:37:14 | [Joinside.texpod](https://marketplace.visualstudio.com/items?itemName=Joinside.texpod) | TeX Pod – LaTeX mit Podman | 0.1.1 | Baut LaTeX-Projekte in einem Podman- oder Docker-Container (TeX Live), ohne lok… |
-| 2026-12-12 23:46:58 | [majid-ali-watto.git-accounts-manager](https://marketplace.visualstudio.com/items?itemName=majid-ali-watto.git-accounts-manager) | Git Accounts Manager | 0.1.0 | Manage multiple Git accounts (GitHub, GitLab, Bitbucket, Azure DevOps, self-hos… |
-| 2026-12-12 23:49:58 | [Chengfei-He.nb-scratch](https://marketplace.visualstudio.com/items?itemName=Chengfei-He.nb-scratch) | NB Scratch Console | 0.1.0 | Run selected code from a Jupyter notebook in the notebook's own kernel, with ou… |
+| 2026-12-13 00:50:04 | [miyabitones.lucivo-canary](https://marketplace.visualstudio.com/items?itemName=miyabitones.lucivo-canary) | Lucivo Markdown Presenter Canary | 1.4.261213409 | [Canary verification build — do not enable with the official extension] Preview… |
+| 2026-12-13 00:57:51 | [miyabitones.kumie-canary](https://marketplace.visualstudio.com/items?itemName=miyabitones.kumie-canary) | Kumie Canary | 0.3.261213414 | [Canary] Verification build. Use stable Kumie for daily work and do not enable… |
 
 ## Data source
 
