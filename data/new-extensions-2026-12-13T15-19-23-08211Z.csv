@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T14:15:58.16Z,gapflow.gapflow-analyzer-python,gapflow,GapFlow Analyzer (Python),0.1.0,"Zero-LLM, 100% offline AS-IS Python Menu, Business Concepts, Pipeline/DAG & Reverse File-by-File Analyzer for VS Code and CLI: maps Django/FastAPI/Flask/GraphQL/gRPC/Serverless, ORM/SQL/DW, Celery/Airflow/Batch, Jinja2/HTMX/Admin/Streamlit/Dash/PyQt, Pandas/ML/LLM & Jupyter Notebooks (.ipynb) to E2E"
+2026-12-13T14:21:09.837Z,murpiano.codex-claude-ui,murpiano,Codex Claude UI,0.2.3,"Keep Codex chats in editor tabs. Search and organize sessions, attach files, and switch between English and Russian."
+2026-12-13T14:30:42.333Z,testingops.testingops-vscode,testingops,TestingOps,0.2.0,"Find the TestingOps tests a local change reaches, run them against that change, watch the run live, review code-change proposals and give your editor's agent the TestingOps MCP tools. Works in VS Code, VSCodium, Cursor, Windsurf, Trae and Kiro."
+2026-12-13T14:32:26.75Z,avalon-initiative.pyn,avalon-initiative,PYN,0.1.1,"Version control for code and art: merge what can be merged, lock what shouldn't be. Source control, file locks and history for PYN."
+2026-12-13T15:02:30.94Z,asnlab.asndt-asn1,asnlab,ASN.1 (asndt),3.14.159,"ASN.1 (X.680–X.683) for VS Code: highlighting, diagnostics, outline, go to definition, hover, find references and rename through the asndt language server, and compiling projects with asndt."
+2026-12-13T15:03:14.12Z,an-dr.commits,an-dr,Commits – Git Graph,4.0.0,"A Git graph with visual history, branch actions, and devcontainer support."
+2026-12-13T15:07:42.867Z,ArifBalik.dtective,ArifBalik,dtective,0.2.2,"Zephyr devicetree problems, hovers and inlay hints from the last build"

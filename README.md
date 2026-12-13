@@ -12,19 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 14:19 UTC
+## Latest list — 2026-12-13 15:19 UTC
 
-New extensions published between 2026-12-13 12:19 UTC and 2026-12-13 14:19 UTC.
+New extensions published between 2026-12-13 13:19 UTC and 2026-12-13 15:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T14-19-06-293869Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T15-19-23-08211Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 13:17:14 | [aashish-lang.ash-language](https://marketplace.visualstudio.com/items?itemName=aashish-lang.ash-language) | ACE — Aashish Coding Environment | 1.0.0 | Official ACE programming language support for VS Code with syntax highlighting,… |
-| 2026-12-13 13:26:36 | [WDX.vhdl-smart-diff](https://marketplace.visualstudio.com/items?itemName=WDX.vhdl-smart-diff) | VHDL Smart Diff | 0.4.72 | 专为 VHDL 打造的代码对比：过滤排版干扰、精准高亮变化、双栏同步对齐，支持右侧编辑、查找替换与原生撤销。 |
-| 2026-12-13 13:27:32 | [peer4u.peer4u-camino](https://marketplace.visualstudio.com/items?itemName=peer4u.peer4u-camino) | Peer4U: the Path in VS Code | 0.1.0 | Work on the code stops of your Peer4U Path in VS Code: their tests, norminette,… |
-| 2026-12-13 13:47:27 | [Johnnyease.agent-auto-continue](https://marketplace.visualstudio.com/items?itemName=Johnnyease.agent-auto-continue) | Agent Auto Continue | 0.3.1 | Waits out Claude Code, Codex, and third-party LLM usage limits and automaticall… |
-| 2026-12-13 14:15:25 | [gapflow.gapflow-analyzer-java](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-java) | GapFlow Analyzer (Java) | 0.1.0 | Zero-LLM, 100% offline AS-IS Java Menu, Business Concepts & Reverse File-by-Fil… |
+| 2026-12-13 14:15:58 | [gapflow.gapflow-analyzer-python](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-python) | GapFlow Analyzer (Python) | 0.1.0 | Zero-LLM, 100% offline AS-IS Python Menu, Business Concepts, Pipeline/DAG & Rev… |
+| 2026-12-13 14:21:09 | [murpiano.codex-claude-ui](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) | Codex Claude UI | 0.2.3 | Keep Codex chats in editor tabs. Search and organize sessions, attach files, an… |
+| 2026-12-13 14:30:42 | [testingops.testingops-vscode](https://marketplace.visualstudio.com/items?itemName=testingops.testingops-vscode) | TestingOps | 0.2.0 | Find the TestingOps tests a local change reaches, run them against that change,… |
+| 2026-12-13 14:32:26 | [avalon-initiative.pyn](https://marketplace.visualstudio.com/items?itemName=avalon-initiative.pyn) | PYN | 0.1.1 | Version control for code and art: merge what can be merged, lock what shouldn't… |
+| 2026-12-13 15:02:30 | [asnlab.asndt-asn1](https://marketplace.visualstudio.com/items?itemName=asnlab.asndt-asn1) | ASN.1 (asndt) | 3.14.159 | ASN.1 (X.680–X.683) for VS Code: highlighting, diagnostics, outline, go to defi… |
+| 2026-12-13 15:03:14 | [an-dr.commits](https://marketplace.visualstudio.com/items?itemName=an-dr.commits) | Commits – Git Graph | 4.0.0 | A Git graph with visual history, branch actions, and devcontainer support. |
+| 2026-12-13 15:07:42 | [ArifBalik.dtective](https://marketplace.visualstudio.com/items?itemName=ArifBalik.dtective) | dtective | 0.2.2 | Zephyr devicetree problems, hovers and inlay hints from the last build |
 
 ## Data source
 
