@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T04:14:57.4Z,littleboy.codeglass,littleboy,"CodeGlass: Codebase Map, Call Graph & Code Flow Diagrams",0.5.0,"Understand any TypeScript or JavaScript codebase fast: an interactive codebase map, call graphs and step-by-step code flow diagrams, every box linked to code. NestJS-aware, monorepo-ready. AI explanations with Claude, Copilot, Ollama or fully offline."
+2026-12-13T04:21:39.873Z,RahulChaube.blyx-fd-amsgrad-step,RahulChaube,Blyx Amsgrad Step (Flightdeck),0.2.0,Track the maximum uncorrected second moment for AMSGrad and apply the bias-corrected step.
+2026-12-13T04:21:41.653Z,RahulChaube.blyx-fd-brier-fit,RahulChaube,Blyx Brier Fit (Flightdeck),0.2.0,Score binary probability calibration from logits with the Brier loss and its chain-rule gradient.
+2026-12-13T04:21:44.2Z,RahulChaube.blyx-fd-cauchy-fit,RahulChaube,Blyx Cauchy Fit (Flightdeck),0.2.0,Downweight large regression residuals using a unit-scale Cauchy objective.
+2026-12-13T04:21:47.26Z,RahulChaube.blyx-fd-centralize-grad,RahulChaube,Blyx Centralize Grad (Flightdeck),0.2.0,Subtract each filter row’s mean gradient and measure its remaining RMS magnitude.
+2026-12-13T04:22:00.823Z,RahulChaube.blyx-fd-clip-row-grad,RahulChaube,Blyx Clip Row Grad (Flightdeck),0.2.0,Clip each gradient row to a supplied positive L2 bound. Repeat the same bound across features in a row.
+2026-12-13T04:22:02.747Z,RahulChaube.blyx-fd-cosine-fit,RahulChaube,Blyx Cosine Fit (Flightdeck),0.2.0,Train an embedding direction against a target row. A squared-norm epsilon stabilizes empty signal.
+2026-12-13T04:23:56.483Z,webin-studio.webin-agent-rules-guard,webin-studio,"AgentRules Guard — AGENTS.md, CLAUDE.md & .cursorrules Security",1.0.0,"100% local static security linter & token budget FinOps guard for AGENTS.md, CLAUDE.md, SKILL.md, GEMINI.md, .cursorrules & Copilot instructions. Blocks Trojan Source BiDi backdoors, prompt injection, secret leaks & context bloat."
+2026-12-13T04:25:47.87Z,ShreyRadadia.agj-compiler,ShreyRadadia,AGJ Compiler,1.0.0,"Syntax colours, snippets and Build button for AGJ-Compiler (.agjc) files."
