@@ -12,24 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 07:19 UTC
+## Latest list — 2026-12-13 08:20 UTC
 
-New extensions published between 2026-12-13 05:19 UTC and 2026-12-13 07:19 UTC.
+New extensions published between 2026-12-13 06:20 UTC and 2026-12-13 08:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T07-19-35-904464Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T08-20-51-253151Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 06:16:59 | [ahmedhussein22.islamic-adhkar](https://marketplace.visualstudio.com/items?itemName=ahmedhussein22.islamic-adhkar) | Islamic Adhkar | 0.2.2 | Sunnah remembrances with Arabic context and sources. |
-| 2026-12-13 06:33:08 | [BnayaEshet.herd](https://marketplace.visualstudio.com/items?itemName=BnayaEshet.herd) | Herd | 1.0.1 | See every Claude Code agent across your repositories, know at once when one nee… |
-| 2026-12-13 06:39:46 | [ipiilolz.opencode-for-vscode-gui](https://marketplace.visualstudio.com/items?itemName=ipiilolz.opencode-for-vscode-gui) | OpenCode for VSCode GUI | 1.0.0 | OpenCode chat interface for VSCode, powered by your local opencode server. |
-| 2026-12-13 06:40:49 | [footholdindex.safe-pickle-viewer](https://marketplace.visualstudio.com/items?itemName=footholdindex.safe-pickle-viewer) | Safe Pickle Viewer: PKL files, no Python | 0.1.0 | Open Python pickle (.pkl, .pickle) files as a readable tree, with NumPy arrays… |
-| 2026-12-13 06:43:25 | [footholdindex.readonly-spreadsheet-viewer](https://marketplace.visualstudio.com/items?itemName=footholdindex.readonly-spreadsheet-viewer) | Spreadsheet Viewer: Excel XLSX, XLS, OD… | 0.1.0 | Open Excel (.xlsx, .xls, .xlsm, .xlsb), OpenDocument (.ods), CSV and TSV files… |
-| 2026-12-13 06:45:52 | [levelupit.containerlab-vnc](https://marketplace.visualstudio.com/items?itemName=levelupit.containerlab-vnc) | Containerlab VNC | 0.1.0 | Open the screen of a containerlab node over VNC in an editor tab, from Access >… |
-| 2026-12-13 06:55:02 | [bailey3039.invoicesheet-lite](https://marketplace.visualstudio.com/items?itemName=bailey3039.invoicesheet-lite) | InvoiceSheet Lite | 0.1.1 | Check invoice lines in the editor: remove duplicate rows and verify the total o… |
-| 2026-12-13 07:03:32 | [nagakaravadi.repoproof](https://marketplace.visualstudio.com/items?itemName=nagakaravadi.repoproof) | RepoProof — Migrate with proof | 0.3.2 | Select code, say the change in plain words — RepoProof classifies intent, reads… |
-| 2026-12-13 07:04:07 | [One290.tideglass-dark](https://marketplace.visualstudio.com/items?itemName=One290.tideglass-dark) | Tideglass Dark | 0.1.1 | A cool, expressive dark theme inspired by Tideglass Dark for JetBrains IDEs. |
-| 2026-12-13 07:06:45 | [mirscript-tools.mirsedit](https://marketplace.visualstudio.com/items?itemName=mirscript-tools.mirsedit) | Mirs传奇脚本助手 | 1.1.51 | Mirs23｜一款为传奇脚本量身打造的多引擎传奇脚本编辑器，支持 996 / GEE / GOM / V8。 |
+| 2026-12-13 07:18:35 | [bailey3039.csv-cleaner-lite](https://marketplace.visualstudio.com/items?itemName=bailey3039.csv-cleaner-lite) | CSV Cleaner Lite | 0.1.1 | Clean CSV files in the editor: remove duplicate rows, drop empty rows, trim cel… |
+| 2026-12-13 07:41:07 | [inklet-local.inklet-vscode](https://marketplace.visualstudio.com/items?itemName=inklet-local.inklet-vscode) | Inklet 墨点 | 0.1.15 | 在 VS Code 中可视编辑 Markdown，支持大文档按需表格与紧凑工具条、代码块行号/Diff/美化、提示块与任务列表、公式、Mermaid、结构域正… |
+| 2026-12-13 07:49:19 | [ByteCompilier.bytec-language-support](https://marketplace.visualstudio.com/items?itemName=ByteCompilier.bytec-language-support) | ByteC Language Tools | 0.0.1 | Syntax highlighting and language support for ByteC programming language. |
+| 2026-12-13 08:03:03 | [miaodui.evaldiff-workbench](https://marketplace.visualstudio.com/items?itemName=miaodui.evaldiff-workbench) | EvalDiff — JSONL, Promptfoo & LLM Eval… | 0.5.0 | 100% local, strictly read-only streaming JSONL diff & regression workbench for… |
+| 2026-12-13 08:12:58 | [admesh.gonk](https://marketplace.visualstudio.com/items?itemName=admesh.gonk) | Gonk by AdMesh | 0.1.0 | Optional sponsored cards. Linking and automatic requests send device, offer and… |
 
 ## Data source
 

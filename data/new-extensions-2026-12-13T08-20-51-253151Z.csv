@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T07:18:35.597Z,bailey3039.csv-cleaner-lite,bailey3039,CSV Cleaner Lite,0.1.1,"Clean CSV files in the editor: remove duplicate rows, drop empty rows, trim cell whitespace. Free lite cleans up to 50 data rows."
+2026-12-13T07:41:07.697Z,inklet-local.inklet-vscode,inklet-local,Inklet 墨点,0.1.15,在 VS Code 中可视编辑 Markdown，支持大文档按需表格与紧凑工具条、代码块行号/Diff/美化、提示块与任务列表、公式、Mermaid、结构域正则查找替换、智能粘贴与中英排版美化。
+2026-12-13T07:49:19.837Z,ByteCompilier.bytec-language-support,ByteCompilier,ByteC Language Tools,0.0.1,Syntax highlighting and language support for ByteC programming language.
+2026-12-13T08:03:03.277Z,miaodui.evaldiff-workbench,miaodui,"EvalDiff — JSONL, Promptfoo & LLM Eval Diff",0.5.0,"100% local, strictly read-only streaming JSONL diff & regression workbench for LLM evals. Works natively in Cursor, Windsurf, Kiro, Trae, Antigravity, VSCodium & VS Code. Spot score regressions, latency/token deltas, and run CI gates without OOM crashes."
+2026-12-13T08:12:58.943Z,admesh.gonk,admesh,Gonk by AdMesh,0.1.0,"Optional sponsored cards. Linking and automatic requests send device, offer and view IDs to AdMesh (US, AWS and Supabase). We keep account-linked logs as needed for rewards, security and law."
