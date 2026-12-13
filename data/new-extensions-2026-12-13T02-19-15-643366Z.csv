@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T01:33:35.58Z,pink-slime.pink-slime,pink-slime,Pink Slime Theme,3.2.1,A port of my Atom theme
+2026-12-13T01:39:44.847Z,OliverKucharzewski.braniac,OliverKucharzewski,Braniac,0.0.1,"Braniac turns Claude Code's changes into guided tours in your editor or a browser sidebar, explaining what changed, the techniques behind it, and what is worth learning."
+2026-12-13T01:41:36.137Z,slatelang.slate-editor,slatelang,Slate Language,0.1.1,"Syntax highlighting, snippets and run/test commands for the slate language (.sl and .slx)"
+2026-12-13T01:43:16.11Z,onegayi.vsidian-block-renderers,onegayi,Vsidian Block Renderers,0.1.0,"Render WaveDrom (timing, register, and logic diagrams) and TikZ diagrams in Vsidian Markdown notes, using an offline portable engine or system LaTeX."
+2026-12-13T02:10:17.927Z,loomoya.loomoya-vscode,loomoya,Loomoya 方法论护栏,0.2.2,把 Loomoya 的方法论护栏接进 VS Code：打开文件即诊断，命令面板可摄取 / 评审 / 执行。

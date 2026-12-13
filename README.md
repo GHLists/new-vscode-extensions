@@ -12,16 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 01:19 UTC
+## Latest list — 2026-12-13 02:19 UTC
 
-New extensions published between 2026-12-12 23:19 UTC and 2026-12-13 01:19 UTC.
+New extensions published between 2026-12-13 00:19 UTC and 2026-12-13 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T01-19-21-956692Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T02-19-15-643366Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 00:50:04 | [miyabitones.lucivo-canary](https://marketplace.visualstudio.com/items?itemName=miyabitones.lucivo-canary) | Lucivo Markdown Presenter Canary | 1.4.261213409 | [Canary verification build — do not enable with the official extension] Preview… |
-| 2026-12-13 00:57:51 | [miyabitones.kumie-canary](https://marketplace.visualstudio.com/items?itemName=miyabitones.kumie-canary) | Kumie Canary | 0.3.261213414 | [Canary] Verification build. Use stable Kumie for daily work and do not enable… |
+| 2026-12-13 01:33:35 | [pink-slime.pink-slime](https://marketplace.visualstudio.com/items?itemName=pink-slime.pink-slime) | Pink Slime Theme | 3.2.1 | A port of my Atom theme |
+| 2026-12-13 01:39:44 | [OliverKucharzewski.braniac](https://marketplace.visualstudio.com/items?itemName=OliverKucharzewski.braniac) | Braniac | 0.0.1 | Braniac turns Claude Code's changes into guided tours in your editor or a brows… |
+| 2026-12-13 01:41:36 | [slatelang.slate-editor](https://marketplace.visualstudio.com/items?itemName=slatelang.slate-editor) | Slate Language | 0.1.1 | Syntax highlighting, snippets and run/test commands for the slate language (.sl… |
+| 2026-12-13 01:43:16 | [onegayi.vsidian-block-renderers](https://marketplace.visualstudio.com/items?itemName=onegayi.vsidian-block-renderers) | Vsidian Block Renderers | 0.1.0 | Render WaveDrom (timing, register, and logic diagrams) and TikZ diagrams in Vsi… |
+| 2026-12-13 02:10:17 | [loomoya.loomoya-vscode](https://marketplace.visualstudio.com/items?itemName=loomoya.loomoya-vscode) | Loomoya 方法论护栏 | 0.2.2 | 把 Loomoya 的方法论护栏接进 VS Code：打开文件即诊断，命令面板可摄取 / 评审 / 执行。 |
 
 ## Data source
 
