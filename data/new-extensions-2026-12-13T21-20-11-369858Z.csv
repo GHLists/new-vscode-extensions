@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T20:18:57.603Z,gridpin.gridpin-geocoder,gridpin,GridPin Offline Geocoder,0.1.0,"Geocode selected addresses and CSV address columns on your own machine: one downloadable file per country, no API key, addresses are not sent anywhere."
+2026-12-13T20:21:10.96Z,PRYSKY-Studio.ai-multi-chat-es,PRYSKY-Studio,"Claude, Codex & Copilot Chat Multiagente",1.1.17,"Sala compartida en VS Code para Claude Code, GitHub Copilot, Codex, Gemini y Ollama: memoria común y revisión cruzada."
+2026-12-13T20:24:46Z,alex88.war3restool,alex88,War3ResTool,0.8.1,"Preview, compare and edit Warcraft III MDX/MDL models, inspect animations and sound events, convert BLP textures and browse MPQ maps."
+2026-12-13T20:31:08.227Z,aks-lang.aks-lang,aks-lang,AKS Compiler & Security,1.2.8,"Official AKS language support: syntax highlighting, native LSP intelligence, DAP debugger, secret-taint security checks, and sandbox execution."
+2026-12-13T20:37:12.357Z,Mezw.xmas-companion,Mezw,Xmas Companion,0.0.1,A festive VS Code theme and animated Christmas tree that reacts to your diagnostics.
+2026-12-13T21:00:50Z,emanueljfm.opencode-visual,emanueljfm,OpenCode Visual,0.1.0,Integrate OpenCode into VS Code with a dedicated AI coding chat sidebar and local CLI integration.
+2026-12-13T21:05:47.13Z,sup3rgiu.native-patch-viewer,sup3rgiu,Native Patch Viewer,1.0.0,"Review .diff and .patch files in VS Code's native Diff and Multi Diff Editors, with optional workspace context."
+2026-12-13T21:08:38.137Z,Parse.radon-language,Parse,Radon,1.0.0,
+2026-12-13T21:11:03.8Z,siiron.turbo-pilot,siiron,Turbo Pilot,0.1.0,"Visual UI for Turborepo monorepos, inspired by NX Console: run tasks with a flag form, upgrade with codemods, generate code, explore package & task graphs, inspect cache and run summaries."
