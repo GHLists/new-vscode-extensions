@@ -12,23 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 09:21 UTC
+## Latest list — 2026-12-13 10:21 UTC
 
-New extensions published between 2026-12-13 07:21 UTC and 2026-12-13 09:21 UTC.
+New extensions published between 2026-12-13 08:21 UTC and 2026-12-13 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-13T09-21-06-703949Z.csv)
+[Full CSV](data/new-extensions-2026-12-13T10-21-46-099098Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-13 08:14:18 | [DonkeyFish.play-touhou-in-vscode](https://marketplace.visualstudio.com/items?itemName=DonkeyFish.play-touhou-in-vscode) | play-touhou-in-vscode | 1.0.0 | 基于eagler-touhou,在vscode中部分游玩TOUHOU系列游戏(的网页移植版) |
-| 2026-12-13 08:15:27 | [PRYSKY-Studio.ai-agent-remote-control-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-agent-remote-control-ja) | Claude, Codex & Copilot スマホ遠隔操作 | 2.0.23 | VS CodeのClaude Code、Copilot、Codex、Gemini（Cursor・Antigravity連携可）をスマホから遠隔承認・音声指示。… |
-| 2026-12-13 08:22:10 | [PRYSKY-Studio.gemini-voice-mic-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.gemini-voice-mic-ja) | Claude, Codex & Copilot 音声入力 | 1.2.10 | VS CodeのClaude Code、GitHub Copilot、Codex、Gemini向け高速AI音声入力：日英混在のcamelCase識別子やファイ… |
-| 2026-12-13 08:27:54 | [PRYSKY-Studio.token-limits-monitor-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.token-limits-monitor-ja) | Claude, Codex & Copilot 使用量・上限管理 | 1.1.22 | VS CodeでClaude Code、GitHub Copilot、Codex、Gemini（Cursor・Antigravity連携）の5時間制限残り時間… |
-| 2026-12-13 08:28:19 | [Jonas4236.arraiwa](https://marketplace.visualstudio.com/items?itemName=Jonas4236.arraiwa) | ArRaiWa – API Tester | 0.1.2 | A simple local API tester right inside VS Code: requests, history, saved reques… |
-| 2026-12-13 08:33:41 | [PRYSKY-Studio.ai-multi-chat-ja](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.ai-multi-chat-ja) | Claude, Codex & Copilot マルチエージェント | 1.1.17 | VS Codeの同一ルームにClaude Code、GitHub Copilot、Codex、Gemini、ローカルOllamaを統合：共有メモリ、5時間制限… |
-| 2026-12-13 08:37:33 | [tonytamwk.superj](https://marketplace.visualstudio.com/items?itemName=tonytamwk.superj) | SuperJ | 1.0.1 | Language support for SuperJ, a stripped-down Java dialect that compiles to nati… |
-| 2026-12-13 08:41:48 | [piyushsarkar.vision-theme](https://marketplace.visualstudio.com/items?itemName=piyushsarkar.vision-theme) | Vision Theme | 0.1.0 | Themes for VS Code designed for visual comfort. |
-| 2026-12-13 09:10:41 | [rskworld.devkit-developer-toolbox](https://marketplace.visualstudio.com/items?itemName=rskworld.devkit-developer-toolbox) | DevKit ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ Developer Too… | 1.0.0 | A free, offline-first developer toolbox by RSK World: JSON, Base64, UUID, regex… |
+| 2026-12-13 09:18:34 | [otaqq.vscode-container-bridge](https://marketplace.visualstudio.com/items?itemName=otaqq.vscode-container-bridge) | Container Bridge | 0.4.0 | Run tests, linters and language servers inside any number of containers (Docker… |
+| 2026-12-13 09:24:28 | [PetruReaboi.vps-pilot](https://marketplace.visualstudio.com/items?itemName=PetruReaboi.vps-pilot) | VPS Pilot | 0.1.0 | Plan, approve and deploy Docker Compose services on your own servers over SSH —… |
+| 2026-12-13 09:25:08 | [7Abdoman7.cliq-lang](https://marketplace.visualstudio.com/items?itemName=7Abdoman7.cliq-lang) | CLIQ | 0.4.0 | CLIQ quantum circuit language (.cliq): syntax highlighting, snippets, diagnosti… |
+| 2026-12-13 09:27:00 | [rskworld.liveme](https://marketplace.visualstudio.com/items?itemName=rskworld.liveme) | LiveMe - Live Development Server | 0.1.2 | Preview HTML, CSS and JavaScript locally in VS Code with a lightweight live dev… |
+| 2026-12-13 09:27:32 | [pokemanion.pokemanion](https://marketplace.visualstudio.com/items?itemName=pokemanion.pokemanion) | Pokemanion | 0.1.0 | Your Pokémon lives beside your coding agent: Claude Code, Codex, Cursor, Gemini… |
+| 2026-12-13 09:31:33 | [Longlan.codex-chime](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime) | Codex Chime · 叮咚 | 1.1.0 | Hear when Codex finishes or needs a reply. Track tasks across VS Code windows w… |
+| 2026-12-13 09:47:07 | [Kria-Labs.krialang](https://marketplace.visualstudio.com/items?itemName=Kria-Labs.krialang) | Kria Programming Language by Kria-Labs | 1.5.0 | Professional IDE features for Kria: syntax highlighting, diagnostics, formattin… |
+| 2026-12-13 09:51:00 | [Doer.mochi-md](https://marketplace.visualstudio.com/items?itemName=Doer.mochi-md) | Mochi Markdown | 1.0.0 | Markdown 阅读器与编辑器：纸面排版、九种主题、TeX 公式、Mermaid 图表、侧边源码对照、大纲与阅读位置记忆，可导出 PDF/图片/HTML。A… |
+| 2026-12-13 09:54:08 | [GitPersona.gitpersona](https://marketplace.visualstudio.com/items?itemName=GitPersona.gitpersona) | GitPersona | 0.2.0 | See and switch the Git identity of every repository you open — never commit wit… |
+| 2026-12-13 09:57:02 | [seudoe.seudocp](https://marketplace.visualstudio.com/items?itemName=seudoe.seudocp) | Competitive Programming Seudoe | 0.1.0 | Browse Codeforces (tags, ratings, contests, CP-31) and CSES problems, read stat… |
+| 2026-12-13 10:00:50 | [KrishnaAgarwal.ideconnect](https://marketplace.visualstudio.com/items?itemName=KrishnaAgarwal.ideconnect) | IDEConnect | 1.1.0 | IDEConnect for VS Code: connect Claude, ChatGPT, Gemini, and other MCP clients… |
+| 2026-12-13 10:05:11 | [abeshahsan.vs-leet](https://marketplace.visualstudio.com/items?itemName=abeshahsan.vs-leet) | VS-Leet - LeetCode Integration | 1.2.0 | Complete LeetCode integration for VS Code - Browse, solve, test, and submit cod… |
+| 2026-12-13 10:07:15 | [OpenPhysics.openphysics](https://marketplace.visualstudio.com/items?itemName=OpenPhysics.openphysics) | OpenPhysics | 1.0.0 | A research environment for theoretical physics where you and LLM agents work on… |
 
 ## Data source
 
