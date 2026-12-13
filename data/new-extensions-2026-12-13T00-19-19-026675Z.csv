@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-12T23:16:21.307Z,own-themes.own-clock,own-themes,Own Clock,0.2.0,"Date and time in the status bar, with Intl based formats, 12 or 24 hours and a custom color."
+2026-12-12T23:29:59.44Z,jannatsamadov.codestick,jannatsamadov,CodeStick,0.5.0,Drive Claude Code (and the whole desktop) with a game controller.
+2026-12-12T23:37:14.403Z,Joinside.texpod,Joinside,TeX Pod – LaTeX mit Podman,0.1.1,"Baut LaTeX-Projekte in einem Podman- oder Docker-Container (TeX Live), ohne lokale TeX-Installation, und zeigt das PDF live neben dem Editor, mit SyncTeX, Fehlern im Problems-Panel, Gliederung, Wortzahl und Symbol-Suche."
+2026-12-12T23:46:58.503Z,majid-ali-watto.git-accounts-manager,majid-ali-watto,Git Accounts Manager,0.1.0,"Manage multiple Git accounts (GitHub, GitLab, Bitbucket, Azure DevOps, self-hosted) and never push as the wrong one: see which account each repo pushes and commits as, and fix the SSH host, commit identity and gh login in one click."
+2026-12-12T23:49:58.38Z,Chengfei-He.nb-scratch,Chengfei-He,NB Scratch Console,0.1.0,"Run selected code from a Jupyter notebook in the notebook's own kernel, with output in a side scratch console — nothing is written into the notebook."
