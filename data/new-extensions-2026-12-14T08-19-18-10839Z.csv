@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T07:14:25.383Z,jcfurey.branchwise,jcfurey,Branchwise,0.20.2,"Visual Git history with branch actions, repository workflows, and devcontainer support."
+2026-12-14T07:17:29.07Z,KrishnaAgarwal.AGY2API,KrishnaAgarwal,AGY2API,1.2.0,Manage and control the AG2API (Antigravity2API) local OpenAI/Claude/Gemini proxy server directly inside VS Code.
+2026-12-14T07:20:08.103Z,cerebrixos.expert-desk-mcp,cerebrixos,CerebrixOS Expert Desk MCP,1.0.0,"Assess business processes, identify gaps and request expert research or reports."
+2026-12-14T07:20:25.187Z,cerebrixos.forward-deployed-mcp,cerebrixos,Forward Deployed MCP,1.0.0,"Scope a consulting engagement and request strategy decks, financial models or research with per-job approval."
+2026-12-14T07:21:05.31Z,cerebrixos.hyperlake-mcp,cerebrixos,HyperLake MCP,1.0.0,"Explore data catalogs, check access policies and query your data lake from VS Code."
+2026-12-14T07:21:14.743Z,cerebrixos.pulselake-mcp,cerebrixos,PulseLake Experience Ops MCP,1.0.0,"Design surveys, review responses and summarize customer research with PulseLake."
+2026-12-14T07:21:30.42Z,cerebrixos.trazio-mcp,cerebrixos,Trazio MCP,1.0.0,"Investigate logs, traces, security events and robot runs with read-only telemetry access."
+2026-12-14T07:21:40.75Z,cerebrixos.watchtower-mcp,cerebrixos,Watchtower MCP,1.0.0,"Review cloud security, deployment risks, reliability findings and cost across code and infrastructure."
+2026-12-14T07:26:04.243Z,WDX.hdlfmtr-improved,WDX,hdlfmtr Improved - VHDL Formatter,0.4.7,A VHDL formatter and linter improved from the open-source hdlfmtr project by Henri Haka.
+2026-12-14T07:36:27.217Z,qpru-woei.algorithm1,qpru-woei,algorithm1,0.0.1,"C++ algorithm problem snippets (greedy, two pointers, DFS, tree diameter, DP, priority queue)"
+2026-12-14T07:38:46.58Z,hdlproject.hdlproject,hdlproject,HDLProject – FPGA Tools for VHDL & Verilog,0.7.1,"FPGA development tools for VHDL, Verilog and SystemVerilog. Explore design hierarchy, trace signals, detect clock domain crossings, check syntax and build with Vivado or Quartus."
+2026-12-14T07:39:55.243Z,sifengyuan.gitcat-launcher,sifengyuan,GitCat Launcher,0.1.5,状态栏一键启动 / 打开 GitCat；无 CLI 时自动 npx，可全局安装加速
+2026-12-14T07:51:11.547Z,Untoastedbread.cpp-profiler,Untoastedbread,C++ Profiler,0.1.0,"Estimates where C++ code spends its time from the source, and measures it with perf."
+2026-12-14T07:52:14.597Z,Karawangdev.karawang-theme,Karawangdev,Karawang Theme,1.0.1,Dual-climate developer theme from KarawangDev: Karawang: Sanggabuana (Dark) & Karawang: Pakisjaya (Light).
+2026-12-14T08:09:20.39Z,dimfilhub.stos-studio,dimfilhub,STOS Studio,0.2.3,"Write STOS BASIC (Atari ST) in VS Code: command help, labels and includes, build to a numbered .asc and run it in the Hatari emulator."

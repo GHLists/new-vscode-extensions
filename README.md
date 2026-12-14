@@ -12,24 +12,29 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 07:20 UTC
+## Latest list — 2026-12-14 08:19 UTC
 
-New extensions published between 2026-12-14 05:20 UTC and 2026-12-14 07:20 UTC.
+New extensions published between 2026-12-14 06:19 UTC and 2026-12-14 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T07-20-04-519082Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T08-19-18-10839Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 06:19:53 | [wanttosnuggle.dsh-vscode-plus](https://marketplace.visualstudio.com/items?itemName=wanttosnuggle.dsh-vscode-plus) | DSH for VS Code Plus | 1.2.0 | DeepSeek Harness (DSH) 的 VS Code 接入（社区维护分支，基于 Vithrive 上游 1.1.3，含 dsh 0.3.x 浏览器… |
-| 2026-12-14 06:21:51 | [GatomontesRoselll.TechArchitectDiagram](https://marketplace.visualstudio.com/items?itemName=GatomontesRoselll.TechArchitectDiagram) | TechArchitect Diagrams | 0.0.77 | Diagramas UML, de arquitectura y entidad-relación escritos como código y editad… |
-| 2026-12-14 06:23:00 | [manojpisini.vscode-lode](https://marketplace.visualstudio.com/items?itemName=manojpisini.vscode-lode) | LODE | 0.2.0 | (L)ocal (O)pinionated (D)evelopment (E)nvironment — conventions, secrets, journ… |
-| 2026-12-14 06:37:27 | [aimanmokh.pixel-coworkers](https://marketplace.visualstudio.com/items?itemName=aimanmokh.pixel-coworkers) | Pixel Coworkers: See Your Claude Code A… | 1.0.1 | Watch your Claude Code agents work as pixel coworkers in an isometric office. W… |
-| 2026-12-14 06:38:22 | [calclab-global.kr-dev-dummy-hangul-fixer](https://marketplace.visualstudio.com/items?itemName=calclab-global.kr-dev-dummy-hangul-fixer) | KR Dev Dummy & Hangul Fixer | 1.0.2 | 한국 개발자용 더미 데이터(사업자등록번호·휴대폰·우편번호·도로명주소) 생성과 한글 자모(NFD→NFC) 정규화, \uXXXX ↔ 한글 변환을… |
-| 2026-12-14 06:41:00 | [chuyejinn.git-navigator-kr](https://marketplace.visualstudio.com/items?itemName=chuyejinn.git-navigator-kr) | Git 네비게이터 | 1.0.0 | Git 초보를 위한 길찾기. 지금 폴더의 Git 상태를 읽어 할 일을 추천하고, 따라 칠 명령어를 쉬운 말로 한 단계씩 안내해요. |
-| 2026-12-14 06:41:45 | [taze92.tyau-theme](https://marketplace.visualstudio.com/items?itemName=taze92.tyau-theme) | Tyau Theme | 0.3.1 | A calm, neutral theme with soft rose and lilac accents, in dark and light varia… |
-| 2026-12-14 06:48:03 | [trannhatphi.ptechstack-vscode](https://marketplace.visualstudio.com/items?itemName=trannhatphi.ptechstack-vscode) | Ptechstack — Multi-AI Workflow & Token… | 1.6.0 | Manage Agent Skills, Progressive Disclosure token budgets, 7+ AI adapter sync (… |
-| 2026-12-14 07:01:50 | [starxxzz.ai-auxiliary-web](https://marketplace.visualstudio.com/items?itemName=starxxzz.ai-auxiliary-web) | 秘火AI | 3.0.2 | 秘火AI：把 llmops AI 应用带到工作现场，在编辑器中直接进行辅助编程。 |
-| 2026-12-14 07:06:49 | [Alvin-9909.kanpan](https://marketplace.visualstudio.com/items?itemName=Alvin-9909.kanpan) | 看盘 Kanpan | 0.1.0 | 在侧边栏和状态栏看 A股 / 港股 / 美股行情：持仓盈亏、K 线图、涨跌提醒 |
+| 2026-12-14 07:14:25 | [jcfurey.branchwise](https://marketplace.visualstudio.com/items?itemName=jcfurey.branchwise) | Branchwise | 0.20.2 | Visual Git history with branch actions, repository workflows, and devcontainer… |
+| 2026-12-14 07:17:29 | [KrishnaAgarwal.AGY2API](https://marketplace.visualstudio.com/items?itemName=KrishnaAgarwal.AGY2API) | AGY2API | 1.2.0 | Manage and control the AG2API (Antigravity2API) local OpenAI/Claude/Gemini prox… |
+| 2026-12-14 07:20:08 | [cerebrixos.expert-desk-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.expert-desk-mcp) | CerebrixOS Expert Desk MCP | 1.0.0 | Assess business processes, identify gaps and request expert research or reports. |
+| 2026-12-14 07:20:25 | [cerebrixos.forward-deployed-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.forward-deployed-mcp) | Forward Deployed MCP | 1.0.0 | Scope a consulting engagement and request strategy decks, financial models or r… |
+| 2026-12-14 07:21:05 | [cerebrixos.hyperlake-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.hyperlake-mcp) | HyperLake MCP | 1.0.0 | Explore data catalogs, check access policies and query your data lake from VS C… |
+| 2026-12-14 07:21:14 | [cerebrixos.pulselake-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.pulselake-mcp) | PulseLake Experience Ops MCP | 1.0.0 | Design surveys, review responses and summarize customer research with PulseLake. |
+| 2026-12-14 07:21:30 | [cerebrixos.trazio-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.trazio-mcp) | Trazio MCP | 1.0.0 | Investigate logs, traces, security events and robot runs with read-only telemet… |
+| 2026-12-14 07:21:40 | [cerebrixos.watchtower-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.watchtower-mcp) | Watchtower MCP | 1.0.0 | Review cloud security, deployment risks, reliability findings and cost across c… |
+| 2026-12-14 07:26:04 | [WDX.hdlfmtr-improved](https://marketplace.visualstudio.com/items?itemName=WDX.hdlfmtr-improved) | hdlfmtr Improved - VHDL Formatter | 0.4.7 | A VHDL formatter and linter improved from the open-source hdlfmtr project by He… |
+| 2026-12-14 07:36:27 | [qpru-woei.algorithm1](https://marketplace.visualstudio.com/items?itemName=qpru-woei.algorithm1) | algorithm1 | 0.0.1 | C++ algorithm problem snippets (greedy, two pointers, DFS, tree diameter, DP, p… |
+| 2026-12-14 07:38:46 | [hdlproject.hdlproject](https://marketplace.visualstudio.com/items?itemName=hdlproject.hdlproject) | HDLProject – FPGA Tools for VHDL & Veri… | 0.7.1 | FPGA development tools for VHDL, Verilog and SystemVerilog. Explore design hier… |
+| 2026-12-14 07:39:55 | [sifengyuan.gitcat-launcher](https://marketplace.visualstudio.com/items?itemName=sifengyuan.gitcat-launcher) | GitCat Launcher | 0.1.5 | 状态栏一键启动 / 打开 GitCat；无 CLI 时自动 npx，可全局安装加速 |
+| 2026-12-14 07:51:11 | [Untoastedbread.cpp-profiler](https://marketplace.visualstudio.com/items?itemName=Untoastedbread.cpp-profiler) | C++ Profiler | 0.1.0 | Estimates where C++ code spends its time from the source, and measures it with… |
+| 2026-12-14 07:52:14 | [Karawangdev.karawang-theme](https://marketplace.visualstudio.com/items?itemName=Karawangdev.karawang-theme) | Karawang Theme | 1.0.1 | Dual-climate developer theme from KarawangDev: Karawang: Sanggabuana (Dark) & K… |
+| 2026-12-14 08:09:20 | [dimfilhub.stos-studio](https://marketplace.visualstudio.com/items?itemName=dimfilhub.stos-studio) | STOS Studio | 0.2.3 | Write STOS BASIC (Atari ST) in VS Code: command help, labels and includes, buil… |
 
 ## Data source
 
