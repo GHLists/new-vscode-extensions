@@ -12,20 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 11:20 UTC
+## Latest list — 2026-12-14 12:20 UTC
 
-New extensions published between 2026-12-14 09:20 UTC and 2026-12-14 11:20 UTC.
+New extensions published between 2026-12-14 10:20 UTC and 2026-12-14 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T11-20-32-608217Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T12-20-02-827896Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 10:27:34 | [johnliang.markdown-preview-refined](https://marketplace.visualstudio.com/items?itemName=johnliang.markdown-preview-refined) | Markdown Preview Refined | 2.2.0 | A refined built-in Markdown preview: reading layout, table zoom, Mermaid full s… |
-| 2026-12-14 10:28:23 | [ahamed.emerald-hush](https://marketplace.visualstudio.com/items?itemName=ahamed.emerald-hush) | Emerald Hush | 1.0.0 | A calm, dreamy dark color theme: emerald light in near-black, with clearly sepa… |
-| 2026-12-14 10:49:41 | [IvanFeofilaktov.vanix-language](https://marketplace.visualstudio.com/items?itemName=IvanFeofilaktov.vanix-language) | Vanix Language | 0.2.0 | Vanix language support with syntax highlighting, completion, diagnostics, snipp… |
-| 2026-12-14 10:53:19 | [TechstarMahesh.claude-notify-jump](https://marketplace.visualstudio.com/items?itemName=TechstarMahesh.claude-notify-jump) | Claude Notify Jump | 0.1.0 | macOS banners when Claude Code finishes, needs permission or asks a question. C… |
-| 2026-12-14 11:00:52 | [huykira.kira-vscode](https://marketplace.visualstudio.com/items?itemName=huykira.kira-vscode) | Kira AI Studio | 0.1.0 | Bring Kira AI chat models into VS Code Copilot Chat with Kira Studio, multi-key… |
-| 2026-12-14 11:07:17 | [tadams42.nginx-conf-lang](https://marketplace.visualstudio.com/items?itemName=tadams42.nginx-conf-lang) | nginx-conf-lang | 0.2.0 | Language server and formatter for nginx configuration files |
+| 2026-12-14 11:20:47 | [hiddenerror.api-studio](https://marketplace.visualstudio.com/items?itemName=hiddenerror.api-studio) | API Studio by hiddenerror | 1.1.1 | Build, test and document APIs in VS Code: plain-text .hr collections and *.coll… |
+| 2026-12-14 11:47:47 | [digaxe.zoo-code-speech-dictation](https://marketplace.visualstudio.com/items?itemName=digaxe.zoo-code-speech-dictation) | Zoo Code Speech Dictation | 1.0.0 | Record speech and insert the transcription into the Zoo Code chat input. |
+| 2026-12-14 11:48:01 | [Revion.revion-code-intelligence](https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence) | Revion - AI Code Intelligence | 1.0.0 | Find → Understand → Preview → Fix → Verify. Intelligent code review, EJS/mixed-… |
+| 2026-12-14 11:48:10 | [veghk.claude-session-status](https://marketplace.visualstudio.com/items?itemName=veghk.claude-session-status) | Claude Session Status | 0.2.4 | Track and monitor every Claude Code session in one compact tab: working, waitin… |
+| 2026-12-14 11:50:57 | [proofguardqa.order-payout-reconcile](https://marketplace.visualstudio.com/items?itemName=proofguardqa.order-payout-reconcile) | Order & Payout Settlement Reconcile (+… | 0.1.0 | Compare store orders CSV vs payment settlement payouts in integer minor units,… |
+| 2026-12-14 11:51:56 | [proofguardqa.openapi-breakcheck](https://marketplace.visualstudio.com/items?itemName=proofguardqa.openapi-breakcheck) | OpenAPI Breaking-Change & $ref Guard | 0.1.0 | Compare two local OpenAPI 3.x JSON/YAML specs cleanly without network calls; de… |
+| 2026-12-14 11:54:40 | [WilliamJRowan.hearthside-themes](https://marketplace.visualstudio.com/items?itemName=WilliamJRowan.hearthside-themes) | Hearthside Themes | 1.0.0 | Warm, homey themes: cream paper by day, charcoal and wood smoke by night, with… |
+| 2026-12-14 12:06:12 | [JamesWoolfenden.ghat](https://marketplace.visualstudio.com/items?itemName=JamesWoolfenden.ghat) | ghat — CI Supply-Chain Linter | 0.1.2 | Pin GitHub Actions, GitLab CI images, pre-commit revs, Dockerfile FROMs, Terraf… |
+| 2026-12-14 12:06:15 | [URML.urml-studio](https://marketplace.visualstudio.com/items?itemName=URML.urml-studio) | URML Studio | 0.2.17 | The standard language for robot intent, in your editor: plan a robot from the n… |
+| 2026-12-14 12:10:13 | [local-arcade.agent-wars](https://marketplace.visualstudio.com/items?itemName=local-arcade.agent-wars) | Agent Wars: Codex vs Claude | 2.1.0 | A turn-based artillery duel inside your code editor: Codex vs Claude Code. Unof… |
 
 ## Data source
 
