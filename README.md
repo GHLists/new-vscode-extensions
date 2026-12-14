@@ -12,26 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 18:22 UTC
+## Latest list — 2026-12-14 19:20 UTC
 
-New extensions published between 2026-12-14 16:22 UTC and 2026-12-14 18:22 UTC.
+New extensions published between 2026-12-14 17:20 UTC and 2026-12-14 19:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T18-22-05-756944Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T19-20-08-276145Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 17:12:16 | [ranvik.ranvik-agent](https://marketplace.visualstudio.com/items?itemName=ranvik.ranvik-agent) | Ranvik Agent | 0.1.5 | Ranvik ID, модели и инструменты агента в открытом проекте. |
-| 2026-12-14 17:24:37 | [MarvinWehner.terminal-spawn](https://marketplace.visualstudio.com/items?itemName=MarvinWehner.terminal-spawn) | Terminal Spawn | 0.0.1 | Configurable buttons that open a terminal with a chosen profile and run a comma… |
-| 2026-12-14 17:25:39 | [foundryeight.infralens](https://marketplace.visualstudio.com/items?itemName=foundryeight.infralens) | InfraLens — CAD, GIS, DWG, GeoTIFF & Li… | 0.3.3 | Offline CAD, GIS, terrain, LiDAR, hydraulic and plan-set QA engine & viewer for… |
-| 2026-12-14 17:40:25 | [KaiqueSIlvaSousa.payloadsmith](https://marketplace.visualstudio.com/items?itemName=KaiqueSIlvaSousa.payloadsmith) | Payloadsmith | 0.1.0 | Generate realistic fake JSON payloads from DTO / schema classes (Spring Boot, F… |
-| 2026-12-14 17:45:02 | [Dhanjitkd123.vsmusic](https://marketplace.visualstudio.com/items?itemName=Dhanjitkd123.vsmusic) | VSmusic | 0.0.1 | Minecraft-themed YouTube Music player for VS Code. |
-| 2026-12-14 17:47:08 | [PrathviThakur.codepulse-flowchart](https://marketplace.visualstudio.com/items?itemName=PrathviThakur.codepulse-flowchart) | CodePulse Live Flowchart | 0.2.0 | Live visual project flowchart and runtime monitor strictly scoped to the opened… |
-| 2026-12-14 17:50:15 | [gateka.gateka](https://marketplace.visualstudio.com/items?itemName=gateka.gateka) | Gateka | 0.1.47 | Gateka's coding assistant: chat with an agent that reads and edits your project… |
-| 2026-12-14 17:50:32 | [gateka.bulkhours](https://marketplace.visualstudio.com/items?itemName=gateka.bulkhours) | BulkHours | 0.1.46 | BulkHours's coding assistant: chat with an agent that reads and edits your proj… |
-| 2026-12-14 17:54:05 | [gateka.ipsa](https://marketplace.visualstudio.com/items?itemName=gateka.ipsa) | IPSA | 0.1.46 | IPSA's coding assistant: chat with an agent that reads and edits your project,… |
-| 2026-12-14 18:11:20 | [laporeon.anakin-theme](https://marketplace.visualstudio.com/items?itemName=laporeon.anakin-theme) | Anakin Theme | 1.0.0 | A collection of my VS Code favorite themes with a small personal customization. |
-| 2026-12-14 18:12:14 | [Wilfrock.code-guardian-by-wf](https://marketplace.visualstudio.com/items?itemName=Wilfrock.code-guardian-by-wf) | Code Guardian by WF | 0.1.0 | Asistente beta para revisar y explorar hallazgos con Ollama o FCC, conversar co… |
-| 2026-12-14 18:14:20 | [kytin.kytin-harness](https://marketplace.visualstudio.com/items?itemName=kytin.kytin-harness) | Kytin Harness | 0.1.0 | Proof before disk. Deterministic verification for AI coding agents—in any edito… |
+| 2026-12-14 18:18:30 | [anton-goncharov.gproxy-monitor](https://marketplace.visualstudio.com/items?itemName=anton-goncharov.gproxy-monitor) | GProxy Monitor | 1.2.1 | Track Claude subscription limits and reset times through GPROXY in the VS Code… |
+| 2026-12-14 18:22:19 | [royathan.json-boolean-highlighting](https://marketplace.visualstudio.com/items?itemName=royathan.json-boolean-highlighting) | JSON Boolean Highlighting | 0.1.0 | Highlight true and false with distinct, configurable colors in JSON, JSONC, JSO… |
+| 2026-12-14 18:24:28 | [gapflow.gapflow-analyzer-code](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-code) | GapFlow Analyzer (Code) | 1.0.0 | Zero-LLM, 100% offline 8-stack AS-IS Polyglot Code Analyzer (Java, Python, Type… |
+| 2026-12-14 18:28:19 | [Bartholomew.promptsmith-ai](https://marketplace.visualstudio.com/items?itemName=Bartholomew.promptsmith-ai) | PromptSmith - Prompt Companion & Optimi… | 2.8.0 | Precision prompt companion & reasoning calibrator. Optimizes token efficiency,… |
+| 2026-12-14 18:28:55 | [loophalt.hukix-code](https://marketplace.visualstudio.com/items?itemName=loophalt.hukix-code) | Hukix Code | 0.1.0 | Chat with Hukix 2.0 inside VS Code. Explain, fix, refactor, test and document y… |
+| 2026-12-14 18:30:47 | [absolutebittu.faah-noice](https://marketplace.visualstudio.com/items?itemName=absolutebittu.faah-noice) | Faah & Noice | 0.1.0 | Local sound feedback for supported terminal executions. |
+| 2026-12-14 18:37:19 | [mjaun.idem-git](https://marketplace.visualstudio.com/items?itemName=mjaun.idem-git) | Idem Git | 1.0.0 | A complete Git workflow for VS Code: commit view, log with a commit graph, bran… |
+| 2026-12-14 18:42:06 | [bitno.bitno-ansible](https://marketplace.visualstudio.com/items?itemName=bitno.bitno-ansible) | Language Server for Ansible by bitno | 2026.12.0 | A private, fast Ansible language server for VS Code: completion and hover of mo… |
+| 2026-12-14 18:56:41 | [rupirate.nyml-language-formatter](https://marketplace.visualstudio.com/items?itemName=rupirate.nyml-language-formatter) | NYML Language Formatter | 0.2.1 | Syntax highlighting, snippets, and language support for NYML (.nyml) files. |
+| 2026-12-14 18:57:41 | [broadcomMFD.endevor-mcp](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.endevor-mcp) | Endevor MCP (Beta) | 0.11.0 | Endevor MCP server integration extension for VS Code |
+| 2026-12-14 19:05:08 | [pace-lang.pace](https://marketplace.visualstudio.com/items?itemName=pace-lang.pace) | Pace Language | 0.1.0 | Language support for the Pace programming language. |
+| 2026-12-14 19:06:27 | [KAHISS.payloadsmith-vscode](https://marketplace.visualstudio.com/items?itemName=KAHISS.payloadsmith-vscode) | Payloadsmith - Mock JSON Payloads | 0.2.0 | Generate realistic fake JSON payloads from DTO / schema classes (Spring Boot, F… |
+| 2026-12-14 19:10:53 | [NikTomov.regit](https://marketplace.visualstudio.com/items?itemName=NikTomov.regit) | Regit | 1.0.0 | Generate regex from selected text with a right-click. Turn changing values into… |
+| 2026-12-14 19:14:08 | [AxisDaProot.vscode-weaver-axisda](https://marketplace.visualstudio.com/items?itemName=AxisDaProot.vscode-weaver-axisda) | VSCode Weaver | 0.0.1 | Better tools for making websites in VSCode. |
 
 ## Data source
 

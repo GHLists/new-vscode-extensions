@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T18:18:30.69Z,anton-goncharov.gproxy-monitor,anton-goncharov,GProxy Monitor,1.2.1,Track Claude subscription limits and reset times through GPROXY in the VS Code status bar. Лимиты Claude и время сброса в строке состояния.
+2026-12-14T18:22:19.13Z,royathan.json-boolean-highlighting,royathan,JSON Boolean Highlighting,0.1.0,"Highlight true and false with distinct, configurable colors in JSON, JSONC, JSONL, and Markdown JSON code blocks."
+2026-12-14T18:24:28.447Z,gapflow.gapflow-analyzer-code,gapflow,GapFlow Analyzer (Code),1.0.0,"Zero-LLM, 100% offline 8-stack AS-IS Polyglot Code Analyzer (Java, Python, TypeScript/JS, SQL/PL-SQL, Kotlin, C#/.NET, Go, Batch/Infra) with cross-language HTTP/DB/Batch bridge, 6-tab HTML, 14-sheet Excel (.xlsx), Markdown manual/catalog, and downstream JSON."
+2026-12-14T18:28:19.357Z,Bartholomew.promptsmith-ai,Bartholomew,PromptSmith - Prompt Companion & Optimizer,2.8.0,"Precision prompt companion & reasoning calibrator. Optimizes token efficiency, extended thinking budgets, and accuracy for frontier AI models."
+2026-12-14T18:28:55.917Z,loophalt.hukix-code,loophalt,Hukix Code,0.1.0,"Chat with Hukix 2.0 inside VS Code. Explain, fix, refactor, test and document your code without leaving the editor."
+2026-12-14T18:30:47.783Z,absolutebittu.faah-noice,absolutebittu,Faah & Noice,0.1.0,Local sound feedback for supported terminal executions.
+2026-12-14T18:37:19.177Z,mjaun.idem-git,mjaun,Idem Git,1.0.0,"A complete Git workflow for VS Code: commit view, log with a commit graph, branches, interactive rebase and a merge editor"
+2026-12-14T18:42:06.257Z,bitno.bitno-ansible,bitno,Language Server for Ansible by bitno,2026.12.0,"A private, fast Ansible language server for VS Code: completion and hover of modules and their options, Ansible-lint checks, formatting in Ansible-lint's layout, and the Ansible your project pins with mise, asdf or its virtualenv"
+2026-12-14T18:56:41.047Z,rupirate.nyml-language-formatter,rupirate,NYML Language Formatter,0.2.1,"Syntax highlighting, snippets, and language support for NYML (.nyml) files."
+2026-12-14T18:57:41.403Z,broadcomMFD.endevor-mcp,broadcomMFD,Endevor MCP (Beta),0.11.0,Endevor MCP server integration extension for VS Code
+2026-12-14T19:05:08.3Z,pace-lang.pace,pace-lang,Pace Language,0.1.0,Language support for the Pace programming language.
+2026-12-14T19:06:27.903Z,KAHISS.payloadsmith-vscode,KAHISS,Payloadsmith - Mock JSON Payloads,0.2.0,"Generate realistic fake JSON payloads from DTO / schema classes (Spring Boot, FastAPI/Pydantic, NestJS, ASP.NET, Kotlin, Go) with one click."
+2026-12-14T19:10:53.59Z,NikTomov.regit,NikTomov,Regit,1.0.0,Generate regex from selected text with a right-click. Turn changing values into named captures for JavaScript or Python.
+2026-12-14T19:14:08.087Z,AxisDaProot.vscode-weaver-axisda,AxisDaProot,VSCode Weaver,0.0.1,Better tools for making websites in VSCode.
