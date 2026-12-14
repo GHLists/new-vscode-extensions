@@ -12,24 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 12:20 UTC
+## Latest list — 2026-12-14 13:19 UTC
 
-New extensions published between 2026-12-14 10:20 UTC and 2026-12-14 12:20 UTC.
+New extensions published between 2026-12-14 11:19 UTC and 2026-12-14 13:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T12-20-02-827896Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T13-19-19-18991Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 11:20:47 | [hiddenerror.api-studio](https://marketplace.visualstudio.com/items?itemName=hiddenerror.api-studio) | API Studio by hiddenerror | 1.1.1 | Build, test and document APIs in VS Code: plain-text .hr collections and *.coll… |
-| 2026-12-14 11:47:47 | [digaxe.zoo-code-speech-dictation](https://marketplace.visualstudio.com/items?itemName=digaxe.zoo-code-speech-dictation) | Zoo Code Speech Dictation | 1.0.0 | Record speech and insert the transcription into the Zoo Code chat input. |
-| 2026-12-14 11:48:01 | [Revion.revion-code-intelligence](https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence) | Revion - AI Code Intelligence | 1.0.0 | Find → Understand → Preview → Fix → Verify. Intelligent code review, EJS/mixed-… |
-| 2026-12-14 11:48:10 | [veghk.claude-session-status](https://marketplace.visualstudio.com/items?itemName=veghk.claude-session-status) | Claude Session Status | 0.2.4 | Track and monitor every Claude Code session in one compact tab: working, waitin… |
-| 2026-12-14 11:50:57 | [proofguardqa.order-payout-reconcile](https://marketplace.visualstudio.com/items?itemName=proofguardqa.order-payout-reconcile) | Order & Payout Settlement Reconcile (+… | 0.1.0 | Compare store orders CSV vs payment settlement payouts in integer minor units,… |
-| 2026-12-14 11:51:56 | [proofguardqa.openapi-breakcheck](https://marketplace.visualstudio.com/items?itemName=proofguardqa.openapi-breakcheck) | OpenAPI Breaking-Change & $ref Guard | 0.1.0 | Compare two local OpenAPI 3.x JSON/YAML specs cleanly without network calls; de… |
-| 2026-12-14 11:54:40 | [WilliamJRowan.hearthside-themes](https://marketplace.visualstudio.com/items?itemName=WilliamJRowan.hearthside-themes) | Hearthside Themes | 1.0.0 | Warm, homey themes: cream paper by day, charcoal and wood smoke by night, with… |
-| 2026-12-14 12:06:12 | [JamesWoolfenden.ghat](https://marketplace.visualstudio.com/items?itemName=JamesWoolfenden.ghat) | ghat — CI Supply-Chain Linter | 0.1.2 | Pin GitHub Actions, GitLab CI images, pre-commit revs, Dockerfile FROMs, Terraf… |
-| 2026-12-14 12:06:15 | [URML.urml-studio](https://marketplace.visualstudio.com/items?itemName=URML.urml-studio) | URML Studio | 0.2.17 | The standard language for robot intent, in your editor: plan a robot from the n… |
-| 2026-12-14 12:10:13 | [local-arcade.agent-wars](https://marketplace.visualstudio.com/items?itemName=local-arcade.agent-wars) | Agent Wars: Codex vs Claude | 2.1.0 | A turn-based artillery duel inside your code editor: Codex vs Claude Code. Unof… |
+| 2026-12-14 12:12:12 | [kavin81.extgroups](https://marketplace.visualstudio.com/items?itemName=kavin81.extgroups) | ExtGroups | 1.0.0 | Create, organize, and manage extension groups |
+| 2026-12-14 12:17:20 | [RenDit.rendit-code](https://marketplace.visualstudio.com/items?itemName=RenDit.rendit-code) | RenDit Code — подсказки классов | 0.1.2 | Автодополнение классов движка RenDit UI: CSS по наведению, образцы цветов и диа… |
+| 2026-12-14 12:23:06 | [XingYuAi.xingyu-ai](https://marketplace.visualstudio.com/items?itemName=XingYuAi.xingyu-ai) | 星屿 XingYu | 0.1.0 | 用星屿账号在 VS Code 中切换模型、解读代码、排查报错并预览选区修改。 |
+| 2026-12-14 12:26:55 | [proofguardqa.i18n-placeholder-guard](https://marketplace.visualstudio.com/items?itemName=proofguardqa.i18n-placeholder-guard) | i18n ICU & Placeholder Mismatch Guard | 0.1.0 | Compare baseline vs translated JSON locale files locally; catch missing variabl… |
+| 2026-12-14 12:27:10 | [proofguardqa.junit-flake-triage](https://marketplace.visualstudio.com/items?itemName=proofguardqa.junit-flake-triage) | JUnit CI Flake vs Regression Triage | 0.1.0 | Compare multiple local JUnit XML test runs to separate true persistent regressi… |
+| 2026-12-14 12:31:56 | [Krins.markdown-fluent](https://marketplace.visualstudio.com/items?itemName=Krins.markdown-fluent) | Markdown Fluent | 0.1.5 | 在 VS Code 中使用 GradFlow 的所见即所得 Markdown 编辑器、排版工具栏和语法速查。 |
+| 2026-12-14 12:33:33 | [e42712236-ux.doctrail-check](https://marketplace.visualstudio.com/items?itemName=e42712236-ux.doctrail-check) | DocTrail — Markdown Link Checker | 1.1.0 | Scan local Markdown links and images for missing targets, wrong filename case a… |
+| 2026-12-14 12:39:50 | [LouieJayPisos.code-academy](https://marketplace.visualstudio.com/items?itemName=LouieJayPisos.code-academy) | Code Academy | 0.13.0 | Learn HTML, CSS, JavaScript, Python, PHP and SQL inside VS Code: lessons, exerc… |
+| 2026-12-14 12:40:53 | [bentdaw.modo-vegano](https://marketplace.visualstudio.com/items?itemName=bentdaw.modo-vegano) | Visual Tofu Code | 3.0.0 | Entorno de desarrollo 100% vegetal, ecológico y libre de crueldad. |
+| 2026-12-14 12:45:08 | [JosefFriedrich.minimaschine](https://marketplace.visualstudio.com/items?itemName=JosefFriedrich.minimaschine) | Minimaschine | 0.1.0 | Minimaschine in Visual Studio Code |
+| 2026-12-14 12:53:24 | [starxxzz.mihuo-iop-workbench](https://marketplace.visualstudio.com/items?itemName=starxxzz.mihuo-iop-workbench) | 秘火 IOP 开发工作台 | 3.0.2 | 在 VS Code 登录系统、拖拽设计、编辑 JS/CSS 和运行预览，页面保存在本地并通过 Git 协作。 |
+| 2026-12-14 12:53:49 | [thiagopsnfg.pocketknife](https://marketplace.visualstudio.com/items?itemName=thiagopsnfg.pocketknife) | Pocketknife | 0.0.1 | Quality-of-life tools for Realms front-end development. Preview SVG icons (MUI… |
+| 2026-12-14 13:07:37 | [zairo12.json-description-manager](https://marketplace.visualstudio.com/items?itemName=zairo12.json-description-manager) | JSON Description Manager | 0.2.0 | Visual DAB configuration editor with schema-guided editing and Markdown descrip… |
+| 2026-12-14 13:14:05 | [arvtekearn.image-preview-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.image-preview-maintained) | Image Preview (Maintained) | 1.0.0 | Image preview in the gutter and on hover. Maintained fork of Image Preview: no… |
 
 ## Data source
 
