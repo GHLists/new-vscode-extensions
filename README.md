@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 20:19 UTC
+## Latest list — 2026-12-14 21:19 UTC
 
-New extensions published between 2026-12-14 18:19 UTC and 2026-12-14 20:19 UTC.
+New extensions published between 2026-12-14 19:19 UTC and 2026-12-14 21:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T20-19-47-303336Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T21-19-56-339546Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 19:16:22 | [tarostarot.taros-tarot-daily-card](https://marketplace.visualstudio.com/items?itemName=tarostarot.taros-tarot-daily-card) | Taro's Tarot — Daily Card & 78-Card Ref… | 1.0.0 | Offline 78-card Rider-Waite-Smith daily tarot card, three-card spread, searchab… |
-| 2026-12-14 19:17:30 | [PrasanthPrasad.oci-public-exposure](https://marketplace.visualstudio.com/items?itemName=PrasanthPrasad.oci-public-exposure) | Cloud Surface Scanner | 0.1.10 | Inventory public-facing OCI resources across subscribed regions and review the… |
-| 2026-12-14 19:25:22 | [FafaThomasDev.jarbai](https://marketplace.visualstudio.com/items?itemName=FafaThomasDev.jarbai) | JarBai | 0.1.2 | An AI data engineering assistant that follows your project's style and your com… |
-| 2026-12-14 19:45:00 | [dreyka-oas.claude-limit-statusbar](https://marketplace.visualstudio.com/items?itemName=dreyka-oas.claude-limit-statusbar) | Claude Code Limit Status Bar | 0.6.4 | Unofficial status bar display of your Claude usage limits (5-hour and 7-day win… |
-| 2026-12-14 19:46:43 | [sarj-ai.sarj-call-explorer](https://marketplace.visualstudio.com/items?itemName=sarj-ai.sarj-call-explorer) | Sarj AI Call Explorer | 0.1.0 | Inspect Sarj AI calls, available transcripts and post-call analysis from your e… |
-| 2026-12-14 19:53:07 | [sarah-salary.python-variable-explore](https://marketplace.visualstudio.com/items?itemName=sarah-salary.python-variable-explore) | Python Variable Explore | 2.0.0 | Explore Python variables, edit NumPy matrices and pandas DataFrames, and save a… |
+| 2026-12-14 20:19:34 | [abridgforth.notifier-for-claude-code](https://marketplace.visualstudio.com/items?itemName=abridgforth.notifier-for-claude-code) | Notifier for Claude Code | 1.0.2 | Windows notifications when a Claude Code chat finishes or needs you, quiet whil… |
+| 2026-12-14 20:28:53 | [AntlerCode.stag-theme](https://marketplace.visualstudio.com/items?itemName=AntlerCode.stag-theme) | Stag Theme | 0.0.4 | A calm forest-mountain theme, with an optional high-vis brackets variant, by An… |
+| 2026-12-14 20:40:19 | [azhig.langgraph-studio-unofficial](https://marketplace.visualstudio.com/items?itemName=azhig.langgraph-studio-unofficial) | LangGraph Studio (Unofficial) | 0.1.10 | Unofficial, community-built LangGraph Studio for your local Agent Server: graph… |
+| 2026-12-14 20:45:10 | [winccoa-tools-pack.winccoa-hello-world](https://marketplace.visualstudio.com/items?itemName=winccoa-tools-pack.winccoa-hello-world) | WinCC OA — Hello World | 0.2.1 | VS Code extension template for WinCC OA tools. |
 
 ## Data source
 
