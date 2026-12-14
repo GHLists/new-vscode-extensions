@@ -12,28 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 19:20 UTC
+## Latest list — 2026-12-14 20:19 UTC
 
-New extensions published between 2026-12-14 17:20 UTC and 2026-12-14 19:20 UTC.
+New extensions published between 2026-12-14 18:19 UTC and 2026-12-14 20:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T19-20-08-276145Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T20-19-47-303336Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 18:18:30 | [anton-goncharov.gproxy-monitor](https://marketplace.visualstudio.com/items?itemName=anton-goncharov.gproxy-monitor) | GProxy Monitor | 1.2.1 | Track Claude subscription limits and reset times through GPROXY in the VS Code… |
-| 2026-12-14 18:22:19 | [royathan.json-boolean-highlighting](https://marketplace.visualstudio.com/items?itemName=royathan.json-boolean-highlighting) | JSON Boolean Highlighting | 0.1.0 | Highlight true and false with distinct, configurable colors in JSON, JSONC, JSO… |
-| 2026-12-14 18:24:28 | [gapflow.gapflow-analyzer-code](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-analyzer-code) | GapFlow Analyzer (Code) | 1.0.0 | Zero-LLM, 100% offline 8-stack AS-IS Polyglot Code Analyzer (Java, Python, Type… |
-| 2026-12-14 18:28:19 | [Bartholomew.promptsmith-ai](https://marketplace.visualstudio.com/items?itemName=Bartholomew.promptsmith-ai) | PromptSmith - Prompt Companion & Optimi… | 2.8.0 | Precision prompt companion & reasoning calibrator. Optimizes token efficiency,… |
-| 2026-12-14 18:28:55 | [loophalt.hukix-code](https://marketplace.visualstudio.com/items?itemName=loophalt.hukix-code) | Hukix Code | 0.1.0 | Chat with Hukix 2.0 inside VS Code. Explain, fix, refactor, test and document y… |
-| 2026-12-14 18:30:47 | [absolutebittu.faah-noice](https://marketplace.visualstudio.com/items?itemName=absolutebittu.faah-noice) | Faah & Noice | 0.1.0 | Local sound feedback for supported terminal executions. |
-| 2026-12-14 18:37:19 | [mjaun.idem-git](https://marketplace.visualstudio.com/items?itemName=mjaun.idem-git) | Idem Git | 1.0.0 | A complete Git workflow for VS Code: commit view, log with a commit graph, bran… |
-| 2026-12-14 18:42:06 | [bitno.bitno-ansible](https://marketplace.visualstudio.com/items?itemName=bitno.bitno-ansible) | Language Server for Ansible by bitno | 2026.12.0 | A private, fast Ansible language server for VS Code: completion and hover of mo… |
-| 2026-12-14 18:56:41 | [rupirate.nyml-language-formatter](https://marketplace.visualstudio.com/items?itemName=rupirate.nyml-language-formatter) | NYML Language Formatter | 0.2.1 | Syntax highlighting, snippets, and language support for NYML (.nyml) files. |
-| 2026-12-14 18:57:41 | [broadcomMFD.endevor-mcp](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.endevor-mcp) | Endevor MCP (Beta) | 0.11.0 | Endevor MCP server integration extension for VS Code |
-| 2026-12-14 19:05:08 | [pace-lang.pace](https://marketplace.visualstudio.com/items?itemName=pace-lang.pace) | Pace Language | 0.1.0 | Language support for the Pace programming language. |
-| 2026-12-14 19:06:27 | [KAHISS.payloadsmith-vscode](https://marketplace.visualstudio.com/items?itemName=KAHISS.payloadsmith-vscode) | Payloadsmith - Mock JSON Payloads | 0.2.0 | Generate realistic fake JSON payloads from DTO / schema classes (Spring Boot, F… |
-| 2026-12-14 19:10:53 | [NikTomov.regit](https://marketplace.visualstudio.com/items?itemName=NikTomov.regit) | Regit | 1.0.0 | Generate regex from selected text with a right-click. Turn changing values into… |
-| 2026-12-14 19:14:08 | [AxisDaProot.vscode-weaver-axisda](https://marketplace.visualstudio.com/items?itemName=AxisDaProot.vscode-weaver-axisda) | VSCode Weaver | 0.0.1 | Better tools for making websites in VSCode. |
+| 2026-12-14 19:16:22 | [tarostarot.taros-tarot-daily-card](https://marketplace.visualstudio.com/items?itemName=tarostarot.taros-tarot-daily-card) | Taro's Tarot — Daily Card & 78-Card Ref… | 1.0.0 | Offline 78-card Rider-Waite-Smith daily tarot card, three-card spread, searchab… |
+| 2026-12-14 19:17:30 | [PrasanthPrasad.oci-public-exposure](https://marketplace.visualstudio.com/items?itemName=PrasanthPrasad.oci-public-exposure) | Cloud Surface Scanner | 0.1.10 | Inventory public-facing OCI resources across subscribed regions and review the… |
+| 2026-12-14 19:25:22 | [FafaThomasDev.jarbai](https://marketplace.visualstudio.com/items?itemName=FafaThomasDev.jarbai) | JarBai | 0.1.2 | An AI data engineering assistant that follows your project's style and your com… |
+| 2026-12-14 19:45:00 | [dreyka-oas.claude-limit-statusbar](https://marketplace.visualstudio.com/items?itemName=dreyka-oas.claude-limit-statusbar) | Claude Code Limit Status Bar | 0.6.4 | Unofficial status bar display of your Claude usage limits (5-hour and 7-day win… |
+| 2026-12-14 19:46:43 | [sarj-ai.sarj-call-explorer](https://marketplace.visualstudio.com/items?itemName=sarj-ai.sarj-call-explorer) | Sarj AI Call Explorer | 0.1.0 | Inspect Sarj AI calls, available transcripts and post-call analysis from your e… |
+| 2026-12-14 19:53:07 | [sarah-salary.python-variable-explore](https://marketplace.visualstudio.com/items?itemName=sarah-salary.python-variable-explore) | Python Variable Explore | 2.0.0 | Explore Python variables, edit NumPy matrices and pandas DataFrames, and save a… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T19:16:22.983Z,tarostarot.taros-tarot-daily-card,tarostarot,Taro's Tarot — Daily Card & 78-Card Reference,1.0.0,"Offline 78-card Rider-Waite-Smith daily tarot card, three-card spread, searchable card guide, and Markdown journal insert for VS Code."
+2026-12-14T19:17:30.06Z,PrasanthPrasad.oci-public-exposure,PrasanthPrasad,Cloud Surface Scanner,0.1.10,Inventory public-facing OCI resources across subscribed regions and review the report in VS Code.
+2026-12-14T19:25:22.883Z,FafaThomasDev.jarbai,FafaThomasDev,JarBai,0.1.2,An AI data engineering assistant that follows your project's style and your company's documentation. Invite-only beta: needs a JarBai server account.
+2026-12-14T19:45:00.207Z,dreyka-oas.claude-limit-statusbar,dreyka-oas,Claude Code Limit Status Bar,0.6.4,"Unofficial status bar display of your Claude usage limits (5-hour and 7-day windows) as real coloured progress bars, with time left before each reset."
+2026-12-14T19:46:43.697Z,sarj-ai.sarj-call-explorer,sarj-ai,Sarj AI Call Explorer,0.1.0,"Inspect Sarj AI calls, available transcripts and post-call analysis from your editor."
+2026-12-14T19:53:07.41Z,sarah-salary.python-variable-explore,sarah-salary,Python Variable Explore,2.0.0,"Explore Python variables, edit NumPy matrices and pandas DataFrames, and save arrays in a persistent interactive workspace."
