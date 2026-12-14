@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 21:19 UTC
+## Latest list — 2026-12-14 22:22 UTC
 
-New extensions published between 2026-12-14 19:19 UTC and 2026-12-14 21:19 UTC.
+New extensions published between 2026-12-14 20:22 UTC and 2026-12-14 22:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T21-19-56-339546Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T22-22-14-242352Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 20:19:34 | [abridgforth.notifier-for-claude-code](https://marketplace.visualstudio.com/items?itemName=abridgforth.notifier-for-claude-code) | Notifier for Claude Code | 1.0.2 | Windows notifications when a Claude Code chat finishes or needs you, quiet whil… |
-| 2026-12-14 20:28:53 | [AntlerCode.stag-theme](https://marketplace.visualstudio.com/items?itemName=AntlerCode.stag-theme) | Stag Theme | 0.0.4 | A calm forest-mountain theme, with an optional high-vis brackets variant, by An… |
-| 2026-12-14 20:40:19 | [azhig.langgraph-studio-unofficial](https://marketplace.visualstudio.com/items?itemName=azhig.langgraph-studio-unofficial) | LangGraph Studio (Unofficial) | 0.1.10 | Unofficial, community-built LangGraph Studio for your local Agent Server: graph… |
-| 2026-12-14 20:45:10 | [winccoa-tools-pack.winccoa-hello-world](https://marketplace.visualstudio.com/items?itemName=winccoa-tools-pack.winccoa-hello-world) | WinCC OA — Hello World | 0.2.1 | VS Code extension template for WinCC OA tools. |
+| 2026-12-14 21:16:24 | [YomikoManda.purple-amoled-2026](https://marketplace.visualstudio.com/items?itemName=YomikoManda.purple-amoled-2026) | Purple Amoled 2026 | 0.0.1 | The default Dark 2026 theme with black background and purple accents |
+| 2026-12-14 21:20:44 | [gapflow.gapflow-designer](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-designer) | GapFlow Designer | 1.1.0 | Zero-LLM, 100% offline Sample-Driven BE Process Definition Editor & Multi-User… |
+| 2026-12-14 21:34:43 | [Redlintles.textforge](https://marketplace.visualstudio.com/items?itemName=Redlintles.textforge) | TextForge | 0.1.0 | Full TextForge language support: syntax highlighting, completion with snippets,… |
+| 2026-12-14 21:34:43 | [VeritonR.vortex-engine-scripts](https://marketplace.visualstudio.com/items?itemName=VeritonR.vortex-engine-scripts) | Vortex Engine Script AutoComplete | 1.8.1 | Suggestions, hover text and parameter hints for what Vortex Engine adds to Lua,… |
+| 2026-12-14 21:43:27 | [musatotan.sentinel-owasp](https://marketplace.visualstudio.com/items?itemName=musatotan.sentinel-owasp) | SentinelOWASP | 1.0.0 | Real-time OWASP (Web, API, LLM, Mobile) scanner for AI-written code, with AI ag… |
+| 2026-12-14 22:10:25 | [henrique-correia-it.pptx-native-viewer](https://marketplace.visualstudio.com/items?itemName=henrique-correia-it.pptx-native-viewer) | PowerPoint Native Viewer | 2.2.1 | Open PowerPoint (.pptx) files right inside VS Code: sharp vector slides, live u… |
 
 ## Data source
 
