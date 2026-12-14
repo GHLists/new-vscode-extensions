@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T15:26:07.947Z,monoloco.visual-ftp,monoloco,Visual FTP,1.0.6,"Client FTP et FTPS en français. Comparez les fichiers locaux et distants côte à côte, repérez les modifications et gérez vos transferts sans terminal."
+2026-12-14T15:29:11.223Z,nullm0nk.xlsx-csv-viewer,nullm0nk,XLSX & CSV Viewer,1.0.0,"View Excel workbooks (.xlsx), CSV and TSV offline. Find rows, inspect stored values and copy selections as TSV or JSON. Free and read-only."
+2026-12-14T15:30:01.463Z,ZydenoStudio.siltavren,ZydenoStudio,Siltavren — Parquet Viewer,1.0.0,"Parquet file viewer for large .parquet files. Inspect schema and row groups, filter exact values, calculate column statistics, and export selected rows to CSV."
+2026-12-14T15:31:02.39Z,quantviyan.checkit,quantviyan,CheckIt,1.0.0,"A simple, fast to-do checklist in your sidebar. Type a task, press Enter, tick it off."
+2026-12-14T15:36:09.433Z,addinn-group.coremind-si,addinn-group,COREMIND SI,1.0.0,"COREMIND SI, the AI control plane by ADDINN GROUP, in VS Code: chat with your organisation's governed AI combos in a built-in panel or in the VS Code Chat view."
+2026-12-14T15:46:07.093Z,URML.urmlstudio,URML,URML Robot Studio,0.2.21,"The standard language for robot intent, in your editor: plan a robot from the need to the parts, then write, check, draw and simulate its programs. Works with your own model, offline."
+2026-12-14T15:52:26.607Z,jollified.jolly-theme,jollified,Jollified Theme,1.0.3,A custom dark and light VS Code theme by Jollified.
+2026-12-14T15:56:44.313Z,berkaykorkmaz.laceleaf,berkaykorkmaz,Laceleaf – PDF Reader & Bookmarks,1.2.0,"More control over your PDFs. Less time searching, more time reading."
+2026-12-14T15:56:50.837Z,rufp-plugin.rufp-main,rufp-plugin,RUFP plugin,1.0.0,"AI-агент для VS Code. RUFP помогает планировать задачи, редактировать код, запускать команды и проверять изменения в проекте."
+2026-12-14T16:00:27.403Z,jaxsonlee1212.codex-worker-monitor,jaxsonlee1212,Codex Worker Monitor,1.4.0,"Real-time sidebar, status bar, live logs, diff view, and cancellation monitor for codex-worker (Antigravity + OpenAI Codex CLI)."
+2026-12-14T16:04:55.22Z,bydefeat.defeatscript,bydefeat,DefeatScript,1.0.0,"DefeatScript language support: highlighting, diagnostics, completion, hover"
+2026-12-14T16:07:27.76Z,synora.synora,synora,Synora: Free AI Coding Agent,1.9.2,"One Key, Infinite Minds. Free extension; model usage is billed by OpenRouter. Independent, not affiliated with OpenRouter."

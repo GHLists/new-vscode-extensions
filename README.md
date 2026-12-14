@@ -12,29 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 15:20 UTC
+## Latest list — 2026-12-14 16:18 UTC
 
-New extensions published between 2026-12-14 13:20 UTC and 2026-12-14 15:20 UTC.
+New extensions published between 2026-12-14 14:18 UTC and 2026-12-14 16:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T15-20-50-297533Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T16-18-54-23696Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 14:17:30 | [UncleTioma.aiq-quota-monitor](https://marketplace.visualstudio.com/items?itemName=UncleTioma.aiq-quota-monitor) | AI Quota Monitor (AIQ) | 0.1.4 | VS Code extension monitoring 5h quotas for Antigravity, Claude Code, and Codex |
-| 2026-12-14 14:18:20 | [AkshatSinghal.sapphire-drift-theme](https://marketplace.visualstudio.com/items?itemName=AkshatSinghal.sapphire-drift-theme) | Sapphire Drift | 1.0.0 | A deep blue VS Code theme with crisp cyan and warm syntax accents. |
-| 2026-12-14 14:20:02 | [suiye-tr.siu-language](https://marketplace.visualstudio.com/items?itemName=suiye-tr.siu-language) | Siu Language | 0.2.1 | Syntax highlighting, bracket matching, comments, and snippets for the Siu langu… |
-| 2026-12-14 14:25:18 | [UnicoLab.agent-graph-studio](https://marketplace.visualstudio.com/items?itemName=UnicoLab.agent-graph-studio) | TraceOtter | 0.7.10 | Visualize LangGraph, LangChain and Deep Agents in Python. Compare agent runs, t… |
-| 2026-12-14 14:28:52 | [cyberleek.gta6-leaked-theme](https://marketplace.visualstudio.com/items?itemName=cyberleek.gta6-leaked-theme) | Gta-6 Leaked Theme | 0.3.1 | Leaked GTA IV Theme for Visual Studio Code. 🌴 |
-| 2026-12-14 14:30:44 | [matthewjrallen.ember-and-tide](https://marketplace.visualstudio.com/items?itemName=matthewjrallen.ember-and-tide) | Ember & Tide | 1.0.1 | A refined, warm dark theme and a calming coastal light theme, designed for comf… |
-| 2026-12-14 14:32:44 | [fireinrain.bilibili-music-vsc](https://marketplace.visualstudio.com/items?itemName=fireinrain.bilibili-music-vsc) | Bilibili Music | 0.0.81 | Play Bilibili video audio tracks as music inside VS Code. Audio only, never vid… |
-| 2026-12-14 14:35:46 | [demesne-sh.demesne](https://marketplace.visualstudio.com/items?itemName=demesne-sh.demesne) | Demesne | 0.1.0 | Syntax highlighting and live validation for Demesne authorization specs (.demes… |
-| 2026-12-14 14:40:14 | [atkivisolutioninstadotnetmodelgenerator.tk-form-designer](https://marketplace.visualstudio.com/items?itemName=atkivisolutioninstadotnetmodelgenerator.tk-form-designer) | Tk Form Designer (WinForms style for Py… | 1.1.1 | Visual drag-and-drop form designer for Python tkinter inside VS Code: toolbox,… |
-| 2026-12-14 14:42:38 | [KrishnaAgarwal.opencode2api](https://marketplace.visualstudio.com/items?itemName=KrishnaAgarwal.opencode2api) | OpenCode2API | 1.0.3 | Manage OpenCode2API free-model proxy server, browse live free models, and test… |
-| 2026-12-14 14:46:22 | [theodo.debug-that-ide](https://marketplace.visualstudio.com/items?itemName=theodo.debug-that-ide) | debug-that for editors: Debug with Your… | 0.2.2 | Debug the same program as your AI agent: its breakpoints show in your editor, y… |
-| 2026-12-14 14:59:57 | [severus56.one-c-metadata-git](https://marketplace.visualstudio.com/items?itemName=severus56.one-c-metadata-git) | 1С: Git в дереве метаданных | 0.1.1 | Групповая разработка в существующем дереве 1C: Platform Tools: изменения, истор… |
-| 2026-12-14 15:05:15 | [aiengineerdev.coding-bird](https://marketplace.visualstudio.com/items?itemName=aiengineerdev.coding-bird) | Coding Bird | 0.1.1 | Early-access, free local-first coding agent. Create and edit code, run tests an… |
-| 2026-12-14 15:12:09 | [autotouch-ai.autotouch-ai](https://marketplace.visualstudio.com/items?itemName=autotouch-ai.autotouch-ai) | Autotouch AI | 0.1.0 | Connect Autotouch AI to VS Code via MCP and search leads and companies from you… |
-| 2026-12-14 15:13:09 | [czuprin.dortdaq-viewer](https://marketplace.visualstudio.com/items?itemName=czuprin.dortdaq-viewer) | dortDAQ Viewer (Simulation) | 0.1.0 | Interaktiver GPU-Messdaten-Viewer (Zeitsignal & Amplitudenspektrum) für dortDAQ… |
+| 2026-12-14 15:26:07 | [monoloco.visual-ftp](https://marketplace.visualstudio.com/items?itemName=monoloco.visual-ftp) | Visual FTP | 1.0.6 | Client FTP et FTPS en français. Comparez les fichiers locaux et distants côte à… |
+| 2026-12-14 15:29:11 | [nullm0nk.xlsx-csv-viewer](https://marketplace.visualstudio.com/items?itemName=nullm0nk.xlsx-csv-viewer) | XLSX & CSV Viewer | 1.0.0 | View Excel workbooks (.xlsx), CSV and TSV offline. Find rows, inspect stored va… |
+| 2026-12-14 15:30:01 | [ZydenoStudio.siltavren](https://marketplace.visualstudio.com/items?itemName=ZydenoStudio.siltavren) | Siltavren — Parquet Viewer | 1.0.0 | Parquet file viewer for large .parquet files. Inspect schema and row groups, fi… |
+| 2026-12-14 15:31:02 | [quantviyan.checkit](https://marketplace.visualstudio.com/items?itemName=quantviyan.checkit) | CheckIt | 1.0.0 | A simple, fast to-do checklist in your sidebar. Type a task, press Enter, tick… |
+| 2026-12-14 15:36:09 | [addinn-group.coremind-si](https://marketplace.visualstudio.com/items?itemName=addinn-group.coremind-si) | COREMIND SI | 1.0.0 | COREMIND SI, the AI control plane by ADDINN GROUP, in VS Code: chat with your o… |
+| 2026-12-14 15:46:07 | [URML.urmlstudio](https://marketplace.visualstudio.com/items?itemName=URML.urmlstudio) | URML Robot Studio | 0.2.21 | The standard language for robot intent, in your editor: plan a robot from the n… |
+| 2026-12-14 15:52:26 | [jollified.jolly-theme](https://marketplace.visualstudio.com/items?itemName=jollified.jolly-theme) | Jollified Theme | 1.0.3 | A custom dark and light VS Code theme by Jollified. |
+| 2026-12-14 15:56:44 | [berkaykorkmaz.laceleaf](https://marketplace.visualstudio.com/items?itemName=berkaykorkmaz.laceleaf) | Laceleaf – PDF Reader & Bookmarks | 1.2.0 | More control over your PDFs. Less time searching, more time reading. |
+| 2026-12-14 15:56:50 | [rufp-plugin.rufp-main](https://marketplace.visualstudio.com/items?itemName=rufp-plugin.rufp-main) | RUFP plugin | 1.0.0 | AI-агент для VS Code. RUFP помогает планировать задачи, редактировать код, запу… |
+| 2026-12-14 16:00:27 | [jaxsonlee1212.codex-worker-monitor](https://marketplace.visualstudio.com/items?itemName=jaxsonlee1212.codex-worker-monitor) | Codex Worker Monitor | 1.4.0 | Real-time sidebar, status bar, live logs, diff view, and cancellation monitor f… |
+| 2026-12-14 16:04:55 | [bydefeat.defeatscript](https://marketplace.visualstudio.com/items?itemName=bydefeat.defeatscript) | DefeatScript | 1.0.0 | DefeatScript language support: highlighting, diagnostics, completion, hover |
+| 2026-12-14 16:07:27 | [synora.synora](https://marketplace.visualstudio.com/items?itemName=synora.synora) | Synora: Free AI Coding Agent | 1.9.2 | One Key, Infinite Minds. Free extension; model usage is billed by OpenRouter. I… |
 
 ## Data source
 
