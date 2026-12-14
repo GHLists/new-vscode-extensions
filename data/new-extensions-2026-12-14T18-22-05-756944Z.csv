@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T17:12:16.24Z,ranvik.ranvik-agent,ranvik,Ranvik Agent,0.1.5,"Ranvik ID, модели и инструменты агента в открытом проекте."
+2026-12-14T17:24:37.14Z,MarvinWehner.terminal-spawn,MarvinWehner,Terminal Spawn,0.0.1,Configurable buttons that open a terminal with a chosen profile and run a command.
+2026-12-14T17:25:39.647Z,foundryeight.infralens,foundryeight,"InfraLens — CAD, GIS, DWG, GeoTIFF & LiDAR Viewer + MCP",0.3.3,"Offline CAD, GIS, terrain, LiDAR, hydraulic and plan-set QA engine & viewer for engineering and AI agents: DWG, DXF, FileGDB, GeoTIFF, LandXML, LAS/LAZ, HEC-RAS, PDF, GeoPackage, GeoParquet and Shapefile."
+2026-12-14T17:40:25.703Z,KaiqueSIlvaSousa.payloadsmith,KaiqueSIlvaSousa,Payloadsmith,0.1.0,"Generate realistic fake JSON payloads from DTO / schema classes (Spring Boot, FastAPI/Pydantic, NestJS, ASP.NET, Kotlin, Go) with one click."
+2026-12-14T17:45:02.747Z,Dhanjitkd123.vsmusic,Dhanjitkd123,VSmusic,0.0.1,Minecraft-themed YouTube Music player for VS Code.
+2026-12-14T17:47:08.513Z,PrathviThakur.codepulse-flowchart,PrathviThakur,CodePulse Live Flowchart,0.2.0,Live visual project flowchart and runtime monitor strictly scoped to the opened workspace folder.
+2026-12-14T17:50:15.493Z,gateka.gateka,gateka,Gateka,0.1.47,"Gateka's coding assistant: chat with an agent that reads and edits your project, on your credits."
+2026-12-14T17:50:32.643Z,gateka.bulkhours,gateka,BulkHours,0.1.46,"BulkHours's coding assistant: chat with an agent that reads and edits your project, on your credits."
+2026-12-14T17:54:05.307Z,gateka.ipsa,gateka,IPSA,0.1.46,"IPSA's coding assistant: chat with an agent that reads and edits your project, on your credits."
+2026-12-14T18:11:20.047Z,laporeon.anakin-theme,laporeon,Anakin Theme,1.0.0,A collection of my VS Code favorite themes with a small personal customization.
+2026-12-14T18:12:14.227Z,Wilfrock.code-guardian-by-wf,Wilfrock,Code Guardian by WF,0.1.0,"Asistente beta para revisar y explorar hallazgos con Ollama o FCC, conversar con tus modelos y trabajar con agentes ACP desde VS Code. Los resultados requieren revisión humana."
+2026-12-14T18:14:20.43Z,kytin.kytin-harness,kytin,Kytin Harness,0.1.0,Proof before disk. Deterministic verification for AI coding agents—in any editor.
