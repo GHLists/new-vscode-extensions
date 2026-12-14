@@ -12,30 +12,29 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 14:20 UTC
+## Latest list — 2026-12-14 15:20 UTC
 
-New extensions published between 2026-12-14 12:20 UTC and 2026-12-14 14:20 UTC.
+New extensions published between 2026-12-14 13:20 UTC and 2026-12-14 15:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T14-20-16-084265Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T15-20-50-297533Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 13:18:11 | [arvtekearn.code-runner-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.code-runner-maintained) | Code Runner (Maintained) | 1.0.0 | Run C, C++, Java, JS, PHP, Python, Go, Rust and 50+ languages with one click. M… |
-| 2026-12-14 13:18:55 | [d2a8k3u.carrot-theme](https://marketplace.visualstudio.com/items?itemName=d2a8k3u.carrot-theme) | Carrot Theme | 0.1.0 | A warm, red-accented theme in thirteen shades: dark, black, light and white, pl… |
-| 2026-12-14 13:24:27 | [getaxtools.specsquad-vscode](https://marketplace.visualstudio.com/items?itemName=getaxtools.specsquad-vscode) | SpecSquad for OpenSpec | 0.1.1 | OpenSpec plan board that routes each task to an AI model and effort level from… |
-| 2026-12-14 13:26:26 | [WEKOYA.wekoya-bridge](https://marketplace.visualstudio.com/items?itemName=WEKOYA.wekoya-bridge) | Bridge for VS Code | 0.1.0 | A coding agent for builders: chat, edit files, run commands and review diffs wi… |
-| 2026-12-14 13:28:31 | [GabrielCordeiro.phpstorm-look](https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.phpstorm-look) | PhpStorm Look (inspirado no PhpStorm, n… | 1.0.0 | Tema, ícones, atalhos e comportamento inspirados no PhpStorm New UI. Extensão n… |
-| 2026-12-14 13:29:51 | [osktgui.legacy-to-react-toolkit](https://marketplace.visualstudio.com/items?itemName=osktgui.legacy-to-react-toolkit) | Legacy to React Toolkit | 0.4.0 | Analyze AngularJS and Razor screens offline, extract supported UI and preview R… |
-| 2026-12-14 13:31:02 | [hooyoo.prism-for-qt](https://marketplace.visualstudio.com/items?itemName=hooyoo.prism-for-qt) | Prism for Qt | 0.19.0 | Preview Qt Widgets .ui files, compare translations, detect clipped text and jum… |
-| 2026-12-14 13:35:43 | [joinbud.joinbud-editor](https://marketplace.visualstudio.com/items?itemName=joinbud.joinbud-editor) | Joinbud | 0.1.0 | Native Joinbud diagnostics and navigation for TypeScript workspaces. |
-| 2026-12-14 13:35:56 | [AFTGG.ccontest-main](https://marketplace.visualstudio.com/items?itemName=AFTGG.ccontest-main) | CContest Main | 1.0.0 | A local bundle of the CContest Main project files. |
-| 2026-12-14 13:39:05 | [almostlight.navy-gold-theme](https://marketplace.visualstudio.com/items?itemName=almostlight.navy-gold-theme) | Navy Gold | 2026.12.14 | Dark and light color themes in a navy-and-gold palette |
-| 2026-12-14 13:40:16 | [ail-13.agent-tts](https://marketplace.visualstudio.com/items?itemName=ail-13.agent-tts) | Agent TTS — озвучка Claude Code и Codex | 0.1.0 | Читает вслух ответы Claude Code и Codex по-русски. Речь синтезируется на вашем… |
-| 2026-12-14 13:48:56 | [causi.causi-theme](https://marketplace.visualstudio.com/items?itemName=causi.causi-theme) | Causi | 1.3.0 | Temas VS Code / Cursor alinhados ao design system do Causi (hue ~294–300). Defa… |
-| 2026-12-14 13:54:14 | [KrishnaAgarwal.opencode-api](https://marketplace.visualstudio.com/items?itemName=KrishnaAgarwal.opencode-api) | OpenCode@API | 1.0.3 | Manage OpenCode@API free-model proxy server, browse live free models, and test… |
-| 2026-12-14 13:56:31 | [frederick623.vscode-mcp-endpoint](https://marketplace.visualstudio.com/items?itemName=frederick623.vscode-mcp-endpoint) | MCP Bridge Endpoint | 0.2.0 | Turns every VS Code window into an MCP server so windows (and external agents)… |
-| 2026-12-14 14:08:01 | [SilentGuardiannet.codeburst](https://marketplace.visualstudio.com/items?itemName=SilentGuardiannet.codeburst) | CodeBurst - Complete Program Snippets | 1.0.0 | Insert complete Java, C, C++, Python and JavaScript programs using short comman… |
-| 2026-12-14 14:09:54 | [krishna-venkataraman.snipwell](https://marketplace.visualstudio.com/items?itemName=krishna-venkataraman.snipwell) | Snipwell: Screenshots for AI Assistants | 0.2.2 | Write specs with tagged screenshots: add Snipwell captures, tag them, reference… |
+| 2026-12-14 14:17:30 | [UncleTioma.aiq-quota-monitor](https://marketplace.visualstudio.com/items?itemName=UncleTioma.aiq-quota-monitor) | AI Quota Monitor (AIQ) | 0.1.4 | VS Code extension monitoring 5h quotas for Antigravity, Claude Code, and Codex |
+| 2026-12-14 14:18:20 | [AkshatSinghal.sapphire-drift-theme](https://marketplace.visualstudio.com/items?itemName=AkshatSinghal.sapphire-drift-theme) | Sapphire Drift | 1.0.0 | A deep blue VS Code theme with crisp cyan and warm syntax accents. |
+| 2026-12-14 14:20:02 | [suiye-tr.siu-language](https://marketplace.visualstudio.com/items?itemName=suiye-tr.siu-language) | Siu Language | 0.2.1 | Syntax highlighting, bracket matching, comments, and snippets for the Siu langu… |
+| 2026-12-14 14:25:18 | [UnicoLab.agent-graph-studio](https://marketplace.visualstudio.com/items?itemName=UnicoLab.agent-graph-studio) | TraceOtter | 0.7.10 | Visualize LangGraph, LangChain and Deep Agents in Python. Compare agent runs, t… |
+| 2026-12-14 14:28:52 | [cyberleek.gta6-leaked-theme](https://marketplace.visualstudio.com/items?itemName=cyberleek.gta6-leaked-theme) | Gta-6 Leaked Theme | 0.3.1 | Leaked GTA IV Theme for Visual Studio Code. 🌴 |
+| 2026-12-14 14:30:44 | [matthewjrallen.ember-and-tide](https://marketplace.visualstudio.com/items?itemName=matthewjrallen.ember-and-tide) | Ember & Tide | 1.0.1 | A refined, warm dark theme and a calming coastal light theme, designed for comf… |
+| 2026-12-14 14:32:44 | [fireinrain.bilibili-music-vsc](https://marketplace.visualstudio.com/items?itemName=fireinrain.bilibili-music-vsc) | Bilibili Music | 0.0.81 | Play Bilibili video audio tracks as music inside VS Code. Audio only, never vid… |
+| 2026-12-14 14:35:46 | [demesne-sh.demesne](https://marketplace.visualstudio.com/items?itemName=demesne-sh.demesne) | Demesne | 0.1.0 | Syntax highlighting and live validation for Demesne authorization specs (.demes… |
+| 2026-12-14 14:40:14 | [atkivisolutioninstadotnetmodelgenerator.tk-form-designer](https://marketplace.visualstudio.com/items?itemName=atkivisolutioninstadotnetmodelgenerator.tk-form-designer) | Tk Form Designer (WinForms style for Py… | 1.1.1 | Visual drag-and-drop form designer for Python tkinter inside VS Code: toolbox,… |
+| 2026-12-14 14:42:38 | [KrishnaAgarwal.opencode2api](https://marketplace.visualstudio.com/items?itemName=KrishnaAgarwal.opencode2api) | OpenCode2API | 1.0.3 | Manage OpenCode2API free-model proxy server, browse live free models, and test… |
+| 2026-12-14 14:46:22 | [theodo.debug-that-ide](https://marketplace.visualstudio.com/items?itemName=theodo.debug-that-ide) | debug-that for editors: Debug with Your… | 0.2.2 | Debug the same program as your AI agent: its breakpoints show in your editor, y… |
+| 2026-12-14 14:59:57 | [severus56.one-c-metadata-git](https://marketplace.visualstudio.com/items?itemName=severus56.one-c-metadata-git) | 1С: Git в дереве метаданных | 0.1.1 | Групповая разработка в существующем дереве 1C: Platform Tools: изменения, истор… |
+| 2026-12-14 15:05:15 | [aiengineerdev.coding-bird](https://marketplace.visualstudio.com/items?itemName=aiengineerdev.coding-bird) | Coding Bird | 0.1.1 | Early-access, free local-first coding agent. Create and edit code, run tests an… |
+| 2026-12-14 15:12:09 | [autotouch-ai.autotouch-ai](https://marketplace.visualstudio.com/items?itemName=autotouch-ai.autotouch-ai) | Autotouch AI | 0.1.0 | Connect Autotouch AI to VS Code via MCP and search leads and companies from you… |
+| 2026-12-14 15:13:09 | [czuprin.dortdaq-viewer](https://marketplace.visualstudio.com/items?itemName=czuprin.dortdaq-viewer) | dortDAQ Viewer (Simulation) | 0.1.0 | Interaktiver GPU-Messdaten-Viewer (Zeitsignal & Amplitudenspektrum) für dortDAQ… |
 
 ## Data source
 

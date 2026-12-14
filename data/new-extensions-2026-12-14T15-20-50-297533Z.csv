@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T14:17:30.78Z,UncleTioma.aiq-quota-monitor,UncleTioma,AI Quota Monitor (AIQ),0.1.4,"VS Code extension monitoring 5h quotas for Antigravity, Claude Code, and Codex"
+2026-12-14T14:18:20.24Z,AkshatSinghal.sapphire-drift-theme,AkshatSinghal,Sapphire Drift,1.0.0,A deep blue VS Code theme with crisp cyan and warm syntax accents.
+2026-12-14T14:20:02.373Z,suiye-tr.siu-language,suiye-tr,Siu Language,0.2.1,"Syntax highlighting, bracket matching, comments, and snippets for the Siu language (.siu)"
+2026-12-14T14:25:18.303Z,UnicoLab.agent-graph-studio,UnicoLab,TraceOtter,0.7.10,"Visualize LangGraph, LangChain and Deep Agents in Python. Compare agent runs, test routes and outputs, debug RAG and profile memory."
+2026-12-14T14:28:52.137Z,cyberleek.gta6-leaked-theme,cyberleek,Gta-6 Leaked Theme,0.3.1,Leaked GTA IV Theme for Visual Studio Code. 🌴
+2026-12-14T14:30:44.413Z,matthewjrallen.ember-and-tide,matthewjrallen,Ember & Tide,1.0.1,"A refined, warm dark theme and a calming coastal light theme, designed for comfortable, focused development."
+2026-12-14T14:32:44.403Z,fireinrain.bilibili-music-vsc,fireinrain,Bilibili Music,0.0.81,"Play Bilibili video audio tracks as music inside VS Code. Audio only, never video."
+2026-12-14T14:35:46.09Z,demesne-sh.demesne,demesne-sh,Demesne,0.1.0,Syntax highlighting and live validation for Demesne authorization specs (.demesne)
+2026-12-14T14:40:14.63Z,atkivisolutioninstadotnetmodelgenerator.tk-form-designer,atkivisolutioninstadotnetmodelgenerator,Tk Form Designer (WinForms style for Python tkinter),1.1.1,"Visual drag-and-drop form designer for Python tkinter inside VS Code: toolbox, properties, events, two-way code, IntelliSense examples with Tab Tab, #start/#end folding and an orange dark theme."
+2026-12-14T14:42:38.25Z,KrishnaAgarwal.opencode2api,KrishnaAgarwal,OpenCode2API,1.0.3,"Manage OpenCode2API free-model proxy server, browse live free models, and test prompts visually inside VS Code."
+2026-12-14T14:46:22.387Z,theodo.debug-that-ide,theodo,debug-that for editors: Debug with Your Agent,0.2.2,"Debug the same program as your AI agent: its breakpoints show in your editor, your steps show in its debugger."
+2026-12-14T14:59:57.2Z,severus56.one-c-metadata-git,severus56,1С: Git в дереве метаданных,0.1.1,"Групповая разработка в существующем дереве 1C: Platform Tools: изменения, история, коммиты проекта и Git-ветки."
+2026-12-14T15:05:15.45Z,aiengineerdev.coding-bird,aiengineerdev,Coding Bird,0.1.1,"Early-access, free local-first coding agent. Create and edit code, run tests and inspect Git with US/EU-developed open-weight model recommendations."
+2026-12-14T15:12:09.007Z,autotouch-ai.autotouch-ai,autotouch-ai,Autotouch AI,0.1.0,Connect Autotouch AI to VS Code via MCP and search leads and companies from your editor.
+2026-12-14T15:13:09.257Z,czuprin.dortdaq-viewer,czuprin,dortDAQ Viewer (Simulation),0.1.0,Interaktiver GPU-Messdaten-Viewer (Zeitsignal & Amplitudenspektrum) für dortDAQ / ocDAQ mit integriertem Signal-Simulator.
