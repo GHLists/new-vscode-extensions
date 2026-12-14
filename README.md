@@ -12,32 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 09:21 UTC
+## Latest list — 2026-12-14 10:21 UTC
 
-New extensions published between 2026-12-14 07:21 UTC and 2026-12-14 09:21 UTC.
+New extensions published between 2026-12-14 08:21 UTC and 2026-12-14 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T09-21-39-054325Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T10-21-04-046381Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 08:16:07 | [maestro7it.lavender-shades-themes](https://marketplace.visualstudio.com/items?itemName=maestro7it.lavender-shades-themes) | Lavender Shades Themes | 1.0.0 | Twenty-five VS Code color themes: three soft light palettes and twenty-two dark… |
-| 2026-12-14 08:16:23 | [quaddarv1ne.lavender-shades-pro](https://marketplace.visualstudio.com/items?itemName=quaddarv1ne.lavender-shades-pro) | Lavender Shades Pro | 1.0.0 | Twenty-five VS Code color themes: three soft light palettes and twenty-two dark… |
-| 2026-12-14 08:18:56 | [MadhavBhushan.semantic-token-autocomplete](https://marketplace.visualstudio.com/items?itemName=MadhavBhushan.semantic-token-autocomplete) | Semantic Token Autocomplete | 1.0.0 | Autocompletes SCSS/CSS values with semantic design tokens, matched against a st… |
-| 2026-12-14 08:24:06 | [arvtekearn.prettier-eslint-maintained](https://marketplace.visualstudio.com/items?itemName=arvtekearn.prettier-eslint-maintained) | Prettier ESLint (Maintained) | 1.0.0 | Format JavaScript and TypeScript with Prettier, then ESLint --fix. ESLint 9/10… |
-| 2026-12-14 08:28:52 | [atomgit-cloudenv.HiSpark](https://marketplace.visualstudio.com/items?itemName=atomgit-cloudenv.HiSpark) | HiSpark Dev Space | 1.1.5 | Your instant HiSpark dev space |
-| 2026-12-14 08:35:30 | [inkmap.bidmatch-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.bidmatch-vscode) | Tender Compliance & Bid Checker · BidMa… | 0.1.0 | Tender compliance and bid checker: extract starred mandatory clauses, qualifica… |
-| 2026-12-14 08:35:36 | [inkmap.citeproof-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.citeproof-vscode) | Citation & Reference Checker · CiteProof | 0.1.0 | Citation and reference checker: look up every reference in Crossref, OpenAlex a… |
-| 2026-12-14 08:35:40 | [inkmap.cvtailor-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.cvtailor-vscode) | Resume Optimizer & JD Match · CVTailor | 0.1.0 | Resume optimizer and JD match: compare your resume with a job description line… |
-| 2026-12-14 08:35:43 | [inkmap.exampress-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.exampress-vscode) | Exam Paper Maker & Quiz Builder · ExamP… | 0.1.0 | Exam paper maker and quiz builder: pick questions from your own bank by topic a… |
-| 2026-12-14 08:35:46 | [inkmap.gradenote-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.gradenote-vscode) | Grade Analysis & Student Comments · Gra… | 0.1.0 | Grade analysis and student comments: import a class score sheet, get averages,… |
-| 2026-12-14 08:35:49 | [inkmap.invosift-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.invosift-vscode) | Duplicate Invoice & Expense Report · In… | 0.1.0 | Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD… |
-| 2026-12-14 08:35:55 | [inkmap.noterecall-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.noterecall-vscode) | AI Notes, Memo & Second Brain · NoteRec… | 0.2.14 | AI notes, memo & second brain: quick capture for ideas, reading notes, lab note… |
-| 2026-12-14 08:40:38 | [ManojKumarAchanta.flurry](https://marketplace.visualstudio.com/items?itemName=ManojKumarAchanta.flurry) | Flurry | 0.1.0 | A quiet winter night for VS Code: gentle snow that changes like real weather, a… |
-| 2026-12-14 08:41:54 | [SuberisDiash.shopintel](https://marketplace.visualstudio.com/items?itemName=SuberisDiash.shopintel) | ShopIntel | 0.1.0 | Local-first, Strict BYOK Amazon and e-commerce product research sidebar and BYO… |
-| 2026-12-14 08:44:08 | [luantao.vscode-pixel-pet](https://marketplace.visualstudio.com/items?itemName=luantao.vscode-pixel-pet) | Pixel Pet | 0.1.8 | Pixel cats and dogs that follow your editor and react to your code. |
-| 2026-12-14 08:44:26 | [hjl0903.projdeck](https://marketplace.visualstudio.com/items?itemName=hjl0903.projdeck) | ProjDeck | 0.1.1 | Fast JetBrains IDEA-style project switching, New Window quick launch, auto-focu… |
-| 2026-12-14 09:00:22 | [fylar.fylar-office](https://marketplace.visualstudio.com/items?itemName=fylar.fylar-office) | fylar-office | 0.0.1 | Open Fylar Office workspace in browser |
-| 2026-12-14 09:07:58 | [YuanhaoLiu.kiro-turn-notifier](https://marketplace.visualstudio.com/items?itemName=YuanhaoLiu.kiro-turn-notifier) | Kiro Turn Notifier | 1.0.0 | 在 Kiro IDE 和 VS Code 提醒 Kiro 会话进度，支持本机、Remote SSH、Stop Hook 和 Crew 聊天。 |
+| 2026-12-14 09:24:49 | [ahmed7code.mavis-gothic](https://marketplace.visualstudio.com/items?itemName=ahmed7code.mavis-gothic) | Mavis Gothic | 1.0.0 | A gothic dark VS Code color theme inspired by Mavis, featuring deep night shado… |
+| 2026-12-14 09:29:51 | [CostLens.costlens](https://marketplace.visualstudio.com/items?itemName=CostLens.costlens) | CostLens | 0.1.0 | Intelligent project-level code cost analysis and optimization extension for Pyt… |
+| 2026-12-14 09:30:12 | [Softnoesis.vscode-shakebug](https://marketplace.visualstudio.com/items?itemName=Softnoesis.vscode-shakebug) | Shakebug | 1.0.0 | View Shakebug bug reports and crashes, inspect screenshots & recordings, and ju… |
+| 2026-12-14 09:32:44 | [sauty.sauty-models](https://marketplace.visualstudio.com/items?itemName=sauty.sauty-models) | Sauty | 0.2.1 | Модели Sauty в штатном Chat VS Code. Вход через Яндекс ID или VK ID. |
+| 2026-12-14 09:34:11 | [evinced.evinced-dark-theme](https://marketplace.visualstudio.com/items?itemName=evinced.evinced-dark-theme) | Evinced Dark | 1.0.0 | An accessible (WCAG 2.1 AA) dark theme for VS Code based on Dark+, using the Ev… |
+| 2026-12-14 09:38:01 | [siyuanwang.preview-file-in-browser](https://marketplace.visualstudio.com/items?itemName=siyuanwang.preview-file-in-browser) | Preview File in Browser | 1.0.6 | Open the current editor or diff tab in the system browser or Simple Browser fro… |
+| 2026-12-14 09:44:20 | [nbkdevs.ore-y-level-nether-helper](https://marketplace.visualstudio.com/items?itemName=nbkdevs.ore-y-level-nether-helper) | Ore Y-Level & Nether Coordinate Helper | 1.0.0 | Minecraft helper for VS Code: convert Nether and Overworld coordinates, look up… |
+| 2026-12-14 09:44:44 | [cloudisian.onyxx](https://marketplace.visualstudio.com/items?itemName=cloudisian.onyxx) | ONYXx by Cloudisian | 0.1.0 | Mode-based editor redaction and inspected ONYXX chat, with metadata-only file a… |
+| 2026-12-14 09:48:30 | [prevailexcel.laravel-go-rust-intellisense](https://marketplace.visualstudio.com/items?itemName=prevailexcel.laravel-go-rust-intellisense) | Laravel Go & Rust IntelliSense | 0.1.0 | IntelliSense for Laravel Go and Laravel Rust: autocomplete, go to definition an… |
+| 2026-12-14 09:50:28 | [KALMzzZ.hover-doc-zh](https://marketplace.visualstudio.com/items?itemName=KALMzzZ.hover-doc-zh) | 代码讲解助手 · AI 代码阅读助手 | 1.2.1 | 读不懂 AI 写的代码？选中任意代码按 Alt+Q，解释它是什么、用示例讲语法，并把当前这行代码翻成人话；选中一段代码直接翻译。需要配置一个 AI 模型（De… |
+| 2026-12-14 10:01:55 | [hiddenerror.api-platform-vscode](https://marketplace.visualstudio.com/items?itemName=hiddenerror.api-platform-vscode) | hiddenerror API Studio | 1.1.0 | Build, test and document APIs in VS Code: plain-text .hr collections and *.coll… |
+| 2026-12-14 10:02:25 | [ai-liangliang.md-studio](https://marketplace.visualstudio.com/items?itemName=ai-liangliang.md-studio) | Markdown 阅读与编辑 | 0.1.0 | 极简白底 Markdown 阅读与源码编辑插件（支持 GFM、Mermaid、KaTeX、本地图片粘贴与格式化） |
+| 2026-12-14 10:16:32 | [boopathiraj.scopeforge-ai](https://marketplace.visualstudio.com/items?itemName=boopathiraj.scopeforge-ai) | ScopeForge AI | 0.1.1 | VS Code interface for the ScopeForge AI agent harness |
 
 ## Data source
 

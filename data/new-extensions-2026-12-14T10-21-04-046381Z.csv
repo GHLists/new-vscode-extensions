@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T09:24:49.353Z,ahmed7code.mavis-gothic,ahmed7code,Mavis Gothic,1.0.0,"A gothic dark VS Code color theme inspired by Mavis, featuring deep night shadows, dark violet, and crimson accents."
+2026-12-14T09:29:51.383Z,CostLens.costlens,CostLens,CostLens,0.1.0,Intelligent project-level code cost analysis and optimization extension for Python and C++.
+2026-12-14T09:30:12.953Z,Softnoesis.vscode-shakebug,Softnoesis,Shakebug,1.0.0,"View Shakebug bug reports and crashes, inspect screenshots & recordings, and jump directly from stack traces to code in VS Code."
+2026-12-14T09:32:44.99Z,sauty.sauty-models,sauty,Sauty,0.2.1,Модели Sauty в штатном Chat VS Code. Вход через Яндекс ID или VK ID.
+2026-12-14T09:34:11.593Z,evinced.evinced-dark-theme,evinced,Evinced Dark,1.0.0,"An accessible (WCAG 2.1 AA) dark theme for VS Code based on Dark+, using the Evinced brand palette."
+2026-12-14T09:38:01Z,siyuanwang.preview-file-in-browser,siyuanwang,Preview File in Browser,1.0.6,Open the current editor or diff tab in the system browser or Simple Browser from the title bar.
+2026-12-14T09:44:20.383Z,nbkdevs.ore-y-level-nether-helper,nbkdevs,Ore Y-Level & Nether Coordinate Helper,1.0.0,"Minecraft helper for VS Code: convert Nether and Overworld coordinates, look up the best Y level for every ore, find chunk and region files, and keep saved spots. Works offline."
+2026-12-14T09:44:44.087Z,cloudisian.onyxx,cloudisian,ONYXx by Cloudisian,0.1.0,"Mode-based editor redaction and inspected ONYXX chat, with metadata-only file activity."
+2026-12-14T09:48:30.893Z,prevailexcel.laravel-go-rust-intellisense,prevailexcel,Laravel Go & Rust IntelliSense,0.1.0,"IntelliSense for Laravel Go and Laravel Rust: autocomplete, go to definition and checks for Inertia pages, route names, views, env keys and database tables."
+2026-12-14T09:50:28.027Z,KALMzzZ.hover-doc-zh,KALMzzZ,代码讲解助手 · AI 代码阅读助手,1.2.1,读不懂 AI 写的代码？选中任意代码按 Alt+Q，解释它是什么、用示例讲语法，并把当前这行代码翻成人话；选中一段代码直接翻译。需要配置一个 AI 模型（DeepSeek 等）才能使用。
+2026-12-14T10:01:55.813Z,hiddenerror.api-platform-vscode,hiddenerror,hiddenerror API Studio,1.1.0,"Build, test and document APIs in VS Code: plain-text .hr collections and *.collection.json, environments, OAuth 2.0 / Digest / AWS auth, file uploads, assertions and sandboxed test scripts, a collection runner, Postman import, and OpenAPI docs with an editor and try-it-out. Local-first."
+2026-12-14T10:02:25.42Z,ai-liangliang.md-studio,ai-liangliang,Markdown 阅读与编辑,0.1.0,极简白底 Markdown 阅读与源码编辑插件（支持 GFM、Mermaid、KaTeX、本地图片粘贴与格式化）
+2026-12-14T10:16:32.313Z,boopathiraj.scopeforge-ai,boopathiraj,ScopeForge AI,0.1.1,VS Code interface for the ScopeForge AI agent harness
