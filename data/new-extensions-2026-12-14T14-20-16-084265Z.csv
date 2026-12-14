@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T13:18:11.173Z,arvtekearn.code-runner-maintained,arvtekearn,Code Runner (Maintained),1.0.0,"Run C, C++, Java, JS, PHP, Python, Go, Rust and 50+ languages with one click. Maintained fork of Code Runner: CVE-2025-65715 fixed, selected Python venv, Stop in terminal, arguments, paths with spaces, no telemetry."
+2026-12-14T13:18:55.623Z,d2a8k3u.carrot-theme,d2a8k3u,Carrot Theme,0.1.0,"A warm, red-accented theme in thirteen shades: dark, black, light and white, plus dim, high-contrast, red-green and orange-accent versions."
+2026-12-14T13:24:27.4Z,getaxtools.specsquad-vscode,getaxtools,SpecSquad for OpenSpec,0.1.1,OpenSpec plan board that routes each task to an AI model and effort level from a policy file
+2026-12-14T13:26:26.14Z,WEKOYA.wekoya-bridge,WEKOYA,Bridge for VS Code,0.1.0,"A coding agent for builders: chat, edit files, run commands and review diffs with 90+ models on one Bridge key, paid in naira."
+2026-12-14T13:28:31.703Z,GabrielCordeiro.phpstorm-look,GabrielCordeiro,"PhpStorm Look (inspirado no PhpStorm, não oficial)",1.0.0,"Tema, ícones, atalhos e comportamento inspirados no PhpStorm New UI. Extensão não oficial, sem ligação com a JetBrains."
+2026-12-14T13:29:51.153Z,osktgui.legacy-to-react-toolkit,osktgui,Legacy to React Toolkit,0.4.0,"Analyze AngularJS and Razor screens offline, extract supported UI and preview React TSX drafts and tests in VS Code."
+2026-12-14T13:31:02.61Z,hooyoo.prism-for-qt,hooyoo,Prism for Qt,0.19.0,"Preview Qt Widgets .ui files, compare translations, detect clipped text and jump to XML or C++ references."
+2026-12-14T13:35:43.67Z,joinbud.joinbud-editor,joinbud,Joinbud,0.1.0,Native Joinbud diagnostics and navigation for TypeScript workspaces.
+2026-12-14T13:35:56.197Z,AFTGG.ccontest-main,AFTGG,CContest Main,1.0.0,A local bundle of the CContest Main project files.
+2026-12-14T13:39:05.29Z,almostlight.navy-gold-theme,almostlight,Navy Gold,2026.12.14,Dark and light color themes in a navy-and-gold palette
+2026-12-14T13:40:16.16Z,ail-13.agent-tts,ail-13,Agent TTS — озвучка Claude Code и Codex,0.1.0,Читает вслух ответы Claude Code и Codex по-русски. Речь синтезируется на вашем компьютере.
+2026-12-14T13:48:56.57Z,causi.causi-theme,causi,Causi,1.3.0,"Temas VS Code / Cursor alinhados ao design system do Causi (hue ~294–300). Default, Pastel e Neon — dark e light."
+2026-12-14T13:54:14.287Z,KrishnaAgarwal.opencode-api,KrishnaAgarwal,OpenCode@API,1.0.3,"Manage OpenCode@API free-model proxy server, browse live free models, and test prompts visually inside VS Code."
+2026-12-14T13:56:31.787Z,frederick623.vscode-mcp-endpoint,frederick623,MCP Bridge Endpoint,0.2.0,Turns every VS Code window into an MCP server so windows (and external agents) can interact with each other's workspaces.
+2026-12-14T14:08:01.013Z,SilentGuardiannet.codeburst,SilentGuardiannet,CodeBurst - Complete Program Snippets,1.0.0,"Insert complete Java, C, C++, Python and JavaScript programs using short commands."
+2026-12-14T14:09:54.86Z,krishna-venkataraman.snipwell,krishna-venkataraman,Snipwell: Screenshots for AI Assistants,0.2.2,"Write specs with tagged screenshots: add Snipwell captures, tag them, reference them in markdown, build a figure index, and let Copilot find them. Also connects Snipwell's local capture tools to AI assistants."
