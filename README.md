@@ -12,17 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 02:20 UTC
+## Latest list — 2026-12-14 03:21 UTC
 
-New extensions published between 2026-12-14 00:20 UTC and 2026-12-14 02:20 UTC.
+New extensions published between 2026-12-14 01:21 UTC and 2026-12-14 03:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T02-20-28-956855Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T03-21-34-983529Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 01:31:44 | [hdtrack.rouge](https://marketplace.visualstudio.com/items?itemName=hdtrack.rouge) | Rouge | 0.0.1 | A muted red theme for VS Code. |
-| 2026-12-14 01:42:32 | [yotsuda.hanamichi](https://marketplace.visualstudio.com/items?itemName=yotsuda.hanamichi) | Hanamichi 3D Storyboard | 0.1.0 | Write the camera and the cuts as text, and watch the moving storyboard beside t… |
-| 2026-12-14 01:54:30 | [wildchun.cpp-utils](https://marketplace.visualstudio.com/items?itemName=wildchun.cpp-utils) | C++ Utils | 0.0.1 | Create C/C++ source files, headers, and classes from configurable File Template… |
+| 2026-12-14 02:21:19 | [ShunsukeF.blazor-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.blazor-xray) | BLAZOR-X-RAY | 0.1.0 | Deterministic Blazor scanner, topology analyzer, and safe repair guard for AI c… |
+| 2026-12-14 03:09:57 | [rohit-chandra.opencode-hub](https://marketplace.visualstudio.com/items?itemName=rohit-chandra.opencode-hub) | OpenHub — BYOK AI Chat | 0.19.1 | Open-source chat for VS Code that works with opencode first, plus Claude Code,… |
 
 ## Data source
 
