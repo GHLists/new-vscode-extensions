@@ -12,20 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 22:22 UTC
+## Latest list — 2026-12-14 23:21 UTC
 
-New extensions published between 2026-12-14 20:22 UTC and 2026-12-14 22:22 UTC.
+New extensions published between 2026-12-14 21:21 UTC and 2026-12-14 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T22-22-14-242352Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T23-21-38-413191Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 21:16:24 | [YomikoManda.purple-amoled-2026](https://marketplace.visualstudio.com/items?itemName=YomikoManda.purple-amoled-2026) | Purple Amoled 2026 | 0.0.1 | The default Dark 2026 theme with black background and purple accents |
-| 2026-12-14 21:20:44 | [gapflow.gapflow-designer](https://marketplace.visualstudio.com/items?itemName=gapflow.gapflow-designer) | GapFlow Designer | 1.1.0 | Zero-LLM, 100% offline Sample-Driven BE Process Definition Editor & Multi-User… |
-| 2026-12-14 21:34:43 | [Redlintles.textforge](https://marketplace.visualstudio.com/items?itemName=Redlintles.textforge) | TextForge | 0.1.0 | Full TextForge language support: syntax highlighting, completion with snippets,… |
-| 2026-12-14 21:34:43 | [VeritonR.vortex-engine-scripts](https://marketplace.visualstudio.com/items?itemName=VeritonR.vortex-engine-scripts) | Vortex Engine Script AutoComplete | 1.8.1 | Suggestions, hover text and parameter hints for what Vortex Engine adds to Lua,… |
-| 2026-12-14 21:43:27 | [musatotan.sentinel-owasp](https://marketplace.visualstudio.com/items?itemName=musatotan.sentinel-owasp) | SentinelOWASP | 1.0.0 | Real-time OWASP (Web, API, LLM, Mobile) scanner for AI-written code, with AI ag… |
-| 2026-12-14 22:10:25 | [henrique-correia-it.pptx-native-viewer](https://marketplace.visualstudio.com/items?itemName=henrique-correia-it.pptx-native-viewer) | PowerPoint Native Viewer | 2.2.1 | Open PowerPoint (.pptx) files right inside VS Code: sharp vector slides, live u… |
+| 2026-12-14 22:18:02 | [ergenekonyigit.muoto-vscode](https://marketplace.visualstudio.com/items?itemName=ergenekonyigit.muoto-vscode) | Muoto Language Tools | 1.1.1 | Muoto Language Server Protocol client and syntax grammar. |
+| 2026-12-14 22:20:09 | [tanishhky.amber-signal](https://marketplace.visualstudio.com/items?itemName=tanishhky.amber-signal) | Amber Signal | 0.2.0 | Black terminal-style theme: amber marks focus and reserved words, color marks s… |
+| 2026-12-14 22:24:04 | [loaitayem.envguard-schema-diff](https://marketplace.visualstudio.com/items?itemName=loaitayem.envguard-schema-diff) | EnvGuard & Schema Diff | 1.0.1 | Catch .env secret leaks, multi-environment drift, and missing keys directly in… |
+| 2026-12-14 22:24:20 | [loaitayem.specguard-openapi-diff](https://marketplace.visualstudio.com/items?itemName=loaitayem.specguard-openapi-diff) | SpecGuard OpenAPI Diff & Codegen | 1.0.1 | Lint OpenAPI 3.0/3.1 YAML & JSON specs, catch breaking API changes, generate Ty… |
+| 2026-12-14 22:24:34 | [loaitayem.actionguard-ci-lint](https://marketplace.visualstudio.com/items?itemName=loaitayem.actionguard-ci-lint) | ActionGuard — GitHub Actions & Cron Aud… | 1.0.1 | Offline GitHub Actions linter: 15 audit rules for timeouts, permissions, pinnin… |
+| 2026-12-14 22:24:48 | [loaitayem.dockerguard-audit](https://marketplace.visualstudio.com/items?itemName=loaitayem.dockerguard-audit) | DockerGuard — Dockerfile & Compose Audi… | 1.0.1 | Offline Dockerfile and docker-compose linter: 15 rules for root users, unpinned… |
+| 2026-12-14 22:29:14 | [Zunder-Studios.zunder-lang](https://marketplace.visualstudio.com/items?itemName=Zunder-Studios.zunder-lang) | Zunder Language | 0.1.76 | Syntax highlighting, live preview, themes, hover docs, and file icons for Zunde… |
+| 2026-12-14 22:42:38 | [MarceloAssis123.avaliafoto-theme](https://marketplace.visualstudio.com/items?itemName=MarceloAssis123.avaliafoto-theme) | Avalia Foto Theme | 1.0.0 | Official Avalia Foto theme for VS Code: a blue-grey dark theme with Material sy… |
+| 2026-12-14 22:49:40 | [YefanZhi.bool-slider](https://marketplace.visualstudio.com/items?itemName=YefanZhi.bool-slider) | Bool Slider | 0.3.1 | Show true/false (or any word pair you choose) as an iPhone-style switch in the… |
+| 2026-12-14 22:58:18 | [moshidoshi.vex-py-brain](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-brain) | vex-py Brain Link for VEX V5 | 0.1.1 | Unofficial: run, stop and upload vex-py (MicroPython) programs on a VEX V5 Brai… |
+| 2026-12-14 23:02:18 | [HyperKeplerLanguage.hkl](https://marketplace.visualstudio.com/items?itemName=HyperKeplerLanguage.hkl) | hkl | 0.2.1 | The hkl language: highlighting, errors while you type from the hkl language ser… |
+| 2026-12-14 23:10:51 | [loaitayem.sqlguard-migrations](https://marketplace.visualstudio.com/items?itemName=loaitayem.sqlguard-migrations) | SQLGuard — Postgres & SQLite Migration… | 1.0.0 | Offline SQL migration linter: 16 rules for lock-heavy DDL, missing CONCURRENTLY… |
 
 ## Data source
 
