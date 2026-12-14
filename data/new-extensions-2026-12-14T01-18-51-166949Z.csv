@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T00:22:53.67Z,ShervinBabaei2007.traceback-debugger,ShervinBabaei2007,Traceback Debugger,1.0.1,"Beginner-friendly error analysis for VS Code. Paste an error, get a plain-English explanation, progressive hints, and a fix suggestion — powered by your local Traceback backend and a local AI model."
+2026-12-14T00:36:48.887Z,734theme.734,734theme,734,1.0.0,"readable first, beautiful always. a theme in dark and light where every text color clears wcag aa."
+2026-12-14T00:41:12.763Z,RahulChaube.blyx-fd-dice-fit,RahulChaube,Blyx Dice Fit (Flightdeck),0.4.0,"Compute smoothed soft Dice loss over a row and its probability-space gradient. Use targets and predictions in [0,1]."
+2026-12-14T00:41:14.647Z,RahulChaube.blyx-fd-error-feedback,RahulChaube,Blyx Error Feedback (Flightdeck),0.4.0,Compress a gradient to one sign and one row scale and carry the untransmitted residual to the next step.
+2026-12-14T00:41:16.39Z,RahulChaube.blyx-fd-geglu-backward,RahulChaube,Blyx Geglu Backward (Flightdeck),0.4.0,Use a tanh-approximate GELU gate and propagate both value and gate derivatives.
+2026-12-14T00:41:18.117Z,RahulChaube.blyx-fd-glu-backward,RahulChaube,Blyx Glu Backward (Flightdeck),0.4.0,Apply a sigmoid gate and return both activation and gate gradients for a gated linear unit.
+2026-12-14T00:41:19.8Z,RahulChaube.blyx-fd-gradient-conflict,RahulChaube,Blyx Gradient Conflict (Flightdeck),0.4.0,Project one task gradient away from a conflicting task gradient. Output the projected gradient and original row dot product.
+2026-12-14T00:41:21.647Z,RahulChaube.blyx-fd-guidance-mix,RahulChaube,Blyx Guidance Mix (Flightdeck),0.4.0,Apply classifier-free guidance and report the RMS size of the conditional correction relative to the unconditional prediction.
+2026-12-14T00:59:15.193Z,WimOmbelets.amber-crt-phosphor,WimOmbelets,Amber CRT Phosphor,1.0.0,A warm amber-phosphor VS Code theme inspired by monochrome CRT workstations.
+2026-12-14T01:04:20.773Z,Flicksell.flicksell-fire,Flicksell,Flicksell Fire,0.0.1,"Language support, diagnostics, formatting, and visual schema editor for Flicksell Fire themes."
+2026-12-14T01:09:49.987Z,KiranKumarDevarasetty.extension-scaffold,KiranKumarDevarasetty,KC Extension Scaffold,0.0.1,"A VS Code extension built on a layered, feature-based scaffold."
