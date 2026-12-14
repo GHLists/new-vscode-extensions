@@ -12,18 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 04:18 UTC
+## Latest list — 2026-12-14 05:21 UTC
 
-New extensions published between 2026-12-14 02:18 UTC and 2026-12-14 04:18 UTC.
+New extensions published between 2026-12-14 03:21 UTC and 2026-12-14 05:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T04-18-54-386509Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T05-21-15-043514Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 03:27:55 | [echochamber.factorio-menu-designer](https://marketplace.visualstudio.com/items?itemName=echochamber.factorio-menu-designer) | Factorio Menu Designer | 0.1.1 | Live Factorio 2.0 GUI preview, visual Style/Sprite/Font/Color pickers, interact… |
-| 2026-12-14 03:46:00 | [xieshzai233.tabloom](https://marketplace.visualstudio.com/items?itemName=xieshzai233.tabloom) | Tabloom · 自定义代码补全 | 1.3.4 | 自选 API 或本地 Ollama 模型。用注释生成代码，参考跨文件上下文和项目风格补全，预测下一处编辑。 |
-| 2026-12-14 03:47:18 | [rohit-chandra.openhub](https://marketplace.visualstudio.com/items?itemName=rohit-chandra.openhub) | OpenHub: opencode, Claude Code & Codex | 0.20.1 | Open-source chat for VS Code that works with opencode first, plus Claude Code,… |
-| 2026-12-14 04:09:59 | [DevRajGit100906.competitive-programming-iterator](https://marketplace.visualstudio.com/items?itemName=DevRajGit100906.competitive-programming-iterator) | Competitive Programming Iterator | 0.1.0 | Step through C++ programs line by line: call stack, heap with pointer arrows, S… |
+| 2026-12-14 04:24:04 | [timozhou.warc-viewer](https://marketplace.visualstudio.com/items?itemName=timozhou.warc-viewer) | WARC Viewer | 0.1.0 | Stream and search WARC / WARC.GZ captures, inspect HTTP and HTML, and compare e… |
+| 2026-12-14 04:30:44 | [cerebrixos.cerebrixos-mcp](https://marketplace.visualstudio.com/items?itemName=cerebrixos.cerebrixos-mcp) | CerebrixOS MCP Connectors | 1.0.0 | Choose hosted MCP servers for cloud operations, telemetry, data lakes, surveys… |
+| 2026-12-14 04:47:53 | [AdhitthanR.adhitthanr-volt-api-client](https://marketplace.visualstudio.com/items?itemName=AdhitthanR.adhitthanr-volt-api-client) | Volt API Client – REST, GraphQL & Colle… | 1.2.0 | Local-first REST & GraphQL API client: collections, environments with colored {… |
+| 2026-12-14 04:55:06 | [miyabitones.lucivo](https://marketplace.visualstudio.com/items?itemName=miyabitones.lucivo) | Lucivo Markdown Presenter | 1.5.0 | Preview Markdown, Mermaid and PlantUML in Lucivo's exhibition-grade layouts, ri… |
+| 2026-12-14 04:58:38 | [moshidoshi.vex-py-sim](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-sim) | vex-py Simulator for VEX V5 | 0.1.0 | Unofficial simulator for vex-py (MicroPython on the VEX V5 Brain): Brain screen… |
+| 2026-12-14 05:01:04 | [s3techpulse.steerwise](https://marketplace.visualstudio.com/items?itemName=s3techpulse.steerwise) | Steerwise | 0.1.1 | The Steerwise coding agent in VS Code: chat in the sidebar, review edits as dif… |
+| 2026-12-14 05:02:19 | [JovanLan.tokenorbit](https://marketplace.visualstudio.com/items?itemName=JovanLan.tokenorbit) | TokenOrbit | 0.1.3 | Local, read-only quota and estimated tok/s for Codex / ChatGPT Work, Claude Cod… |
 
 ## Data source
 
