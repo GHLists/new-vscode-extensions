@@ -12,26 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 16:18 UTC
+## Latest list — 2026-12-14 17:20 UTC
 
-New extensions published between 2026-12-14 14:18 UTC and 2026-12-14 16:18 UTC.
+New extensions published between 2026-12-14 15:20 UTC and 2026-12-14 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-14T16-18-54-23696Z.csv)
+[Full CSV](data/new-extensions-2026-12-14T17-20-37-42988Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-14 15:26:07 | [monoloco.visual-ftp](https://marketplace.visualstudio.com/items?itemName=monoloco.visual-ftp) | Visual FTP | 1.0.6 | Client FTP et FTPS en français. Comparez les fichiers locaux et distants côte à… |
-| 2026-12-14 15:29:11 | [nullm0nk.xlsx-csv-viewer](https://marketplace.visualstudio.com/items?itemName=nullm0nk.xlsx-csv-viewer) | XLSX & CSV Viewer | 1.0.0 | View Excel workbooks (.xlsx), CSV and TSV offline. Find rows, inspect stored va… |
-| 2026-12-14 15:30:01 | [ZydenoStudio.siltavren](https://marketplace.visualstudio.com/items?itemName=ZydenoStudio.siltavren) | Siltavren — Parquet Viewer | 1.0.0 | Parquet file viewer for large .parquet files. Inspect schema and row groups, fi… |
-| 2026-12-14 15:31:02 | [quantviyan.checkit](https://marketplace.visualstudio.com/items?itemName=quantviyan.checkit) | CheckIt | 1.0.0 | A simple, fast to-do checklist in your sidebar. Type a task, press Enter, tick… |
-| 2026-12-14 15:36:09 | [addinn-group.coremind-si](https://marketplace.visualstudio.com/items?itemName=addinn-group.coremind-si) | COREMIND SI | 1.0.0 | COREMIND SI, the AI control plane by ADDINN GROUP, in VS Code: chat with your o… |
-| 2026-12-14 15:46:07 | [URML.urmlstudio](https://marketplace.visualstudio.com/items?itemName=URML.urmlstudio) | URML Robot Studio | 0.2.21 | The standard language for robot intent, in your editor: plan a robot from the n… |
-| 2026-12-14 15:52:26 | [jollified.jolly-theme](https://marketplace.visualstudio.com/items?itemName=jollified.jolly-theme) | Jollified Theme | 1.0.3 | A custom dark and light VS Code theme by Jollified. |
-| 2026-12-14 15:56:44 | [berkaykorkmaz.laceleaf](https://marketplace.visualstudio.com/items?itemName=berkaykorkmaz.laceleaf) | Laceleaf – PDF Reader & Bookmarks | 1.2.0 | More control over your PDFs. Less time searching, more time reading. |
-| 2026-12-14 15:56:50 | [rufp-plugin.rufp-main](https://marketplace.visualstudio.com/items?itemName=rufp-plugin.rufp-main) | RUFP plugin | 1.0.0 | AI-агент для VS Code. RUFP помогает планировать задачи, редактировать код, запу… |
-| 2026-12-14 16:00:27 | [jaxsonlee1212.codex-worker-monitor](https://marketplace.visualstudio.com/items?itemName=jaxsonlee1212.codex-worker-monitor) | Codex Worker Monitor | 1.4.0 | Real-time sidebar, status bar, live logs, diff view, and cancellation monitor f… |
-| 2026-12-14 16:04:55 | [bydefeat.defeatscript](https://marketplace.visualstudio.com/items?itemName=bydefeat.defeatscript) | DefeatScript | 1.0.0 | DefeatScript language support: highlighting, diagnostics, completion, hover |
-| 2026-12-14 16:07:27 | [synora.synora](https://marketplace.visualstudio.com/items?itemName=synora.synora) | Synora: Free AI Coding Agent | 1.9.2 | One Key, Infinite Minds. Free extension; model usage is billed by OpenRouter. I… |
+| 2026-12-14 16:17:53 | [tommy-burke.markdown-preview-diff](https://marketplace.visualstudio.com/items?itemName=tommy-burke.markdown-preview-diff) | Markdown Preview Diff | 0.2.1 | Highlights changes since the last Git commit directly in VS Code's built-in Mar… |
+| 2026-12-14 16:20:42 | [johnml1135.vern](https://marketplace.visualstudio.com/items?itemName=johnml1135.vern) | Vern | 0.4.0 | Spell check and morpheme search from a FieldWorks grammar, using the PanGloss p… |
+| 2026-12-14 16:22:35 | [Jobchain.jobchain](https://marketplace.visualstudio.com/items?itemName=Jobchain.jobchain) | Jobchain | 0.3.1 | Connect your AI assistant in VS Code to Jobchain: create and manage job-posting… |
+| 2026-12-14 16:24:18 | [Vandebelt.moriarty](https://marketplace.visualstudio.com/items?itemName=Vandebelt.moriarty) | Moriarty | 0.1.1 | Intelligence. Full throttle. Your Agent for everything. |
+| 2026-12-14 16:40:31 | [Moxiao.idea-tool-for-vscode](https://marketplace.visualstudio.com/items?itemName=Moxiao.idea-tool-for-vscode) | IDEA-tool-for-vscode | 1.0.0 | IDEA 风格的一体化开发工具集：启动配置与入口识别（Java/Go/Rust/Python/TS/Vue/React）、工具链选择、构建与依赖窗口、IDEA… |
+| 2026-12-14 16:40:53 | [bobsk8.truesize](https://marketplace.visualstudio.com/items?itemName=bobsk8.truesize) | TrueSize — Import Cost from your real b… | 0.2.0 | See what every import really costs, inline. Exact numbers from your own build's… |
+| 2026-12-14 16:41:44 | [teamog.docx-xml-explorer](https://marketplace.visualstudio.com/items?itemName=teamog.docx-xml-explorer) | DOCX XML Explorer | 0.1.3 | Inspect the internal XML structure of .docx files |
+| 2026-12-14 16:54:36 | [Cormak.cormak-vscode](https://marketplace.visualstudio.com/items?itemName=Cormak.cormak-vscode) | Cormak – AI Image, Video & 3D Generator… | 1.1.0 | Generate images, videos and 3D models with AI right in VS Code, save them to yo… |
+| 2026-12-14 17:03:23 | [ilograph.ilograph-vscode](https://marketplace.visualstudio.com/items?itemName=ilograph.ilograph-vscode) | Ilograph | 2.4.8 | The official Ilograph plugin by Ilograph LLC. Create, edit and explore Ilograph… |
+| 2026-12-14 17:03:42 | [vadikus.agent-usage-meter](https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter) | Agent Usage Meter | 0.1.1 | Explore coding-agent activity, tool calls, token usage and latency. Local monit… |
+| 2026-12-14 17:11:14 | [yeyaansh.docprism](https://marketplace.visualstudio.com/items?itemName=yeyaansh.docprism) | DocPrism: Offline Markdown, Mermaid Stu… | 1.0.0 | 100% offline, zero-CDN preview and diagram studio for Markdown (.md/.mdx), Merm… |
 
 ## Data source
 

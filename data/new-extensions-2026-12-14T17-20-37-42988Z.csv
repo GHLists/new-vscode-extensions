@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T16:17:53.9Z,tommy-burke.markdown-preview-diff,tommy-burke,Markdown Preview Diff,0.2.1,Highlights changes since the last Git commit directly in VS Code's built-in Markdown preview.
+2026-12-14T16:20:42.6Z,johnml1135.vern,johnml1135,Vern,0.4.0,"Spell check and morpheme search from a FieldWorks grammar, using the PanGloss parser. Preview."
+2026-12-14T16:22:35.273Z,Jobchain.jobchain,Jobchain,Jobchain,0.3.1,Connect your AI assistant in VS Code to Jobchain: create and manage job-posting drafts for your company. Everything is a draft until a person approves it with their PIN in the Jobchain app.
+2026-12-14T16:24:18.377Z,Vandebelt.moriarty,Vandebelt,Moriarty,0.1.1,Intelligence. Full throttle. Your Agent for everything.
+2026-12-14T16:40:31.94Z,Moxiao.idea-tool-for-vscode,Moxiao,IDEA-tool-for-vscode,1.0.0,IDEA 风格的一体化开发工具集：启动配置与入口识别（Java/Go/Rust/Python/TS/Vue/React）、工具链选择、构建与依赖窗口、IDEA 调试台，以及 Git Log 提交图谱、Git Blame 与 Commit 工具窗口。
+2026-12-14T16:40:53.033Z,bobsk8.truesize,bobsk8,TrueSize — Import Cost from your real build,0.2.0,"See what every import really costs, inline. Exact numbers from your own build's source maps, fast local estimates before you build. No network, no CPU spikes."
+2026-12-14T16:41:44.58Z,teamog.docx-xml-explorer,teamog,DOCX XML Explorer,0.1.3,Inspect the internal XML structure of .docx files
+2026-12-14T16:54:36.81Z,Cormak.cormak-vscode,Cormak,"Cormak – AI Image, Video & 3D Generator + MCP Tools",1.1.0,"Generate images, videos and 3D models with AI right in VS Code, save them to your project and insert them into code. Gives Copilot Chat and other agents 80+ Cormak tools over MCP."
+2026-12-14T17:03:23.043Z,ilograph.ilograph-vscode,ilograph,Ilograph,2.4.8,"The official Ilograph plugin by Ilograph LLC. Create, edit and explore Ilograph diagrams seamlessly within VS Code"
+2026-12-14T17:03:42.377Z,vadikus.agent-usage-meter,vadikus,Agent Usage Meter,0.1.1,"Explore coding-agent activity, tool calls, token usage and latency. Local monitoring for OpenAI Codex, GitHub Copilot and Claude Code."
+2026-12-14T17:11:14.653Z,yeyaansh.docprism,yeyaansh,"DocPrism: Offline Markdown, Mermaid Studio & Multi-Format Viewer",1.0.0,"100% offline, zero-CDN preview and diagram studio for Markdown (.md/.mdx), Mermaid (.mmd/.mermaid), CSV/TSV, JSON, and XML (with Salesforce Profile/PermissionSet/Flow summary views)."
