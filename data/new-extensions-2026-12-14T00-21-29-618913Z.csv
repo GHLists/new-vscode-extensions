@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-13T23:19:03.01Z,jfigueiras.mindventory-vscode,jfigueiras,Mindventory,1.0.0,"Discover, inspect and diagnose your AI development environment. A unified view of skills, custom instructions, MCP servers, agents and plugins for Codex, Claude Code and GitHub Copilot."
+2026-12-13T23:22:14.413Z,axiomata-labs.glut,axiomata-labs,Glut,0.1.0,"Glut beside VS Code: the file, the selection and your unsaved buffers go to Glut, its edits come back as VS Code diffs."
+2026-12-13T23:24:18.213Z,2siliconai.rtl-studio,2siliconai,RTLStudio,0.8.24,"VHDL-2019, Verilog-2005, and SystemVerilog-2023 syntax highlighting, code navigation, real-time slang/ghdl linting, design hierarchy, and interactive RTL/testbench diagrams."
+2026-12-13T23:30:22.183Z,branchline.traceline,branchline,Traceline — AI Blame for Claude Code and Codex History,0.1.1,"See which lines Claude Code or Codex wrote, and the prompt behind each one. Inline AI blame, session history and prompt search for Claude Code and Codex — kept even after Claude deletes old sessions. Includes an MCP server so your agent can ask why code was written."
+2026-12-13T23:49:28.75Z,StronglyTypedSolutions.vikid,StronglyTypedSolutions,ViKiD,0.1.0,"Syntax colouring for ViKiD programs as text (.vikid files). ViKiD is a visual, reactive programming language: https://vikid.be"
+2026-12-14T00:06:55.397Z,vscode-anime-dev.vscode-anime,vscode-anime-dev,VSCode Anime,0.5.3,"Animated companions that walk, dance and cheer when you save."
+2026-12-14T00:17:21.657Z,nimbh.md-jinja-studio,nimbh,MD Jinja Studio,0.1.1,"Экспорт Markdown и шаблонов Jinja в DOCX, PDF и DOC с оформлением MD Jinja Studio v5."
