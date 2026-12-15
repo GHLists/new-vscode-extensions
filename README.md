@@ -12,24 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 09:22 UTC
+## Latest list — 2026-12-15 10:19 UTC
 
-New extensions published between 2026-12-15 07:22 UTC and 2026-12-15 09:22 UTC.
+New extensions published between 2026-12-15 08:19 UTC and 2026-12-15 10:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T09-22-12-268921Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T10-19-13-641859Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 08:23:33 | [gsix.markdown-structure](https://marketplace.visualstudio.com/items?itemName=gsix.markdown-structure) | Markdown Structure | 1.4.2 | A clean Structure panel for markdown — `#`-less headings, working follow-cursor… |
-| 2026-12-15 08:25:50 | [PRYSKY-Studio.kiro-voice-remote-zh](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.kiro-voice-remote-zh) | Kiro & Claude 手机远程控制 | 2.0.25 | 在 VS Code 与 Kiro 手机远程操控 Claude：锁屏审批 PreToolUse、盯盘 tasks.md 进度与免费 Credits 额度，支持中… |
-| 2026-12-15 08:27:22 | [JanetArisah.word-highlight](https://marketplace.visualstudio.com/items?itemName=JanetArisah.word-highlight) | Word Highlight | 0.0.1 | Highlight any word or phrase of your choice. You also get to specify the highli… |
-| 2026-12-15 08:36:47 | [BoydRotgans.desk-for-claude-code](https://marketplace.visualstudio.com/items?itemName=BoydRotgans.desk-for-claude-code) | Desk for Claude Code | 0.16.0 | Your Claude Code threads as soft blobs, grouped by project. Not affiliated with… |
-| 2026-12-15 08:48:09 | [xmheilong.mermaid-ai](https://marketplace.visualstudio.com/items?itemName=xmheilong.mermaid-ai) | Mermaid-AI | 1.11.3 | Edit Mermaid diagrams on a canvas, with two-way sync to the text — in a .mmd fi… |
-| 2026-12-15 08:55:11 | [AbdullahElrouby.cpp-library-manager](https://marketplace.visualstudio.com/items?itemName=AbdullahElrouby.cpp-library-manager) | C++ Library Manager | 1.0.0 | Import, scan, configure, and manage external C++ libraries (such as LibTorch, B… |
-| 2026-12-15 09:04:19 | [JAS-Engineering.svg-tools](https://marketplace.visualstudio.com/items?itemName=JAS-Engineering.svg-tools) | SVG Tools | 1.2.4 | Open SVG, PNG and JPEG figures in Inkscape (or other external apps), manage MAS… |
-| 2026-12-15 09:09:02 | [LiveKit-inc.throws-transformer](https://marketplace.visualstudio.com/items?itemName=LiveKit-inc.throws-transformer) | Throws Transformer | 0.1.9 | TypeScript checked exceptions — enforces error handling via Throws<T, E> types |
-| 2026-12-15 09:09:19 | [AksharPedada.changeflow](https://marketplace.visualstudio.com/items?itemName=AksharPedada.changeflow) | Changeflow | 0.1.0 | See what your AI coding agent changed, on a live map of your codebase. |
-| 2026-12-15 09:10:47 | [zedpl.zed-language-server](https://marketplace.visualstudio.com/items?itemName=zedpl.zed-language-server) | Zed Programming Language | 0.1.0 | Official Zed language support: zedc LSP (diagnostics, hover, goto-definition, c… |
+| 2026-12-15 09:19:49 | [VectorGroup.canoe](https://marketplace.visualstudio.com/items?itemName=VectorGroup.canoe) | Vector CANoe | 21.0.0 | Support for various file formats from CANoe and CANoe Server Editions including… |
+| 2026-12-15 09:20:12 | [nimble-123.kirigami](https://marketplace.visualstudio.com/items?itemName=nimble-123.kirigami) | kirigami – ABAP & CDS linter | 0.2.0 | Fast linter for ABAP and the CDS family, in the spirit of abaplint |
+| 2026-12-15 09:23:29 | [Jeeery.vscode-mermaid-fast-preview](https://marketplace.visualstudio.com/items?itemName=Jeeery.vscode-mermaid-fast-preview) | Mermaid Local Studio | 1.0.0 | 100% local, offline, zero-login Mermaid live preview with multi-block Markdown… |
+| 2026-12-15 09:23:30 | [Jeeery.big-csv-jsonl-fast-studio](https://marketplace.visualstudio.com/items?itemName=Jeeery.big-csv-jsonl-fast-studio) | Big CSV & JSONL Fast Studio | 0.1.0 | Blazing-fast virtual-scrolled CSV, TSV & JSONL viewer for 500k+ rows. Auto GBK/… |
+| 2026-12-15 09:29:31 | [miabi-io.miabi](https://marketplace.visualstudio.com/items?itemName=miabi-io.miabi) | Miabi | 0.1.0 | Author and validate miabi.io/v1 manifests and pipelines, browse your workspace,… |
+| 2026-12-15 09:35:51 | [rewuu.rewuu-feedback-forms](https://marketplace.visualstudio.com/items?itemName=rewuu.rewuu-feedback-forms) | Rewuu Feedback Forms | 1.0.0 | Create and share Rewuu feedback forms, and open recent customer conversations,… |
+| 2026-12-15 09:35:56 | [r-seize.nocturne-slate](https://marketplace.visualstudio.com/items?itemName=r-seize.nocturne-slate) | Nocturne Slate | 0.1.0 | A neutral slate dark theme — coral keywords, teal literals, blue strings, gold… |
+| 2026-12-15 09:47:37 | [bryanT4N.pico-8-toolbox](https://marketplace.visualstudio.com/items?itemName=bryanT4N.pico-8-toolbox) | PICO-8 Toolbox | 0.1.0 | View and edit the sprites, map, sound effects and music of PICO-8 carts, copy t… |
+| 2026-12-15 09:48:26 | [streetsidesoftware.code-spell-checker-thai](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-thai) | Thai - Code Spell Checker | 1.0.1 | Adds Thai (ไทย) spell checking to Code Spell Checker. |
+| 2026-12-15 09:48:27 | [streetsidesoftware.code-spell-checker-norwegian-nynorsk](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-norwegian-nynorsk) | Norwegian Nynorsk - Code Spell Checker | 1.0.1 | Adds Norwegian Nynorsk (norsk nynorsk) spell checking to Code Spell Checker. |
+| 2026-12-15 09:48:31 | [streetsidesoftware.code-spell-checker-scottish-gaelic](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-scottish-gaelic) | Scottish Gaelic - Code Spell Checker | 1.0.1 | Adds Scottish Gaelic (Gàidhlig) spell checking to Code Spell Checker. |
+| 2026-12-15 10:04:31 | [JadedSoftware.jadedterminal](https://marketplace.visualstudio.com/items?itemName=JadedSoftware.jadedterminal) | JadedTerminal | 0.1.0 | A terminal panel with grouped terminal list, a fixed name/icon header per termi… |
+| 2026-12-15 10:09:15 | [howtorelax.vscode-howtorelax](https://marketplace.visualstudio.com/items?itemName=howtorelax.vscode-howtorelax) | HowToRelax: Agent Break Mode | 0.1.1 | Your agent is working. You can relax. A quiet panel beside your editor: breathi… |
 
 ## Data source
 
