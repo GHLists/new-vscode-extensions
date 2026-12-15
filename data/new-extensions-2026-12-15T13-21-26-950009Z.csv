@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T12:23:42.097Z,ACONEXT.ax-swf,ACONEXT,AX.SWF,0.4.0,"Software Factory von ACONEXT: Werkzeuge anlegen, prüfen und ausliefern · Software factory by ACONEXT: create, check and ship tools"
+2026-12-15T12:24:13.213Z,atkivisolutioninstadotnetmodelgenerator.pyreport-designer,atkivisolutioninstadotnetmodelgenerator,PyReport Designer (Crystal / FastReport style for Python),1.0.0,"Visual banded report designer for Python: drag database fields, groups, sums, parameters, formulas. SQLite, CSV, MySQL, MS Access. Preview, PDF, HTML."
+2026-12-15T12:27:49.37Z,PointDev.gill-language,PointDev,gill-vscode-support,0.1.0,"Syntax highlighting, completions, hover help, snippets, outline, and build/run commands for Gill."
+2026-12-15T12:29:10.133Z,PlainEnglish.plain-english-language-server,PlainEnglish,Plain English Language Server,0.0.3,"Servidor de Linguagem (LSP) para Plain English, com recursos de navegação, análise e edição inteligente de código no Visual Studio Code."
+2026-12-15T12:39:28.94Z,DineshSolanki.jslt-language-support,DineshSolanki,JSLT Studio,1.0.1,"First-class Schibsted JSLT 0.2.0 tooling for VS Code: syntax highlighting, context-aware JSON IntelliSense, gotcha diagnostics & quick fixes, live preview with External Vars, Diff, Copy AI Prompt, and JUnit 5 export."
+2026-12-15T12:39:52.193Z,zefyrr.cnb-pull-requests,zefyrr,CNB Pull Requests,1.0.1,Create and manage Pull Requests for CNB (cnb.cool) repositories directly in VS Code.
+2026-12-15T12:40:04.457Z,csitte.diffoniq,csitte,Diffoniq,1.0.0,"Compare two folders, archives or files of the Explorer in Diffoniq. Windows; needs Diffoniq installed."
+2026-12-15T12:42:02.14Z,GregRaymond.just-shellcheck,GregRaymond,just-shellcheck,0.1.0,ShellCheck and clippy-style lints for the shell code in justfiles
+2026-12-15T12:46:16.313Z,GregRaymond.just-lint,GregRaymond,just-lint,0.1.0,"See your justfile as recipes, modules and imports, run them, and lint each recipe with the linter plugin for its language"
+2026-12-15T12:49:21.29Z,quangh0409.safecodingagent,quangh0409,SafeCodingAgent,0.3.1,"Duyệt yêu cầu, niêm phong test và xem kết quả chấm bản vá ngay trong VS Code"
+2026-12-15T12:52:26.68Z,spidder.spidder,spidder,spidder,0.1.0,"Errors and warnings in spidder apps, underlined as you save, and commands to run, build and explain them."
+2026-12-15T12:55:30.407Z,jose1777.advpl-guia-basico,jose1777,ADVPL Guia Básico (Beta 1),0.1.0,"Beta 1 — versão básica do ADVPL Guia: indentar o fonte, pesquisar uma função no TDN e o snippet PRW com o arquivo básico."
+2026-12-15T13:01:21.923Z,Arc2.openrouter-usage-today,Arc2,OpenRouter Usage Today,1.0.0,Daily OpenRouter usage cost by key
+2026-12-15T13:04:54.54Z,matthewjrallen.rootterm,matthewjrallen,RootTerm,1.0.0,Open VS Code terminals at your configured workspace root.

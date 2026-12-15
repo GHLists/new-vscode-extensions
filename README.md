@@ -12,23 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 12:19 UTC
+## Latest list — 2026-12-15 13:21 UTC
 
-New extensions published between 2026-12-15 10:19 UTC and 2026-12-15 12:19 UTC.
+New extensions published between 2026-12-15 11:21 UTC and 2026-12-15 13:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T12-19-19-158612Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T13-21-26-950009Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 11:16:18 | [AryanMalhotra.reposcope-js-dependency-graph](https://marketplace.visualstudio.com/items?itemName=AryanMalhotra.reposcope-js-dependency-graph) | RepoScope Dependency Explorer | 0.0.5 | Explore JavaScript and TypeScript dependencies, circular imports, and change im… |
-| 2026-12-15 11:19:15 | [MichalWidera.rql](https://marketplace.visualstudio.com/items?itemName=MichalWidera.rql) | RetractorDB RQL | 0.1.0 | Syntax highlighting and query plan preview for RetractorDB RQL |
-| 2026-12-15 11:19:22 | [venkateshkamat.openfile](https://marketplace.visualstudio.com/items?itemName=venkateshkamat.openfile) | OpenFile | 1.0.0 | Send files and folders to people on the same Wi-Fi, straight from VS Code or Cu… |
-| 2026-12-15 11:27:22 | [teletraff.teletraff-telegram-mcp](https://marketplace.visualstudio.com/items?itemName=teletraff.teletraff-telegram-mcp) | TeleTraff — Telegram MCP & Channel Anal… | 1.0.0 | Connect VS Code, Copilot & AI agents to Telegram via TeleTraff Remote MCP, esti… |
-| 2026-12-15 11:43:34 | [mthandizi.mthandizi-code](https://marketplace.visualstudio.com/items?itemName=mthandizi.mthandizi-code) | Mthandizi Code | 0.1.0 | An AI coding agent in a VS Code side panel, paid in kwacha. Changes open as dif… |
-| 2026-12-15 11:45:38 | [blagojevicboban.algorithm-flowchart](https://marketplace.visualstudio.com/items?itemName=blagojevicboban.algorithm-flowchart) | Algorithm Flowchart | 0.2.0 | Draws a flowchart for your code and runs it step by step: Python, C, C++, Java,… |
-| 2026-12-15 11:45:42 | [alejandrosanz.aviso-guardado-ibmi](https://marketplace.visualstudio.com/items?itemName=alejandrosanz.aviso-guardado-ibmi) | Aviso de guardado IBM i | 1.3.0 | Avisa claramente si un fuente de IBM i no se ha guardado de verdad (Octo TD/OMS… |
-| 2026-12-15 11:53:46 | [manan-k.tailwindcss-clutter-toggle](https://marketplace.visualstudio.com/items?itemName=manan-k.tailwindcss-clutter-toggle) | TailwindCSS Clutter Toggle | 1.0.0 | Non-destructively toggle and visually clip className attributes in JSX and TSX… |
-| 2026-12-15 12:05:53 | [pistack.clearhttp-migration-audit](https://marketplace.visualstudio.com/items?itemName=pistack.clearhttp-migration-audit) | ClearHTTP — Postman to .http Migration… | 0.1.0 | Audit Postman v2.1 collections locally, identify scripts and auth blockers, and… |
+| 2026-12-15 12:23:42 | [ACONEXT.ax-swf](https://marketplace.visualstudio.com/items?itemName=ACONEXT.ax-swf) | AX.SWF | 0.4.0 | Software Factory von ACONEXT: Werkzeuge anlegen, prüfen und ausliefern · Softwa… |
+| 2026-12-15 12:24:13 | [atkivisolutioninstadotnetmodelgenerator.pyreport-designer](https://marketplace.visualstudio.com/items?itemName=atkivisolutioninstadotnetmodelgenerator.pyreport-designer) | PyReport Designer (Crystal / FastReport… | 1.0.0 | Visual banded report designer for Python: drag database fields, groups, sums, p… |
+| 2026-12-15 12:27:49 | [PointDev.gill-language](https://marketplace.visualstudio.com/items?itemName=PointDev.gill-language) | gill-vscode-support | 0.1.0 | Syntax highlighting, completions, hover help, snippets, outline, and build/run… |
+| 2026-12-15 12:29:10 | [PlainEnglish.plain-english-language-server](https://marketplace.visualstudio.com/items?itemName=PlainEnglish.plain-english-language-server) | Plain English Language Server | 0.0.3 | Servidor de Linguagem (LSP) para Plain English, com recursos de navegação, anál… |
+| 2026-12-15 12:39:28 | [DineshSolanki.jslt-language-support](https://marketplace.visualstudio.com/items?itemName=DineshSolanki.jslt-language-support) | JSLT Studio | 1.0.1 | First-class Schibsted JSLT 0.2.0 tooling for VS Code: syntax highlighting, cont… |
+| 2026-12-15 12:39:52 | [zefyrr.cnb-pull-requests](https://marketplace.visualstudio.com/items?itemName=zefyrr.cnb-pull-requests) | CNB Pull Requests | 1.0.1 | Create and manage Pull Requests for CNB (cnb.cool) repositories directly in VS… |
+| 2026-12-15 12:40:04 | [csitte.diffoniq](https://marketplace.visualstudio.com/items?itemName=csitte.diffoniq) | Diffoniq | 1.0.0 | Compare two folders, archives or files of the Explorer in Diffoniq. Windows; ne… |
+| 2026-12-15 12:42:02 | [GregRaymond.just-shellcheck](https://marketplace.visualstudio.com/items?itemName=GregRaymond.just-shellcheck) | just-shellcheck | 0.1.0 | ShellCheck and clippy-style lints for the shell code in justfiles |
+| 2026-12-15 12:46:16 | [GregRaymond.just-lint](https://marketplace.visualstudio.com/items?itemName=GregRaymond.just-lint) | just-lint | 0.1.0 | See your justfile as recipes, modules and imports, run them, and lint each reci… |
+| 2026-12-15 12:49:21 | [quangh0409.safecodingagent](https://marketplace.visualstudio.com/items?itemName=quangh0409.safecodingagent) | SafeCodingAgent | 0.3.1 | Duyệt yêu cầu, niêm phong test và xem kết quả chấm bản vá ngay trong VS Code |
+| 2026-12-15 12:52:26 | [spidder.spidder](https://marketplace.visualstudio.com/items?itemName=spidder.spidder) | spidder | 0.1.0 | Errors and warnings in spidder apps, underlined as you save, and commands to ru… |
+| 2026-12-15 12:55:30 | [jose1777.advpl-guia-basico](https://marketplace.visualstudio.com/items?itemName=jose1777.advpl-guia-basico) | ADVPL Guia Básico (Beta 1) | 0.1.0 | Beta 1 — versão básica do ADVPL Guia: indentar o fonte, pesquisar uma função no… |
+| 2026-12-15 13:01:21 | [Arc2.openrouter-usage-today](https://marketplace.visualstudio.com/items?itemName=Arc2.openrouter-usage-today) | OpenRouter Usage Today | 1.0.0 | Daily OpenRouter usage cost by key |
+| 2026-12-15 13:04:54 | [matthewjrallen.rootterm](https://marketplace.visualstudio.com/items?itemName=matthewjrallen.rootterm) | RootTerm | 1.0.0 | Open VS Code terminals at your configured workspace root. |
 
 ## Data source
 
