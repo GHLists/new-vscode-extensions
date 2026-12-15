@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T07:17:57.063Z,ShreyuthKouti.maximo-autoscript-studio,ShreyuthKouti,Maximo Autoscript Studio,0.0.1,Maximo Automation script editor
+2026-12-15T07:22:33.11Z,oxide-plc.oxideplc,oxide-plc,OxidePLC,0.1.0,Check bounded Rust and generate experimental Siemens SCL or IEC Structured Text with a local OxidePLC compiler.
+2026-12-15T07:45:34.45Z,kaxlin.codebin,kaxlin,CodeBin,0.1.0,Search your synced CodeBin snippets and insert them with their placeholders as tab stops.
+2026-12-15T07:46:33.897Z,ScriptPreflight.scriptpreflight,ScriptPreflight,ScriptPreflight,0.1.0,Check whether a script's exact content hash is signed off before a local run. ScriptPreflight's servers read scripts as text and never run them.
+2026-12-15T08:03:00.297Z,ChiragPanchal.qa-initializr,ChiragPanchal,QA Initializr,0.2.0,"Create Playwright and Selenium test projects, run their tests and see the results, add test cases, check projects against a team standard and update packages, without leaving VS Code"
+2026-12-15T08:04:21.497Z,BI1XVY.zola-editor,BI1XVY,Zola Editor,0.1.0,在 VS Code 里写 Zola 文章，用真实的 zola serve 预览，并把内容推送到静态博客。
+2026-12-15T08:11:48.34Z,HsomeYang.serial-assistant,HsomeYang,串口助手,0.2.0,面向中文环境的串口助手，支持 UTF-8 / GB18030 编码、HEX 收发与日志保存。
