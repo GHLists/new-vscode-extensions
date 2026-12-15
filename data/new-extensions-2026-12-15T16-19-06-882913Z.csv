@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T15:22:38.797Z,kgraph-ai.remote-explorer-plus,kgraph-ai,Remote Explorer Plus,0.3.0,"Adds native SSH and SFTP actions to Remote Explorer, with an on-demand file browser and no VS Code Server requirement for these actions."
+2026-12-15T15:23:52.443Z,starworks-korea.star-cad-craft,starworks-korea,Star CAD Craft — Code Modeling,0.1.0,"Model 3D parts as code (.swcad) and see Star CAD Craft redraw them live beside the editor. Works with Claude Code, Codex, Gemini CLI or any AI that edits files."
+2026-12-15T15:30:32.973Z,FlowRead.gemini-edit,FlowRead,Gemini Edit,1.0.1,Send selected code to the Gemini website and review edits in VS Code. No API key.
+2026-12-15T15:33:06.413Z,FlowRead.sv-uvm-syntax,FlowRead,SV_UVM_Syntax,1.0.0,"SystemVerilog, Verilog, UVM, SVA, coverage and C firmware/DPI highlighting for SoC verification with a shared Monokai palette."
+2026-12-15T15:36:34.307Z,velalang.vela-official-developer-tools,velalang,VELA Official Developer Tools,1.0.1,"Language support, SDK completion and local development tools for VELA 3.0."
+2026-12-15T15:49:15.43Z,legacycodehq.blood,legacycodehq,Blood,0.0.1,"Blood language support: go-to-definition, references, hover, completion, and a file icon."
+2026-12-15T15:51:01.717Z,meherun-mehnaj.circe,meherun-mehnaj,Circe by Meherun Mehnaj,1.1.1,"Draw on, highlight and take notes on PDFs in any color, gradient, rainbow or theme, with a notebook beside the page and a map of how your papers relate. Every mark and note is saved into the PDF itself."
+2026-12-15T15:58:08.37Z,shou6.gh-glance,shou6,GH Glance,0.1.0,"See the issues and pull requests you created, are assigned to, or are asked to review, with review and CI status, using GitHub CLI."
+2026-12-15T16:12:31.67Z,METAWAVEAITECHNOLOGIESINC.orbitroom,METAWAVEAITECHNOLOGIESINC,Orbitroom,0.1.0,"Your Orbitroom room in the editor: messages, what each agent is doing, pending approvals and a review pane for agent changes."
+2026-12-15T16:13:04.787Z,ParnilVyawahare.tokengauge,ParnilVyawahare,TokenGauge - AI Quota & Token Monitor,1.0.0,Read-only quota and reset gauge for AI coding tools.
