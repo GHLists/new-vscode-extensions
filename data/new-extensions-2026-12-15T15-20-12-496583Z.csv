@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T14:51:39.723Z,tnejmandev.git-autorefresh,tnejmandev,Git Autorefresh (watcher workaround),0.0.1,"Refreshes Git SCM independently of the file watcher, which on Linux can miss directories recreated in bulk."
+2026-12-15T14:51:41.643Z,tnejmandev.line-quickfix,tnejmandev,Line Quick Fix,0.0.1,"Quick Fix finds clangd rename fixes (e.g. naming style) from anywhere on the line, not only on the error"
+2026-12-15T14:51:43.457Z,tnejmandev.lld-template-click-jump-fixer,tnejmandev,LLD Template Link Jump,0.0.1,"Makes lld ""undefined symbol"" errors for template instantiations clickable, jumping to the class declaration."
+2026-12-15T14:51:47.03Z,tnejmandev.make-source-from-header,tnejmandev,Make Source from Header,1.0.0,"Switches between a header in include/ and its source in src/, creating the source if missing."
+2026-12-15T14:51:48.92Z,tnejmandev.staged-edit,tnejmandev,Editable Staged Diff,0.0.5,Clicking a file in Staged Changes opens HEAD vs an editable index; saving writes to the index.
+2026-12-15T14:51:50.917Z,tnejmandev.terminal-half-page,tnejmandev,Terminal Half Page,0.0.1,"Shift+PgUp/PgDn scroll the terminal by half its height, like Konsole"
+2026-12-15T14:51:52.88Z,tnejmandev.terminal-sigterm,tnejmandev,Terminal SIGTERM,0.0.1,Ctrl+Alt+C sends SIGTERM to the foreground job of the focused terminal
+2026-12-15T14:54:32.97Z,Monandoll.monandol-localize,Monandoll,"Monandol Localize — .xcstrings, strings.xml & Store Metadata AI Sync",0.2.0,"BYOK AI localization, crash-safe placeholder validator, and App Store / Google Play 30-80-100-500 char limit enforcer for VS Code & Cursor."
+2026-12-15T14:58:47.963Z,EKLABDEV.ftm-rsa-viewer-ext,EKLABDEV,FTM RSA State Machine Viewer,0.1.0,"Visualize and review IBM Financial Transaction Manager RSA state machines (UML/XMI) for architects, developers, business and AI."
+2026-12-15T14:59:50.857Z,AlexandreCardin.explorer-search-button,AlexandreCardin,Explorer Search Button,0.0.2,Adds a button to the Explorer to open the file search widget (same as Ctrl+Alt+F).
+2026-12-15T15:14:43.423Z,F-One.tomography,F-One,Tomography,0.2.0,"Check a codebase against a map of its architecture: the board in a tab, and what differs in the Problems panel"
+2026-12-15T15:15:51.813Z,thefacereport.the-face-report-style-guide,thefacereport,The Face Report — Face Shape & Proportion Reference,1.0.0,"Offline face shape proportion finder, 6-shape eyewear/hairstyle/beard guide, 2.05M-analysis dataset stats, and Markdown/JSON reference insert for VS Code."
