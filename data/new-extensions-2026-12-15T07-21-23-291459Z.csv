@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T06:10:56.743Z,starxxzz.DXIOPAI,starxxzz,秘火 IOP AI,3.0.5,在 VS Code 登录系统、拖拽设计、编辑 JS/CSS 和运行预览，页面保存在本地并通过 Git 协作。
+2026-12-15T06:33:03.72Z,pwwang.persistent-terminal-sessions,pwwang,Persistent Terminal Sessions,0.1.0,"Native-feel persistent VS Code terminals that survive tab close, reload, SSH disconnect, and full quit — no tmux required."
+2026-12-15T06:43:35.627Z,BackTape-Language.backtape,BackTape-Language,BackTape,1.5.5,Syntax highlighting for BackTape (.bt)
+2026-12-15T07:04:23.5Z,playree.ai-usage-panel,playree,AI Usage Panel,0.1.0,Shows the remaining usage limits of Claude Code and Codex (5-hour and weekly) in VS Code.

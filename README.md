@@ -12,22 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 06:19 UTC
+## Latest list — 2026-12-15 07:21 UTC
 
-New extensions published between 2026-12-15 04:19 UTC and 2026-12-15 06:19 UTC.
+New extensions published between 2026-12-15 05:21 UTC and 2026-12-15 07:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T06-19-29-088263Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T07-21-23-291459Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 05:06:38 | [alan-ai.alan-ai](https://marketplace.visualstudio.com/items?itemName=alan-ai.alan-ai) | Alan AI | 0.1.0 | Alan coding agent in VS Code |
-| 2026-12-15 05:23:33 | [semindra-labs.ado-workbench](https://marketplace.visualstudio.com/items?itemName=semindra-labs.ado-workbench) | Workbench for Azure DevOps | 1.0.0 | Create and review pull requests, see why they cannot complete, watch pipelines,… |
-| 2026-12-15 05:38:58 | [coloringkoala.coloring-koala](https://marketplace.visualstudio.com/items?itemName=coloringkoala.coloring-koala) | Coloring Koala – Daily Coloring Break | 1.0.0 | Take a coloring break: daily printable coloring page, search thousands of free… |
-| 2026-12-15 05:39:40 | [LLM-Motherboard.llm-motherboard-vscode-provider](https://marketplace.visualstudio.com/items?itemName=LLM-Motherboard.llm-motherboard-vscode-provider) | LLM Motherboard | 0.1.0 | Route VS Code Chat through your LLM Motherboard and browse its live models. |
-| 2026-12-15 05:58:25 | [helix-team.helix-agent-manager](https://marketplace.visualstudio.com/items?itemName=helix-team.helix-agent-manager) | HELIX Agent Manager | 0.1.1 | Multi-agent AI system for UE5 game development |
-| 2026-12-15 06:10:35 | [AyaanKhan.iphone-preview](https://marketplace.visualstudio.com/items?itemName=AyaanKhan.iphone-preview) | iPhone Preview | 0.3.2 | An Xcode-style canvas for xtool iPhone apps beside your code: outline, phone fr… |
-| 2026-12-15 06:10:37 | [starxxzz.DXAI](https://marketplace.visualstudio.com/items?itemName=starxxzz.DXAI) | 秘火 AI | 3.0.5 | 秘火AI：把 llmops AI 应用带到工作现场，在编辑器中直接进行辅助编程。 |
-| 2026-12-15 06:13:41 | [Nooticr.leashlang](https://marketplace.visualstudio.com/items?itemName=Nooticr.leashlang) | Leashlang | 1.0.1 | Leash, the workflow language for agents: colours, snippets, and the analyzer as… |
+| 2026-12-15 06:10:56 | [starxxzz.DXIOPAI](https://marketplace.visualstudio.com/items?itemName=starxxzz.DXIOPAI) | 秘火 IOP AI | 3.0.5 | 在 VS Code 登录系统、拖拽设计、编辑 JS/CSS 和运行预览，页面保存在本地并通过 Git 协作。 |
+| 2026-12-15 06:33:03 | [pwwang.persistent-terminal-sessions](https://marketplace.visualstudio.com/items?itemName=pwwang.persistent-terminal-sessions) | Persistent Terminal Sessions | 0.1.0 | Native-feel persistent VS Code terminals that survive tab close, reload, SSH di… |
+| 2026-12-15 06:43:35 | [BackTape-Language.backtape](https://marketplace.visualstudio.com/items?itemName=BackTape-Language.backtape) | BackTape | 1.5.5 | Syntax highlighting for BackTape (.bt) |
+| 2026-12-15 07:04:23 | [playree.ai-usage-panel](https://marketplace.visualstudio.com/items?itemName=playree.ai-usage-panel) | AI Usage Panel | 0.1.0 | Shows the remaining usage limits of Claude Code and Codex (5-hour and weekly) i… |
 
 ## Data source
 
