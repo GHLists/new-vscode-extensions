@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T08:23:33.367Z,gsix.markdown-structure,gsix,Markdown Structure,1.4.2,"A clean Structure panel for markdown — `#`-less headings, working follow-cursor, drag-and-drop reorganization with multi-select, and a rendered Structure preview that stays in sync. Closes long-open Microsoft issues."
+2026-12-15T08:25:50.547Z,PRYSKY-Studio.kiro-voice-remote-zh,PRYSKY-Studio,Kiro & Claude 手机远程控制,2.0.25,在 VS Code 与 Kiro 手机远程操控 Claude：锁屏审批 PreToolUse、盯盘 tasks.md 进度与免费 Credits 额度，支持中英混说语音、国内免VPN扫码与端到端加密。
+2026-12-15T08:27:22.673Z,JanetArisah.word-highlight,JanetArisah,Word Highlight,0.0.1,Highlight any word or phrase of your choice. You also get to specify the highlight color and preview the list of files where your selected words are present
+2026-12-15T08:36:47.917Z,BoydRotgans.desk-for-claude-code,BoydRotgans,Desk for Claude Code,0.16.0,"Your Claude Code threads as soft blobs, grouped by project. Not affiliated with Anthropic."
+2026-12-15T08:48:09.217Z,xmheilong.mermaid-ai,xmheilong,Mermaid-AI,1.11.3,"Edit Mermaid diagrams on a canvas, with two-way sync to the text — in a .mmd file, or in a ```mermaid block inside your Markdown. The file stays ordinary, and VS Code keeps owning it."
+2026-12-15T08:55:11.61Z,AbdullahElrouby.cpp-library-manager,AbdullahElrouby,C++ Library Manager,1.0.0,"Import, scan, configure, and manage external C++ libraries (such as LibTorch, Boost, OpenCV, Eigen) with automatic IntelliSense and build/CMake integration."
+2026-12-15T09:04:19.797Z,JAS-Engineering.svg-tools,JAS-Engineering,SVG Tools,1.2.4,"Open SVG, PNG and JPEG figures in Inkscape (or other external apps), manage MASTER figures and compress them for web use."
+2026-12-15T09:09:02.597Z,LiveKit-inc.throws-transformer,LiveKit-inc,Throws Transformer,0.1.9,"TypeScript checked exceptions — enforces error handling via Throws<T, E> types"
+2026-12-15T09:09:19.77Z,AksharPedada.changeflow,AksharPedada,Changeflow,0.1.0,"See what your AI coding agent changed, on a live map of your codebase."
+2026-12-15T09:10:47.097Z,zedpl.zed-language-server,zedpl,Zed Programming Language,0.1.0,"Official Zed language support: zedc LSP (diagnostics, hover, goto-definition, completion, formatting, live comment reflow), TextMate syntax grammar, visual DAG margin, pure watch probes, and reactive .znb sketchbook notebooks."

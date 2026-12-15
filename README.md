@@ -12,21 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 08:19 UTC
+## Latest list — 2026-12-15 09:22 UTC
 
-New extensions published between 2026-12-15 06:19 UTC and 2026-12-15 08:19 UTC.
+New extensions published between 2026-12-15 07:22 UTC and 2026-12-15 09:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T08-19-50-558635Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T09-22-12-268921Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 07:17:57 | [ShreyuthKouti.maximo-autoscript-studio](https://marketplace.visualstudio.com/items?itemName=ShreyuthKouti.maximo-autoscript-studio) | Maximo Autoscript Studio | 0.0.1 | Maximo Automation script editor |
-| 2026-12-15 07:22:33 | [oxide-plc.oxideplc](https://marketplace.visualstudio.com/items?itemName=oxide-plc.oxideplc) | OxidePLC | 0.1.0 | Check bounded Rust and generate experimental Siemens SCL or IEC Structured Text… |
-| 2026-12-15 07:45:34 | [kaxlin.codebin](https://marketplace.visualstudio.com/items?itemName=kaxlin.codebin) | CodeBin | 0.1.0 | Search your synced CodeBin snippets and insert them with their placeholders as… |
-| 2026-12-15 07:46:33 | [ScriptPreflight.scriptpreflight](https://marketplace.visualstudio.com/items?itemName=ScriptPreflight.scriptpreflight) | ScriptPreflight | 0.1.0 | Check whether a script's exact content hash is signed off before a local run. S… |
-| 2026-12-15 08:03:00 | [ChiragPanchal.qa-initializr](https://marketplace.visualstudio.com/items?itemName=ChiragPanchal.qa-initializr) | QA Initializr | 0.2.0 | Create Playwright and Selenium test projects, run their tests and see the resul… |
-| 2026-12-15 08:04:21 | [BI1XVY.zola-editor](https://marketplace.visualstudio.com/items?itemName=BI1XVY.zola-editor) | Zola Editor | 0.1.0 | 在 VS Code 里写 Zola 文章，用真实的 zola serve 预览，并把内容推送到静态博客。 |
-| 2026-12-15 08:11:48 | [HsomeYang.serial-assistant](https://marketplace.visualstudio.com/items?itemName=HsomeYang.serial-assistant) | 串口助手 | 0.2.0 | 面向中文环境的串口助手，支持 UTF-8 / GB18030 编码、HEX 收发与日志保存。 |
+| 2026-12-15 08:23:33 | [gsix.markdown-structure](https://marketplace.visualstudio.com/items?itemName=gsix.markdown-structure) | Markdown Structure | 1.4.2 | A clean Structure panel for markdown — `#`-less headings, working follow-cursor… |
+| 2026-12-15 08:25:50 | [PRYSKY-Studio.kiro-voice-remote-zh](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.kiro-voice-remote-zh) | Kiro & Claude 手机远程控制 | 2.0.25 | 在 VS Code 与 Kiro 手机远程操控 Claude：锁屏审批 PreToolUse、盯盘 tasks.md 进度与免费 Credits 额度，支持中… |
+| 2026-12-15 08:27:22 | [JanetArisah.word-highlight](https://marketplace.visualstudio.com/items?itemName=JanetArisah.word-highlight) | Word Highlight | 0.0.1 | Highlight any word or phrase of your choice. You also get to specify the highli… |
+| 2026-12-15 08:36:47 | [BoydRotgans.desk-for-claude-code](https://marketplace.visualstudio.com/items?itemName=BoydRotgans.desk-for-claude-code) | Desk for Claude Code | 0.16.0 | Your Claude Code threads as soft blobs, grouped by project. Not affiliated with… |
+| 2026-12-15 08:48:09 | [xmheilong.mermaid-ai](https://marketplace.visualstudio.com/items?itemName=xmheilong.mermaid-ai) | Mermaid-AI | 1.11.3 | Edit Mermaid diagrams on a canvas, with two-way sync to the text — in a .mmd fi… |
+| 2026-12-15 08:55:11 | [AbdullahElrouby.cpp-library-manager](https://marketplace.visualstudio.com/items?itemName=AbdullahElrouby.cpp-library-manager) | C++ Library Manager | 1.0.0 | Import, scan, configure, and manage external C++ libraries (such as LibTorch, B… |
+| 2026-12-15 09:04:19 | [JAS-Engineering.svg-tools](https://marketplace.visualstudio.com/items?itemName=JAS-Engineering.svg-tools) | SVG Tools | 1.2.4 | Open SVG, PNG and JPEG figures in Inkscape (or other external apps), manage MAS… |
+| 2026-12-15 09:09:02 | [LiveKit-inc.throws-transformer](https://marketplace.visualstudio.com/items?itemName=LiveKit-inc.throws-transformer) | Throws Transformer | 0.1.9 | TypeScript checked exceptions — enforces error handling via Throws<T, E> types |
+| 2026-12-15 09:09:19 | [AksharPedada.changeflow](https://marketplace.visualstudio.com/items?itemName=AksharPedada.changeflow) | Changeflow | 0.1.0 | See what your AI coding agent changed, on a live map of your codebase. |
+| 2026-12-15 09:10:47 | [zedpl.zed-language-server](https://marketplace.visualstudio.com/items?itemName=zedpl.zed-language-server) | Zed Programming Language | 0.1.0 | Official Zed language support: zedc LSP (diagnostics, hover, goto-definition, c… |
 
 ## Data source
 
