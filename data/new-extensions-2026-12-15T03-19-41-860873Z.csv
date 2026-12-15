@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T02:47:01.13Z,xnexuzx.nxz-dark-modern,xnexuzx,NXZ Dark Modern,1.0.0,"A flat Material-inspired dark theme with teal accent, optimized for Modern UI. No decorative borders, opacity-based feedback."
+2026-12-15T02:49:20.667Z,pt-spencer.lfg-mode,pt-spencer,LFG Mode,2.0.3,"The LFG Mode extension adds language support for .lfg files in Visual Studio Code, including syntax highlighting and tools to assist with writing and debugging grammars for use with XLE, similar to lfg-mode in Emacs, but more!"
+2026-12-15T02:51:55.093Z,fefeding.vscode-jproxy,fefeding,jProxy - Network Debugger,0.1.1,Rule-driven HTTP/HTTPS/WebSocket debugging proxy powered by @fefeding/jproxy

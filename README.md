@@ -12,20 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:22 UTC
+## Latest list — 2026-12-15 03:19 UTC
 
-New extensions published between 2026-12-15 00:22 UTC and 2026-12-15 02:22 UTC.
+New extensions published between 2026-12-15 01:19 UTC and 2026-12-15 03:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T02-22-15-108695Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T03-19-41-860873Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 01:19:02 | [georgeconlan.veyra-lang](https://marketplace.visualstudio.com/items?itemName=georgeconlan.veyra-lang) | Veyra Language | 0.5.1 | A language for robotics and engineering: CAD, electronics, analysis, simulation… |
-| 2026-12-15 01:42:10 | [loaitayem.terraformguard-hcl-audit](https://marketplace.visualstudio.com/items?itemName=loaitayem.terraformguard-hcl-audit) | TerraformGuard — Terraform HCL & IAM Au… | 1.0.0 | Audit Terraform HCL, cloud IAM, networking, and state guardrails locally in VS… |
-| 2026-12-15 01:43:38 | [becompany.bedrag](https://marketplace.visualstudio.com/items?itemName=becompany.bedrag) | BeDrag — AI Pair Programmer | 0.2.0 | Chat, edit, and refactor code with any LLM — BeCompany-hosted Llama, Anthropic,… |
-| 2026-12-15 01:58:18 | [hooyoo.searchmarks](https://marketplace.visualstudio.com/items?itemName=hooyoo.searchmarks) | SearchMarks – Saved Searches & Regex | 0.4.1 | Bookmark keywords, regex and file filters. Run saved searches with one click or… |
-| 2026-12-15 02:02:16 | [faried-elrewany.renew-niyyah-vscode](https://marketplace.visualstudio.com/items?itemName=faried-elrewany.renew-niyyah-vscode) | Renew Niyyah | 0.1.1 | Gentle offline intention card and quiet reminders to renew your niyyah while yo… |
-| 2026-12-15 02:14:26 | [fylar-one.fylar-office-tool](https://marketplace.visualstudio.com/items?itemName=fylar-one.fylar-office-tool) | fylar-office-tool | 0.0.1 | Open Fylar Office workspace in browser |
+| 2026-12-15 02:47:01 | [xnexuzx.nxz-dark-modern](https://marketplace.visualstudio.com/items?itemName=xnexuzx.nxz-dark-modern) | NXZ Dark Modern | 1.0.0 | A flat Material-inspired dark theme with teal accent, optimized for Modern UI.… |
+| 2026-12-15 02:49:20 | [pt-spencer.lfg-mode](https://marketplace.visualstudio.com/items?itemName=pt-spencer.lfg-mode) | LFG Mode | 2.0.3 | The LFG Mode extension adds language support for .lfg files in Visual Studio Co… |
+| 2026-12-15 02:51:55 | [fefeding.vscode-jproxy](https://marketplace.visualstudio.com/items?itemName=fefeding.vscode-jproxy) | jProxy - Network Debugger | 0.1.1 | Rule-driven HTTP/HTTPS/WebSocket debugging proxy powered by @fefeding/jproxy |
 
 ## Data source
 
