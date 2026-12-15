@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T10:16:58.59Z,gsix.debug-everything,gsix,Debug Everything,3.0.1,"Let AI agents debug your code alongside you through VS Code's own debugger: launch configs, breakpoints, variables and output, in any language, over MCP."
+2026-12-15T10:20:34.217Z,harshad-sonagara.ai-runway,harshad-sonagara,AI Runway – Usage Limits & Model Tips,0.1.0,"Know how long your AI limits will last. See your Claude Code, Antigravity, Cursor and Windsurf usage, burn rate and reset times in one place, and get a model tip for every Claude Code prompt."
+2026-12-15T10:25:12.223Z,ebs-fpt-software.devsage-btp,ebs-fpt-software,DevSage for BTP,0.0.1,"AI coding agent for VS Code: plans, edits, runs commands with your approval. Built for SAP BTP development."
+2026-12-15T10:36:44.827Z,streetsidesoftware.code-spell-checker-bengali,streetsidesoftware,Bengali - Code Spell Checker,1.0.2,Adds Bengali (বাংলা) spell checking to Code Spell Checker.
+2026-12-15T11:06:57.123Z,truperformance.hivex-env-manager,truperformance,HiveX Env Manager by Tru Performance,0.1.0,"Your team's environment variables from HiveX: browse, pull, push and run, with every change reviewed and recorded."
+2026-12-15T11:15:24.173Z,pulsecore.pulsemira,pulsecore,PulseMIRA,0.5.0,"Run Arduino Uno, Nano, Mega, ESP32 and Raspberry Pi Pico sketches in the PulseMIRA simulator, right beside your code in VS Code."
