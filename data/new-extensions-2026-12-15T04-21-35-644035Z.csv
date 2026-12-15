@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T03:20:59.077Z,PRYSKY-Studio.kiro-voice-remote,PRYSKY-Studio,Kiro & Claude Voice Remote,2.0.24,"Coding from phone in VS Code: approve Kiro steps, tasks.md & credits (+ Codex, Copilot, Gemini, Grok & Cursor). E2EE & QR."
+2026-12-15T03:36:55.55Z,monstercat.markdown-http-runner,monstercat,Markdown HTTP Runner,0.1.0,Send HTTP requests from VS Code’s built-in Markdown preview using httpYac and your existing environments.
+2026-12-15T03:37:00.257Z,avinash-karmjit.java-boot-task-runner,avinash-karmjit,Java Boot & Task Runner,0.1.0,"Docked Boot Dashboard, Run/Debug Configurations, one-tap Spring Boot runner, and custom task runner inside the Explorer, status bar, and editor file bar."
+2026-12-15T03:38:45.66Z,singhji-tech.devmind-agent,singhji-tech,DevMind — AI Coding Agent by SinghJi Tech,1.0.0,"AI coding agent by SinghJi Tech: reads your codebase, edits across files with inline diffs, runs your tests, restores any checkpoint, and follows your project rules and memory. Works in VS Code, Cursor and Windsurf."
+2026-12-15T03:56:24.883Z,onigidev.events-md,onigidev,Events.md,0.0.1,Visualize events.md as a timeline
+2026-12-15T03:59:22.367Z,SiliconToughGuy.hdlbits-practice,SiliconToughGuy,HDLBits for VS Code,0.7.8,"Practice Verilog on HDLBits with bilingual problems, online judging, timing diagrams and submission history. 支持中文题面、在线判题和波形查看。"
