@@ -12,20 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 04:21 UTC
+## Latest list — 2026-12-15 05:20 UTC
 
-New extensions published between 2026-12-15 02:21 UTC and 2026-12-15 04:21 UTC.
+New extensions published between 2026-12-15 03:20 UTC and 2026-12-15 05:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T04-21-35-644035Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T05-20-24-878548Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 03:20:59 | [PRYSKY-Studio.kiro-voice-remote](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.kiro-voice-remote) | Kiro & Claude Voice Remote | 2.0.24 | Coding from phone in VS Code: approve Kiro steps, tasks.md & credits (+ Codex,… |
-| 2026-12-15 03:36:55 | [monstercat.markdown-http-runner](https://marketplace.visualstudio.com/items?itemName=monstercat.markdown-http-runner) | Markdown HTTP Runner | 0.1.0 | Send HTTP requests from VS Code’s built-in Markdown preview using httpYac and y… |
-| 2026-12-15 03:37:00 | [avinash-karmjit.java-boot-task-runner](https://marketplace.visualstudio.com/items?itemName=avinash-karmjit.java-boot-task-runner) | Java Boot & Task Runner | 0.1.0 | Docked Boot Dashboard, Run/Debug Configurations, one-tap Spring Boot runner, an… |
-| 2026-12-15 03:38:45 | [singhji-tech.devmind-agent](https://marketplace.visualstudio.com/items?itemName=singhji-tech.devmind-agent) | DevMind — AI Coding Agent by SinghJi Te… | 1.0.0 | AI coding agent by SinghJi Tech: reads your codebase, edits across files with i… |
-| 2026-12-15 03:56:24 | [onigidev.events-md](https://marketplace.visualstudio.com/items?itemName=onigidev.events-md) | Events.md | 0.0.1 | Visualize events.md as a timeline |
-| 2026-12-15 03:59:22 | [SiliconToughGuy.hdlbits-practice](https://marketplace.visualstudio.com/items?itemName=SiliconToughGuy.hdlbits-practice) | HDLBits for VS Code | 0.7.8 | Practice Verilog on HDLBits with bilingual problems, online judging, timing dia… |
+| 2026-12-15 04:19:50 | [TaranisenNaik.tensorcraft](https://marketplace.visualstudio.com/items?itemName=TaranisenNaik.tensorcraft) | TensorCraft | 1.0.1 | Build your own Machine Learning & Deep Learning Python library from scratch wit… |
+| 2026-12-15 04:44:39 | [wancoroinu.prettify-html](https://marketplace.visualstudio.com/items?itemName=wancoroinu.prettify-html) | Prettify HTML | 0.1.4 | Format HTML and its embedded CSS and JSON without reflowing visible text. |
+| 2026-12-15 04:49:33 | [inkmap.tokenlid-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.tokenlid-vscode) | Token Cost Estimate & Budget Limit · To… | 0.1.2 | Token cost estimate and budget limit: estimate a task's cost before it runs fro… |
+| 2026-12-15 04:49:42 | [inkmap.undovault-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.undovault-vscode) | Undo Delete & File Snapshot · UndoVault | 0.1.2 | Undo delete and file snapshot: before an AI agent deletes, moves or overwrites… |
+| 2026-12-15 04:50:58 | [inkmap.payslice-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.payslice-vscode) | Payslip Generator & Payroll Split · Pay… | 0.1.1 | Payslip generator and payroll split: split a payroll sheet into one payslip per… |
+| 2026-12-15 04:51:07 | [inkmap.plaintone-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.plaintone-vscode) | AI Humanizer & Chinese Rewrite · PlainT… | 0.1.1 | AI humanizer and Chinese rewrite: flag sentences with machine-written patterns… |
+| 2026-12-15 04:51:14 | [inkmap.redmast-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.redmast-vscode) | Official Document Format & Gongwen · Re… | 0.1.1 | Official document format and gongwen check: turn a Markdown or Word draft into… |
+| 2026-12-15 04:51:23 | [inkmap.scorelens-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.scorelens-vscode) | Shenlun Essay Grading & Feedback · Scor… | 0.1.1 | Shenlun essay grading: extract scoring points from the given materials with sou… |
+| 2026-12-15 04:51:30 | [inkmap.thesisfit-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.thesisfit-vscode) | Thesis Format & Word Template · ThesisF… | 0.1.1 | Thesis format and Word template fitting: apply your school's thesis template, b… |
+| 2026-12-15 05:12:16 | [akilin.incremental-review](https://marketplace.visualstudio.com/items?itemName=akilin.incremental-review) | Incremental Review | 0.0.1 | Review committed branches file by file, like staging: mark files as reviewed an… |
 
 ## Data source
 
