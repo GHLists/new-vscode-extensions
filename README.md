@@ -12,28 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 13:21 UTC
+## Latest list — 2026-12-15 14:22 UTC
 
-New extensions published between 2026-12-15 11:21 UTC and 2026-12-15 13:21 UTC.
+New extensions published between 2026-12-15 12:22 UTC and 2026-12-15 14:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T13-21-26-950009Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T14-22-41-30708Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 12:23:42 | [ACONEXT.ax-swf](https://marketplace.visualstudio.com/items?itemName=ACONEXT.ax-swf) | AX.SWF | 0.4.0 | Software Factory von ACONEXT: Werkzeuge anlegen, prüfen und ausliefern · Softwa… |
-| 2026-12-15 12:24:13 | [atkivisolutioninstadotnetmodelgenerator.pyreport-designer](https://marketplace.visualstudio.com/items?itemName=atkivisolutioninstadotnetmodelgenerator.pyreport-designer) | PyReport Designer (Crystal / FastReport… | 1.0.0 | Visual banded report designer for Python: drag database fields, groups, sums, p… |
-| 2026-12-15 12:27:49 | [PointDev.gill-language](https://marketplace.visualstudio.com/items?itemName=PointDev.gill-language) | gill-vscode-support | 0.1.0 | Syntax highlighting, completions, hover help, snippets, outline, and build/run… |
-| 2026-12-15 12:29:10 | [PlainEnglish.plain-english-language-server](https://marketplace.visualstudio.com/items?itemName=PlainEnglish.plain-english-language-server) | Plain English Language Server | 0.0.3 | Servidor de Linguagem (LSP) para Plain English, com recursos de navegação, anál… |
-| 2026-12-15 12:39:28 | [DineshSolanki.jslt-language-support](https://marketplace.visualstudio.com/items?itemName=DineshSolanki.jslt-language-support) | JSLT Studio | 1.0.1 | First-class Schibsted JSLT 0.2.0 tooling for VS Code: syntax highlighting, cont… |
-| 2026-12-15 12:39:52 | [zefyrr.cnb-pull-requests](https://marketplace.visualstudio.com/items?itemName=zefyrr.cnb-pull-requests) | CNB Pull Requests | 1.0.1 | Create and manage Pull Requests for CNB (cnb.cool) repositories directly in VS… |
-| 2026-12-15 12:40:04 | [csitte.diffoniq](https://marketplace.visualstudio.com/items?itemName=csitte.diffoniq) | Diffoniq | 1.0.0 | Compare two folders, archives or files of the Explorer in Diffoniq. Windows; ne… |
-| 2026-12-15 12:42:02 | [GregRaymond.just-shellcheck](https://marketplace.visualstudio.com/items?itemName=GregRaymond.just-shellcheck) | just-shellcheck | 0.1.0 | ShellCheck and clippy-style lints for the shell code in justfiles |
-| 2026-12-15 12:46:16 | [GregRaymond.just-lint](https://marketplace.visualstudio.com/items?itemName=GregRaymond.just-lint) | just-lint | 0.1.0 | See your justfile as recipes, modules and imports, run them, and lint each reci… |
-| 2026-12-15 12:49:21 | [quangh0409.safecodingagent](https://marketplace.visualstudio.com/items?itemName=quangh0409.safecodingagent) | SafeCodingAgent | 0.3.1 | Duyệt yêu cầu, niêm phong test và xem kết quả chấm bản vá ngay trong VS Code |
-| 2026-12-15 12:52:26 | [spidder.spidder](https://marketplace.visualstudio.com/items?itemName=spidder.spidder) | spidder | 0.1.0 | Errors and warnings in spidder apps, underlined as you save, and commands to ru… |
-| 2026-12-15 12:55:30 | [jose1777.advpl-guia-basico](https://marketplace.visualstudio.com/items?itemName=jose1777.advpl-guia-basico) | ADVPL Guia Básico (Beta 1) | 0.1.0 | Beta 1 — versão básica do ADVPL Guia: indentar o fonte, pesquisar uma função no… |
-| 2026-12-15 13:01:21 | [Arc2.openrouter-usage-today](https://marketplace.visualstudio.com/items?itemName=Arc2.openrouter-usage-today) | OpenRouter Usage Today | 1.0.0 | Daily OpenRouter usage cost by key |
-| 2026-12-15 13:04:54 | [matthewjrallen.rootterm](https://marketplace.visualstudio.com/items?itemName=matthewjrallen.rootterm) | RootTerm | 1.0.0 | Open VS Code terminals at your configured workspace root. |
+| 2026-12-15 13:19:52 | [NaiwaStudio.c-callweave](https://marketplace.visualstudio.com/items?itemName=NaiwaStudio.c-callweave) | C CallWeave | 1.0.0 | 从入口函数跟踪执行路径，或从底层函数反查调用来源。在可缩放的 C 调用图上聚焦单条分支、合并公共节点，直接跳回调用现场。 |
+| 2026-12-15 13:21:33 | [bannana.leetcode-plusplus](https://marketplace.visualstudio.com/items?itemName=bannana.leetcode-plusplus) | Leetcode++ | 1.0.0 | Solve LeetCode problems in VS Code with Contest Ratings, 0x3F / Discuss Study P… |
+| 2026-12-15 13:24:32 | [mindomo.graphx](https://marketplace.visualstudio.com/items?itemName=mindomo.graphx) | Graphx | 1.0.1 | A full Git panel in the Source Control sidebar: commit graph, branches, worktre… |
+| 2026-12-15 13:29:53 | [devendraprasad1984.multi-repo-merge](https://marketplace.visualstudio.com/items?itemName=devendraprasad1984.multi-repo-merge) | Multi-Repo Merge | 0.1.1 | Merge a branch into every open Git repository from one table, with a Merge butt… |
+| 2026-12-15 13:33:46 | [VishalMall.stiknex-intellisense](https://marketplace.visualstudio.com/items?itemName=VishalMall.stiknex-intellisense) | Stiknex IntelliSense | 0.2.1 | Smart autocomplete, hover, go-to-definition and auto-sync for stiknex-classes,… |
+| 2026-12-15 13:57:44 | [khaled-limam.rf-explorer](https://marketplace.visualstudio.com/items?itemName=khaled-limam.rf-explorer) | RF Explorer | 0.15.0 | Explore Robot Framework dependencies and audit your workspace |
+| 2026-12-15 14:13:50 | [henrique-correia-it.xlsx-native-viewer](https://marketplace.visualstudio.com/items?itemName=henrique-correia-it.xlsx-native-viewer) | Excel Native Viewer | 1.0.1 | Open Excel spreadsheets (.xlsx, .xlsm) right inside VS Code exactly as Excel sh… |
 
 ## Data source
 

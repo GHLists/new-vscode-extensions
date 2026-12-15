@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T13:19:52.763Z,NaiwaStudio.c-callweave,NaiwaStudio,C CallWeave,1.0.0,从入口函数跟踪执行路径，或从底层函数反查调用来源。在可缩放的 C 调用图上聚焦单条分支、合并公共节点，直接跳回调用现场。
+2026-12-15T13:21:33.18Z,bannana.leetcode-plusplus,bannana,Leetcode++,1.0.0,"Solve LeetCode problems in VS Code with Contest Ratings, 0x3F / Discuss Study Plans, and Official Solutions"
+2026-12-15T13:24:32.807Z,mindomo.graphx,mindomo,Graphx,1.0.1,"A full Git panel in the Source Control sidebar: commit graph, branches, worktrees, compare and one-click operations, with diffs in VS Code's full-size diff editor"
+2026-12-15T13:29:53.23Z,devendraprasad1984.multi-repo-merge,devendraprasad1984,Multi-Repo Merge,0.1.1,"Merge a branch into every open Git repository from one table, with a Merge button on each row."
+2026-12-15T13:33:46.433Z,VishalMall.stiknex-intellisense,VishalMall,Stiknex IntelliSense,0.2.1,"Smart autocomplete, hover, go-to-definition and auto-sync for stiknex-classes, stiknex-fonts and stiknex-icon."
+2026-12-15T13:57:44.593Z,khaled-limam.rf-explorer,khaled-limam,RF Explorer,0.15.0,Explore Robot Framework dependencies and audit your workspace
+2026-12-15T14:13:50.857Z,henrique-correia-it.xlsx-native-viewer,henrique-correia-it,Excel Native Viewer,1.0.1,"Open Excel spreadsheets (.xlsx, .xlsm) right inside VS Code exactly as Excel shows them: number formats, styles, conditional formatting, tables, frozen panes, charts and images. Fast on huge sheets, live updates as the file changes. No Office required."
