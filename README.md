@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 05:20 UTC
+## Latest list — 2026-12-15 06:19 UTC
 
-New extensions published between 2026-12-15 03:20 UTC and 2026-12-15 05:20 UTC.
+New extensions published between 2026-12-15 04:19 UTC and 2026-12-15 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T05-20-24-878548Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T06-19-29-088263Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 04:19:50 | [TaranisenNaik.tensorcraft](https://marketplace.visualstudio.com/items?itemName=TaranisenNaik.tensorcraft) | TensorCraft | 1.0.1 | Build your own Machine Learning & Deep Learning Python library from scratch wit… |
-| 2026-12-15 04:44:39 | [wancoroinu.prettify-html](https://marketplace.visualstudio.com/items?itemName=wancoroinu.prettify-html) | Prettify HTML | 0.1.4 | Format HTML and its embedded CSS and JSON without reflowing visible text. |
-| 2026-12-15 04:49:33 | [inkmap.tokenlid-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.tokenlid-vscode) | Token Cost Estimate & Budget Limit · To… | 0.1.2 | Token cost estimate and budget limit: estimate a task's cost before it runs fro… |
-| 2026-12-15 04:49:42 | [inkmap.undovault-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.undovault-vscode) | Undo Delete & File Snapshot · UndoVault | 0.1.2 | Undo delete and file snapshot: before an AI agent deletes, moves or overwrites… |
-| 2026-12-15 04:50:58 | [inkmap.payslice-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.payslice-vscode) | Payslip Generator & Payroll Split · Pay… | 0.1.1 | Payslip generator and payroll split: split a payroll sheet into one payslip per… |
-| 2026-12-15 04:51:07 | [inkmap.plaintone-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.plaintone-vscode) | AI Humanizer & Chinese Rewrite · PlainT… | 0.1.1 | AI humanizer and Chinese rewrite: flag sentences with machine-written patterns… |
-| 2026-12-15 04:51:14 | [inkmap.redmast-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.redmast-vscode) | Official Document Format & Gongwen · Re… | 0.1.1 | Official document format and gongwen check: turn a Markdown or Word draft into… |
-| 2026-12-15 04:51:23 | [inkmap.scorelens-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.scorelens-vscode) | Shenlun Essay Grading & Feedback · Scor… | 0.1.1 | Shenlun essay grading: extract scoring points from the given materials with sou… |
-| 2026-12-15 04:51:30 | [inkmap.thesisfit-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.thesisfit-vscode) | Thesis Format & Word Template · ThesisF… | 0.1.1 | Thesis format and Word template fitting: apply your school's thesis template, b… |
-| 2026-12-15 05:12:16 | [akilin.incremental-review](https://marketplace.visualstudio.com/items?itemName=akilin.incremental-review) | Incremental Review | 0.0.1 | Review committed branches file by file, like staging: mark files as reviewed an… |
+| 2026-12-15 05:06:38 | [alan-ai.alan-ai](https://marketplace.visualstudio.com/items?itemName=alan-ai.alan-ai) | Alan AI | 0.1.0 | Alan coding agent in VS Code |
+| 2026-12-15 05:23:33 | [semindra-labs.ado-workbench](https://marketplace.visualstudio.com/items?itemName=semindra-labs.ado-workbench) | Workbench for Azure DevOps | 1.0.0 | Create and review pull requests, see why they cannot complete, watch pipelines,… |
+| 2026-12-15 05:38:58 | [coloringkoala.coloring-koala](https://marketplace.visualstudio.com/items?itemName=coloringkoala.coloring-koala) | Coloring Koala – Daily Coloring Break | 1.0.0 | Take a coloring break: daily printable coloring page, search thousands of free… |
+| 2026-12-15 05:39:40 | [LLM-Motherboard.llm-motherboard-vscode-provider](https://marketplace.visualstudio.com/items?itemName=LLM-Motherboard.llm-motherboard-vscode-provider) | LLM Motherboard | 0.1.0 | Route VS Code Chat through your LLM Motherboard and browse its live models. |
+| 2026-12-15 05:58:25 | [helix-team.helix-agent-manager](https://marketplace.visualstudio.com/items?itemName=helix-team.helix-agent-manager) | HELIX Agent Manager | 0.1.1 | Multi-agent AI system for UE5 game development |
+| 2026-12-15 06:10:35 | [AyaanKhan.iphone-preview](https://marketplace.visualstudio.com/items?itemName=AyaanKhan.iphone-preview) | iPhone Preview | 0.3.2 | An Xcode-style canvas for xtool iPhone apps beside your code: outline, phone fr… |
+| 2026-12-15 06:10:37 | [starxxzz.DXAI](https://marketplace.visualstudio.com/items?itemName=starxxzz.DXAI) | 秘火 AI | 3.0.5 | 秘火AI：把 llmops AI 应用带到工作现场，在编辑器中直接进行辅助编程。 |
+| 2026-12-15 06:13:41 | [Nooticr.leashlang](https://marketplace.visualstudio.com/items?itemName=Nooticr.leashlang) | Leashlang | 1.0.1 | Leash, the workflow language for agents: colours, snippets, and the analyzer as… |
 
 ## Data source
 
