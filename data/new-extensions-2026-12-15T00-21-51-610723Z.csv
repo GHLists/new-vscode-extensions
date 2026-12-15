@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-14T23:21:09.127Z,ShInUeXx.shx-theme,ShInUeXx,ShX Theme,1.0.0,"ShX Design System for VS Code: navy chrome, terminal-black editor, neon accents. Build: ShX Theme 1.0.0 (release, e87c364, src-5ee485737dca, 2026-12-10T14:20:53Z)"
+2026-12-14T23:23:57.51Z,NotJustSound.bordje,NotJustSound,Bordje,1.0.0,"A general brainstorming canvas with shapes, labeled relationships, and an editable JSON backend."
+2026-12-14T23:30:48.487Z,dukeofwest.universal-file-preview,dukeofwest,Universal File Preview,0.1.0,"Preview Word, Excel, PowerPoint, OpenDocument and PDF files inside VS Code, rendered by a zero-dependency library rather than an external service."
+2026-12-14T23:32:37.3Z,devsecure-code.devsecure-vscode,devsecure-code,DevSecure Code,0.1.0,"100% local malware guard, secret scanner, and verifiable client delivery reports."
+2026-12-14T23:42:37.53Z,Ja5vii.nori-theme-pack,Ja5vii,Nori Theme Pack,1.5.0,"Pack de temas Glassmorphism, Light, OLED, Sunset y Mint para VS Code con Nori, FiraCode Nerd Font Mono, modo circadiano, Deep Flow con descansos, modo Zen, notas rápidas y rediseño visual. Propiedad exclusiva de J5 Studio y Ja5vii."
+2026-12-15T00:02:07.657Z,promptconduit.promptconduit,promptconduit,PromptConduit,0.30.0,"Shows what each AI coding session costs: a live total in the status bar and a step-by-step breakdown of every request, with what would have been cheaper. Computed on your machine."
