@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T00:18:13.637Z,RanjanBhambroo.appsec-scanner,RanjanBhambroo,"AppSec Scanner: SAST, DAST, SCA & Container",0.3.0,"One-click SAST, SCA (dependency), container image, Dockerfile and DAST scanning for Java, Node.js, Angular, React and Python projects, with results in the Problems panel, a sidebar and an HTML/SARIF report."
+2026-12-15T00:27:51.177Z,RahulChaube.blyx-fd-huber-fit,RahulChaube,Blyx Huber Fit (Flightdeck),0.4.0,Fit continuous targets with unit-transition Huber loss. Clip the residual influence of large errors.
+2026-12-15T00:27:53.64Z,RahulChaube.blyx-fd-int8-roundtrip,RahulChaube,Blyx Int8 Roundtrip (Flightdeck),0.4.0,"Simulate symmetric per-row INT8 weight quantization with nearest-even rounding. Return FP32 codes, reconstruction and scale for error analysis."
+2026-12-15T00:27:55.567Z,RahulChaube.blyx-fd-lars-step,RahulChaube,Blyx Lars Step (Flightdeck),0.4.0,Scale each parameter row by a LARS trust ratio before an SGD step. Zero norms fall back to unit scaling.
+2026-12-15T00:27:57.32Z,RahulChaube.blyx-fd-layernorm-backward,RahulChaube,Blyx Layernorm Backward (Flightdeck),0.4.0,"Normalize each embedding row, add affine gain and bias, and propagate an upstream derivative. Sum gain contributions across rows externally."
+2026-12-15T00:27:59.247Z,RahulChaube.blyx-fd-lion-step,RahulChaube,Blyx Lion Step (Flightdeck),0.4.0,Use a signed interpolated momentum update and decoupled weight decay. The persistent buffer uses beta2=0.99.
+2026-12-15T00:28:01.06Z,RahulChaube.blyx-fd-listwise-fit,RahulChaube,Blyx Listwise Fit (Flightdeck),0.4.0,Train a row of logits against a normalized nonnegative target distribution. Return row cross entropy and its logit gradient.
+2026-12-15T00:36:15.7Z,godeep.godeep,godeep,godeep,0.0.12,"Sign in to godeep.sh and browse, open and save your systems design files from VS Code."
+2026-12-15T00:38:18.26Z,trackd.fullscreen-designer,trackd,fullscreen Designer,0.1.0,Open fullscreen TUI layouts in the offline WASM designer.
+2026-12-15T00:45:45.847Z,yu-ken0207.understand-codebase-by-running,yu-ken0207,Understand Codebase by Running,0.3.1,"Follow your debugger on a runtime sequence diagram: when you stop at a breakpoint, the diagram shows where you are."
+2026-12-15T00:57:24.413Z,g9six.espgenui,g9six,ESP-GenUI,0.3.2,Design ESP32 user interfaces with ESP-GenUI and save the generated sketch straight into your Arduino or PlatformIO project.
+2026-12-15T01:11:11.077Z,w916peach.markview-wysiwyg,w916peach,MarkView - WYSIWYG Markdown Editor,0.2.0,基于 CodeMirror 6 的 VS Code 所见即所得 Markdown 编辑器：光标行显示源码，其余内容即时渲染，保存回写标准 Markdown。
+2026-12-15T01:12:29.2Z,loaitayem.kubeguard-k8s-audit,loaitayem,KubeGuard — Kubernetes & RBAC Security Auditor,1.0.0,"Audit Kubernetes manifests for security, reliability and RBAC risks directly in VS Code."
+2026-12-15T01:13:33.37Z,JMDP.helix-toggle,JMDP,Helix Toggle,0.4.0,"Swap a VS Code tab for the real Helix editor (hx) and back, carrying unsaved text, cursor and selection both ways. Not affiliated with the Helix project."
