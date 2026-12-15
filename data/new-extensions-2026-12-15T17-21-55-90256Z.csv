@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-15T16:24:14.12Z,onigidev.vscode-eventsmd,onigidev,Markdown Events Timeline,0.0.1,Visualize events.md as a timeline
+2026-12-15T16:29:42.383Z,babanov1403.ptx-docs-hover,babanov1403,PTX Docs Hover,0.1.2,"Hover over PTX instructions to see syntax, descriptions and links to the NVIDIA PTX ISA reference."
+2026-12-15T16:37:42.523Z,thapliyalatul19.claude-status-strip,thapliyalatul19,Status Strip for Claude Code,0.4.11,"Claude Code usage limits, reset countdowns and remaining context in VS Code. Unofficial, not affiliated with Anthropic."
+2026-12-15T16:58:08.863Z,kreitner.jobboard,kreitner,Job Board,0.13.1,"Keep track of every job you and your coding agents start: progress, ETA, logs and problems, and the CPU, RAM and GPU use of this machine and your Slurm cluster."
+2026-12-15T17:09:12.643Z,remcohaszing.vscode-css-modules-content-mapper,remcohaszing,CSS Modules Content Mapper,0.0.0,TypeScript content mapper support for CSS modules

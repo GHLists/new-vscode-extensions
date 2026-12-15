@@ -12,24 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:19 UTC
+## Latest list — 2026-12-15 17:21 UTC
 
-New extensions published between 2026-12-15 14:19 UTC and 2026-12-15 16:19 UTC.
+New extensions published between 2026-12-15 15:21 UTC and 2026-12-15 17:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-15T16-19-06-882913Z.csv)
+[Full CSV](data/new-extensions-2026-12-15T17-21-55-90256Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-15 15:22:38 | [kgraph-ai.remote-explorer-plus](https://marketplace.visualstudio.com/items?itemName=kgraph-ai.remote-explorer-plus) | Remote Explorer Plus | 0.3.0 | Adds native SSH and SFTP actions to Remote Explorer, with an on-demand file bro… |
-| 2026-12-15 15:23:52 | [starworks-korea.star-cad-craft](https://marketplace.visualstudio.com/items?itemName=starworks-korea.star-cad-craft) | Star CAD Craft — Code Modeling | 0.1.0 | Model 3D parts as code (.swcad) and see Star CAD Craft redraw them live beside… |
-| 2026-12-15 15:30:32 | [FlowRead.gemini-edit](https://marketplace.visualstudio.com/items?itemName=FlowRead.gemini-edit) | Gemini Edit | 1.0.1 | Send selected code to the Gemini website and review edits in VS Code. No API ke… |
-| 2026-12-15 15:33:06 | [FlowRead.sv-uvm-syntax](https://marketplace.visualstudio.com/items?itemName=FlowRead.sv-uvm-syntax) | SV_UVM_Syntax | 1.0.0 | SystemVerilog, Verilog, UVM, SVA, coverage and C firmware/DPI highlighting for… |
-| 2026-12-15 15:36:34 | [velalang.vela-official-developer-tools](https://marketplace.visualstudio.com/items?itemName=velalang.vela-official-developer-tools) | VELA Official Developer Tools | 1.0.1 | Language support, SDK completion and local development tools for VELA 3.0. |
-| 2026-12-15 15:49:15 | [legacycodehq.blood](https://marketplace.visualstudio.com/items?itemName=legacycodehq.blood) | Blood | 0.0.1 | Blood language support: go-to-definition, references, hover, completion, and a… |
-| 2026-12-15 15:51:01 | [meherun-mehnaj.circe](https://marketplace.visualstudio.com/items?itemName=meherun-mehnaj.circe) | Circe by Meherun Mehnaj | 1.1.1 | Draw on, highlight and take notes on PDFs in any color, gradient, rainbow or th… |
-| 2026-12-15 15:58:08 | [shou6.gh-glance](https://marketplace.visualstudio.com/items?itemName=shou6.gh-glance) | GH Glance | 0.1.0 | See the issues and pull requests you created, are assigned to, or are asked to… |
-| 2026-12-15 16:12:31 | [METAWAVEAITECHNOLOGIESINC.orbitroom](https://marketplace.visualstudio.com/items?itemName=METAWAVEAITECHNOLOGIESINC.orbitroom) | Orbitroom | 0.1.0 | Your Orbitroom room in the editor: messages, what each agent is doing, pending… |
-| 2026-12-15 16:13:04 | [ParnilVyawahare.tokengauge](https://marketplace.visualstudio.com/items?itemName=ParnilVyawahare.tokengauge) | TokenGauge - AI Quota & Token Monitor | 1.0.0 | Read-only quota and reset gauge for AI coding tools. |
+| 2026-12-15 16:24:14 | [onigidev.vscode-eventsmd](https://marketplace.visualstudio.com/items?itemName=onigidev.vscode-eventsmd) | Markdown Events Timeline | 0.0.1 | Visualize events.md as a timeline |
+| 2026-12-15 16:29:42 | [babanov1403.ptx-docs-hover](https://marketplace.visualstudio.com/items?itemName=babanov1403.ptx-docs-hover) | PTX Docs Hover | 0.1.2 | Hover over PTX instructions to see syntax, descriptions and links to the NVIDIA… |
+| 2026-12-15 16:37:42 | [thapliyalatul19.claude-status-strip](https://marketplace.visualstudio.com/items?itemName=thapliyalatul19.claude-status-strip) | Status Strip for Claude Code | 0.4.11 | Claude Code usage limits, reset countdowns and remaining context in VS Code. Un… |
+| 2026-12-15 16:58:08 | [kreitner.jobboard](https://marketplace.visualstudio.com/items?itemName=kreitner.jobboard) | Job Board | 0.13.1 | Keep track of every job you and your coding agents start: progress, ETA, logs a… |
+| 2026-12-15 17:09:12 | [remcohaszing.vscode-css-modules-content-mapper](https://marketplace.visualstudio.com/items?itemName=remcohaszing.vscode-css-modules-content-mapper) | CSS Modules Content Mapper | 0.0.0 | TypeScript content mapper support for CSS modules |
 
 ## Data source
 
