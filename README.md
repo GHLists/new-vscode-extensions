@@ -12,29 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 19:21 UTC
+## Latest list — 2026-12-17 20:22 UTC
 
-New extensions published between 2026-12-17 17:21 UTC and 2026-12-17 19:21 UTC.
+New extensions published between 2026-12-17 18:22 UTC and 2026-12-17 20:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-17T19-21-34-273276Z.csv)
+[Full CSV](data/new-extensions-2026-12-17T20-22-31-565679Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-17 17:27:45 | [Spellwarden.spellwarden](https://marketplace.visualstudio.com/items?itemName=Spellwarden.spellwarden) | Spellwarden | 0.1.0 | Checks the agent skills, MCP servers and agent instruction files in your worksp… |
-| 2026-12-17 17:30:08 | [IshfaqKhawaja.agent-arena](https://marketplace.visualstudio.com/items?itemName=IshfaqKhawaja.agent-arena) | Agent Arena | 0.14.3 | Several coding agents (Claude Code, Codex, or any CLI agent, in any mix of mode… |
-| 2026-12-17 17:33:35 | [ocotillo-quill-press-llc.md-to-wysiwyg](https://marketplace.visualstudio.com/items?itemName=ocotillo-quill-press-llc.md-to-wysiwyg) | MD to WYSIWYG | 0.2.16 | WYSIWYG markdown editor with AI-powered manuscript tools |
-| 2026-12-17 17:41:01 | [robbiebyrd.clued-vscode](https://marketplace.visualstudio.com/items?itemName=robbiebyrd.clued-vscode) | Clued: Plans and Stories | 1.0.0 | Browse, group, sort and advance the plans and stories mind-palace keeps in a re… |
-| 2026-12-17 17:41:27 | [xnervwang.agent-tower](https://marketplace.visualstudio.com/items?itemName=xnervwang.agent-tower) | Agent Tower | 0.9.0 | Claude Code, Codex and OpenCode conversations in editor tabs or the sidebar, wi… |
-| 2026-12-17 17:41:31 | [ocotillo-quill-press-llc.vs-color-code](https://marketplace.visualstudio.com/items?itemName=ocotillo-quill-press-llc.vs-color-code) | VS Color Code | 0.4.3 | Edit theme colors with workspace revision history, and choose a workspace theme… |
-| 2026-12-17 17:55:18 | [FTL-Hyperspace.zhl](https://marketplace.visualstudio.com/items?itemName=FTL-Hyperspace.zhl) | ZHL Language (FTL Hyperspace) | 1.0.0 | Language support for the proprietary .zhl files found in the FTL: Hyperspace so… |
-| 2026-12-17 17:56:01 | [merk.merk](https://marketplace.visualstudio.com/items?itemName=merk.merk) | Merk | 0.0.1 | Visualize complex project structures as interactive graphs. |
-| 2026-12-17 18:23:54 | [AlgoshredTechnologies.bigconsole-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.bigconsole-code-extension) | BigConsole Dashboard Viewer | 2026.1217.2 | View and manage BigConsole dashboards, data sinks, parsers, datasets, events, m… |
-| 2026-12-17 18:47:17 | [satizz.devanagari-command-output](https://marketplace.visualstudio.com/items?itemName=satizz.devanagari-command-output) | Satizz Devanagari Output | 0.0.1 | Run a shell command and show its Devanagari output in VS Code's built-in Output… |
-| 2026-12-17 18:49:14 | [jinlong996.mir996-script-helper](https://marketplace.visualstudio.com/items?itemName=jinlong996.mir996-script-helper) | 996 传奇/996引擎脚本助手 | 0.0.2 | 适用 996 新三端、老三端的传奇 TXT 与 Lua 脚本助手。支持函数跳转、变量查询、XLS 和 CSV 表格编辑、跨文件替换与备份恢复。Windows… |
-| 2026-12-17 18:58:59 | [microservicestore.mss-product-dev](https://marketplace.visualstudio.com/items?itemName=microservicestore.mss-product-dev) | Microservice Store | 0.0.2 | Develop embedded products with eMR, Microcontainers, and Microservices. |
-| 2026-12-17 19:01:31 | [jawad9hassan.python-live-math](https://marketplace.visualstudio.com/items?itemName=jawad9hassan.python-live-math) | Python Live Math | 1.0.3 | Live side-by-side preview of a Python file with its math rendered as LaTeX (Sym… |
-| 2026-12-17 19:07:32 | [ryuamarine.dotenv-guard](https://marketplace.visualstudio.com/items?itemName=ryuamarine.dotenv-guard) | Dotenv Guard - .env Syntax, Masking and… | 0.1.0 | Syntax highlighting, linting, secret masking and .env.example sync for .env fil… |
-| 2026-12-17 19:14:26 | [usamadanbaiwa.revertcue](https://marketplace.visualstudio.com/items?itemName=usamadanbaiwa.revertcue) | RevertCue | 1.0.0 | Track temporary edits and added code, compare with the original, and restore it… |
+| 2026-12-17 19:20:07 | [btekcc.vscode-browser-dark-mode](https://marketplace.visualstudio.com/items?itemName=btekcc.vscode-browser-dark-mode) | Browser Dark Mode | 0.1.1 | Use Dark Reader's Dynamic mode in VS Code integrated-browser tabs. |
+| 2026-12-17 19:20:12 | [cerebro-studio.axon-wiki](https://marketplace.visualstudio.com/items?itemName=cerebro-studio.axon-wiki) | Axon Wiki — LLM Wiki & Grafo | 0.1.0 | Transforme qualquer pasta em uma wiki viva em Markdown, gerada por IA, com leit… |
+| 2026-12-17 19:29:15 | [palllladium.freehand-sidebar](https://marketplace.visualstudio.com/items?itemName=palllladium.freehand-sidebar) | Freehand Sidebar | 1.0.0 | Work with Freehand AI agents directly in VS Code. Manage conversations, connect… |
+| 2026-12-17 19:33:05 | [foah.labcraft-viewer](https://marketplace.visualstudio.com/items?itemName=foah.labcraft-viewer) | LabCraft Viewer | 0.1.0 | LabCraft (.lcf) in VS Code: syntax highlighting, the diagram of a function besi… |
+| 2026-12-17 19:35:34 | [kmizu.tautic](https://marketplace.visualstudio.com/items?itemName=kmizu.tautic) | Tautic | 0.1.3 | Tautic syntax, interactive proof InfoView, suggestions and language server supp… |
+| 2026-12-17 19:36:57 | [mzworthington.archlens-ide-companion](https://marketplace.visualstudio.com/items?itemName=mzworthington.archlens-ide-companion) | ArchLens IDE companion | 0.1.0 | Preview a BlueprintSpec file beside the YAML. Generate a diagram from the works… |
+| 2026-12-17 19:45:37 | [JonesCKevin.SPECTRA-Email-Viewer](https://marketplace.visualstudio.com/items?itemName=JonesCKevin.SPECTRA-Email-Viewer) | SPECTRA Email Viewer | 0.1.0 | Preview pane windows for email forensics file types: EML, MSG, MBOX, PST, OST a… |
+| 2026-12-17 20:14:22 | [raktikoo.skillscan](https://marketplace.visualstudio.com/items?itemName=raktikoo.skillscan) | SkillScan by RakTikoo | 0.1.0 | Scan AI-agent skill and MCP server folders for known-bad patterns before you in… |
 
 ## Data source
 

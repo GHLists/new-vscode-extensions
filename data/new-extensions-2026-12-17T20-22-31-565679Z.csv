@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-17T19:20:07.03Z,btekcc.vscode-browser-dark-mode,btekcc,Browser Dark Mode,0.1.1,Use Dark Reader's Dynamic mode in VS Code integrated-browser tabs.
+2026-12-17T19:20:12.21Z,cerebro-studio.axon-wiki,cerebro-studio,Axon Wiki — LLM Wiki & Grafo,0.1.0,"Transforme qualquer pasta em uma wiki viva em Markdown, gerada por IA, com leitor integrado e grafo de conexões no estilo Obsidian."
+2026-12-17T19:29:15.547Z,palllladium.freehand-sidebar,palllladium,Freehand Sidebar,1.0.0,"Work with Freehand AI agents directly in VS Code. Manage conversations, connect local and cloud models, inspect tool activity, and review code changes without leaving your editor."
+2026-12-17T19:33:05.207Z,foah.labcraft-viewer,foah,LabCraft Viewer,0.1.0,"LabCraft (.lcf) in VS Code: syntax highlighting, the diagram of a function beside its text, diagnostics of `labcraft-cli check` on save, formatting with `labcraft-cli fmt`."
+2026-12-17T19:35:34.673Z,kmizu.tautic,kmizu,Tautic,0.1.3,"Tautic syntax, interactive proof InfoView, suggestions and language server support"
+2026-12-17T19:36:57.18Z,mzworthington.archlens-ide-companion,mzworthington,ArchLens IDE companion,0.1.0,"Preview a BlueprintSpec file beside the YAML. Generate a diagram from the workspace, then review the systems before anything is written."
+2026-12-17T19:45:37.8Z,JonesCKevin.SPECTRA-Email-Viewer,JonesCKevin,SPECTRA Email Viewer,0.1.0,"Preview pane windows for email forensics file types: EML, MSG, MBOX, PST, OST and OLM."
+2026-12-17T20:14:22.483Z,raktikoo.skillscan,raktikoo,SkillScan by RakTikoo,0.1.0,"Scan AI-agent skill and MCP server folders for known-bad patterns before you install them. Offline and deterministic, powered by the SkillScan CLI."
