@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-17T17:27:45.81Z,Spellwarden.spellwarden,Spellwarden,Spellwarden,0.1.0,"Checks the agent skills, MCP servers and agent instruction files in your workspace with the local Spellwarden scanner, and shows each finding in place with the fix. Nothing leaves your machine."
+2026-12-17T17:30:08.923Z,IshfaqKhawaja.agent-arena,IshfaqKhawaja,Agent Arena,0.14.3,"Several coding agents (Claude Code, Codex, or any CLI agent, in any mix of models) work on one prompt in private copies of the project, are scored case by case, review each other, and converge on one common solution. A judge asks you what the agents need to know and names the winner."
+2026-12-17T17:33:35.29Z,ocotillo-quill-press-llc.md-to-wysiwyg,ocotillo-quill-press-llc,MD to WYSIWYG,0.2.16,WYSIWYG markdown editor with AI-powered manuscript tools
+2026-12-17T17:41:01.927Z,robbiebyrd.clued-vscode,robbiebyrd,Clued: Plans and Stories,1.0.0,"Browse, group, sort and advance the plans and stories mind-palace keeps in a repository."
+2026-12-17T17:41:27.467Z,xnervwang.agent-tower,xnervwang,Agent Tower,0.9.0,"Claude Code, Codex and OpenCode conversations in editor tabs or the sidebar, with work plans, a Conversations panel and an Answer view."
+2026-12-17T17:41:31.093Z,ocotillo-quill-press-llc.vs-color-code,ocotillo-quill-press-llc,VS Color Code,0.4.3,"Edit theme colors with workspace revision history, and choose a workspace theme or accent."
+2026-12-17T17:55:18.983Z,FTL-Hyperspace.zhl,FTL-Hyperspace,ZHL Language (FTL Hyperspace),1.0.0,Language support for the proprietary .zhl files found in the FTL: Hyperspace source code.
+2026-12-17T17:56:01.623Z,merk.merk,merk,Merk,0.0.1,Visualize complex project structures as interactive graphs.
+2026-12-17T18:23:54.433Z,AlgoshredTechnologies.bigconsole-code-extension,AlgoshredTechnologies,BigConsole Dashboard Viewer,2026.1217.2,"View and manage BigConsole dashboards, data sinks, parsers, datasets, events, metrics, funnels, web analytics, data protection, knowledge graphs, insights, BI import and export, and steward handoffs in VS Code"
+2026-12-17T18:47:17.223Z,satizz.devanagari-command-output,satizz,Satizz Devanagari Output,0.0.1,Run a shell command and show its Devanagari output in VS Code's built-in Output panel.
+2026-12-17T18:49:14.307Z,jinlong996.mir996-script-helper,jinlong996,996 传奇/996引擎脚本助手,0.0.2,适用 996 新三端、老三端的传奇 TXT 与 Lua 脚本助手。支持函数跳转、变量查询、XLS 和 CSV 表格编辑、跨文件替换与备份恢复。Windows 版，使用脚本工具需登录云端账号。
+2026-12-17T18:58:59.847Z,microservicestore.mss-product-dev,microservicestore,Microservice Store,0.0.2,"Develop embedded products with eMR, Microcontainers, and Microservices."
+2026-12-17T19:01:31.527Z,jawad9hassan.python-live-math,jawad9hassan,Python Live Math,1.0.3,Live side-by-side preview of a Python file with its math rendered as LaTeX (SymPy + KaTeX).
+2026-12-17T19:07:32.27Z,ryuamarine.dotenv-guard,ryuamarine,"Dotenv Guard - .env Syntax, Masking and Sync Check",0.1.0,"Syntax highlighting, linting, secret masking and .env.example sync for .env files, with a .gitignore safety check."
+2026-12-17T19:14:26.58Z,usamadanbaiwa.revertcue,usamadanbaiwa,RevertCue,1.0.0,"Track temporary edits and added code, compare with the original, and restore it before committing."
