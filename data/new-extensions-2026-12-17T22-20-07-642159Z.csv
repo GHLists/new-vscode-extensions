@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-17T21:17:07.187Z,ryuamarine.csv-table-sort-filter,ryuamarine,"CSV Table Viewer - Sort, Filter and Edit CSV/TSV",0.1.0,"Open any CSV, TSV or PSV file as a fast table inside VS Code: sort, filter, search, column stats, edit cells in place, copy as Markdown or JSON, export filtered rows. Free."
+2026-12-17T21:17:46.907Z,ryuamarine.http-file-client,ryuamarine,HTTP File Client - REST Client for .http Files,0.1.0,"A free REST client inside the editor: write requests in git-friendly .http files, send them with one click, switch environments, chain responses, and copy or import cURL."
+2026-12-17T21:18:16.387Z,ryuamarine.jsonl-log-viewer,ryuamarine,JSONL Log Viewer - Filter and Pretty-Print JSON Logs,0.1.0,"Open .jsonl, .ndjson and .log files as a filterable table: level colours, time range, field queries, JSON tree, group-by counts, live tail and export."
+2026-12-17T21:22:55.563Z,lldeters.hearback,lldeters,Hearback – Understand AI-Written Code,0.1.0,Deterministic visualizations of Python code that show what AI-written code does and what changed.
+2026-12-17T21:44:27.407Z,pedrohygorveras.md-narrator,pedrohygorveras,Leitor de Markdown em Voz Alta,0.1.2,"Lê em voz alta, em português, o markdown aberto, com vozes offline do Piper."
+2026-12-17T21:49:46.163Z,brickadia.brickadia-luau,brickadia,Brickadia Luau,0.1.0,Luau language support for Brickadia mods and terrain scripts.
+2026-12-17T21:52:20.607Z,typec.typec-vscode-lsp,typec,Type-C Programming Language,0.0.1,"Official language support for Type-C, including syntax highlighting, code completion, hover documentation and real-time diagnostics."
+2026-12-17T22:02:08.483Z,chuan07.peacock-repo-color,chuan07,Peacock Repo Color,0.1.0,"Peacock, with the color chosen for you: each repo's color comes from its name, so everyone gets the same one."
+2026-12-17T22:03:10.637Z,repomap-tools.repomap,repomap-tools,repomap-tests,0.1.4,"Follow a test's calls with the values that moved between functions, beside your code."
+2026-12-17T22:13:19.163Z,HamidBadi.rython,HamidBadi,Rython,0.1.0,"Run Python inside Autodesk Revit from VS Code, through Rython: REPL, run file or selection, notebooks, live views of the model."
