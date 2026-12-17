@@ -12,24 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 22:20 UTC
+## Latest list — 2026-12-17 23:20 UTC
 
-New extensions published between 2026-12-17 20:20 UTC and 2026-12-17 22:20 UTC.
+New extensions published between 2026-12-17 21:20 UTC and 2026-12-17 23:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-17T22-20-07-642159Z.csv)
+[Full CSV](data/new-extensions-2026-12-17T23-20-02-234979Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-17 21:17:07 | [ryuamarine.csv-table-sort-filter](https://marketplace.visualstudio.com/items?itemName=ryuamarine.csv-table-sort-filter) | CSV Table Viewer - Sort, Filter and Edi… | 0.1.0 | Open any CSV, TSV or PSV file as a fast table inside VS Code: sort, filter, sea… |
-| 2026-12-17 21:17:46 | [ryuamarine.http-file-client](https://marketplace.visualstudio.com/items?itemName=ryuamarine.http-file-client) | HTTP File Client - REST Client for .htt… | 0.1.0 | A free REST client inside the editor: write requests in git-friendly .http file… |
-| 2026-12-17 21:18:16 | [ryuamarine.jsonl-log-viewer](https://marketplace.visualstudio.com/items?itemName=ryuamarine.jsonl-log-viewer) | JSONL Log Viewer - Filter and Pretty-Pr… | 0.1.0 | Open .jsonl, .ndjson and .log files as a filterable table: level colours, time… |
-| 2026-12-17 21:22:55 | [lldeters.hearback](https://marketplace.visualstudio.com/items?itemName=lldeters.hearback) | Hearback – Understand AI-Written Code | 0.1.0 | Deterministic visualizations of Python code that show what AI-written code does… |
-| 2026-12-17 21:44:27 | [pedrohygorveras.md-narrator](https://marketplace.visualstudio.com/items?itemName=pedrohygorveras.md-narrator) | Leitor de Markdown em Voz Alta | 0.1.2 | Lê em voz alta, em português, o markdown aberto, com vozes offline do Piper. |
-| 2026-12-17 21:49:46 | [brickadia.brickadia-luau](https://marketplace.visualstudio.com/items?itemName=brickadia.brickadia-luau) | Brickadia Luau | 0.1.0 | Luau language support for Brickadia mods and terrain scripts. |
-| 2026-12-17 21:52:20 | [typec.typec-vscode-lsp](https://marketplace.visualstudio.com/items?itemName=typec.typec-vscode-lsp) | Type-C Programming Language | 0.0.1 | Official language support for Type-C, including syntax highlighting, code compl… |
-| 2026-12-17 22:02:08 | [chuan07.peacock-repo-color](https://marketplace.visualstudio.com/items?itemName=chuan07.peacock-repo-color) | Peacock Repo Color | 0.1.0 | Peacock, with the color chosen for you: each repo's color comes from its name,… |
-| 2026-12-17 22:03:10 | [repomap-tools.repomap](https://marketplace.visualstudio.com/items?itemName=repomap-tools.repomap) | repomap-tests | 0.1.4 | Follow a test's calls with the values that moved between functions, beside your… |
-| 2026-12-17 22:13:19 | [HamidBadi.rython](https://marketplace.visualstudio.com/items?itemName=HamidBadi.rython) | Rython | 0.1.0 | Run Python inside Autodesk Revit from VS Code, through Rython: REPL, run file o… |
+| 2026-12-17 22:33:56 | [kkotelczuk.terminal-tint](https://marketplace.visualstudio.com/items?itemName=kkotelczuk.terminal-tint) | Terminal Tint | 0.1.0 | Gives every new terminal its own subtle background tint and a matching tab icon… |
+| 2026-12-17 22:49:19 | [chuan07.peacock-auto-color](https://marketplace.visualstudio.com/items?itemName=chuan07.peacock-auto-color) | Peacock Auto Color | 0.2.2 | The deterministic, uncompromising Peacock color picker: each git repo gets its… |
+| 2026-12-17 23:04:08 | [ocotillo-quill-press-llc.venice-writing](https://marketplace.visualstudio.com/items?itemName=ocotillo-quill-press-llc.venice-writing) | Venice Writing | 0.1.0 | Select manuscript chapters, review Story Graph passages and draft with your cho… |
+| 2026-12-17 23:07:09 | [broketracerai.broketracer](https://marketplace.visualstudio.com/items?itemName=broketracerai.broketracer) | AI Debugger - BrokeTracer | 0.0.1 | Finds the real cause of production errors by tracing them back to the code and… |
+| 2026-12-17 23:10:35 | [8wx.side-notepad](https://marketplace.visualstudio.com/items?itemName=8wx.side-notepad) | Side Notepad | 1.0.0 | A plain text box in the side panel, saved per workspace. |
+| 2026-12-17 23:13:23 | [ahmopasha.theaipanel](https://marketplace.visualstudio.com/items?itemName=ahmopasha.theaipanel) | The AI Panel | 0.1.0 | Have a draft reviewed by a panel of isolated AI reviewers, inside VS Code. Inte… |
+| 2026-12-17 23:14:01 | [ahmopasha.theaiworkers](https://marketplace.visualstudio.com/items?itemName=ahmopasha.theaiworkers) | TheAIWorkers | 0.1.0 | Split a code task into sections for isolated AI workers; review the patch in VS… |
 
 ## Data source
 

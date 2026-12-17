@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-17T22:33:56.83Z,kkotelczuk.terminal-tint,kkotelczuk,Terminal Tint,0.1.0,"Gives every new terminal its own subtle background tint and a matching tab icon color, based on the Bluloco palette. Works in dark and light themes; text colors stay untouched."
+2026-12-17T22:49:19.483Z,chuan07.peacock-auto-color,chuan07,Peacock Auto Color,0.2.2,"The deterministic, uncompromising Peacock color picker: each git repo gets its own window color from its name, so everyone sees the same one."
+2026-12-17T23:04:08.97Z,ocotillo-quill-press-llc.venice-writing,ocotillo-quill-press-llc,Venice Writing,0.1.0,"Select manuscript chapters, review Story Graph passages and draft with your chosen Venice model."
+2026-12-17T23:07:09.307Z,broketracerai.broketracer,broketracerai,AI Debugger - BrokeTracer,0.0.1,Finds the real cause of production errors by tracing them back to the code and commit that caused them.
+2026-12-17T23:10:35.083Z,8wx.side-notepad,8wx,Side Notepad,1.0.0,"A plain text box in the side panel, saved per workspace."
+2026-12-17T23:13:23.313Z,ahmopasha.theaipanel,ahmopasha,The AI Panel,0.1.0,"Have a draft reviewed by a panel of isolated AI reviewers, inside VS Code. Interface in Turkish."
+2026-12-17T23:14:01.003Z,ahmopasha.theaiworkers,ahmopasha,TheAIWorkers,0.1.0,Split a code task into sections for isolated AI workers; review the patch in VS Code's diff view. Interface in Turkish.
