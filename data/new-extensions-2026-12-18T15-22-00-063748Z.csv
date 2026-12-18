@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T14:21:25.033Z,Hongseo.orb-remote,Hongseo,Orb Remote for OrbStack,0.2.1,"Unofficial. Open OrbStack Linux machines and Docker containers in VS Code with one click, picking the folder as you connect."
+2026-12-18T14:34:57.307Z,aniket-design.markit-ai,aniket-design,Markit: Draw for AI Agents,1.5.1,Draw on your live page. Your AI coding agent sees exactly where you pointed.
+2026-12-18T14:51:02.213Z,mhonda27.glab-stacked-diffs,mhonda27,Glab Stacked Diffs,0.0.1,Manage GitLab stacked diffs (glab stack) and related git rebase operations from the VS Code UI.
+2026-12-18T15:00:10.707Z,slashstar.slashstar-theme,slashstar,SlashStar Theme,1.0.0,"VS Code's default Dark Modern and Light Modern syntax colours, with SlashStar green accents and near-black and off-white panels."
+2026-12-18T15:03:58.22Z,coocoa.pagepress-vscode,coocoa,PagePress,0.1.0,PagePress 静态站点生成器编辑器扩展：一键初始化、构建、预览站点项目
+2026-12-18T15:04:29.8Z,hey-buddy.hey-buddy,hey-buddy,Hey Buddy,0.4.0,Send playful break invitations from the Explorer sidebar.
+2026-12-18T15:09:31.653Z,zak-Zettlr.zettlr-green,zak-Zettlr,Zettlr Green,1.1.2,Light themes for writing and code. Choose warm paper with mist-blue selections or two green variants. 米白纸张、雾蓝选中行与两款绿色浅色主题。
+2026-12-18T15:13:10.623Z,Immanis.sitters,Immanis,Sitters,1.0.0,"Pixel characters for VS Code and Claude Code. They work while you work, wait when you are asked something, and sleep when nothing happens."
