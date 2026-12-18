@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T20:16:38.6Z,desheelabs.desheelabs-html-builder-pro,desheelabs,DesheeLabs HTML Builder Pro,0.1.0,"Build responsive static HTML pages from editable templates and reusable visual sections, preview and export offline."
+2026-12-18T20:20:02.94Z,pumbomash.cpplings-reference,pumbomash,C++lings Reference,0.0.1,Offline-first searchable reference for the C++lings exercises and C++ standard-library documentation from pumbomash.com.
+2026-12-18T20:21:00.557Z,saeidtf.grok-build-codex-tabs,saeidtf,Codex Tabs — History & Usage,1.1.0,"Open local Codex chats in editor tabs on macOS. Find conversations, pin favorites and track remaining quota in VS Code, Cursor and Grok Build."
+2026-12-18T20:21:59.71Z,desheelabs.desheelabs-json-studio-pro,desheelabs,DesheeLabs JSON Studio Pro,0.1.0,"Offline JSON formatter, validator, minifier, tree explorer, compare and CSV/XML converter with lossless number handling."
+2026-12-18T20:23:10.067Z,Apiward.apiward-vscode,Apiward,Apiward: OpenAPI and GraphQL checks,0.7.0,"Checks OpenAPI and GraphQL contracts as you type, with the same rules, baselines and waivers as your CI"
+2026-12-18T20:29:40.577Z,desheelabs.desheelabs-api-tester-pro,desheelabs,DesheeLabs API Tester Pro,0.1.0,"Test REST APIs directly in VS Code with request headers, authentication, JSON bodies and response inspection."
+2026-12-18T20:34:48.743Z,desheelabs.desheelabs-color-studio-pro,desheelabs,DesheeLabs Color Studio Pro,0.1.0,"Offline color picker, HEX/RGB/HSL converter, CSS gradient generator, palettes, tints and accessible contrast checks."
+2026-12-18T20:50:16.33Z,mizzlehq.mizzle,mizzlehq,mizzle,0.1.0,"Colors, errors and formatting for .mizzle schema files (mizzle ORM)"
+2026-12-18T20:51:21.883Z,TrinhDangKhoi.deepseek-cost-cache-guard,TrinhDangKhoi,DeepSeek Cost & Cache Guard,1.0.0,Track DeepSeek API token costs with peak/off-peak pricing and cache-hit savings.
+2026-12-18T20:52:28.063Z,SawalDevkota.scheduled-commit,SawalDevkota,Scheduled Commit,0.2.0,"Commit staged changes with a future or custom date, spread unpushed commits, and view them in Source Control."
+2026-12-18T20:58:13.197Z,IFC-Specialty.onebeacon-com,IFC-Specialty,IFC Usage Monitor,0.0.2,IFC Usage Monitor
+2026-12-18T21:10:46.27Z,flintbox.flintbox,flintbox,Flintbox,0.14.0,"Flintbox's coding agent in VS Code: chat with your local or open-weight models (llama.cpp, Ollama, LM Studio, any OpenAI-compatible server), edit code, run commands, search the web – with your permission settings. Needs the free Flintbox app for Windows."
+2026-12-18T21:12:07.05Z,AlexanderMuhulica.intellij-glass-islands,AlexanderMuhulica,IntelliJ Glass Islands,0.1.0,"IntelliJ-inspired rounded Islands layout, Git VCS colors, Explorer hierarchy guides, and macOS Liquid Glass vibrancy for VS Code (Dark & Light)."
