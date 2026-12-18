@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 03:21 UTC
+## Latest list — 2026-12-18 04:20 UTC
 
-New extensions published between 2026-12-18 01:21 UTC and 2026-12-18 03:21 UTC.
+New extensions published between 2026-12-18 02:20 UTC and 2026-12-18 04:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T03-21-17-937662Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T04-20-27-481643Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 02:32:44 | [moeezishaq.flowmark](https://marketplace.visualstudio.com/items?itemName=moeezishaq.flowmark) | Flowmark — WYSIWYG Markdown Editor | 0.1.0 | Edit Markdown visually in VS Code: tables, diagrams, spreadsheets, callouts and… |
-| 2026-12-18 02:41:59 | [chord-language.chord](https://marketplace.visualstudio.com/items?itemName=chord-language.chord) | Chord | 0.1.2 | Base language support for Chord |
-| 2026-12-18 02:42:45 | [ben956.jq-lines](https://marketplace.visualstudio.com/items?itemName=ben956.jq-lines) | jq Lines — JSONL & NDJSON Filter | 0.2.0 | Filter JSONL and NDJSON files with jq. Check syntax as you type, see match coun… |
-| 2026-12-18 02:46:12 | [coder-xiaomo.json-inline-comments](https://marketplace.visualstudio.com/items?itemName=coder-xiaomo.json-inline-comments) | JsonInlineComments | 0.1.0 | Add comments to JSON files |
-| 2026-12-18 02:49:46 | [goVirtualOffice.netsuite-projects-sdf](https://marketplace.visualstudio.com/items?itemName=goVirtualOffice.netsuite-projects-sdf) | NetSuite SDF Projects | 2.1.0 | Create NetSuite Account Customization projects as feature or hotfix branches wi… |
-| 2026-12-18 02:52:29 | [bugsos.terminal-status-button](https://marketplace.visualstudio.com/items?itemName=bugsos.terminal-status-button) | Terminal Status Button | 1.0.0 | Show or hide the integrated terminal with one click on the VS Code status bar.… |
-| 2026-12-18 02:53:05 | [tailflare.wraith-tools](https://marketplace.visualstudio.com/items?itemName=tailflare.wraith-tools) | Wraith Tools | 0.2.1 | Highlighting for Skry and Wraith scripts |
-| 2026-12-18 02:55:32 | [bugsos.go-module-source-navigation](https://marketplace.visualstudio.com/items?itemName=bugsos.go-module-source-navigation) | Go Module Source Navigation | 1.0.1 | Press F12 on a module path in go.mod to open its local Go source. Supports requ… |
-| 2026-12-18 03:05:26 | [ash-trans.ash-trans](https://marketplace.visualstudio.com/items?itemName=ash-trans.ash-trans) | Ash-Trans | 0.0.1 | 划词翻译卡片：词典释义、双语例句、词组搭配、同近义词、变形词与语音朗读。 |
-| 2026-12-18 03:07:03 | [ShunsukeF.agent-guard-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.agent-guard-pack) | AGENT GUARD PACK: Loop & Failure Breake… | 0.1.0 | Extension pack that stops AI coding agents from repeating the same failure: rea… |
+| 2026-12-18 03:25:56 | [unana-dev.native-tab-merge](https://marketplace.visualstudio.com/items?itemName=unana-dev.native-tab-merge) | Native Tab Merge | 1.1.0 | Merge VS Code windows into native macOS tabs and switch projects by folder name. |
+| 2026-12-18 03:30:27 | [sz-index.CodepulseEmbeddedSoftwareAgent](https://marketplace.visualstudio.com/items?itemName=sz-index.CodepulseEmbeddedSoftwareAgent) | CodePulse – Embedded Software Agent | 1.0.1 | Requirements-driven embedded software code generation, build, and iteration in… |
+| 2026-12-18 03:34:23 | [cloudsketchai.cloudsketch-ai](https://marketplace.visualstudio.com/items?itemName=cloudsketchai.cloudsketch-ai) | CloudSketch AI: Architecture Diagram Ge… | 0.1.1 | Generate architecture diagrams with AI in Copilot Chat: C4, cloud, ERD, UML, se… |
+| 2026-12-18 03:42:31 | [StaffSolutionsLLC.honest-hd-syntax](https://marketplace.visualstudio.com/items?itemName=StaffSolutionsLLC.honest-hd-syntax) | Honest .hd Syntax | 0.1.0 | Syntax highlighting for Honest Framework .hd architecture declarations. |
+| 2026-12-18 03:46:52 | [lmliheng.adelie-chat](https://marketplace.visualstudio.com/items?itemName=lmliheng.adelie-chat) | Adelie Chat | 0.1.0 | 在 VS Code 侧栏与 Adelie 代理对话、代码补全与生成，同步 Adelie 桌面数据（项目、代理、会话）。 |
+| 2026-12-18 03:53:59 | [carlos-zaragoza.mermaid-diagram-editor](https://marketplace.visualstudio.com/items?itemName=carlos-zaragoza.mermaid-diagram-editor) | Mermaid Diagram Editor | 0.1.0 | Live Mermaid diagram beside the code, with click-to-line, in-place text editing… |
+| 2026-12-18 03:59:47 | [Living-v.code-reader-living](https://marketplace.visualstudio.com/items?itemName=Living-v.code-reader-living) | Code Reader (WeChat) | 0.1.0 | 把阅读内容伪装成代码的悬浮阅读器（微信读书书源）。 |
+| 2026-12-18 04:01:20 | [ronitmexson.cmm-lang](https://marketplace.visualstudio.com/items?itemName=ronitmexson.cmm-lang) | C-- Language & File Icons | 0.3.0 | Syntax highlighting, snippets, Run/Check/Transpile commands and a 3D file icon… |
 
 ## Data source
 

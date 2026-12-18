@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T03:25:56.19Z,unana-dev.native-tab-merge,unana-dev,Native Tab Merge,1.1.0,Merge VS Code windows into native macOS tabs and switch projects by folder name.
+2026-12-18T03:30:27.307Z,sz-index.CodepulseEmbeddedSoftwareAgent,sz-index,CodePulse – Embedded Software Agent,1.0.1,"Requirements-driven embedded software code generation, build, and iteration in VS Code."
+2026-12-18T03:34:23.44Z,cloudsketchai.cloudsketch-ai,cloudsketchai,CloudSketch AI: Architecture Diagram Generator,0.1.1,"Generate architecture diagrams with AI in Copilot Chat: C4, cloud, ERD, UML, sequence and flowchart diagrams as Mermaid, with a link to edit and export them in CloudSketch AI."
+2026-12-18T03:42:31.673Z,StaffSolutionsLLC.honest-hd-syntax,StaffSolutionsLLC,Honest .hd Syntax,0.1.0,Syntax highlighting for Honest Framework .hd architecture declarations.
+2026-12-18T03:46:52.05Z,lmliheng.adelie-chat,lmliheng,Adelie Chat,0.1.0,在 VS Code 侧栏与 Adelie 代理对话、代码补全与生成，同步 Adelie 桌面数据（项目、代理、会话）。
+2026-12-18T03:53:59.84Z,carlos-zaragoza.mermaid-diagram-editor,carlos-zaragoza,Mermaid Diagram Editor,0.1.0,"Live Mermaid diagram beside the code, with click-to-line, in-place text editing and color editing written back to the source."
+2026-12-18T03:59:47.97Z,Living-v.code-reader-living,Living-v,Code Reader (WeChat),0.1.0,把阅读内容伪装成代码的悬浮阅读器（微信读书书源）。
+2026-12-18T04:01:20.36Z,ronitmexson.cmm-lang,ronitmexson,C-- Language & File Icons,0.3.0,"Syntax highlighting, snippets, Run/Check/Transpile commands and a 3D file icon for C-- (.cmm), the memory-safe C-like teaching language."
