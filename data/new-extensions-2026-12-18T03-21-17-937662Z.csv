@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T02:32:44.51Z,moeezishaq.flowmark,moeezishaq,Flowmark — WYSIWYG Markdown Editor,0.1.0,"Edit Markdown visually in VS Code: tables, diagrams, spreadsheets, callouts and linked notes, with files kept as plain GitHub-Flavored Markdown."
+2026-12-18T02:41:59.46Z,chord-language.chord,chord-language,Chord,0.1.2,Base language support for Chord
+2026-12-18T02:42:45.643Z,ben956.jq-lines,ben956,jq Lines — JSONL & NDJSON Filter,0.2.0,"Filter JSONL and NDJSON files with jq. Check syntax as you type, see match counts, and jump from results to the original lines."
+2026-12-18T02:46:12.8Z,coder-xiaomo.json-inline-comments,coder-xiaomo,JsonInlineComments,0.1.0,Add comments to JSON files
+2026-12-18T02:49:46.247Z,goVirtualOffice.netsuite-projects-sdf,goVirtualOffice,NetSuite SDF Projects,2.1.0,Create NetSuite Account Customization projects as feature or hotfix branches within a NetSuite account.
+2026-12-18T02:52:29.437Z,bugsos.terminal-status-button,bugsos,Terminal Status Button,1.0.0,Show or hide the integrated terminal with one click on the VS Code status bar. Keep your shell session running.
+2026-12-18T02:53:05.803Z,tailflare.wraith-tools,tailflare,Wraith Tools,0.2.1,Highlighting for Skry and Wraith scripts
+2026-12-18T02:55:32.707Z,bugsos.go-module-source-navigation,bugsos,Go Module Source Navigation,1.0.1,"Press F12 on a module path in go.mod to open its local Go source. Supports require, replace, and the Go module cache."
+2026-12-18T03:05:26.26Z,ash-trans.ash-trans,ash-trans,Ash-Trans,0.0.1,划词翻译卡片：词典释义、双语例句、词组搭配、同近义词、变形词与语音朗读。
+2026-12-18T03:07:03.25Z,ShunsukeF.agent-guard-pack,ShunsukeF,AGENT GUARD PACK: Loop & Failure Breaker for AI Agents,0.1.0,"Extension pack that stops AI coding agents from repeating the same failure: reasoning-loop detection, execution circuit breaker, structural guard, and multi-model council."
