@@ -12,22 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 04:20 UTC
+## Latest list — 2026-12-18 05:22 UTC
 
-New extensions published between 2026-12-18 02:20 UTC and 2026-12-18 04:20 UTC.
+New extensions published between 2026-12-18 03:22 UTC and 2026-12-18 05:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T04-20-27-481643Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T05-22-20-149524Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 03:25:56 | [unana-dev.native-tab-merge](https://marketplace.visualstudio.com/items?itemName=unana-dev.native-tab-merge) | Native Tab Merge | 1.1.0 | Merge VS Code windows into native macOS tabs and switch projects by folder name. |
-| 2026-12-18 03:30:27 | [sz-index.CodepulseEmbeddedSoftwareAgent](https://marketplace.visualstudio.com/items?itemName=sz-index.CodepulseEmbeddedSoftwareAgent) | CodePulse – Embedded Software Agent | 1.0.1 | Requirements-driven embedded software code generation, build, and iteration in… |
-| 2026-12-18 03:34:23 | [cloudsketchai.cloudsketch-ai](https://marketplace.visualstudio.com/items?itemName=cloudsketchai.cloudsketch-ai) | CloudSketch AI: Architecture Diagram Ge… | 0.1.1 | Generate architecture diagrams with AI in Copilot Chat: C4, cloud, ERD, UML, se… |
-| 2026-12-18 03:42:31 | [StaffSolutionsLLC.honest-hd-syntax](https://marketplace.visualstudio.com/items?itemName=StaffSolutionsLLC.honest-hd-syntax) | Honest .hd Syntax | 0.1.0 | Syntax highlighting for Honest Framework .hd architecture declarations. |
-| 2026-12-18 03:46:52 | [lmliheng.adelie-chat](https://marketplace.visualstudio.com/items?itemName=lmliheng.adelie-chat) | Adelie Chat | 0.1.0 | 在 VS Code 侧栏与 Adelie 代理对话、代码补全与生成，同步 Adelie 桌面数据（项目、代理、会话）。 |
-| 2026-12-18 03:53:59 | [carlos-zaragoza.mermaid-diagram-editor](https://marketplace.visualstudio.com/items?itemName=carlos-zaragoza.mermaid-diagram-editor) | Mermaid Diagram Editor | 0.1.0 | Live Mermaid diagram beside the code, with click-to-line, in-place text editing… |
-| 2026-12-18 03:59:47 | [Living-v.code-reader-living](https://marketplace.visualstudio.com/items?itemName=Living-v.code-reader-living) | Code Reader (WeChat) | 0.1.0 | 把阅读内容伪装成代码的悬浮阅读器（微信读书书源）。 |
-| 2026-12-18 04:01:20 | [ronitmexson.cmm-lang](https://marketplace.visualstudio.com/items?itemName=ronitmexson.cmm-lang) | C-- Language & File Icons | 0.3.0 | Syntax highlighting, snippets, Run/Check/Transpile commands and a 3D file icon… |
+| 2026-12-18 04:31:24 | [Tsingwaa.mdhtmleditor](https://marketplace.visualstudio.com/items?itemName=Tsingwaa.mdhtmleditor) | Markdown & HTML Live Edit + Preview | 1.3.1 | Preview and edit Markdown, LaTeX and HTML in place, offline. |
+| 2026-12-18 04:56:09 | [shpark-pivot.ga-tagging-extension](https://marketplace.visualstudio.com/items?itemName=shpark-pivot.ga-tagging-extension) | GA Tagging Converter | 0.2.6 | LGE.COM 가전, 홈스타일 및 구독 GA 태깅 자동 변환 |
+| 2026-12-18 05:01:56 | [MukeshRaj.vespera-black](https://marketplace.visualstudio.com/items?itemName=MukeshRaj.vespera-black) | Vespera | 1.0.0 | Minimal #000000 pitch-black OLED theme for VS Code — warm amber gold, brushed t… |
+| 2026-12-18 05:05:20 | [yxin.aliyun-kms-agent](https://marketplace.visualstudio.com/items?itemName=yxin.aliyun-kms-agent) | Aliyun KMS Agent | 0.4.0 | 管理本机阿里云 KMS Agent，配置 AK/SK 和各项目 Secret ID，检查凭据可读性。 |
 
 ## Data source
 
