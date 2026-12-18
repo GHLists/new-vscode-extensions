@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T19:20:50.76Z,autominhlinh.web-growth-guard,autominhlinh,Web Growth Guard,0.2.1,"Check HTML SEO in VS Code as you type. Find noindex, canonical changes, missing hreflang return links and image alt text. Works offline."
+2026-12-18T19:48:59.973Z,TarsierHub.tarsier-file-viewer,TarsierHub,Tarsier File View – Universal File Viewer,0.1.0,"Every file. One workspace. No external applications. Preview spreadsheets, Word documents, presentations, PDFs, data files and more inside VS Code."
+2026-12-18T19:50:02.837Z,desheelabs.wordpress-toolkit-pro,desheelabs,DesheeLabs WordPress Toolkit Pro,0.1.0,"Offline WordPress plugin and theme scaffolding, PHP snippets and developer utilities."
+2026-12-18T19:51:25.617Z,specforge.specforge-openapi-diff,specforge,SpecForge: OpenAPI Contract Diff & Mock Preview,0.1.0,"Zero-bloat, 100% local OpenAPI 3.x / Swagger 2.0 / JSON-Schema breaking-change detector and deterministic mock response previewer inside VS Code."
+2026-12-18T19:54:47.683Z,cyr-ius.security-review,cyr-ius,Security Review,0.2.0,"Security Review findings in the editor: diagnostics, scan on save, hidden-text detection and MCP server declaration."
+2026-12-18T19:58:01.313Z,RandomGraphics.garnet-texture-viewer,RandomGraphics,Garnet Texture Viewer,1.5.0,"GPU texture viewer, image viewer and image diff for VS Code. Inspect DDS, KTX2, cubemaps, mipmaps, 3D textures and HDR images with tone mapping, waveform and RGB parade. Compare pixels across Git revisions."
+2026-12-18T20:00:39.63Z,UbitonAI.ub-markdown,UbitonAI,UB Markdown,0.1.0,Write Markdown with inline binary attachments in .ub files.
+2026-12-18T20:01:13.603Z,desheelabs.desheelabs-live-server-pro,desheelabs,DesheeLabs Live Server Pro,0.1.1,Local static website preview with automatic browser reload and convenient VS Code controls.
+2026-12-18T20:02:14.697Z,maxsys-tech.visual-lel,maxsys-tech,Visual LEL,0.0.1,"Editor do léxico do domínio (LEL): símbolos com noções e impactos, links automáticos entre eles, validação e sugestões no C#."
+2026-12-18T20:03:22.873Z,leszekczajka.ibmi-job-debug,leszekczajka,Job Debug for IBM i,0.2.0,"Attach the IBM i debugger to a running job (for example one waiting in MSGW) picked from a list, over your Code for IBM i connection - no job number to paste, no launch.json."
+2026-12-18T20:05:58.787Z,Getecz.git-ultra,Getecz,Git Ultra,0.1.1,"Review diffs, commit checked files and manage Git branches in a compact sidebar."
+2026-12-18T20:06:41.05Z,GeekTechLtda.test-case-generator,GeekTechLtda,Test Case Generator with AI,0.1.1,"Generate manual QA test cases for Azure DevOps from a Pull Request and its linked Work Item, as an import-ready CSV or as Test Cases in a Test Suite."
+2026-12-18T20:08:52.79Z,desheelabs.desheelabs-code-snippets-pro,desheelabs,DesheeLabs Code Snippets Pro,0.1.0,"Search, favorite, insert and manage offline code snippets across eight programming languages."
