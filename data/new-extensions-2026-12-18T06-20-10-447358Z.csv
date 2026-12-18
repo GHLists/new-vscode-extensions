@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T05:20:41.323Z,AdityaSagam.claude-pr-reviewer,AdityaSagam,PR Reviewer for Claude Code,0.6.1,"See every pull request waiting for you in one place, and review each one with Claude Code in one click, right inside VS Code."
+2026-12-18T05:33:48.977Z,BlakeFrench.supergraphics-74,BlakeFrench,Supergraphics '74,0.1.2,"Bold 1970s supergraphics color themes for VS Code — featuring tangerine, mustard gold, warm tomato, and avocado green ribbon accents in Espresso Walnut Dark and Warm Plaster Light variants."
+2026-12-18T05:56:42.023Z,iambulldog.db-connect,iambulldog,DB Connect,0.4.0,"Database client for VS Code: manage connections, browse schemas and run SQL (MySQL, MariaDB, PostgreSQL, MongoDB, SSH tunnel)"
+2026-12-18T06:02:11.04Z,arrowpost.arrowpost,arrowpost,Arrowpost,0.1.0,"A modern, local-first REST API client."
+2026-12-18T06:03:41.147Z,sunstromium.mambo-music-player,sunstromium,MAMBO,0.1.0,"Lightweight music player made for Matikanetannhauser fans, you can listen to Mambo songs right here in VS Code."
+2026-12-18T06:04:46.447Z,RahulChaube.blyx-fd-log-cosh,RahulChaube,Blyx Log Cosh (Flightdeck),0.2.0,Measure robust regression error in log space and compute its bounded tanh derivative.
+2026-12-18T06:04:48.543Z,RahulChaube.blyx-fd-logistic-loss,RahulChaube,Blyx Logistic Loss (Flightdeck),0.2.0,"Compute stable binary cross entropy from logits and its derivative. Supply binary or soft targets in [0,1]."
+2026-12-18T06:04:50.227Z,RahulChaube.blyx-fd-logit-ensemble,RahulChaube,Blyx Logit Ensemble (Flightdeck),0.2.0,"Ensemble two model distributions by a probability-space mixture. Supply a row-constant mixing weight in [0,1]."
+2026-12-18T06:04:52.017Z,RahulChaube.blyx-fd-logsoftmax-backward,RahulChaube,Blyx Logsoftmax Backward (Flightdeck),0.2.0,Compute stable log probabilities and propagate an upstream derivative through row log-softmax.
+2026-12-18T06:04:53.92Z,RahulChaube.blyx-fd-lookahead-sync,RahulChaube,Blyx Lookahead Sync (Flightdeck),0.2.0,Synchronize fast and slow weights at a caller-selected Lookahead boundary and measure the correction.
+2026-12-18T06:04:55.807Z,RahulChaube.blyx-fd-masked-attention,RahulChaube,Blyx Masked Attention (Flightdeck),0.2.0,Normalize only unmasked attention scores and propagate through allowed positions. Fully masked rows return zeros. Use a binary mask.
+2026-12-18T06:10:32.413Z,alexkim-dev.devtidy,alexkim-dev,"DevTidy — Local ENV, JSON, CSV & SQL Toolkit",0.1.0,"100% local, privacy-first developer data toolkit: validate & compare .env, convert JSON ↔ CSV, generate TypeScript types, redact secrets, and copy AI-ready context. No telemetry, no uploads."
+2026-12-18T06:12:58.24Z,siyuanwang.trae-usage,siyuanwang,Trae CN Usage,1.0.0,"Built for Trae CN enterprise accounts. View current billing-cycle AI usage, seat quota progress, remaining allowance, and per-model spend directly in the Trae CN IDE."

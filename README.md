@@ -12,18 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 05:22 UTC
+## Latest list — 2026-12-18 06:20 UTC
 
-New extensions published between 2026-12-18 03:22 UTC and 2026-12-18 05:22 UTC.
+New extensions published between 2026-12-18 04:20 UTC and 2026-12-18 06:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T05-22-20-149524Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T06-20-10-447358Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 04:31:24 | [Tsingwaa.mdhtmleditor](https://marketplace.visualstudio.com/items?itemName=Tsingwaa.mdhtmleditor) | Markdown & HTML Live Edit + Preview | 1.3.1 | Preview and edit Markdown, LaTeX and HTML in place, offline. |
-| 2026-12-18 04:56:09 | [shpark-pivot.ga-tagging-extension](https://marketplace.visualstudio.com/items?itemName=shpark-pivot.ga-tagging-extension) | GA Tagging Converter | 0.2.6 | LGE.COM 가전, 홈스타일 및 구독 GA 태깅 자동 변환 |
-| 2026-12-18 05:01:56 | [MukeshRaj.vespera-black](https://marketplace.visualstudio.com/items?itemName=MukeshRaj.vespera-black) | Vespera | 1.0.0 | Minimal #000000 pitch-black OLED theme for VS Code — warm amber gold, brushed t… |
-| 2026-12-18 05:05:20 | [yxin.aliyun-kms-agent](https://marketplace.visualstudio.com/items?itemName=yxin.aliyun-kms-agent) | Aliyun KMS Agent | 0.4.0 | 管理本机阿里云 KMS Agent，配置 AK/SK 和各项目 Secret ID，检查凭据可读性。 |
+| 2026-12-18 05:20:41 | [AdityaSagam.claude-pr-reviewer](https://marketplace.visualstudio.com/items?itemName=AdityaSagam.claude-pr-reviewer) | PR Reviewer for Claude Code | 0.6.1 | See every pull request waiting for you in one place, and review each one with C… |
+| 2026-12-18 05:33:48 | [BlakeFrench.supergraphics-74](https://marketplace.visualstudio.com/items?itemName=BlakeFrench.supergraphics-74) | Supergraphics '74 | 0.1.2 | Bold 1970s supergraphics color themes for VS Code — featuring tangerine, mustar… |
+| 2026-12-18 05:56:42 | [iambulldog.db-connect](https://marketplace.visualstudio.com/items?itemName=iambulldog.db-connect) | DB Connect | 0.4.0 | Database client for VS Code: manage connections, browse schemas and run SQL (My… |
+| 2026-12-18 06:02:11 | [arrowpost.arrowpost](https://marketplace.visualstudio.com/items?itemName=arrowpost.arrowpost) | Arrowpost | 0.1.0 | A modern, local-first REST API client. |
+| 2026-12-18 06:03:41 | [sunstromium.mambo-music-player](https://marketplace.visualstudio.com/items?itemName=sunstromium.mambo-music-player) | MAMBO | 0.1.0 | Lightweight music player made for Matikanetannhauser fans, you can listen to Ma… |
+| 2026-12-18 06:04:46 | [RahulChaube.blyx-fd-log-cosh](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-log-cosh) | Blyx Log Cosh (Flightdeck) | 0.2.0 | Measure robust regression error in log space and compute its bounded tanh deriv… |
+| 2026-12-18 06:04:48 | [RahulChaube.blyx-fd-logistic-loss](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-logistic-loss) | Blyx Logistic Loss (Flightdeck) | 0.2.0 | Compute stable binary cross entropy from logits and its derivative. Supply bina… |
+| 2026-12-18 06:04:50 | [RahulChaube.blyx-fd-logit-ensemble](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-logit-ensemble) | Blyx Logit Ensemble (Flightdeck) | 0.2.0 | Ensemble two model distributions by a probability-space mixture. Supply a row-c… |
+| 2026-12-18 06:04:52 | [RahulChaube.blyx-fd-logsoftmax-backward](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-logsoftmax-backward) | Blyx Logsoftmax Backward (Flightdeck) | 0.2.0 | Compute stable log probabilities and propagate an upstream derivative through r… |
+| 2026-12-18 06:04:53 | [RahulChaube.blyx-fd-lookahead-sync](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-lookahead-sync) | Blyx Lookahead Sync (Flightdeck) | 0.2.0 | Synchronize fast and slow weights at a caller-selected Lookahead boundary and m… |
+| 2026-12-18 06:04:55 | [RahulChaube.blyx-fd-masked-attention](https://marketplace.visualstudio.com/items?itemName=RahulChaube.blyx-fd-masked-attention) | Blyx Masked Attention (Flightdeck) | 0.2.0 | Normalize only unmasked attention scores and propagate through allowed position… |
+| 2026-12-18 06:10:32 | [alexkim-dev.devtidy](https://marketplace.visualstudio.com/items?itemName=alexkim-dev.devtidy) | DevTidy — Local ENV, JSON, CSV & SQL To… | 0.1.0 | 100% local, privacy-first developer data toolkit: validate & compare .env, conv… |
+| 2026-12-18 06:12:58 | [siyuanwang.trae-usage](https://marketplace.visualstudio.com/items?itemName=siyuanwang.trae-usage) | Trae CN Usage | 1.0.0 | Built for Trae CN enterprise accounts. View current billing-cycle AI usage, sea… |
 
 ## Data source
 
