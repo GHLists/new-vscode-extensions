@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 15:22 UTC
+## Latest list — 2026-12-18 16:20 UTC
 
-New extensions published between 2026-12-18 13:22 UTC and 2026-12-18 15:22 UTC.
+New extensions published between 2026-12-18 14:20 UTC and 2026-12-18 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T15-22-00-063748Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T16-20-55-792977Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 14:21:25 | [Hongseo.orb-remote](https://marketplace.visualstudio.com/items?itemName=Hongseo.orb-remote) | Orb Remote for OrbStack | 0.2.1 | Unofficial. Open OrbStack Linux machines and Docker containers in VS Code with… |
-| 2026-12-18 14:34:57 | [aniket-design.markit-ai](https://marketplace.visualstudio.com/items?itemName=aniket-design.markit-ai) | Markit: Draw for AI Agents | 1.5.1 | Draw on your live page. Your AI coding agent sees exactly where you pointed. |
-| 2026-12-18 14:51:02 | [mhonda27.glab-stacked-diffs](https://marketplace.visualstudio.com/items?itemName=mhonda27.glab-stacked-diffs) | Glab Stacked Diffs | 0.0.1 | Manage GitLab stacked diffs (glab stack) and related git rebase operations from… |
-| 2026-12-18 15:00:10 | [slashstar.slashstar-theme](https://marketplace.visualstudio.com/items?itemName=slashstar.slashstar-theme) | SlashStar Theme | 1.0.0 | VS Code's default Dark Modern and Light Modern syntax colours, with SlashStar g… |
-| 2026-12-18 15:03:58 | [coocoa.pagepress-vscode](https://marketplace.visualstudio.com/items?itemName=coocoa.pagepress-vscode) | PagePress | 0.1.0 | PagePress 静态站点生成器编辑器扩展：一键初始化、构建、预览站点项目 |
-| 2026-12-18 15:04:29 | [hey-buddy.hey-buddy](https://marketplace.visualstudio.com/items?itemName=hey-buddy.hey-buddy) | Hey Buddy | 0.4.0 | Send playful break invitations from the Explorer sidebar. |
-| 2026-12-18 15:09:31 | [zak-Zettlr.zettlr-green](https://marketplace.visualstudio.com/items?itemName=zak-Zettlr.zettlr-green) | Zettlr Green | 1.1.2 | Light themes for writing and code. Choose warm paper with mist-blue selections… |
-| 2026-12-18 15:13:10 | [Immanis.sitters](https://marketplace.visualstudio.com/items?itemName=Immanis.sitters) | Sitters | 1.0.0 | Pixel characters for VS Code and Claude Code. They work while you work, wait wh… |
+| 2026-12-18 15:20:06 | [crossea.crossea-ide-on](https://marketplace.visualstudio.com/items?itemName=crossea.crossea-ide-on) | Crossea IDE-ON | 1.1.0 | Connect VS Code, Cursor & Windsurf to Crossea Common Platform (CUP/1 Unified MC… |
+| 2026-12-18 15:26:42 | [coderold67.dotnet-foundry](https://marketplace.visualstudio.com/items?itemName=coderold67.dotnet-foundry) | .NET Foundry | 0.1.0 | Learn full-stack .NET development by building a real project, one task at a tim… |
+| 2026-12-18 15:38:39 | [Chifty.anticlaudex](https://marketplace.visualstudio.com/items?itemName=Chifty.anticlaudex) | Anticlaudex | 2.0.0 | Antigravity, Claude Code and Codex usage monitor. |
+| 2026-12-18 15:40:48 | [WeiShaopeng.vscode2s32ds](https://marketplace.visualstudio.com/items?itemName=WeiShaopeng.vscode2s32ds) | S32DS Power Build | 1.1.0 | 直接调用 S32 Design Studio for Power Architecture 构建工程，无需 tasks.json。 |
+| 2026-12-18 15:47:55 | [pravincoder.code-watch-tower](https://marketplace.visualstudio.com/items?itemName=pravincoder.code-watch-tower) | Code Watchtower | 0.1.0 | Local-first AST security, AI hygiene, and ML leakage linter powered by Tree-sit… |
+| 2026-12-18 15:54:28 | [autli.codenative](https://marketplace.visualstudio.com/items?itemName=autli.codenative) | CodeNative | 0.7.0 | Version-aware developer intelligence powered by official documentation |
+| 2026-12-18 15:59:40 | [AJPC.vivepdf](https://marketplace.visualstudio.com/items?itemName=AJPC.vivepdf) | vivePDF | 0.1.1 | Visor de documentos dentro de VS Code: PDF, Word (DOCX, DOC), LibreOffice (ODT)… |
+| 2026-12-18 16:05:04 | [davidvt04.hourlog](https://marketplace.visualstudio.com/items?itemName=davidvt04.hourlog) | Hourlog: AI-Assisted Time Tracking | 0.3.0 | Track your hours, and your AI agents' hours, in one CSV per person, from the ed… |
 
 ## Data source
 

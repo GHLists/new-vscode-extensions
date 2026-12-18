@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T15:20:06.133Z,crossea.crossea-ide-on,crossea,Crossea IDE-ON,1.1.0,"Connect VS Code, Cursor & Windsurf to Crossea Common Platform (CUP/1 Unified MCP: Hub, Workspace, Ops, Shield, Project, DB, FTP, Editor) with live credits & 1-click billing."
+2026-12-18T15:26:42.51Z,coderold67.dotnet-foundry,coderold67,.NET Foundry,0.1.0,"Learn full-stack .NET development by building a real project, one task at a time."
+2026-12-18T15:38:39.487Z,Chifty.anticlaudex,Chifty,Anticlaudex,2.0.0,"Antigravity, Claude Code and Codex usage monitor."
+2026-12-18T15:40:48.637Z,WeiShaopeng.vscode2s32ds,WeiShaopeng,S32DS Power Build,1.1.0,直接调用 S32 Design Studio for Power Architecture 构建工程，无需 tasks.json。
+2026-12-18T15:47:55.36Z,pravincoder.code-watch-tower,pravincoder,Code Watchtower,0.1.0,"Local-first AST security, AI hygiene, and ML leakage linter powered by Tree-sitter and Go."
+2026-12-18T15:54:28.667Z,autli.codenative,autli,CodeNative,0.7.0,Version-aware developer intelligence powered by official documentation
+2026-12-18T15:59:40.567Z,AJPC.vivepdf,AJPC,vivePDF,0.1.1,"Visor de documentos dentro de VS Code: PDF, Word (DOCX, DOC), LibreOffice (ODT), RTF y EPUB."
+2026-12-18T16:05:04.973Z,davidvt04.hourlog,davidvt04,Hourlog: AI-Assisted Time Tracking,0.3.0,"Track your hours, and your AI agents' hours, in one CSV per person, from the editor. Agents propose, you confirm."
