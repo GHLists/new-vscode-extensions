@@ -12,19 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 10:20 UTC
+## Latest list — 2026-12-18 11:21 UTC
 
-New extensions published between 2026-12-18 08:20 UTC and 2026-12-18 10:20 UTC.
+New extensions published between 2026-12-18 09:21 UTC and 2026-12-18 11:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T10-20-20-206919Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T11-21-04-72011Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 09:22:30 | [MiloFeng.jetgit-graph](https://marketplace.visualstudio.com/items?itemName=MiloFeng.jetgit-graph) | JetGit Graph | 1.0.0 | Visual Git branch graph, targeted branch operations, editable 3-way conflict me… |
-| 2026-12-18 09:27:47 | [Hexhexin.muyun-dusk-cloud](https://marketplace.visualstudio.com/items?itemName=Hexhexin.muyun-dusk-cloud) | 暮云 Dusk Cloud Theme | 1.0.0 | A soft violet theme for people who write more than code: Markdown, docs and Cla… |
-| 2026-12-18 09:28:56 | [goscuDev.fileshelf](https://marketplace.visualstudio.com/items?itemName=goscuDev.fileshelf) | FileShelf | 1.0.1 | A virtual, filtered and colored view of the folders you pick, without touching… |
-| 2026-12-18 09:47:16 | [YuanhaoLiu.kiro-chat-translator](https://marketplace.visualstudio.com/items?itemName=YuanhaoLiu.kiro-chat-translator) | Kiro Chat Translator · 中文翻译 | 1.0.1 | 在 Kiro 右侧聊天窗口离线英译中，保留公式、代码和 Markdown，支持 SSH Linux 工作区和双语对照。 |
-| 2026-12-18 09:53:12 | [aker-dev.aker-fav](https://marketplace.visualstudio.com/items?itemName=aker-dev.aker-fav) | AKER Favorites | 1.1.0 | Star the files and folders you use most. A simple favorites list with ★ badges… |
+| 2026-12-18 10:20:50 | [LU1GYX.vscode-arona-plana-theme](https://marketplace.visualstudio.com/items?itemName=LU1GYX.vscode-arona-plana-theme) | Blue Archive - Arona & Plana Theme | 1.0.0 | A VSCode theme inspired by Arona and Plana from Blue Archive with backgrounds a… |
+| 2026-12-18 10:32:56 | [nghia64.mindgrove](https://marketplace.visualstudio.com/items?itemName=nghia64.mindgrove) | MindGrove — Knowledge Folder Mindmap | 1.7.1 | MindGrove biến cây thư mục ghi chú Markdown thành mindmap hai chiều ngay trong… |
+| 2026-12-18 10:33:40 | [aadi-lang.aadi-language-support](https://marketplace.visualstudio.com/items?itemName=aadi-lang.aadi-language-support) | Aadi Workbench | 0.2.0 | Highlight Aadi programs, insert class and function snippets, and run the Aadi c… |
+| 2026-12-18 10:41:42 | [codecurator.curator](https://marketplace.visualstudio.com/items?itemName=codecurator.curator) | Curator – organise, clean & document co… | 0.1.0 | Prettier formats your code. Curator curates it: one standard layout for every f… |
+| 2026-12-18 10:44:16 | [thanhtrung5763.iceberg-visualizer](https://marketplace.visualstudio.com/items?itemName=thanhtrung5763.iceberg-visualizer) | Iceberg Visualizer | 0.1.2 | Explore Apache Iceberg tables from their metadata folder (snapshots, schema and… |
+| 2026-12-18 10:46:42 | [thanhtrung5763.sqlite-viewer-rust](https://marketplace.visualstudio.com/items?itemName=thanhtrung5763.sqlite-viewer-rust) | SQLite Viewer (Rust) | 0.1.2 | View, edit and query SQLite databases in VS Code. Fast native engine, no paywal… |
+| 2026-12-18 10:51:28 | [seqlens-tools.seqlens-genomics](https://marketplace.visualstudio.com/items?itemName=seqlens-tools.seqlens-genomics) | SeqLens Genomics Inspector | 1.1.0 | Local-first inspector for FASTA, FASTQ, VCF, BED, GFF3/GTF, and SAM (.gz/.bgz)… |
+| 2026-12-18 10:57:08 | [ThSanchez.methodmesh-vscode](https://marketplace.visualstudio.com/items?itemName=ThSanchez.methodmesh-vscode) | MethodMesh — Spatial Code Explorer | 5.1.1 | Spatial code explorer for Java, Kotlin, Spring & TypeScript/Node.js projects di… |
+| 2026-12-18 11:13:06 | [nujtech.lamplighter](https://marketplace.visualstudio.com/items?itemName=nujtech.lamplighter) | Lamplighter | 0.1.0 | Run AI coding agents on a schedule on your own machine, with spend limits and s… |
 
 ## Data source
 
