@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 00:19 UTC
+## Latest list — 2026-12-18 01:20 UTC
 
-New extensions published between 2026-12-17 22:19 UTC and 2026-12-18 00:19 UTC.
+New extensions published between 2026-12-17 23:20 UTC and 2026-12-18 01:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T00-19-26-490239Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T01-20-00-672816Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-17 23:45:18 | [kochi-iop-plus.explorer-clips](https://marketplace.visualstudio.com/items?itemName=kochi-iop-plus.explorer-clips) | Explorer Clips | 0.3.0 | Pin the folders and files you are working on to a Clips view inside the Explore… |
-| 2026-12-17 23:58:54 | [machitomo.stageguard](https://marketplace.visualstudio.com/items?itemName=machitomo.stageguard) | StageGuard | 1.0.3 | Warns about comments such as NOCOMMIT and DEBUG in staged Git changes. |
-| 2026-12-18 00:09:27 | [sprites-ai.sprites](https://marketplace.visualstudio.com/items?itemName=sprites-ai.sprites) | Sprites AI Ads Agent (MCP) | 0.1.0 | The Sprites AI ads agent in Copilot agent mode: analyze, optimize and launch ad… |
-| 2026-12-18 00:10:05 | [benjiidelpech-ctrl.runtally-tools](https://marketplace.visualstudio.com/items?itemName=benjiidelpech-ctrl.runtally-tools) | RunTally Tools — CI, AI agents and test… | 1.0.0 | Check GitHub Actions queue time, Claude Code and Codex repeats, skipped checks… |
+| 2026-12-18 00:23:30 | [orual.polytoken](https://marketplace.visualstudio.com/items?itemName=orual.polytoken) | Polytoken | 0.1.5 | Work with Polytoken sessions directly in VS Code. |
+| 2026-12-18 00:35:58 | [MrJamilo.noir-vscode](https://marketplace.visualstudio.com/items?itemName=MrJamilo.noir-vscode) | noir.vscode | 1.0.0 | A dark, AMOLED-black port of the noir.nvim colourscheme for Visual Studio Code,… |
+| 2026-12-18 00:36:25 | [kotovsky.1c-language](https://marketplace.visualstudio.com/items?itemName=kotovsky.1c-language) | 1C:Enterprise Language (BSL) | 0.0.1 | Syntax highlighting for the 1C:Enterprise built-in language (BSL) and OneScript |
+| 2026-12-18 00:41:09 | [inkmap.archlens-codebase-graph](https://marketplace.visualstudio.com/items?itemName=inkmap.archlens-codebase-graph) | Codebase Graph & Blast Radius · ArchLens | 0.1.5 | Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScri… |
+| 2026-12-18 00:47:19 | [manuscript-guard.manuscript-guard](https://marketplace.visualstudio.com/items?itemName=manuscript-guard.manuscript-guard) | manuscript-guard | 0.2.558 | Shows manuscript-guard's check of a scientific paper in the editor: each findin… |
+| 2026-12-18 00:51:00 | [nullwa.enfold](https://marketplace.visualstudio.com/items?itemName=nullwa.enfold) | Enfold | 0.1.5 | Visual Studio style #region folding for JavaScript, TypeScript and CSS: fold /*… |
 
 ## Data source
 

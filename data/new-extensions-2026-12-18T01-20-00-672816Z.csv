@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T00:23:30.857Z,orual.polytoken,orual,Polytoken,0.1.5,Work with Polytoken sessions directly in VS Code.
+2026-12-18T00:35:58.403Z,MrJamilo.noir-vscode,MrJamilo,noir.vscode,1.0.0,"A dark, AMOLED-black port of the noir.nvim colourscheme for Visual Studio Code, with neon cyan, pink, violet and yellow accents."
+2026-12-18T00:36:25.833Z,kotovsky.1c-language,kotovsky,1C:Enterprise Language (BSL),0.0.1,Syntax highlighting for the 1C:Enterprise built-in language (BSL) and OneScript
+2026-12-18T00:41:09.127Z,inkmap.archlens-codebase-graph,inkmap,Codebase Graph & Blast Radius · ArchLens,0.1.5,"Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
+2026-12-18T00:47:19.587Z,manuscript-guard.manuscript-guard,manuscript-guard,manuscript-guard,0.2.558,"Shows manuscript-guard's check of a scientific paper in the editor: each finding at its place, after each save and as you type."
+2026-12-18T00:51:00.203Z,nullwa.enfold,nullwa,Enfold,0.1.5,"Visual Studio style #region folding for JavaScript, TypeScript and CSS: fold /** #region Name */ blocks and see them as a named box."
