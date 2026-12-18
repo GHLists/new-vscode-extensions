@@ -12,17 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 17:20 UTC
+## Latest list — 2026-12-18 18:22 UTC
 
-New extensions published between 2026-12-18 15:20 UTC and 2026-12-18 17:20 UTC.
+New extensions published between 2026-12-18 16:22 UTC and 2026-12-18 18:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T17-20-06-386888Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T18-22-34-056283Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 16:21:34 | [SunnyDubey.egresslens](https://marketplace.visualstudio.com/items?itemName=SunnyDubey.egresslens) | EgressLens | 0.4.1 | See what your code talks to over the network (services, packages, APIs), what e… |
-| 2026-12-18 16:30:42 | [slashand.moesis](https://marketplace.visualstudio.com/items?itemName=slashand.moesis) | Moesis | 26.1218.7 | Independent engineering workbench powered by Alphanso. |
-| 2026-12-18 16:31:59 | [allicodev.tiny-claude-town](https://marketplace.visualstudio.com/items?itemName=allicodev.tiny-claude-town) | Tiny Claude Town | 0.1.0 | Your Claude Code sessions as villagers in a pixel village, in a Town tab next t… |
+| 2026-12-18 17:25:42 | [windelicato.aemkit-vscode](https://marketplace.visualstudio.com/items?itemName=windelicato.aemkit-vscode) | AEM Kit | 0.1.0 | Manage local AEM as a Cloud Service development: SDK instances, builds, scaffol… |
+| 2026-12-18 17:33:41 | [Moxiao.moxiao-theme](https://marketplace.visualstudio.com/items?itemName=Moxiao.moxiao-theme) | Moxiao One Dark Themes | 2.0.2 | A vivid dark theme with near-black backgrounds, ported from a personal IntelliJ… |
+| 2026-12-18 17:44:34 | [Ohva.git-comp](https://marketplace.visualstudio.com/items?itemName=Ohva.git-comp) | Git Compare Sidebar | 0.2.10 | Compare Git branches, tags, commits and the working tree directly from the VS C… |
+| 2026-12-18 17:58:33 | [PhoHaleDev.pho-action-buttons-ext](https://marketplace.visualstudio.com/items?itemName=PhoHaleDev.pho-action-buttons-ext) | Pho Action Buttons Ext | 0.2.2 | Fork of VSCode Action Buttons Ext by jkearins, adding multi-root folder groups,… |
+| 2026-12-18 18:01:57 | [omnibenchmark.omnibenchmark](https://marketplace.visualstudio.com/items?itemName=omnibenchmark.omnibenchmark) | OmniBenchmark | 0.1.0 | Check and complete OmniBenchmark benchmark plans, and check the omnibenchmark.y… |
+| 2026-12-18 18:10:24 | [Acmaro.repo-guide](https://marketplace.visualstudio.com/items?itemName=Acmaro.repo-guide) | Repo Guide | 0.9.0 | AI file summaries, inline annotations, and code walkthroughs for unfamiliar rep… |
 
 ## Data source
 

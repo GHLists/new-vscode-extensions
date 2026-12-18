@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T17:25:42.177Z,windelicato.aemkit-vscode,windelicato,AEM Kit,0.1.0,"Manage local AEM as a Cloud Service development: SDK instances, builds, scaffolding and content sync."
+2026-12-18T17:33:41.503Z,Moxiao.moxiao-theme,Moxiao,Moxiao One Dark Themes,2.0.2,"A vivid dark theme with near-black backgrounds, ported from a personal IntelliJ IDEA One Dark Vivid Italic scheme"
+2026-12-18T17:44:34.247Z,Ohva.git-comp,Ohva,Git Compare Sidebar,0.2.10,"Compare Git branches, tags, commits and the working tree directly from the VS Code sidebar, with a GitLens-style comparison view and built-in multi-language support."
+2026-12-18T17:58:33.773Z,PhoHaleDev.pho-action-buttons-ext,PhoHaleDev,Pho Action Buttons Ext,0.2.2,"Fork of VSCode Action Buttons Ext by jkearins, adding multi-root folder groups, custom button groups, and exclusion rules"
+2026-12-18T18:01:57.643Z,omnibenchmark.omnibenchmark,omnibenchmark,OmniBenchmark,0.1.0,"Check and complete OmniBenchmark benchmark plans, and check the omnibenchmark.yaml of modules, as you type."
+2026-12-18T18:10:24.343Z,Acmaro.repo-guide,Acmaro,Repo Guide,0.9.0,"AI file summaries, inline annotations, and code walkthroughs for unfamiliar repositories. Read-only."
