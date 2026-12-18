@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T08:15:07.343Z,zionhuang.midilane,zionhuang,MidiLane,0.1.1,"Open .mid / .midi files in VS Code: tracks, piano roll and falling-notes views with realtime SoundFont playback (MidiLane)."
+2026-12-18T08:27:10.61Z,youche.agent-presence,youche,Agent Presence · 留痕,0.6.0,"See where AI agents work in your editor: local HTTP {file, line} reports open & scroll to the line, colour highlight per agent, turn-grouped trace ledger, snapshots & rollback, JSON/Markdown export."
+2026-12-18T08:29:36.287Z,JaneSmith540.portalyze-completion,JaneSmith540,Portalyze 中文补全,0.1.3,在 Python 和 Notebook 中输入 p.，按中文用途查找 Portalyze 的因子研究与账户分析功能，每次只补全一个名称。
+2026-12-18T08:43:52.563Z,VergilXiong.git-blame-hover-info,VergilXiong,Git Blame Hover Info,0.1.0,鼠标悬停在某一行时显示该行的 Git 提交信息（作者、提交号、提交时间、提交日志）。
+2026-12-18T08:47:54.693Z,miguelacaceresr.tierlens,miguelacaceresr,TierLens,0.3.1,"Visualiza tierlists de mejoras (.tierlist.json) con tiers S–D, impacto/esfuerzo y drag & drop."
+2026-12-18T08:52:23.083Z,aigeeklaogao.codegraph-navigator,aigeeklaogao,CodeGraph 导航,1.0.0,自动发现 CodeGraph 图表，在 VS Code 内查看图表并定位源码。
+2026-12-18T08:54:24.993Z,cavanluo.kuaioj-vscode,cavanluo,酷爱OJ,0.4.2,酷爱OJ VS Code 插件：侧边栏题库/题面/评测/记录，代码使用 VS Code 原生编辑器与云端虚拟文档。
+2026-12-18T09:00:31.493Z,rubenmattheus.rma-blue,rubenmattheus,RMA Blue,0.0.1,A blue-leaning dark theme with near-white variables for contrast.
