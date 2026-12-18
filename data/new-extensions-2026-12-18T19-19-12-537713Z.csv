@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T18:16:45.267Z,Wizmodget.wikiwiz-vscode,Wizmodget,WikiWiz by Wizmodget,1.0.0,"Shared organizational context graph, Inbox proposal review, and pull-first AI guardrails for Code-OSS editors. Zero cloud sync. Zero telemetry."
+2026-12-18T18:35:07.197Z,pednoob.token-invaders,pednoob,Token Invaders,0.1.4,"An arcade game that turns your live Claude Code session into falling words to shoot, so you keep an eye on what the agent is doing."
+2026-12-18T18:36:07.113Z,PordixLimited.context-container,PordixLimited,Context Container,0.1.0,"Zero-token local coding session context extractor, continuation checkpoint, and MCP handoff generator."
+2026-12-18T18:36:15.203Z,jonasyr.typst-preview-plus,jonasyr,Typst Preview Plus,0.1.0,"A nicer preview page for Tinymist: reading mode, zoom and page bar, magnifier and Ctrl+click to the source."
+2026-12-18T18:37:41.18Z,RmodPkg.vscode-Rmod,RmodPkg,Rmod,0.2.0,Language support for the R package Rmod
+2026-12-18T19:02:34.783Z,putridparrot.piper-language,putridparrot,Piper,0.1.2,"Piper language support: syntax highlighting, running and debugging, and diagnostics, hover, go to definition, references, rename, completion and an outline from the Piper language server."

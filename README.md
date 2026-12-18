@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:22 UTC
+## Latest list — 2026-12-18 19:19 UTC
 
-New extensions published between 2026-12-18 16:22 UTC and 2026-12-18 18:22 UTC.
+New extensions published between 2026-12-18 17:19 UTC and 2026-12-18 19:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T18-22-34-056283Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T19-19-12-537713Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 17:25:42 | [windelicato.aemkit-vscode](https://marketplace.visualstudio.com/items?itemName=windelicato.aemkit-vscode) | AEM Kit | 0.1.0 | Manage local AEM as a Cloud Service development: SDK instances, builds, scaffol… |
-| 2026-12-18 17:33:41 | [Moxiao.moxiao-theme](https://marketplace.visualstudio.com/items?itemName=Moxiao.moxiao-theme) | Moxiao One Dark Themes | 2.0.2 | A vivid dark theme with near-black backgrounds, ported from a personal IntelliJ… |
-| 2026-12-18 17:44:34 | [Ohva.git-comp](https://marketplace.visualstudio.com/items?itemName=Ohva.git-comp) | Git Compare Sidebar | 0.2.10 | Compare Git branches, tags, commits and the working tree directly from the VS C… |
-| 2026-12-18 17:58:33 | [PhoHaleDev.pho-action-buttons-ext](https://marketplace.visualstudio.com/items?itemName=PhoHaleDev.pho-action-buttons-ext) | Pho Action Buttons Ext | 0.2.2 | Fork of VSCode Action Buttons Ext by jkearins, adding multi-root folder groups,… |
-| 2026-12-18 18:01:57 | [omnibenchmark.omnibenchmark](https://marketplace.visualstudio.com/items?itemName=omnibenchmark.omnibenchmark) | OmniBenchmark | 0.1.0 | Check and complete OmniBenchmark benchmark plans, and check the omnibenchmark.y… |
-| 2026-12-18 18:10:24 | [Acmaro.repo-guide](https://marketplace.visualstudio.com/items?itemName=Acmaro.repo-guide) | Repo Guide | 0.9.0 | AI file summaries, inline annotations, and code walkthroughs for unfamiliar rep… |
+| 2026-12-18 18:16:45 | [Wizmodget.wikiwiz-vscode](https://marketplace.visualstudio.com/items?itemName=Wizmodget.wikiwiz-vscode) | WikiWiz by Wizmodget | 1.0.0 | Shared organizational context graph, Inbox proposal review, and pull-first AI g… |
+| 2026-12-18 18:35:07 | [pednoob.token-invaders](https://marketplace.visualstudio.com/items?itemName=pednoob.token-invaders) | Token Invaders | 0.1.4 | An arcade game that turns your live Claude Code session into falling words to s… |
+| 2026-12-18 18:36:07 | [PordixLimited.context-container](https://marketplace.visualstudio.com/items?itemName=PordixLimited.context-container) | Context Container | 0.1.0 | Zero-token local coding session context extractor, continuation checkpoint, and… |
+| 2026-12-18 18:36:15 | [jonasyr.typst-preview-plus](https://marketplace.visualstudio.com/items?itemName=jonasyr.typst-preview-plus) | Typst Preview Plus | 0.1.0 | A nicer preview page for Tinymist: reading mode, zoom and page bar, magnifier a… |
+| 2026-12-18 18:37:41 | [RmodPkg.vscode-Rmod](https://marketplace.visualstudio.com/items?itemName=RmodPkg.vscode-Rmod) | Rmod | 0.2.0 | Language support for the R package Rmod |
+| 2026-12-18 19:02:34 | [putridparrot.piper-language](https://marketplace.visualstudio.com/items?itemName=putridparrot.piper-language) | Piper | 0.1.2 | Piper language support: syntax highlighting, running and debugging, and diagnos… |
 
 ## Data source
 
