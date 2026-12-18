@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T06:20:54.587Z,airobus.tattoo-stencil-preview,airobus,Tattoo Stencil Preview,1.0.0,"Preview PNG, JPEG and WebP artwork as a black-and-white stencil in VS Code. Compare, mirror and export ink as a transparent PNG."
+2026-12-18T06:33:30.117Z,MiloFeng.finddock,MiloFeng,FindDock,0.1.2,在 VS Code 底部保留多组查找结果，按目录和文件浏览匹配，预览上下文并跳转到源码。支持文件掩码、全字匹配和失效提示。
+2026-12-18T06:38:53.19Z,BharathMuppaneni.maintainable,BharathMuppaneni,MaintAInable,1.0.0,"Highlights code that will be hard to maintain, says what is wrong and where, and gives new and AI-written code a Pass, Review or Refactor verdict."
+2026-12-18T06:47:13.813Z,engineerwaseem121-dot.jiwa,engineerwaseem121-dot,Jiwa,0.7.0,"Hands-free desktop assistant for Hindi, English, and Hinglish. Start Jiwa, run free commands, or connect Gemini Live."
+2026-12-18T06:50:23.72Z,ali50m.stlsp,ali50m,stlsp,0.1.1,My ST Tool
+2026-12-18T06:54:40.643Z,hcmguard.hcmguard,hcmguard,hcmguard: SAP HCM checks for ABAP,0.1.0,"SAP HCM checks for ABAP code as you type: infotype reads without authorization, direct PA writes, payroll clusters, personal data in logs and more. Same rules as hcmguard.com.tr; nothing leaves your machine."
+2026-12-18T07:15:13.483Z,legacycodehq.buttermilk,legacycodehq,Buttermilk,0.0.1,"Buttermilk language support: coloring from the tree-sitter grammar, and errors, formatting, navigation, rename and hover from buttermilk lsp."
