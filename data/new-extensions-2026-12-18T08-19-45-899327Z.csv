@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T07:15:24.123Z,AutoAttributesPython.autoatt,AutoAttributesPython,AutoAtt,0.0.1,Generate Python constructor attributes with a keyboard shortcut.
+2026-12-18T07:25:48.35Z,sin-klair.real-time-comment-ratio,sin-klair,real-time comment ratio,1.0.0,"Real-time code comment statistics in the VS Code status bar with target comment ratio, compact mode, and one-click Markdown reports for 45 languages."
+2026-12-18T07:28:10.493Z,inneli.inneli-language-support,inneli,INNELI Language Support,0.1.2,INNELI programming language support with syntax highlighting and code snippets for Visual Studio Code.
+2026-12-18T07:51:29.22Z,miguelacaceresr.newt,miguelacaceresr,Newt,0.0.2,Personalización profunda de la UI de VSCode (más allá de temas) mediante skins componibles inyectadas en el workbench.
+2026-12-18T08:02:54.17Z,ridy.fmcg-rnd-copilot,ridy,Hivify: R&D Copilot for FMCG,0.3.4,"A hive of AI agents for FMCG R&D teams: an office where your department agents work through the stage-gate, hand work to each other, and bring every gate to you to approve."
+2026-12-18T08:03:17.75Z,toarjungarg.ailockdown,toarjungarg,AI LockDown,1.0.0,"Lock down every AI tool in VS Code with one toggle: built-in AI, AI extensions, inline suggestions and AI terminal tools. Unlock it just as fast when you're done. Everything runs locally."

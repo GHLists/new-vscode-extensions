@@ -12,21 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 07:20 UTC
+## Latest list — 2026-12-18 08:19 UTC
 
-New extensions published between 2026-12-18 05:20 UTC and 2026-12-18 07:20 UTC.
+New extensions published between 2026-12-18 06:19 UTC and 2026-12-18 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T07-20-08-477841Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T08-19-45-899327Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 06:20:54 | [airobus.tattoo-stencil-preview](https://marketplace.visualstudio.com/items?itemName=airobus.tattoo-stencil-preview) | Tattoo Stencil Preview | 1.0.0 | Preview PNG, JPEG and WebP artwork as a black-and-white stencil in VS Code. Com… |
-| 2026-12-18 06:33:30 | [MiloFeng.finddock](https://marketplace.visualstudio.com/items?itemName=MiloFeng.finddock) | FindDock | 0.1.2 | 在 VS Code 底部保留多组查找结果，按目录和文件浏览匹配，预览上下文并跳转到源码。支持文件掩码、全字匹配和失效提示。 |
-| 2026-12-18 06:38:53 | [BharathMuppaneni.maintainable](https://marketplace.visualstudio.com/items?itemName=BharathMuppaneni.maintainable) | MaintAInable | 1.0.0 | Highlights code that will be hard to maintain, says what is wrong and where, an… |
-| 2026-12-18 06:47:13 | [engineerwaseem121-dot.jiwa](https://marketplace.visualstudio.com/items?itemName=engineerwaseem121-dot.jiwa) | Jiwa | 0.7.0 | Hands-free desktop assistant for Hindi, English, and Hinglish. Start Jiwa, run… |
-| 2026-12-18 06:50:23 | [ali50m.stlsp](https://marketplace.visualstudio.com/items?itemName=ali50m.stlsp) | stlsp | 0.1.1 | My ST Tool |
-| 2026-12-18 06:54:40 | [hcmguard.hcmguard](https://marketplace.visualstudio.com/items?itemName=hcmguard.hcmguard) | hcmguard: SAP HCM checks for ABAP | 0.1.0 | SAP HCM checks for ABAP code as you type: infotype reads without authorization,… |
-| 2026-12-18 07:15:13 | [legacycodehq.buttermilk](https://marketplace.visualstudio.com/items?itemName=legacycodehq.buttermilk) | Buttermilk | 0.0.1 | Buttermilk language support: coloring from the tree-sitter grammar, and errors,… |
+| 2026-12-18 07:15:24 | [AutoAttributesPython.autoatt](https://marketplace.visualstudio.com/items?itemName=AutoAttributesPython.autoatt) | AutoAtt | 0.0.1 | Generate Python constructor attributes with a keyboard shortcut. |
+| 2026-12-18 07:25:48 | [sin-klair.real-time-comment-ratio](https://marketplace.visualstudio.com/items?itemName=sin-klair.real-time-comment-ratio) | real-time comment ratio | 1.0.0 | Real-time code comment statistics in the VS Code status bar with target comment… |
+| 2026-12-18 07:28:10 | [inneli.inneli-language-support](https://marketplace.visualstudio.com/items?itemName=inneli.inneli-language-support) | INNELI Language Support | 0.1.2 | INNELI programming language support with syntax highlighting and code snippets… |
+| 2026-12-18 07:51:29 | [miguelacaceresr.newt](https://marketplace.visualstudio.com/items?itemName=miguelacaceresr.newt) | Newt | 0.0.2 | Personalización profunda de la UI de VSCode (más allá de temas) mediante skins… |
+| 2026-12-18 08:02:54 | [ridy.fmcg-rnd-copilot](https://marketplace.visualstudio.com/items?itemName=ridy.fmcg-rnd-copilot) | Hivify: R&D Copilot for FMCG | 0.3.4 | A hive of AI agents for FMCG R&D teams: an office where your department agents… |
+| 2026-12-18 08:03:17 | [toarjungarg.ailockdown](https://marketplace.visualstudio.com/items?itemName=toarjungarg.ailockdown) | AI LockDown | 1.0.0 | Lock down every AI tool in VS Code with one toggle: built-in AI, AI extensions,… |
 
 ## Data source
 
