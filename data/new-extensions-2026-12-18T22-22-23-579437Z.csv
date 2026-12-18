@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T21:21:10.79Z,AmperSoftware.sptest,AmperSoftware,sptest,0.1.0,"Run sptest's SourcePawn tests for SourceMod plugins from the Test Explorer, with failures and coverage in the editor."
+2026-12-18T21:23:42.543Z,RIFT.rift-lang,RIFT,RIFT and Crimson,0.1.0,"Syntax highlighting for RIFT (.rift, .rtest), Crimson (.crim) and Galactic files (.rcfg, planet.lock)."
+2026-12-18T21:25:52.387Z,zwad3.antt,zwad3,AnTT (unofficial),0.2.0,"Unofficial AnTT support: diagnostics, goals, hover, go-to-definition, formatting, project checking and \-abbreviations for Unicode."
+2026-12-18T21:48:39.68Z,nobodywasishere.microlite,nobodywasishere,Microlite,0.42.3,"Crystal language support with highlighting, navigation, formatting and compiler checks on save."
+2026-12-18T21:51:12.75Z,yo-l-an.skills-autocomplete,yo-l-an,Skills Autocomplete,1.0.0,Type / to autocomplete local skill names in Markdown and plain text files.
+2026-12-18T21:55:22.047Z,cedricbelt.collab-lite,cedricbelt,Collab Lite,1.1.0,"Collaboration temps réel entre codeurs : créez une room, partagez son ID, et retrouvez-vous automatiquement dans le même dossier à chaque ouverture. Édition simultanée, synchronisation de tous les fichiers, sauvegarde kDrive / GitHub."
+2026-12-18T22:00:05.107Z,cedricbelt.vscoders-cedricbelt,cedricbelt,vscoders_cedricbelt,1.1.0,"Collaboration temps réel entre codeurs : créez une room, partagez son ID, et retrouvez-vous automatiquement dans le même dossier à chaque ouverture. Édition simultanée, synchronisation de tous les fichiers, sauvegarde kDrive / GitHub."
+2026-12-18T22:04:37.77Z,YottaMod.yottamod,YottaMod,YottaMod,0.6.0,"Your AI. Under control. See AI spend, plan limits and which models help across Codex, Claude Code and your editor, kept on your computer."
+2026-12-18T22:08:50.43Z,cheaper-inference.reduce-ai-costs,cheaper-inference,Reduce AI Costs,1.0.0,"Find model calls and costly patterns in your code. Compare inference rates and token usage offline, or ask the bundled skill for a guided audit."
