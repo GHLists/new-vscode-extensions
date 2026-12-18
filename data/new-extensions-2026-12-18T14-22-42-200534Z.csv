@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T13:36:06.513Z,kerniq.kerniq,kerniq,Kerniq,0.1.0,Kerniq brings essential developer tools and AI-assisted engineering workflows together in one unified workspace inside Visual Studio Code.
+2026-12-18T13:37:41.737Z,gyom.odoo20-csv-autocomplete,gyom,Odoo 20 CSV Autocomplete,0.1.0,Interactive CSV editor and context-aware autocomplete for Odoo 20 access rules.
+2026-12-18T13:39:10.65Z,eighthnail.clavus,eighthnail,Clavus — Deterministic AI Guardrails,0.1.8,"Deterministic local guardrails for AI coding agents: AST & OS-kernel locks, proof checks, credit-burn circuit breaker, visual map & swarm leases. For Cursor, Claude Code, and VS Code."
+2026-12-18T13:42:05.487Z,amirayasser.foldiva,amirayasser,Foldiva,0.1.0,"Smart code folding for JSON, JSONC, JSX, and TSX."
+2026-12-18T14:03:30.807Z,RichardHooijmaijers.ferx-syntax,RichardHooijmaijers,FeRx Model Syntax,0.1.0,"Syntax highlighting, snippets and editor support for FeRx-NLME .ferx model files"

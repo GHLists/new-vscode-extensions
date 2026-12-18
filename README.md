@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 13:19 UTC
+## Latest list — 2026-12-18 14:22 UTC
 
-New extensions published between 2026-12-18 11:19 UTC and 2026-12-18 13:19 UTC.
+New extensions published between 2026-12-18 12:22 UTC and 2026-12-18 14:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T13-19-57-760753Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T14-22-42-200534Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 12:12:53 | [arturfaleirosdev.nestly](https://marketplace.visualstudio.com/items?itemName=arturfaleirosdev.nestly) | Nestly | 0.5.0 | Ícones, temas, wallpapers, mascotes e perfis personalizáveis para o VS Code. |
-| 2026-12-18 12:37:07 | [SunlitGold.tragscript-language](https://marketplace.visualstudio.com/items?itemName=SunlitGold.tragscript-language) | TRAGScript | 0.2.0 | TextMate syntax highlighting and language configuration for TRAGScript (.trag,… |
-| 2026-12-18 12:37:45 | [yandex-cloud.sourcecraft-agent](https://marketplace.visualstudio.com/items?itemName=yandex-cloud.sourcecraft-agent) | Sourcecraft | 1.6.0 | AI coding agent powered by opencode. Chat with your codebase from VS Code. |
-| 2026-12-18 12:38:33 | [PerryZ.perryz-sku-llm-craft](https://marketplace.visualstudio.com/items?itemName=PerryZ.perryz-sku-llm-craft) | SKU Guard & LLM Context Pack (CSV -> Lo… | 1.0.0 | Audit CSV leading-zero SKUs (00127), export lossless Excel (.xlsx), scaffold ll… |
-| 2026-12-18 12:43:46 | [shuraim.plainwire](https://marketplace.visualstudio.com/items?itemName=shuraim.plainwire) | Plainwire - Git-Native API Client, No L… | 0.1.0 | Git-native, offline API client with no login: REST, GraphQL, WebSocket, SSE, So… |
-| 2026-12-18 12:44:29 | [Gssr.kitgrid](https://marketplace.visualstudio.com/items?itemName=Gssr.kitgrid) | Kitgrid | 0.1.0 | Every dev tool, one grid. Free busy local ports and turn JSON into TypeScript,… |
-| 2026-12-18 12:54:16 | [g-t-georgiev.markdown-studio-editor](https://marketplace.visualstudio.com/items?itemName=g-t-georgiev.markdown-studio-editor) | Markdown Studio Editor | 0.12.0 | Markdown editor and live preview with GitHub alerts, Obsidian callouts, math, M… |
-| 2026-12-18 12:56:26 | [igouist.vscode-banqi](https://marketplace.visualstudio.com/items?itemName=igouist.vscode-banqi) | 暗棋 Banqi（終端機風格） | 0.2.1 | Play Banqi (Chinese Dark Chess) in the bottom panel, disguised as terminal outp… |
+| 2026-12-18 13:36:06 | [kerniq.kerniq](https://marketplace.visualstudio.com/items?itemName=kerniq.kerniq) | Kerniq | 0.1.0 | Kerniq brings essential developer tools and AI-assisted engineering workflows t… |
+| 2026-12-18 13:37:41 | [gyom.odoo20-csv-autocomplete](https://marketplace.visualstudio.com/items?itemName=gyom.odoo20-csv-autocomplete) | Odoo 20 CSV Autocomplete | 0.1.0 | Interactive CSV editor and context-aware autocomplete for Odoo 20 access rules. |
+| 2026-12-18 13:39:10 | [eighthnail.clavus](https://marketplace.visualstudio.com/items?itemName=eighthnail.clavus) | Clavus — Deterministic AI Guardrails | 0.1.8 | Deterministic local guardrails for AI coding agents: AST & OS-kernel locks, pro… |
+| 2026-12-18 13:42:05 | [amirayasser.foldiva](https://marketplace.visualstudio.com/items?itemName=amirayasser.foldiva) | Foldiva | 0.1.0 | Smart code folding for JSON, JSONC, JSX, and TSX. |
+| 2026-12-18 14:03:30 | [RichardHooijmaijers.ferx-syntax](https://marketplace.visualstudio.com/items?itemName=RichardHooijmaijers.ferx-syntax) | FeRx Model Syntax | 0.1.0 | Syntax highlighting, snippets and editor support for FeRx-NLME .ferx model files |
 
 ## Data source
 
