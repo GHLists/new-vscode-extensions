@@ -12,23 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 22:22 UTC
+## Latest list — 2026-12-18 23:22 UTC
 
-New extensions published between 2026-12-18 20:22 UTC and 2026-12-18 22:22 UTC.
+New extensions published between 2026-12-18 21:22 UTC and 2026-12-18 23:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T22-22-23-579437Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T23-22-12-441286Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 21:21:10 | [AmperSoftware.sptest](https://marketplace.visualstudio.com/items?itemName=AmperSoftware.sptest) | sptest | 0.1.0 | Run sptest's SourcePawn tests for SourceMod plugins from the Test Explorer, wit… |
-| 2026-12-18 21:23:42 | [RIFT.rift-lang](https://marketplace.visualstudio.com/items?itemName=RIFT.rift-lang) | RIFT and Crimson | 0.1.0 | Syntax highlighting for RIFT (.rift, .rtest), Crimson (.crim) and Galactic file… |
-| 2026-12-18 21:25:52 | [zwad3.antt](https://marketplace.visualstudio.com/items?itemName=zwad3.antt) | AnTT (unofficial) | 0.2.0 | Unofficial AnTT support: diagnostics, goals, hover, go-to-definition, formattin… |
-| 2026-12-18 21:48:39 | [nobodywasishere.microlite](https://marketplace.visualstudio.com/items?itemName=nobodywasishere.microlite) | Microlite | 0.42.3 | Crystal language support with highlighting, navigation, formatting and compiler… |
-| 2026-12-18 21:51:12 | [yo-l-an.skills-autocomplete](https://marketplace.visualstudio.com/items?itemName=yo-l-an.skills-autocomplete) | Skills Autocomplete | 1.0.0 | Type / to autocomplete local skill names in Markdown and plain text files. |
-| 2026-12-18 21:55:22 | [cedricbelt.collab-lite](https://marketplace.visualstudio.com/items?itemName=cedricbelt.collab-lite) | Collab Lite | 1.1.0 | Collaboration temps réel entre codeurs : créez une room, partagez son ID, et re… |
-| 2026-12-18 22:00:05 | [cedricbelt.vscoders-cedricbelt](https://marketplace.visualstudio.com/items?itemName=cedricbelt.vscoders-cedricbelt) | vscoders_cedricbelt | 1.1.0 | Collaboration temps réel entre codeurs : créez une room, partagez son ID, et re… |
-| 2026-12-18 22:04:37 | [YottaMod.yottamod](https://marketplace.visualstudio.com/items?itemName=YottaMod.yottamod) | YottaMod | 0.6.0 | Your AI. Under control. See AI spend, plan limits and which models help across… |
-| 2026-12-18 22:08:50 | [cheaper-inference.reduce-ai-costs](https://marketplace.visualstudio.com/items?itemName=cheaper-inference.reduce-ai-costs) | Reduce AI Costs | 1.0.0 | Find model calls and costly patterns in your code. Compare inference rates and… |
+| 2026-12-18 22:17:36 | [ohernandezdev.rattle-language-support](https://marketplace.visualstudio.com/items?itemName=ohernandezdev.rattle-language-support) | Rattle Language Support (unofficial) | 0.1.2 | Unofficial editor support for Anthropic's Rattle language: proof goals from the… |
+| 2026-12-18 22:22:04 | [huseyinonalcom.backbone](https://marketplace.visualstudio.com/items?itemName=huseyinonalcom.backbone) | Backbone | 0.0.1 | Structural analysis for Go, TypeScript, and Dart repositories, powered by the B… |
+| 2026-12-18 22:35:57 | [homielab.vietnam-ui](https://marketplace.visualstudio.com/items?itemName=homielab.vietnam-ui) | Vietnam UI Themes | 0.2.0 | Men Ngọc (light) and Sơn Mài (dark): VS Code themes from Vietnam UI, a design s… |
+| 2026-12-18 22:44:46 | [e2e-sa.e2e-sa-guardrails](https://marketplace.visualstudio.com/items?itemName=e2e-sa.e2e-sa-guardrails) | E2E-SA Guardrails | 0.0.1 | E2E-SA Guardrails: loops, constitution, contracts, and CI guardrails for AI-ass… |
+| 2026-12-18 22:57:08 | [luisgfr.luisgfr-dark](https://marketplace.visualstudio.com/items?itemName=luisgfr.luisgfr-dark) | LuisGFR Dark | 1.2.0 | A clean dark theme with cyan, sky and indigo accents. |
 
 ## Data source
 

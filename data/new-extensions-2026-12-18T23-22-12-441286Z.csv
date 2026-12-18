@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T22:17:36.81Z,ohernandezdev.rattle-language-support,ohernandezdev,Rattle Language Support (unofficial),0.1.2,"Unofficial editor support for Anthropic's Rattle language: proof goals from the real compiler as squiggles, contracts on hover, syntax highlighting with AnTT inside contracts."
+2026-12-18T22:22:04.743Z,huseyinonalcom.backbone,huseyinonalcom,Backbone,0.0.1,"Structural analysis for Go, TypeScript, and Dart repositories, powered by the Backbone language server."
+2026-12-18T22:35:57.937Z,homielab.vietnam-ui,homielab,Vietnam UI Themes,0.2.0,"Men Ngọc (light) and Sơn Mài (dark): VS Code themes from Vietnam UI, a design system from Vietnamese celadon, lacquer and the lotus."
+2026-12-18T22:44:46.043Z,e2e-sa.e2e-sa-guardrails,e2e-sa,E2E-SA Guardrails,0.0.1,"E2E-SA Guardrails: loops, constitution, contracts, and CI guardrails for AI-assisted development"
+2026-12-18T22:57:08.153Z,luisgfr.luisgfr-dark,luisgfr,LuisGFR Dark,1.2.0,"A clean dark theme with cyan, sky and indigo accents."
