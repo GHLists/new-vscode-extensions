@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 09:19 UTC
+## Latest list — 2026-12-18 10:20 UTC
 
-New extensions published between 2026-12-18 07:19 UTC and 2026-12-18 09:19 UTC.
+New extensions published between 2026-12-18 08:20 UTC and 2026-12-18 10:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T09-19-30-314215Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T10-20-20-206919Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 08:15:07 | [zionhuang.midilane](https://marketplace.visualstudio.com/items?itemName=zionhuang.midilane) | MidiLane | 0.1.1 | Open .mid / .midi files in VS Code: tracks, piano roll and falling-notes views… |
-| 2026-12-18 08:27:10 | [youche.agent-presence](https://marketplace.visualstudio.com/items?itemName=youche.agent-presence) | Agent Presence · 留痕 | 0.6.0 | See where AI agents work in your editor: local HTTP {file, line} reports open &… |
-| 2026-12-18 08:29:36 | [JaneSmith540.portalyze-completion](https://marketplace.visualstudio.com/items?itemName=JaneSmith540.portalyze-completion) | Portalyze 中文补全 | 0.1.3 | 在 Python 和 Notebook 中输入 p.，按中文用途查找 Portalyze 的因子研究与账户分析功能，每次只补全一个名称。 |
-| 2026-12-18 08:43:52 | [VergilXiong.git-blame-hover-info](https://marketplace.visualstudio.com/items?itemName=VergilXiong.git-blame-hover-info) | Git Blame Hover Info | 0.1.0 | 鼠标悬停在某一行时显示该行的 Git 提交信息（作者、提交号、提交时间、提交日志）。 |
-| 2026-12-18 08:47:54 | [miguelacaceresr.tierlens](https://marketplace.visualstudio.com/items?itemName=miguelacaceresr.tierlens) | TierLens | 0.3.1 | Visualiza tierlists de mejoras (.tierlist.json) con tiers S–D, impacto/esfuerzo… |
-| 2026-12-18 08:52:23 | [aigeeklaogao.codegraph-navigator](https://marketplace.visualstudio.com/items?itemName=aigeeklaogao.codegraph-navigator) | CodeGraph 导航 | 1.0.0 | 自动发现 CodeGraph 图表，在 VS Code 内查看图表并定位源码。 |
-| 2026-12-18 08:54:24 | [cavanluo.kuaioj-vscode](https://marketplace.visualstudio.com/items?itemName=cavanluo.kuaioj-vscode) | 酷爱OJ | 0.4.2 | 酷爱OJ VS Code 插件：侧边栏题库/题面/评测/记录，代码使用 VS Code 原生编辑器与云端虚拟文档。 |
-| 2026-12-18 09:00:31 | [rubenmattheus.rma-blue](https://marketplace.visualstudio.com/items?itemName=rubenmattheus.rma-blue) | RMA Blue | 0.0.1 | A blue-leaning dark theme with near-white variables for contrast. |
+| 2026-12-18 09:22:30 | [MiloFeng.jetgit-graph](https://marketplace.visualstudio.com/items?itemName=MiloFeng.jetgit-graph) | JetGit Graph | 1.0.0 | Visual Git branch graph, targeted branch operations, editable 3-way conflict me… |
+| 2026-12-18 09:27:47 | [Hexhexin.muyun-dusk-cloud](https://marketplace.visualstudio.com/items?itemName=Hexhexin.muyun-dusk-cloud) | 暮云 Dusk Cloud Theme | 1.0.0 | A soft violet theme for people who write more than code: Markdown, docs and Cla… |
+| 2026-12-18 09:28:56 | [goscuDev.fileshelf](https://marketplace.visualstudio.com/items?itemName=goscuDev.fileshelf) | FileShelf | 1.0.1 | A virtual, filtered and colored view of the folders you pick, without touching… |
+| 2026-12-18 09:47:16 | [YuanhaoLiu.kiro-chat-translator](https://marketplace.visualstudio.com/items?itemName=YuanhaoLiu.kiro-chat-translator) | Kiro Chat Translator · 中文翻译 | 1.0.1 | 在 Kiro 右侧聊天窗口离线英译中，保留公式、代码和 Markdown，支持 SSH Linux 工作区和双语对照。 |
+| 2026-12-18 09:53:12 | [aker-dev.aker-fav](https://marketplace.visualstudio.com/items?itemName=aker-dev.aker-fav) | AKER Favorites | 1.1.0 | Star the files and folders you use most. A simple favorites list with ★ badges… |
 
 ## Data source
 

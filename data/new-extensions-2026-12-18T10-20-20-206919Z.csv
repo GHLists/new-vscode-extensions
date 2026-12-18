@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T09:22:30.58Z,MiloFeng.jetgit-graph,MiloFeng,JetGit Graph,1.0.0,"Visual Git branch graph, targeted branch operations, editable 3-way conflict merge editor, and configurable AutoFetch in the VS Code bottom panel. | 在底部面板提供 Git 分支图、定向分支操作、可编辑三栏冲突合并与可配置自动 Fetch。"
+2026-12-18T09:27:47.813Z,Hexhexin.muyun-dusk-cloud,Hexhexin,暮云 Dusk Cloud Theme,1.0.0,"A soft violet theme for people who write more than code: Markdown, docs and Claude Code chats. Light and dark, with matching folder icons. 暮云，给不只写代码的人用的紫色皮肤，含深浅两套和配套文件夹图标"
+2026-12-18T09:28:56.42Z,goscuDev.fileshelf,goscuDev,FileShelf,1.0.1,"A virtual, filtered and colored view of the folders you pick, without touching your files."
+2026-12-18T09:47:16.107Z,YuanhaoLiu.kiro-chat-translator,YuanhaoLiu,Kiro Chat Translator · 中文翻译,1.0.1,在 Kiro 右侧聊天窗口离线英译中，保留公式、代码和 Markdown，支持 SSH Linux 工作区和双语对照。
+2026-12-18T09:53:12.55Z,aker-dev.aker-fav,aker-dev,AKER Favorites,1.1.0,"Star the files and folders you use most. A simple favorites list with ★ badges in the Explorer, shareable with your team through git."
