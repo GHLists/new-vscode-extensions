@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 23:20 UTC
+## Latest list — 2026-12-18 00:19 UTC
 
-New extensions published between 2026-12-17 21:20 UTC and 2026-12-17 23:20 UTC.
+New extensions published between 2026-12-17 22:19 UTC and 2026-12-18 00:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-17T23-20-02-234979Z.csv)
+[Full CSV](data/new-extensions-2026-12-18T00-19-26-490239Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-17 22:33:56 | [kkotelczuk.terminal-tint](https://marketplace.visualstudio.com/items?itemName=kkotelczuk.terminal-tint) | Terminal Tint | 0.1.0 | Gives every new terminal its own subtle background tint and a matching tab icon… |
-| 2026-12-17 22:49:19 | [chuan07.peacock-auto-color](https://marketplace.visualstudio.com/items?itemName=chuan07.peacock-auto-color) | Peacock Auto Color | 0.2.2 | The deterministic, uncompromising Peacock color picker: each git repo gets its… |
-| 2026-12-17 23:04:08 | [ocotillo-quill-press-llc.venice-writing](https://marketplace.visualstudio.com/items?itemName=ocotillo-quill-press-llc.venice-writing) | Venice Writing | 0.1.0 | Select manuscript chapters, review Story Graph passages and draft with your cho… |
-| 2026-12-17 23:07:09 | [broketracerai.broketracer](https://marketplace.visualstudio.com/items?itemName=broketracerai.broketracer) | AI Debugger - BrokeTracer | 0.0.1 | Finds the real cause of production errors by tracing them back to the code and… |
-| 2026-12-17 23:10:35 | [8wx.side-notepad](https://marketplace.visualstudio.com/items?itemName=8wx.side-notepad) | Side Notepad | 1.0.0 | A plain text box in the side panel, saved per workspace. |
-| 2026-12-17 23:13:23 | [ahmopasha.theaipanel](https://marketplace.visualstudio.com/items?itemName=ahmopasha.theaipanel) | The AI Panel | 0.1.0 | Have a draft reviewed by a panel of isolated AI reviewers, inside VS Code. Inte… |
-| 2026-12-17 23:14:01 | [ahmopasha.theaiworkers](https://marketplace.visualstudio.com/items?itemName=ahmopasha.theaiworkers) | TheAIWorkers | 0.1.0 | Split a code task into sections for isolated AI workers; review the patch in VS… |
+| 2026-12-17 23:45:18 | [kochi-iop-plus.explorer-clips](https://marketplace.visualstudio.com/items?itemName=kochi-iop-plus.explorer-clips) | Explorer Clips | 0.3.0 | Pin the folders and files you are working on to a Clips view inside the Explore… |
+| 2026-12-17 23:58:54 | [machitomo.stageguard](https://marketplace.visualstudio.com/items?itemName=machitomo.stageguard) | StageGuard | 1.0.3 | Warns about comments such as NOCOMMIT and DEBUG in staged Git changes. |
+| 2026-12-18 00:09:27 | [sprites-ai.sprites](https://marketplace.visualstudio.com/items?itemName=sprites-ai.sprites) | Sprites AI Ads Agent (MCP) | 0.1.0 | The Sprites AI ads agent in Copilot agent mode: analyze, optimize and launch ad… |
+| 2026-12-18 00:10:05 | [benjiidelpech-ctrl.runtally-tools](https://marketplace.visualstudio.com/items?itemName=benjiidelpech-ctrl.runtally-tools) | RunTally Tools — CI, AI agents and test… | 1.0.0 | Check GitHub Actions queue time, Claude Code and Codex repeats, skipped checks… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-17T23:45:18.263Z,kochi-iop-plus.explorer-clips,kochi-iop-plus,Explorer Clips,0.3.0,"Pin the folders and files you are working on to a Clips view inside the Explorer, with your current one always on top."
+2026-12-17T23:58:54.003Z,machitomo.stageguard,machitomo,StageGuard,1.0.3,Warns about comments such as NOCOMMIT and DEBUG in staged Git changes.
+2026-12-18T00:09:27.95Z,sprites-ai.sprites,sprites-ai,Sprites AI Ads Agent (MCP),0.1.0,"The Sprites AI ads agent in Copilot agent mode: analyze, optimize and launch ad campaigns, make ad creatives and SEO pages. Every change approved by you."
+2026-12-18T00:10:05.787Z,benjiidelpech-ctrl.runtally-tools,benjiidelpech-ctrl,"RunTally Tools — CI, AI agents and test diagnostics",1.0.0,"Check GitHub Actions queue time, Claude Code and Codex repeats, skipped checks and N+1 queries. Includes 36 offline calculators and 10 guides."
