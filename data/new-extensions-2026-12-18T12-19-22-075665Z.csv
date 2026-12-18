@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T11:27:00.753Z,LeiZhang.ai-quota-panel,LeiZhang,AI Quota Panel,0.1.0,在活动栏侧边栏集中查看 AI 编程套餐的额度与账户余额。支持火山引擎、MiniMax、Kimi Code 的套餐用量窗口，以及 DeepSeek、硅基流动、OpenRouter、Kimi 国际站、Xiaomi MIMO、模力方舟、PPIO 的账户余额。
+2026-12-18T11:42:01.153Z,s00d.oxlint-vue-rs,s00d,Oxlint Vue (oxlint-vue-rs + oxlint + oxfmt),0.2.0,"eslint-plugin-vue rules (oxlint-vue-rs), oxlint and oxfmt in one extension: problems, quick fixes, fix all, formatting."
+2026-12-18T11:57:57.2Z,deepgit.deepgit,deepgit,DeepGit,0.5.0,"Free, open-source, Rust-powered Git visualization, archaeology, Canvas Commit Graph, Interactive Rebase, Subscription + BYOK AI, and direct PR workflows for VS Code."
+2026-12-18T12:05:34.6Z,ali50m.adst,ali50m,adst,0.1.0,ADS 设备变量翻译智能补全
+2026-12-18T12:07:35.84Z,ronlievens.vscode-java-static-import,ronlievens,Java Static Import,1.0.0,Find static fields and methods by name in a Java project and get their import static statements.
