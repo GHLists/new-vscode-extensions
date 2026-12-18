@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T12:12:53.967Z,arturfaleirosdev.nestly,arturfaleirosdev,Nestly,0.5.0,"Ícones, temas, wallpapers, mascotes e perfis personalizáveis para o VS Code."
+2026-12-18T12:37:07.337Z,SunlitGold.tragscript-language,SunlitGold,TRAGScript,0.2.0,"TextMate syntax highlighting and language configuration for TRAGScript (.trag, .tragscript)."
+2026-12-18T12:37:45.823Z,yandex-cloud.sourcecraft-agent,yandex-cloud,Sourcecraft,1.6.0,AI coding agent powered by opencode. Chat with your codebase from VS Code.
+2026-12-18T12:38:33.72Z,PerryZ.perryz-sku-llm-craft,PerryZ,SKU Guard & LLM Context Pack (CSV -> Lossless XLSX + llms.txt / Claude XML),1.0.0,"Audit CSV leading-zero SKUs (00127), export lossless Excel (.xlsx), scaffold llms.txt & copy clean Claude XML context locally. 100% offline."
+2026-12-18T12:43:46.333Z,shuraim.plainwire,shuraim,"Plainwire - Git-Native API Client, No Login",0.1.0,"Git-native, offline API client with no login: REST, GraphQL, WebSocket, SSE, Socket.IO and gRPC. Requests are plain JSON files in your repo. Scripts and tests, collection runner, load testing, mock server, MCP server for AI agents (HTTP plus WebSocket, SSE, Socket.IO and gRPC streams), proxy support"
+2026-12-18T12:44:29.263Z,Gssr.kitgrid,Gssr,Kitgrid,0.1.0,"Every dev tool, one grid. Free busy local ports and turn JSON into TypeScript, Zod, Pydantic and mock data, all offline."
+2026-12-18T12:54:16.92Z,g-t-georgiev.markdown-studio-editor,g-t-georgiev,Markdown Studio Editor,0.12.0,"Markdown editor and live preview with GitHub alerts, Obsidian callouts, math, Mermaid and export, plus a checker that shows what won't render on GitHub, GitLab, Obsidian and more."
+2026-12-18T12:56:26.76Z,igouist.vscode-banqi,igouist,暗棋 Banqi（終端機風格）,0.2.1,"Play Banqi (Chinese Dark Chess) in the bottom panel, disguised as terminal output. 在下方面板下暗棋，畫面偽裝成終端機輸出。"
