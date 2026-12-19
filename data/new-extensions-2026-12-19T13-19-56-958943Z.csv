@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T12:25:54.34Z,falahahmed.review-changes,falahahmed,Review Changes,1.0.0,"Review uncommitted git changes inline, one block at a time. Accepting a block stages it."
+2026-12-19T12:26:43.033Z,uels.unreal-engine-language-server,uels,UELS · Unreal Engine Language Server,0.1.5,"Explore Unreal C++ and Blueprint evidence, run project tasks and review cross-asset changes."
+2026-12-19T12:29:43.393Z,soldevtools.env-secret-guard,soldevtools,Env & API Key Secret Guard,1.0.1,"Real-time, 100% offline detection of leaked API keys, tokens and private keys (.env, OpenAI, Anthropic, AWS, GitHub, Stripe, Slack, PEM) with masked diagnostics and .env drift checks."
+2026-12-19T12:33:31.78Z,knu-codeClue.codeClue,knu-codeClue,codeClue,0.0.1,"C 입문자를 위한 한국어 오류 설명 — 3단계 힌트, 오류 체크리스트, 학습 기록 (Korean error explanations for C beginners)"
+2026-12-19T12:34:27.573Z,CloudlessLabs.fluence-spend,CloudlessLabs,Fluence Agent API Spend,0.3.2,"Per-token Agent API spend, savings, and plan status bar & panel for VS Code and Cursor."
+2026-12-19T12:39:32.847Z,soldevtools.csv-ledger-inspector,soldevtools,CSV & Ledger Inspector,1.0.0,"100% offline CSV and TSV ledger inspector: live row/column stats, auto-detected amount Sum/Avg in the status bar, malformed row and duplicate transaction diagnostics, and instant ledger summary reports."
+2026-12-19T12:42:16.887Z,fguerreir0.agentville,fguerreir0,Agentville,1.1.1,A live 3D city of your codebase that shows your AI coding agent at work. Works with Claude Code.
+2026-12-19T12:54:28.67Z,scandrix.scandrix-vscode,scandrix,ScanDrix AI Code Review,0.1.0,"Senior-level pre-PR AI code & security reviews directly inside VS Code, Cursor, Windsurf, and Antigravity."
+2026-12-19T12:59:29.09Z,maybebio.repowiki-chat,maybebio,RepoWiki Chat,0.7.2,"Chat with DeepWiki, CodeWiki, and Zread wiki backends about any public GitHub repository."
+2026-12-19T13:00:42.547Z,amarrana.c-cpp-graphics-runner,amarrana,C/C++ Graphics Runner,1.0.0,Run C and C++ graphics.h programs in VS Code using your preinstalled MinGW.
+2026-12-19T13:02:18.633Z,benyi.yi-language,benyi,YI Language,0.1.0,YI 语言支持：语法高亮、编码提示、语法分析
+2026-12-19T13:03:04.41Z,lalitaalaalitah.open-pdf-in-skim,lalitaalaalitah,Open PDF in Skim,2.0.0,Automatically opens clicked *.pdf files and links in Skim.app (or any configured macOS PDF viewer) instead of the IDE tab.
+2026-12-19T13:06:13.953Z,CharXu.mdman,CharXu,MDMan Editor,0.9.6,"WYSIWYG Markdown editing in VS Code, without rewriting the parts of your file you did not touch."
+2026-12-19T13:08:07.66Z,soldevtools.openapi-breaking-lens,soldevtools,OpenAPI Breaking-Change Lens,1.0.0,"100% offline OpenAPI 3.x and Swagger 2.0 inspector: status bar endpoint stats, inline hygiene diagnostics, and instant breaking-change diff reports against baseline specs."
