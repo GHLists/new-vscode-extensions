@@ -12,24 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 05:20 UTC
+## Latest list — 2026-12-19 06:20 UTC
 
-New extensions published between 2026-12-19 03:20 UTC and 2026-12-19 05:20 UTC.
+New extensions published between 2026-12-19 04:20 UTC and 2026-12-19 06:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T05-20-58-650211Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T06-20-13-76326Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 04:20:39 | [gimnathperera.whodidthis](https://marketplace.visualstudio.com/items?itemName=gimnathperera.whodidthis) | WhoDidThis — Git Blame, Simply | 0.1.0 | Who changed it? When? Why? Lightweight current-line Git blame, hover details, d… |
-| 2026-12-19 04:22:57 | [AliFurkanKalay.tex-eye](https://marketplace.visualstudio.com/items?itemName=AliFurkanKalay.tex-eye) | TeX Eye | 0.8.0 | Overleaf-style visual editor for LaTeX in VS Code: math, headings, references,… |
-| 2026-12-19 04:32:09 | [JebCode.jebcode-ai-code](https://marketplace.visualstudio.com/items?itemName=JebCode.jebcode-ai-code) | JebCode AI Code | 0.0.2 | Desenvolva, analise, teste e melhore seus projetos com inteligência artificial. |
-| 2026-12-19 04:35:53 | [minefinity.expanselang](https://marketplace.visualstudio.com/items?itemName=minefinity.expanselang) | ExpanseLang | 0.1.0 | Write ExpanseLang, catch errors in .exl files and game.toml, and preview menus… |
-| 2026-12-19 04:38:04 | [rohit-chandra.openhub-voice](https://marketplace.visualstudio.com/items?itemName=rohit-chandra.openhub-voice) | OpenHub Voice | 0.1.0 | Microphone and on-device speech-to-text for OpenHub's dictation. Installed only… |
-| 2026-12-19 04:43:54 | [sinowealth-semiconductor.sh8914-ide](https://marketplace.visualstudio.com/items?itemName=sinowealth-semiconductor.sh8914-ide) | SH8914 IDE | 1.0.23 | Sets up the SH8914 SDK for SinoWealth SH87F8914 boards on Windows, Windows + WS… |
-| 2026-12-19 04:59:35 | [sbteruru.simd-lens](https://marketplace.visualstudio.com/items?itemName=sbteruru.simd-lens) | SIMD Lens | 0.1.0 | Shows which loops the compiler vectorized, and which hot loops it did not, righ… |
-| 2026-12-19 05:03:29 | [lilout.terminal-branch](https://marketplace.visualstudio.com/items?itemName=lilout.terminal-branch) | Terminal Branch | 0.1.0 | Show the git branch of the active terminal's directory in the status bar |
-| 2026-12-19 05:06:48 | [nixpluvia.nix-formatter](https://marketplace.visualstudio.com/items?itemName=nixpluvia.nix-formatter) | nix-formatter | 0.3.1 | CSS 속성을 정렬하고 한 줄과 여러 줄을 전환합니다. 주석과 region을 만들고 일반 스타일, 인터랙션, 미디어 쿼리를 그룹별로 정리합니다. |
-| 2026-12-19 05:07:08 | [ChetanyaSharma.pixelbound-platformer](https://marketplace.visualstudio.com/items?itemName=ChetanyaSharma.pixelbound-platformer) | Pixelbound Platformer | 0.6.2 | A ten-level hardcore pixel platformer and endless arcade run inside VS Code. |
+| 2026-12-19 05:28:08 | [PixelPilotAILabs.pixelpilot-cs2](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-cs2) | PixelPilot for CS2: AI agent for Counte… | 0.2.1 | AI agent for C# plugins of Counter-Strike 2 servers with CounterStrikeSharp. Pi… |
+| 2026-12-19 05:29:09 | [PixelPilotAILabs.pixelpilot-emu](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-emu) | PixelPilot Emulators: AI for rAthena, A… | 0.2.1 | AI agent for your own rAthena, Hercules, AzerothCore, TrinityCore or L2J server… |
+| 2026-12-19 05:29:53 | [PixelPilotAILabs.pixelpilot-gmod](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-gmod) | PixelPilot for Garry's Mod: AI agent fo… | 0.2.1 | AI agent for GLua addons, gamemodes and DarkRP modules for your server. PixelPi… |
+| 2026-12-19 05:30:18 | [PixelPilotAILabs.pixelpilot-godot](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-godot) | PixelPilot for Godot: AI for GDScript a… | 0.2.1 | AI agent for GDScript 4, .tscn scenes and .tres resources, with the API of your… |
+| 2026-12-19 05:31:26 | [PixelPilotAILabs.pixelpilot-minecraft](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-minecraft) | PixelPilot for Minecraft: AI for plugin… | 0.2.1 | AI agent for Paper/Spigot plugins, Fabric/NeoForge mods, datapacks and Bedrock… |
+| 2026-12-19 05:31:54 | [PixelPilotAILabs.pixelpilot-ot](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-ot) | PixelPilot OT: AI agent for Canary, TFS… | 0.2.1 | AI agent for Open Tibia servers: Canary, TFS and OTClient. PixelPilot is Indepe… |
+| 2026-12-19 05:32:24 | [PixelPilotAILabs.pixelpilot-redm](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-redm) | PixelPilot for RedM: AI agent for RDR3… | 0.2.1 | AI agent for RedM scripts: RDR3 natives, VORP, RSG and REDEM:RP, with fxmanifes… |
+| 2026-12-19 05:38:34 | [auto-org.aorg](https://marketplace.visualstudio.com/items?itemName=auto-org.aorg) | Autonomous Organization Language (.aorg) | 1.2.0 | Visual topology graph, formal counterexample debugger, live diagnostics, CodeLe… |
+| 2026-12-19 05:48:44 | [UsageLimitAlertforClaude.claude-limit-alert](https://marketplace.visualstudio.com/items?itemName=UsageLimitAlertforClaude.claude-limit-alert) | Usage Limit Alert for Claude | 1.1.0 | Daily budget, progress bars and alerts for your Claude weekly limit. Unofficial. |
+| 2026-12-19 05:55:34 | [ywl-tool.codex-desktop-drop](https://marketplace.visualstudio.com/items?itemName=ywl-tool.codex-desktop-drop) | Codex Desktop Drop | 1.0.3 | 从 Windows 桌面拖入文件到 Codex 对话。Drag files from Windows Explorer into Codex with a f… |
+| 2026-12-19 05:57:21 | [tangshi.tang-theme-pro](https://marketplace.visualstudio.com/items?itemName=tangshi.tang-theme-pro) | Tang Theme Pro | 1.0.0 | tang theme pro theme for VS Code |
+| 2026-12-19 06:16:16 | [emirdesing.lean-issues-for-jira](https://marketplace.visualstudio.com/items?itemName=emirdesing.lean-issues-for-jira) | Lean Issues for Jira | 0.1.0 | Fast, Jira-only sidebar: your issues, details, status changes, comments and bra… |
 
 ## Data source
 
