@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T17:16:23.61Z,nemi.quiz-xml-preview,nemi,Quiz XML Preview,0.1.0,Shows a formatted live preview of quiz XML files next to the editor.
+2026-12-19T17:17:02.987Z,YuvalDunye.gitlands,YuvalDunye,Gitlands,0.3.3,"See your repository as a cozy, zoomable world map, right next to your code."
+2026-12-19T17:20:04.093Z,tiffin-ai.tiffinai,tiffin-ai,Tiffin AI,0.2.0,"Your project's rules in the editor: checks on the lines you add, the context agents get, and which model a task needs. Runs the tiffinai command on your computer."
+2026-12-19T17:20:40.74Z,woruo03.rstrans,woruo03,RsTrans,0.1.2,"High-performance code translation powered by a Rust daemon (hover translation, below-line comment contrast, variable naming, Markdown bilingual preview, and sidebar quick translate)."
+2026-12-19T17:33:26.753Z,techrishii.akkulang,techrishii,AkkuLang,1.0.0,Official syntax highlighting support for the AkkuLang programming language.
+2026-12-19T17:36:53.873Z,sanjai4334.workspace-control-plus,sanjai4334,Workspace Control Plus,1.0.0,Toggle workspace folders on and off from the Explorer in multi-root VS Code workspaces.
+2026-12-19T17:47:24.387Z,soybeanmilkaa.soybean-include-tree,soybeanmilkaa,Soybean C++ 依赖树,0.1.0,查看 C/C++ 文件的 include 依赖，支持缩放、折叠、隐藏系统头和跳转源码。
+2026-12-19T17:53:27.2Z,anubrata-ghosh-dev.launchpilot,anubrata-ghosh-dev,LaunchPilot,0.1.0,"Detects project services, starts them in order, waits for readiness, and opens the frontend."
+2026-12-19T18:08:25.773Z,lesj0610.antigravity-korean-helper,lesj0610,Antigravity Korean Helper,0.1.0,"Unofficial Korean settings UI, quick menu, and command palette companion for Google Antigravity in VS Code."
+2026-12-19T18:14:12.437Z,kortescode.claude-code-status-alerts,kortescode,Status & Alerts for Claude Code,0.2.0,"See what Claude Code is doing from the taskbar: a status dot in the VS Code window title, background agent count, desktop notifications, status bar item and optional spoken announcements."
