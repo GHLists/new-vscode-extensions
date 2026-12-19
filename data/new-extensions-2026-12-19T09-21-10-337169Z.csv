@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T08:16:29.803Z,NetoKunzVon.nkv-ai-bridge,NetoKunzVon,NKV AI Bridge,0.2.37,"Your credits. Your session. Your control. A local-first graphical engineering environment for Claude (bring your own API key) with transparent, budget-controlled spending."
+2026-12-19T08:23:43.543Z,Stefanhank.chronos-bar,Stefanhank,MinusOne,0.0.2,MinusOne - 倒计时、公农历日历、底部状态栏自定义刷新与提前提醒通知
+2026-12-19T08:37:07.423Z,rubaakrishnan.shieldlint,rubaakrishnan,ShieldLint: Express Security Linter,0.1.0,"Catch security bugs in Express.js code while you type: squiggles, explanations and one-click fixes."
+2026-12-19T08:46:07.847Z,shipvet-labs.shipvet-vscode,shipvet-labs,"Shipvet -- AI Code Security, Slopsquatting, SBOM, Baseline & Context Cost Gate",0.25.0,"Local-first AI security for VS Code, Cursor & Windsurf: 72 offline rules across 19 surfaces (AGENTS.md, MCP, DevContainer Quick Fixes), 19-agent backdoor guard, slopsquatting & SBOM. Zero upload."
+2026-12-19T08:50:17.427Z,SinaAsghari.findable,SinaAsghari,Findable,1.1.0,"See where classes, functions, mediator requests and modules are created, sent, handled and used - as a graph."
+2026-12-19T08:52:41.72Z,MaximSurtaev.symbol-wand,MaximSurtaev,Symbol Wand,0.1.1,"Shows characters that are easy to miss: invisible, control, typographic and lookalike symbols. Also replaces configured symbols by explicit command."
