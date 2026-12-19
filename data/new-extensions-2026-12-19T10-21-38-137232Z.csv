@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T09:28:36.163Z,bitno.bitno-bazel,bitno,Language Server for Bazel by bitno,2026.12.1,"A private, fast Bazel language server for VS Code: BUILD, MODULE.bazel and .bzl files with symbols, labels and definitions, and Java and Kotlin in Bazel builds through Platform for the JVM by bitno"
+2026-12-19T09:29:32.637Z,yohey666666.code-review-slime,yohey666666,Code Review Slime,1.0.0,"A local code review workbench for VS Code: pick branches or commits, review diffs with native comments, pin Claude Code / Codex suggestions to the code, and export a structured Markdown report."
+2026-12-19T09:37:16.19Z,ahmedismail.laravel-explain,ahmedismail,Laravel Explain,1.0.0,"Hover any Laravel method, helper, validation rule or Blade directive to get a plain-English explanation, an example and a link to the right docs version."
+2026-12-19T09:40:20.873Z,integrations-at.antigravity-harness,integrations-at,Antigravity Harness,0.3.1,"See and shape the instructions, rules, skills, hooks and MCP servers that Google Antigravity (agy) loads, in one panel."
+2026-12-19T09:44:37.93Z,PawelPajor.dtan-viewer,PawelPajor,DTAN Viewer,0.3.0,Preview of DTAN (dots annotated) streams
+2026-12-19T10:09:28.633Z,tnejmandev.claude-files-left,tnejmandev,Claude Files Left,0.0.2,Keeps file editor groups to the left of Claude Code groups: a new file group opened beside Claude moves to its left.
+2026-12-19T10:09:33.15Z,tnejmandev.uninstall-cleanup,tnejmandev,Uninstall Cleanup on Reload,0.0.1,"Deletes uninstalled extensions' folders on every window load or Reload Window, instead of only when VS Code fully restarts."
+2026-12-19T10:09:35.107Z,tnejmandev.custom-extensions,tnejmandev,tnejman Custom Extensions,0.0.6,All of tnejman's custom VS Code extensions in one pack.

@@ -12,20 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 09:21 UTC
+## Latest list — 2026-12-19 10:21 UTC
 
-New extensions published between 2026-12-19 07:21 UTC and 2026-12-19 09:21 UTC.
+New extensions published between 2026-12-19 08:21 UTC and 2026-12-19 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T09-21-10-337169Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T10-21-38-137232Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 08:16:29 | [NetoKunzVon.nkv-ai-bridge](https://marketplace.visualstudio.com/items?itemName=NetoKunzVon.nkv-ai-bridge) | NKV AI Bridge | 0.2.37 | Your credits. Your session. Your control. A local-first graphical engineering e… |
-| 2026-12-19 08:23:43 | [Stefanhank.chronos-bar](https://marketplace.visualstudio.com/items?itemName=Stefanhank.chronos-bar) | MinusOne | 0.0.2 | MinusOne - 倒计时、公农历日历、底部状态栏自定义刷新与提前提醒通知 |
-| 2026-12-19 08:37:07 | [rubaakrishnan.shieldlint](https://marketplace.visualstudio.com/items?itemName=rubaakrishnan.shieldlint) | ShieldLint: Express Security Linter | 0.1.0 | Catch security bugs in Express.js code while you type: squiggles, explanations… |
-| 2026-12-19 08:46:07 | [shipvet-labs.shipvet-vscode](https://marketplace.visualstudio.com/items?itemName=shipvet-labs.shipvet-vscode) | Shipvet -- AI Code Security, Slopsquatt… | 0.25.0 | Local-first AI security for VS Code, Cursor & Windsurf: 72 offline rules across… |
-| 2026-12-19 08:50:17 | [SinaAsghari.findable](https://marketplace.visualstudio.com/items?itemName=SinaAsghari.findable) | Findable | 1.1.0 | See where classes, functions, mediator requests and modules are created, sent,… |
-| 2026-12-19 08:52:41 | [MaximSurtaev.symbol-wand](https://marketplace.visualstudio.com/items?itemName=MaximSurtaev.symbol-wand) | Symbol Wand | 0.1.1 | Shows characters that are easy to miss: invisible, control, typographic and loo… |
+| 2026-12-19 09:28:36 | [bitno.bitno-bazel](https://marketplace.visualstudio.com/items?itemName=bitno.bitno-bazel) | Language Server for Bazel by bitno | 2026.12.1 | A private, fast Bazel language server for VS Code: BUILD, MODULE.bazel and .bzl… |
+| 2026-12-19 09:29:32 | [yohey666666.code-review-slime](https://marketplace.visualstudio.com/items?itemName=yohey666666.code-review-slime) | Code Review Slime | 1.0.0 | A local code review workbench for VS Code: pick branches or commits, review dif… |
+| 2026-12-19 09:37:16 | [ahmedismail.laravel-explain](https://marketplace.visualstudio.com/items?itemName=ahmedismail.laravel-explain) | Laravel Explain | 1.0.0 | Hover any Laravel method, helper, validation rule or Blade directive to get a p… |
+| 2026-12-19 09:40:20 | [integrations-at.antigravity-harness](https://marketplace.visualstudio.com/items?itemName=integrations-at.antigravity-harness) | Antigravity Harness | 0.3.1 | See and shape the instructions, rules, skills, hooks and MCP servers that Googl… |
+| 2026-12-19 09:44:37 | [PawelPajor.dtan-viewer](https://marketplace.visualstudio.com/items?itemName=PawelPajor.dtan-viewer) | DTAN Viewer | 0.3.0 | Preview of DTAN (dots annotated) streams |
+| 2026-12-19 10:09:28 | [tnejmandev.claude-files-left](https://marketplace.visualstudio.com/items?itemName=tnejmandev.claude-files-left) | Claude Files Left | 0.0.2 | Keeps file editor groups to the left of Claude Code groups: a new file group op… |
+| 2026-12-19 10:09:33 | [tnejmandev.uninstall-cleanup](https://marketplace.visualstudio.com/items?itemName=tnejmandev.uninstall-cleanup) | Uninstall Cleanup on Reload | 0.0.1 | Deletes uninstalled extensions' folders on every window load or Reload Window,… |
+| 2026-12-19 10:09:35 | [tnejmandev.custom-extensions](https://marketplace.visualstudio.com/items?itemName=tnejmandev.custom-extensions) | tnejman Custom Extensions | 0.0.6 | All of tnejman's custom VS Code extensions in one pack. |
 
 ## Data source
 
