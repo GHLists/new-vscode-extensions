@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T19:16:49.05Z,bqguard.bqguard-vscode,bqguard,bqguard — SQL & dbt FinOps Guardrail,0.10.4,"Catch expensive BigQuery, Snowflake, and Databricks SQL mistakes while you type — offline diagnostics, cost savings, and 1-click AST auto-fix."
+2026-12-19T19:26:52.083Z,su-mi-ka.svar,su-mi-ka,Svar,0.1.0,"Read, plan, and run Svar notation from Visual Studio Code."
+2026-12-19T19:29:18.83Z,edwardpcharles.sunset-skills,edwardpcharles,Sunset,0.4.21,Manage skills and workspace instructions in one version-controlled library.
+2026-12-19T19:31:24.647Z,RohitShirke.rs-markdown-exporter,RohitShirke,Markdown Exporter,0.1.0,"Export Markdown files to PDF, Word (DOCX), plain text (TXT), and PowerPoint (PPTX) from VS Code."
+2026-12-19T19:35:35.31Z,nexform-consulting.rap-lens,nexform-consulting,RAP Lens,0.2.0,"See how an ABAP RAP business object behaves, inside ADT for VS Code: a flow map of determinations, validations, actions and side effects, plus RAP-specific lint. Read-only."
+2026-12-19T19:35:46.993Z,caracal-lang.caracal-language,caracal-lang,Caracal Language,2026.12.19003,Caracal language support for VS Code
+2026-12-19T19:47:24.447Z,snagfolk.snagfolk,snagfolk,Snagfolk,0.1.0,"See where everyday people would get stuck in your app, and fix it right in your code."
