@@ -12,21 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 20:20 UTC
+## Latest list — 2026-12-19 21:19 UTC
 
-New extensions published between 2026-12-19 18:20 UTC and 2026-12-19 20:20 UTC.
+New extensions published between 2026-12-19 19:19 UTC and 2026-12-19 21:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T20-20-56-996158Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T21-19-55-513951Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 19:16:49 | [bqguard.bqguard-vscode](https://marketplace.visualstudio.com/items?itemName=bqguard.bqguard-vscode) | bqguard — SQL & dbt FinOps Guardrail | 0.10.4 | Catch expensive BigQuery, Snowflake, and Databricks SQL mistakes while you type… |
-| 2026-12-19 19:26:52 | [su-mi-ka.svar](https://marketplace.visualstudio.com/items?itemName=su-mi-ka.svar) | Svar | 0.1.0 | Read, plan, and run Svar notation from Visual Studio Code. |
-| 2026-12-19 19:29:18 | [edwardpcharles.sunset-skills](https://marketplace.visualstudio.com/items?itemName=edwardpcharles.sunset-skills) | Sunset | 0.4.21 | Manage skills and workspace instructions in one version-controlled library. |
-| 2026-12-19 19:31:24 | [RohitShirke.rs-markdown-exporter](https://marketplace.visualstudio.com/items?itemName=RohitShirke.rs-markdown-exporter) | Markdown Exporter | 0.1.0 | Export Markdown files to PDF, Word (DOCX), plain text (TXT), and PowerPoint (PP… |
-| 2026-12-19 19:35:35 | [nexform-consulting.rap-lens](https://marketplace.visualstudio.com/items?itemName=nexform-consulting.rap-lens) | RAP Lens | 0.2.0 | See how an ABAP RAP business object behaves, inside ADT for VS Code: a flow map… |
-| 2026-12-19 19:35:46 | [caracal-lang.caracal-language](https://marketplace.visualstudio.com/items?itemName=caracal-lang.caracal-language) | Caracal Language | 2026.12.19003 | Caracal language support for VS Code |
-| 2026-12-19 19:47:24 | [snagfolk.snagfolk](https://marketplace.visualstudio.com/items?itemName=snagfolk.snagfolk) | Snagfolk | 0.1.0 | See where everyday people would get stuck in your app, and fix it right in your… |
+| 2026-12-19 20:27:53 | [lattice.lattice-git](https://marketplace.visualstudio.com/items?itemName=lattice.lattice-git) | Lattice Git | 0.22.1 | Commit graph, staging, diffs, branches, blame and history in one tool window. |
+| 2026-12-19 20:27:56 | [lattice.lattice-db](https://marketplace.visualstudio.com/items?itemName=lattice.lattice-db) | Lattice Database | 0.22.1 | PostgreSQL and Redis in one tool window: catalog, SQL console, inline editing a… |
+| 2026-12-19 20:28:05 | [Florian-Noever.al-package-manager](https://marketplace.visualstudio.com/items?itemName=Florian-Noever.al-package-manager) | AL Package Manager | 1.0.1 | Browse, download and install Business Central apps from NuGet feeds |
+| 2026-12-19 20:53:50 | [deephash.deephash-agent-phone](https://marketplace.visualstudio.com/items?itemName=deephash.deephash-agent-phone) | DeepHash | 0.3.1 | Send iPhone alerts and reply to AI agents in VS Code. Use MCP for business look… |
+| 2026-12-19 21:01:09 | [wispnet.melas](https://marketplace.visualstudio.com/items?itemName=wispnet.melas) | Melas | 0.1.0 | An ultra-minimalist, stress-free, distraction-free dark theme for developers wh… |
+| 2026-12-19 21:05:57 | [osmantus.osmantus](https://marketplace.visualstudio.com/items?itemName=osmantus.osmantus) | OsmanTuş | 2.1.0 | Türkçe komutlarla C++ tarzında programlama. .osmantuş dosyaları için yerleşik y… |
 
 ## Data source
 
