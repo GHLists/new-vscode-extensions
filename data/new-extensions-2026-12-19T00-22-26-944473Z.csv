@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-18T23:17:04.913Z,KrtzCode.z-stack-code,KrtzCode,Z-Stack Code,0.1.0,"Z-stacked background code highlighting with color-wheel depth contrast, MARK section sync, and tier-level folding."
+2026-12-18T23:33:31.793Z,I-Synergy.aspireworkspace,I-Synergy,Aspire Workspace,2026.11218.12333,"See and control your Aspire Workspace gateway: gateway status, live services behind stable https://<service>.dev.localhost names, and a doctor checklist."
+2026-12-18T23:39:55.383Z,Unode.unodeai,Unode,UnodeAi — Accountable AI Teams,1.0.0,"See what changed, which checks ran, and what the reviewer flagged. Put one AI model on the work and another on the review in VS Code, Cursor, or Devin Desktop."
+2026-12-18T23:52:08.473Z,Jkn.agent-activity-monitor,Jkn,Agent Activity Monitor,0.3.3,"See what Claude Code and Codex are running right now: commands, background jobs, sub-agents and processes, per session and per project. Also shows how much of both plans is left: for that it sends your Claude Code login token to Anthropic's usage endpoint every five minutes (one setting turns it off"
+2026-12-19T00:16:54.4Z,Muddyblack.netlab-ui,Muddyblack,netlab-ui,0.0.5,Open the netlab topology editor and manage network labs inside VS Code.

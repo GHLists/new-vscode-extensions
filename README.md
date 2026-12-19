@@ -12,19 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 23:22 UTC
+## Latest list — 2026-12-19 00:22 UTC
 
-New extensions published between 2026-12-18 21:22 UTC and 2026-12-18 23:22 UTC.
+New extensions published between 2026-12-18 22:22 UTC and 2026-12-19 00:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-18T23-22-12-441286Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T00-22-26-944473Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 22:17:36 | [ohernandezdev.rattle-language-support](https://marketplace.visualstudio.com/items?itemName=ohernandezdev.rattle-language-support) | Rattle Language Support (unofficial) | 0.1.2 | Unofficial editor support for Anthropic's Rattle language: proof goals from the… |
-| 2026-12-18 22:22:04 | [huseyinonalcom.backbone](https://marketplace.visualstudio.com/items?itemName=huseyinonalcom.backbone) | Backbone | 0.0.1 | Structural analysis for Go, TypeScript, and Dart repositories, powered by the B… |
-| 2026-12-18 22:35:57 | [homielab.vietnam-ui](https://marketplace.visualstudio.com/items?itemName=homielab.vietnam-ui) | Vietnam UI Themes | 0.2.0 | Men Ngọc (light) and Sơn Mài (dark): VS Code themes from Vietnam UI, a design s… |
-| 2026-12-18 22:44:46 | [e2e-sa.e2e-sa-guardrails](https://marketplace.visualstudio.com/items?itemName=e2e-sa.e2e-sa-guardrails) | E2E-SA Guardrails | 0.0.1 | E2E-SA Guardrails: loops, constitution, contracts, and CI guardrails for AI-ass… |
-| 2026-12-18 22:57:08 | [luisgfr.luisgfr-dark](https://marketplace.visualstudio.com/items?itemName=luisgfr.luisgfr-dark) | LuisGFR Dark | 1.2.0 | A clean dark theme with cyan, sky and indigo accents. |
+| 2026-12-18 23:17:04 | [KrtzCode.z-stack-code](https://marketplace.visualstudio.com/items?itemName=KrtzCode.z-stack-code) | Z-Stack Code | 0.1.0 | Z-stacked background code highlighting with color-wheel depth contrast, MARK se… |
+| 2026-12-18 23:33:31 | [I-Synergy.aspireworkspace](https://marketplace.visualstudio.com/items?itemName=I-Synergy.aspireworkspace) | Aspire Workspace | 2026.11218.12333 | See and control your Aspire Workspace gateway: gateway status, live services be… |
+| 2026-12-18 23:39:55 | [Unode.unodeai](https://marketplace.visualstudio.com/items?itemName=Unode.unodeai) | UnodeAi — Accountable AI Teams | 1.0.0 | See what changed, which checks ran, and what the reviewer flagged. Put one AI m… |
+| 2026-12-18 23:52:08 | [Jkn.agent-activity-monitor](https://marketplace.visualstudio.com/items?itemName=Jkn.agent-activity-monitor) | Agent Activity Monitor | 0.3.3 | See what Claude Code and Codex are running right now: commands, background jobs… |
+| 2026-12-19 00:16:54 | [Muddyblack.netlab-ui](https://marketplace.visualstudio.com/items?itemName=Muddyblack.netlab-ui) | netlab-ui | 0.0.5 | Open the netlab topology editor and manage network labs inside VS Code. |
 
 ## Data source
 
