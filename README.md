@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 22:19 UTC
+## Latest list — 2026-12-19 23:21 UTC
 
-New extensions published between 2026-12-19 20:19 UTC and 2026-12-19 22:19 UTC.
+New extensions published between 2026-12-19 21:21 UTC and 2026-12-19 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T22-19-44-460279Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T23-21-20-950533Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 21:42:08 | [TripKode.kottg-language](https://marketplace.visualstudio.com/items?itemName=TripKode.kottg-language) | Kottg Language Support | 1.1.0 | Syntax highlighting, snippets, and real-time LSP diagnostics for the Kottg prog… |
-| 2026-12-19 21:43:18 | [swayamprabhu2005.portwatch-vscode](https://marketplace.visualstudio.com/items?itemName=swayamprabhu2005.portwatch-vscode) | PortWatch | 1.0.0 | Workspace-aware local port monitor & manager in the VS Code bottom panel. Elimi… |
-| 2026-12-19 21:43:21 | [Mehdievaltimes.texwell](https://marketplace.visualstudio.com/items?itemName=Mehdievaltimes.texwell) | Inkwell | 1.4.0 | Write LaTeX with a live PDF beside it, and co-write in real time from your own… |
-| 2026-12-19 21:43:42 | [ravi115ranjan.material-ember-night](https://marketplace.visualstudio.com/items?itemName=ravi115ranjan.material-ember-night) | Material Ember Night | 1.1.0 | Material dark theme with coloured title and status bars in six accents (Coral,… |
-| 2026-12-19 21:57:09 | [desheelabs.desheelabs-code-screenshot-pro](https://marketplace.visualstudio.com/items?itemName=desheelabs.desheelabs-code-screenshot-pro) | DesheeLabs Code Screenshot Pro | 0.1.0 | Create customizable high-resolution PNG images of source code from VS Code with… |
+| 2026-12-19 22:49:14 | [web-ai-demos.ai-geo-eu-compliance](https://marketplace.visualstudio.com/items?itemName=web-ai-demos.ai-geo-eu-compliance) | AI Search (GEO) llms.txt, JSON-LD & EU… | 1.0.0 | Generate /llms.txt, AI-crawler robots.txt, Schema.org JSON-LD, RFC 9116 securit… |
+| 2026-12-19 22:54:27 | [vladius.deepcomplete](https://marketplace.visualstudio.com/items?itemName=vladius.deepcomplete) | DeepComplete | 0.8.3 | Tiny inline autocomplete for VS Code using DeepSeek Fill-In-Middle completions. |
+| 2026-12-19 23:11:01 | [aymendev.glitch-swarm](https://marketplace.visualstudio.com/items?itemName=aymendev.glitch-swarm) | Glitch Swarm | 1.0.0 | A harmless cyberpunk prank: neon glitch critters invade your editor, multiply t… |
 
 ## Data source
 

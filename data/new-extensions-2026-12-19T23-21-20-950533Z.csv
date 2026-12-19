@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T22:49:14.9Z,web-ai-demos.ai-geo-eu-compliance,web-ai-demos,"AI Search (GEO) llms.txt, JSON-LD & EU Compliance Generator",1.0.0,"Generate /llms.txt, AI-crawler robots.txt, Schema.org JSON-LD, RFC 9116 security.txt, and live ChatGPT GEO + EU EAA + DMARC audits inside VS Code, Cursor & Windsurf."
+2026-12-19T22:54:27.983Z,vladius.deepcomplete,vladius,DeepComplete,0.8.3,Tiny inline autocomplete for VS Code using DeepSeek Fill-In-Middle completions.
+2026-12-19T23:11:01.287Z,aymendev.glitch-swarm,aymendev,Glitch Swarm,1.0.0,"A harmless cyberpunk prank: neon glitch critters invade your editor, multiply through 5 chaos stages, and vanish the moment you hit STOP. Includes a Zap Arena mini-game and synth sound."
