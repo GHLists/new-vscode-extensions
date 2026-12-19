@@ -12,21 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 15:21 UTC
+## Latest list — 2026-12-19 16:20 UTC
 
-New extensions published between 2026-12-19 13:21 UTC and 2026-12-19 15:21 UTC.
+New extensions published between 2026-12-19 14:20 UTC and 2026-12-19 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T15-21-47-866331Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T16-20-16-953901Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 14:11:06 | [Rybeardawg.format](https://marketplace.visualstudio.com/items?itemName=Rybeardawg.format) | FormatFinch | 1.0.2 | Format files, folders and Git changes across languages. Preview diffs, choose f… |
-| 2026-12-19 14:29:03 | [zlzxxy.codex-split-chat](https://marketplace.visualstudio.com/items?itemName=zlzxxy.codex-split-chat) | Codex Split Chat | 0.3.6 | 在 VS Code 右侧栏打开最多四个独立的 Codex 会话，支持横排、竖排和 2×2 布局。 |
-| 2026-12-19 14:33:10 | [pro100dev.twk-vscode](https://marketplace.visualstudio.com/items?itemName=pro100dev.twk-vscode) | twk | 0.2.0 | Run and debug twk terminal apps in a terminal of the extension's own, with swit… |
-| 2026-12-19 14:40:06 | [SumitPurandare.ai-security-gate](https://marketplace.visualstudio.com/items?itemName=SumitPurandare.ai-security-gate) | AI Security Gate | 0.1.1 | Local-first security diagnostics for AI-agent projects, powered by the AISG Pyt… |
-| 2026-12-19 14:43:26 | [lgm42.markban](https://marketplace.visualstudio.com/items?itemName=lgm42.markban) | Markban | 1.3.0 | Extra simple Kanban in Markdown. Fork of andres-castro-engr/personal-kanban. |
-| 2026-12-19 14:45:47 | [yasstake.dot-git-explorer](https://marketplace.visualstudio.com/items?itemName=yasstake.dot-git-explorer) | Dot Git Explorer | 0.0.1 | Browse the contents of the .git directory in an Explorer-like tree view. |
-| 2026-12-19 15:08:29 | [flakylines.codecrawler](https://marketplace.visualstudio.com/items?itemName=flakylines.codecrawler) | CodeCrawler | 0.1.0 | Top-down codebase explorer with semantic zoom (L0-L4), architecture layer maps,… |
+| 2026-12-19 15:21:35 | [zero3.office-preview](https://marketplace.visualstudio.com/items?itemName=zero3.office-preview) | Office Preview | 0.1.1 | Preview Word, Excel and PowerPoint files (.docx, .xlsx, .pptx) inside VS Code.… |
+| 2026-12-19 15:35:36 | [OmerNazir.mlir-pass-lens](https://marketplace.visualstudio.com/items?itemName=OmerNazir.mlir-pass-lens) | MLIR Pass Lens | 1.0.0 | Read MLIR pass dumps: list passes in order, compare any two, and follow values… |
 
 ## Data source
 
