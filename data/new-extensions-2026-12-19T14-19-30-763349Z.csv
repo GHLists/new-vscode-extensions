@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T13:06:46.46Z,halodong.markflowy-vscode,halodong,MarkFlowy,0.0.6,Preview and edit Markdown in one view in VS Code or open files in MarkFlowy for desktop.
+2026-12-19T13:19:56.473Z,soldevtools.sql-migration-guard,soldevtools,SQL Migration Lock-Risk Guard,1.0.0,"100% offline SQL migration lock-risk & zero-downtime auditor for PostgreSQL, MySQL, and SQLite. Inline diagnostics, status bar safety badge, and zero-downtime rewrite hints."
+2026-12-19T13:20:34.267Z,iamlucrojas.task-comments-navigator,iamlucrojas,Task Comments Navigator,1.0.1,"Find TODO, FIX, FIXME and other task comments across your workspace."
+2026-12-19T13:30:53.34Z,tarun-p-10.code-memory,tarun-p-10,Code Memory,0.1.0,"Browse Codex, OpenCode, and Cursor prompts for the current workspace folder."
+2026-12-19T13:36:03.02Z,soldevtools.dockerfile-security-guard,soldevtools,Dockerfile & Compose Security Guard,1.0.0,"100% offline Dockerfile & Docker Compose security, image-bloat, and size auditor. Inline diagnostics, A-F grade badge, and actionable fix hints."
+2026-12-19T13:46:16.547Z,soldevtools.gha-security-guard,soldevtools,GitHub Actions Security & CI-Cost Guard,1.0.0,"100% offline GitHub Actions workflow security & CI-cost auditor. Inline diagnostics for script injection, pwn requests, unpinned actions, and runaway runner bills."
+2026-12-19T13:50:15.727Z,larry369.skills-pocket,larry369,Skills Pocket,0.1.0,"Manage, link, and sync Agent SKILL.md libraries across projects and AI tools"
+2026-12-19T13:57:47.573Z,tnejmandev.ctrl-hold-hover,tnejmandev,Ctrl Hold Hover,0.0.2,Holding Ctrl alone in an editor shows the same hover as Show Hover (Ctrl+I) and underlines the symbol like Ctrl+hover; releasing hides both
+2026-12-19T14:05:15.177Z,arrow-team.arrow-vscode,arrow-team,ARROW: Java Unit Test bằng LLM,0.4.0,"Sinh unit test Java bằng LLM, xác minh trên build thật (Maven/Gradle), tự sửa và đo coverage, mutation, test smell."
+2026-12-19T14:06:20.297Z,WebSurgeon.websurgeon-ide,WebSurgeon,"WebSurgeon — AI Search (GEO), SEO & Security Audit",1.0.0,"Audit any website for AI Search (GEO), Technical SEO, and Security Headers inside VS Code, Cursor & Antigravity with 1-click AST Auto-Fix."

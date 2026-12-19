@@ -12,28 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 13:19 UTC
+## Latest list — 2026-12-19 14:19 UTC
 
-New extensions published between 2026-12-19 11:19 UTC and 2026-12-19 13:19 UTC.
+New extensions published between 2026-12-19 12:19 UTC and 2026-12-19 14:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T13-19-56-958943Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T14-19-30-763349Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 12:25:54 | [falahahmed.review-changes](https://marketplace.visualstudio.com/items?itemName=falahahmed.review-changes) | Review Changes | 1.0.0 | Review uncommitted git changes inline, one block at a time. Accepting a block s… |
-| 2026-12-19 12:26:43 | [uels.unreal-engine-language-server](https://marketplace.visualstudio.com/items?itemName=uels.unreal-engine-language-server) | UELS · Unreal Engine Language Server | 0.1.5 | Explore Unreal C++ and Blueprint evidence, run project tasks and review cross-a… |
-| 2026-12-19 12:29:43 | [soldevtools.env-secret-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.env-secret-guard) | Env & API Key Secret Guard | 1.0.1 | Real-time, 100% offline detection of leaked API keys, tokens and private keys (… |
-| 2026-12-19 12:33:31 | [knu-codeClue.codeClue](https://marketplace.visualstudio.com/items?itemName=knu-codeClue.codeClue) | codeClue | 0.0.1 | C 입문자를 위한 한국어 오류 설명 — 3단계 힌트, 오류 체크리스트, 학습 기록 (Korean error explanations for C… |
-| 2026-12-19 12:34:27 | [CloudlessLabs.fluence-spend](https://marketplace.visualstudio.com/items?itemName=CloudlessLabs.fluence-spend) | Fluence Agent API Spend | 0.3.2 | Per-token Agent API spend, savings, and plan status bar & panel for VS Code and… |
-| 2026-12-19 12:39:32 | [soldevtools.csv-ledger-inspector](https://marketplace.visualstudio.com/items?itemName=soldevtools.csv-ledger-inspector) | CSV & Ledger Inspector | 1.0.0 | 100% offline CSV and TSV ledger inspector: live row/column stats, auto-detected… |
-| 2026-12-19 12:42:16 | [fguerreir0.agentville](https://marketplace.visualstudio.com/items?itemName=fguerreir0.agentville) | Agentville | 1.1.1 | A live 3D city of your codebase that shows your AI coding agent at work. Works… |
-| 2026-12-19 12:54:28 | [scandrix.scandrix-vscode](https://marketplace.visualstudio.com/items?itemName=scandrix.scandrix-vscode) | ScanDrix AI Code Review | 0.1.0 | Senior-level pre-PR AI code & security reviews directly inside VS Code, Cursor,… |
-| 2026-12-19 12:59:29 | [maybebio.repowiki-chat](https://marketplace.visualstudio.com/items?itemName=maybebio.repowiki-chat) | RepoWiki Chat | 0.7.2 | Chat with DeepWiki, CodeWiki, and Zread wiki backends about any public GitHub r… |
-| 2026-12-19 13:00:42 | [amarrana.c-cpp-graphics-runner](https://marketplace.visualstudio.com/items?itemName=amarrana.c-cpp-graphics-runner) | C/C++ Graphics Runner | 1.0.0 | Run C and C++ graphics.h programs in VS Code using your preinstalled MinGW. |
-| 2026-12-19 13:02:18 | [benyi.yi-language](https://marketplace.visualstudio.com/items?itemName=benyi.yi-language) | YI Language | 0.1.0 | YI 语言支持：语法高亮、编码提示、语法分析 |
-| 2026-12-19 13:03:04 | [lalitaalaalitah.open-pdf-in-skim](https://marketplace.visualstudio.com/items?itemName=lalitaalaalitah.open-pdf-in-skim) | Open PDF in Skim | 2.0.0 | Automatically opens clicked *.pdf files and links in Skim.app (or any configure… |
-| 2026-12-19 13:06:13 | [CharXu.mdman](https://marketplace.visualstudio.com/items?itemName=CharXu.mdman) | MDMan Editor | 0.9.6 | WYSIWYG Markdown editing in VS Code, without rewriting the parts of your file y… |
-| 2026-12-19 13:08:07 | [soldevtools.openapi-breaking-lens](https://marketplace.visualstudio.com/items?itemName=soldevtools.openapi-breaking-lens) | OpenAPI Breaking-Change Lens | 1.0.0 | 100% offline OpenAPI 3.x and Swagger 2.0 inspector: status bar endpoint stats,… |
+| 2026-12-19 13:06:46 | [halodong.markflowy-vscode](https://marketplace.visualstudio.com/items?itemName=halodong.markflowy-vscode) | MarkFlowy | 0.0.6 | Preview and edit Markdown in one view in VS Code or open files in MarkFlowy for… |
+| 2026-12-19 13:19:56 | [soldevtools.sql-migration-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.sql-migration-guard) | SQL Migration Lock-Risk Guard | 1.0.0 | 100% offline SQL migration lock-risk & zero-downtime auditor for PostgreSQL, My… |
+| 2026-12-19 13:20:34 | [iamlucrojas.task-comments-navigator](https://marketplace.visualstudio.com/items?itemName=iamlucrojas.task-comments-navigator) | Task Comments Navigator | 1.0.1 | Find TODO, FIX, FIXME and other task comments across your workspace. |
+| 2026-12-19 13:30:53 | [tarun-p-10.code-memory](https://marketplace.visualstudio.com/items?itemName=tarun-p-10.code-memory) | Code Memory | 0.1.0 | Browse Codex, OpenCode, and Cursor prompts for the current workspace folder. |
+| 2026-12-19 13:36:03 | [soldevtools.dockerfile-security-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.dockerfile-security-guard) | Dockerfile & Compose Security Guard | 1.0.0 | 100% offline Dockerfile & Docker Compose security, image-bloat, and size audito… |
+| 2026-12-19 13:46:16 | [soldevtools.gha-security-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.gha-security-guard) | GitHub Actions Security & CI-Cost Guard | 1.0.0 | 100% offline GitHub Actions workflow security & CI-cost auditor. Inline diagnos… |
+| 2026-12-19 13:50:15 | [larry369.skills-pocket](https://marketplace.visualstudio.com/items?itemName=larry369.skills-pocket) | Skills Pocket | 0.1.0 | Manage, link, and sync Agent SKILL.md libraries across projects and AI tools |
+| 2026-12-19 13:57:47 | [tnejmandev.ctrl-hold-hover](https://marketplace.visualstudio.com/items?itemName=tnejmandev.ctrl-hold-hover) | Ctrl Hold Hover | 0.0.2 | Holding Ctrl alone in an editor shows the same hover as Show Hover (Ctrl+I) and… |
+| 2026-12-19 14:05:15 | [arrow-team.arrow-vscode](https://marketplace.visualstudio.com/items?itemName=arrow-team.arrow-vscode) | ARROW: Java Unit Test bằng LLM | 0.4.0 | Sinh unit test Java bằng LLM, xác minh trên build thật (Maven/Gradle), tự sửa v… |
+| 2026-12-19 14:06:20 | [WebSurgeon.websurgeon-ide](https://marketplace.visualstudio.com/items?itemName=WebSurgeon.websurgeon-ide) | WebSurgeon — AI Search (GEO), SEO & Sec… | 1.0.0 | Audit any website for AI Search (GEO), Technical SEO, and Security Headers insi… |
 
 ## Data source
 
