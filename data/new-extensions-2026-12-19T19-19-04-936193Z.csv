@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T18:41:15.117Z,RohitShirke.markdown-to-any-vscode,RohitShirke,MarkdownPublish,0.1.0,"Export Markdown files to PDF, Word (DOCX), plain text (TXT), and PowerPoint (PPTX) from VS Code."
+2026-12-19T18:56:28.947Z,Jishith-dev.zen-lang,Jishith-dev,Zen Programming Language,0.0.1,"Syntax highlighting, snippets and language server support for the Zen programming language"
+2026-12-19T18:58:46.993Z,Bosque.esocial-explorer,Bosque,eSocial Explorer · Bosque,0.5.0,"Explore o XML do eSocial com a Foxy, confira pagamentos e demonstrativos, consulte campos e exporte o resumo para Excel ou PDF."
+2026-12-19T19:08:28.923Z,yuri-schimke.compose-preview-simulator,yuri-schimke,Compose Preview Simulator,1.53.0,"Run Compose Preview Simulator phone and Wear devices from VS Code, backed by the compose-preview CLI."
+2026-12-19T19:08:30.82Z,yuri-schimke.compose-ui-builder,yuri-schimke,Compose UI Builder,1.53.0,Design Compose screens and Wear widgets visually: a .uid editor with Design Layers and a live Design Preview.

@@ -12,24 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 18:22 UTC
+## Latest list — 2026-12-19 19:19 UTC
 
-New extensions published between 2026-12-19 16:22 UTC and 2026-12-19 18:22 UTC.
+New extensions published between 2026-12-19 17:19 UTC and 2026-12-19 19:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T18-22-29-533328Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T19-19-04-936193Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 17:16:23 | [nemi.quiz-xml-preview](https://marketplace.visualstudio.com/items?itemName=nemi.quiz-xml-preview) | Quiz XML Preview | 0.1.0 | Shows a formatted live preview of quiz XML files next to the editor. |
-| 2026-12-19 17:17:02 | [YuvalDunye.gitlands](https://marketplace.visualstudio.com/items?itemName=YuvalDunye.gitlands) | Gitlands | 0.3.3 | See your repository as a cozy, zoomable world map, right next to your code. |
-| 2026-12-19 17:20:04 | [tiffin-ai.tiffinai](https://marketplace.visualstudio.com/items?itemName=tiffin-ai.tiffinai) | Tiffin AI | 0.2.0 | Your project's rules in the editor: checks on the lines you add, the context ag… |
-| 2026-12-19 17:20:40 | [woruo03.rstrans](https://marketplace.visualstudio.com/items?itemName=woruo03.rstrans) | RsTrans | 0.1.2 | High-performance code translation powered by a Rust daemon (hover translation,… |
-| 2026-12-19 17:33:26 | [techrishii.akkulang](https://marketplace.visualstudio.com/items?itemName=techrishii.akkulang) | AkkuLang | 1.0.0 | Official syntax highlighting support for the AkkuLang programming language. |
-| 2026-12-19 17:36:53 | [sanjai4334.workspace-control-plus](https://marketplace.visualstudio.com/items?itemName=sanjai4334.workspace-control-plus) | Workspace Control Plus | 1.0.0 | Toggle workspace folders on and off from the Explorer in multi-root VS Code wor… |
-| 2026-12-19 17:47:24 | [soybeanmilkaa.soybean-include-tree](https://marketplace.visualstudio.com/items?itemName=soybeanmilkaa.soybean-include-tree) | Soybean C++ 依赖树 | 0.1.0 | 查看 C/C++ 文件的 include 依赖，支持缩放、折叠、隐藏系统头和跳转源码。 |
-| 2026-12-19 17:53:27 | [anubrata-ghosh-dev.launchpilot](https://marketplace.visualstudio.com/items?itemName=anubrata-ghosh-dev.launchpilot) | LaunchPilot | 0.1.0 | Detects project services, starts them in order, waits for readiness, and opens… |
-| 2026-12-19 18:08:25 | [lesj0610.antigravity-korean-helper](https://marketplace.visualstudio.com/items?itemName=lesj0610.antigravity-korean-helper) | Antigravity Korean Helper | 0.1.0 | Unofficial Korean settings UI, quick menu, and command palette companion for Go… |
-| 2026-12-19 18:14:12 | [kortescode.claude-code-status-alerts](https://marketplace.visualstudio.com/items?itemName=kortescode.claude-code-status-alerts) | Status & Alerts for Claude Code | 0.2.0 | See what Claude Code is doing from the taskbar: a status dot in the VS Code win… |
+| 2026-12-19 18:41:15 | [RohitShirke.markdown-to-any-vscode](https://marketplace.visualstudio.com/items?itemName=RohitShirke.markdown-to-any-vscode) | MarkdownPublish | 0.1.0 | Export Markdown files to PDF, Word (DOCX), plain text (TXT), and PowerPoint (PP… |
+| 2026-12-19 18:56:28 | [Jishith-dev.zen-lang](https://marketplace.visualstudio.com/items?itemName=Jishith-dev.zen-lang) | Zen Programming Language | 0.0.1 | Syntax highlighting, snippets and language server support for the Zen programmi… |
+| 2026-12-19 18:58:46 | [Bosque.esocial-explorer](https://marketplace.visualstudio.com/items?itemName=Bosque.esocial-explorer) | eSocial Explorer · Bosque | 0.5.0 | Explore o XML do eSocial com a Foxy, confira pagamentos e demonstrativos, consu… |
+| 2026-12-19 19:08:28 | [yuri-schimke.compose-preview-simulator](https://marketplace.visualstudio.com/items?itemName=yuri-schimke.compose-preview-simulator) | Compose Preview Simulator | 1.53.0 | Run Compose Preview Simulator phone and Wear devices from VS Code, backed by th… |
+| 2026-12-19 19:08:30 | [yuri-schimke.compose-ui-builder](https://marketplace.visualstudio.com/items?itemName=yuri-schimke.compose-ui-builder) | Compose UI Builder | 1.53.0 | Design Compose screens and Wear widgets visually: a .uid editor with Design Lay… |
 
 ## Data source
 
