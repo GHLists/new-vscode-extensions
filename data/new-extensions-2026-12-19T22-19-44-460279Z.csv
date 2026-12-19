@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T21:42:08.917Z,TripKode.kottg-language,TripKode,Kottg Language Support,1.1.0,"Syntax highlighting, snippets, and real-time LSP diagnostics for the Kottg programming language"
+2026-12-19T21:43:18.51Z,swayamprabhu2005.portwatch-vscode,swayamprabhu2005,PortWatch,1.0.0,"Workspace-aware local port monitor & manager in the VS Code bottom panel. Eliminates EADDRINUSE conflicts, maps ports to entry files, correlates .env/Docker DBs, and kills processes in one click."
+2026-12-19T21:43:21.09Z,Mehdievaltimes.texwell,Mehdievaltimes,Inkwell,1.4.0,"Write LaTeX with a live PDF beside it, and co-write in real time from your own computer."
+2026-12-19T21:43:42.61Z,ravi115ranjan.material-ember-night,ravi115ranjan,Material Ember Night,1.1.0,"Material dark theme with coloured title and status bars in six accents (Coral, Teal, Blue, Green, Purple, Amber), plus Material file icons."
+2026-12-19T21:57:09.003Z,desheelabs.desheelabs-code-screenshot-pro,desheelabs,DesheeLabs Code Screenshot Pro,0.1.0,"Create customizable high-resolution PNG images of source code from VS Code with syntax colors, backgrounds and live preview."

@@ -12,20 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 21:19 UTC
+## Latest list — 2026-12-19 22:19 UTC
 
-New extensions published between 2026-12-19 19:19 UTC and 2026-12-19 21:19 UTC.
+New extensions published between 2026-12-19 20:19 UTC and 2026-12-19 22:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T21-19-55-513951Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T22-19-44-460279Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 20:27:53 | [lattice.lattice-git](https://marketplace.visualstudio.com/items?itemName=lattice.lattice-git) | Lattice Git | 0.22.1 | Commit graph, staging, diffs, branches, blame and history in one tool window. |
-| 2026-12-19 20:27:56 | [lattice.lattice-db](https://marketplace.visualstudio.com/items?itemName=lattice.lattice-db) | Lattice Database | 0.22.1 | PostgreSQL and Redis in one tool window: catalog, SQL console, inline editing a… |
-| 2026-12-19 20:28:05 | [Florian-Noever.al-package-manager](https://marketplace.visualstudio.com/items?itemName=Florian-Noever.al-package-manager) | AL Package Manager | 1.0.1 | Browse, download and install Business Central apps from NuGet feeds |
-| 2026-12-19 20:53:50 | [deephash.deephash-agent-phone](https://marketplace.visualstudio.com/items?itemName=deephash.deephash-agent-phone) | DeepHash | 0.3.1 | Send iPhone alerts and reply to AI agents in VS Code. Use MCP for business look… |
-| 2026-12-19 21:01:09 | [wispnet.melas](https://marketplace.visualstudio.com/items?itemName=wispnet.melas) | Melas | 0.1.0 | An ultra-minimalist, stress-free, distraction-free dark theme for developers wh… |
-| 2026-12-19 21:05:57 | [osmantus.osmantus](https://marketplace.visualstudio.com/items?itemName=osmantus.osmantus) | OsmanTuş | 2.1.0 | Türkçe komutlarla C++ tarzında programlama. .osmantuş dosyaları için yerleşik y… |
+| 2026-12-19 21:42:08 | [TripKode.kottg-language](https://marketplace.visualstudio.com/items?itemName=TripKode.kottg-language) | Kottg Language Support | 1.1.0 | Syntax highlighting, snippets, and real-time LSP diagnostics for the Kottg prog… |
+| 2026-12-19 21:43:18 | [swayamprabhu2005.portwatch-vscode](https://marketplace.visualstudio.com/items?itemName=swayamprabhu2005.portwatch-vscode) | PortWatch | 1.0.0 | Workspace-aware local port monitor & manager in the VS Code bottom panel. Elimi… |
+| 2026-12-19 21:43:21 | [Mehdievaltimes.texwell](https://marketplace.visualstudio.com/items?itemName=Mehdievaltimes.texwell) | Inkwell | 1.4.0 | Write LaTeX with a live PDF beside it, and co-write in real time from your own… |
+| 2026-12-19 21:43:42 | [ravi115ranjan.material-ember-night](https://marketplace.visualstudio.com/items?itemName=ravi115ranjan.material-ember-night) | Material Ember Night | 1.1.0 | Material dark theme with coloured title and status bars in six accents (Coral,… |
+| 2026-12-19 21:57:09 | [desheelabs.desheelabs-code-screenshot-pro](https://marketplace.visualstudio.com/items?itemName=desheelabs.desheelabs-code-screenshot-pro) | DesheeLabs Code Screenshot Pro | 0.1.0 | Create customizable high-resolution PNG images of source code from VS Code with… |
 
 ## Data source
 
