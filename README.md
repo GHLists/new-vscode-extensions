@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 00:22 UTC
+## Latest list — 2026-12-19 01:20 UTC
 
-New extensions published between 2026-12-18 22:22 UTC and 2026-12-19 00:22 UTC.
+New extensions published between 2026-12-18 23:20 UTC and 2026-12-19 01:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T00-22-26-944473Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T01-20-07-735823Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-18 23:17:04 | [KrtzCode.z-stack-code](https://marketplace.visualstudio.com/items?itemName=KrtzCode.z-stack-code) | Z-Stack Code | 0.1.0 | Z-stacked background code highlighting with color-wheel depth contrast, MARK se… |
-| 2026-12-18 23:33:31 | [I-Synergy.aspireworkspace](https://marketplace.visualstudio.com/items?itemName=I-Synergy.aspireworkspace) | Aspire Workspace | 2026.11218.12333 | See and control your Aspire Workspace gateway: gateway status, live services be… |
-| 2026-12-18 23:39:55 | [Unode.unodeai](https://marketplace.visualstudio.com/items?itemName=Unode.unodeai) | UnodeAi — Accountable AI Teams | 1.0.0 | See what changed, which checks ran, and what the reviewer flagged. Put one AI m… |
-| 2026-12-18 23:52:08 | [Jkn.agent-activity-monitor](https://marketplace.visualstudio.com/items?itemName=Jkn.agent-activity-monitor) | Agent Activity Monitor | 0.3.3 | See what Claude Code and Codex are running right now: commands, background jobs… |
-| 2026-12-19 00:16:54 | [Muddyblack.netlab-ui](https://marketplace.visualstudio.com/items?itemName=Muddyblack.netlab-ui) | netlab-ui | 0.0.5 | Open the netlab topology editor and manage network labs inside VS Code. |
+| 2026-12-19 00:42:22 | [vibeskoding.familiar](https://marketplace.visualstudio.com/items?itemName=vibeskoding.familiar) | Familiar | 0.1.0 | Summon AI agents that never leave: close the chat tab, the session keeps workin… |
+| 2026-12-19 00:51:37 | [formatcolorizer.color-picker-x](https://marketplace.visualstudio.com/items?itemName=formatcolorizer.color-picker-x) | Color Picker X | 1.0.0 | An advanced color picker for VS Code: 32,000+ named colors, 40 formats, favorit… |
+| 2026-12-19 00:54:08 | [ApexQualityTech.robot-server-play](https://marketplace.visualstudio.com/items?itemName=ApexQualityTech.robot-server-play) | Robot Server Play | 0.3.0 | Independent language server and test automation tools for Robot Framework, main… |
 
 ## Data source
 
