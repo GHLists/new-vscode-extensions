@@ -12,24 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 14:19 UTC
+## Latest list — 2026-12-19 15:21 UTC
 
-New extensions published between 2026-12-19 12:19 UTC and 2026-12-19 14:19 UTC.
+New extensions published between 2026-12-19 13:21 UTC and 2026-12-19 15:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T14-19-30-763349Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T15-21-47-866331Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 13:06:46 | [halodong.markflowy-vscode](https://marketplace.visualstudio.com/items?itemName=halodong.markflowy-vscode) | MarkFlowy | 0.0.6 | Preview and edit Markdown in one view in VS Code or open files in MarkFlowy for… |
-| 2026-12-19 13:19:56 | [soldevtools.sql-migration-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.sql-migration-guard) | SQL Migration Lock-Risk Guard | 1.0.0 | 100% offline SQL migration lock-risk & zero-downtime auditor for PostgreSQL, My… |
-| 2026-12-19 13:20:34 | [iamlucrojas.task-comments-navigator](https://marketplace.visualstudio.com/items?itemName=iamlucrojas.task-comments-navigator) | Task Comments Navigator | 1.0.1 | Find TODO, FIX, FIXME and other task comments across your workspace. |
-| 2026-12-19 13:30:53 | [tarun-p-10.code-memory](https://marketplace.visualstudio.com/items?itemName=tarun-p-10.code-memory) | Code Memory | 0.1.0 | Browse Codex, OpenCode, and Cursor prompts for the current workspace folder. |
-| 2026-12-19 13:36:03 | [soldevtools.dockerfile-security-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.dockerfile-security-guard) | Dockerfile & Compose Security Guard | 1.0.0 | 100% offline Dockerfile & Docker Compose security, image-bloat, and size audito… |
-| 2026-12-19 13:46:16 | [soldevtools.gha-security-guard](https://marketplace.visualstudio.com/items?itemName=soldevtools.gha-security-guard) | GitHub Actions Security & CI-Cost Guard | 1.0.0 | 100% offline GitHub Actions workflow security & CI-cost auditor. Inline diagnos… |
-| 2026-12-19 13:50:15 | [larry369.skills-pocket](https://marketplace.visualstudio.com/items?itemName=larry369.skills-pocket) | Skills Pocket | 0.1.0 | Manage, link, and sync Agent SKILL.md libraries across projects and AI tools |
-| 2026-12-19 13:57:47 | [tnejmandev.ctrl-hold-hover](https://marketplace.visualstudio.com/items?itemName=tnejmandev.ctrl-hold-hover) | Ctrl Hold Hover | 0.0.2 | Holding Ctrl alone in an editor shows the same hover as Show Hover (Ctrl+I) and… |
-| 2026-12-19 14:05:15 | [arrow-team.arrow-vscode](https://marketplace.visualstudio.com/items?itemName=arrow-team.arrow-vscode) | ARROW: Java Unit Test bằng LLM | 0.4.0 | Sinh unit test Java bằng LLM, xác minh trên build thật (Maven/Gradle), tự sửa v… |
-| 2026-12-19 14:06:20 | [WebSurgeon.websurgeon-ide](https://marketplace.visualstudio.com/items?itemName=WebSurgeon.websurgeon-ide) | WebSurgeon — AI Search (GEO), SEO & Sec… | 1.0.0 | Audit any website for AI Search (GEO), Technical SEO, and Security Headers insi… |
+| 2026-12-19 14:11:06 | [Rybeardawg.format](https://marketplace.visualstudio.com/items?itemName=Rybeardawg.format) | FormatFinch | 1.0.2 | Format files, folders and Git changes across languages. Preview diffs, choose f… |
+| 2026-12-19 14:29:03 | [zlzxxy.codex-split-chat](https://marketplace.visualstudio.com/items?itemName=zlzxxy.codex-split-chat) | Codex Split Chat | 0.3.6 | 在 VS Code 右侧栏打开最多四个独立的 Codex 会话，支持横排、竖排和 2×2 布局。 |
+| 2026-12-19 14:33:10 | [pro100dev.twk-vscode](https://marketplace.visualstudio.com/items?itemName=pro100dev.twk-vscode) | twk | 0.2.0 | Run and debug twk terminal apps in a terminal of the extension's own, with swit… |
+| 2026-12-19 14:40:06 | [SumitPurandare.ai-security-gate](https://marketplace.visualstudio.com/items?itemName=SumitPurandare.ai-security-gate) | AI Security Gate | 0.1.1 | Local-first security diagnostics for AI-agent projects, powered by the AISG Pyt… |
+| 2026-12-19 14:43:26 | [lgm42.markban](https://marketplace.visualstudio.com/items?itemName=lgm42.markban) | Markban | 1.3.0 | Extra simple Kanban in Markdown. Fork of andres-castro-engr/personal-kanban. |
+| 2026-12-19 14:45:47 | [yasstake.dot-git-explorer](https://marketplace.visualstudio.com/items?itemName=yasstake.dot-git-explorer) | Dot Git Explorer | 0.0.1 | Browse the contents of the .git directory in an Explorer-like tree view. |
+| 2026-12-19 15:08:29 | [flakylines.codecrawler](https://marketplace.visualstudio.com/items?itemName=flakylines.codecrawler) | CodeCrawler | 0.1.0 | Top-down codebase explorer with semantic zoom (L0-L4), architecture layer maps,… |
 
 ## Data source
 

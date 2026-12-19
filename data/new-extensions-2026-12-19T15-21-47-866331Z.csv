@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T14:11:06.823Z,Rybeardawg.format,Rybeardawg,FormatFinch,1.0.2,"Format files, folders and Git changes across languages. Preview diffs, choose files and undo a batch in one command."
+2026-12-19T14:29:03.86Z,zlzxxy.codex-split-chat,zlzxxy,Codex Split Chat,0.3.6,在 VS Code 右侧栏打开最多四个独立的 Codex 会话，支持横排、竖排和 2×2 布局。
+2026-12-19T14:33:10.58Z,pro100dev.twk-vscode,pro100dev,twk,0.2.0,"Run and debug twk terminal apps in a terminal of the extension's own, with switches for what the terminal can do."
+2026-12-19T14:40:06.773Z,SumitPurandare.ai-security-gate,SumitPurandare,AI Security Gate,0.1.1,"Local-first security diagnostics for AI-agent projects, powered by the AISG Python scanner."
+2026-12-19T14:43:26.747Z,lgm42.markban,lgm42,Markban,1.3.0,Extra simple Kanban in Markdown. Fork of andres-castro-engr/personal-kanban.
+2026-12-19T14:45:47.45Z,yasstake.dot-git-explorer,yasstake,Dot Git Explorer,0.0.1,Browse the contents of the .git directory in an Explorer-like tree view.
+2026-12-19T15:08:29.16Z,flakylines.codecrawler,flakylines,CodeCrawler,0.1.0,"Top-down codebase explorer with semantic zoom (L0-L4), architecture layer maps, adaptive explanations, syntactic sugar lab, and BYOK (OpenAI/Gemini/Claude/Ollama) + VS Code LM support."
