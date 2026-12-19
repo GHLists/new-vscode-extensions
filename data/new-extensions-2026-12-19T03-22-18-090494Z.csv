@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T02:18:55.057Z,hydrofluoric07.kaggle-connector,hydrofluoric07,Kaggle Connector,1.0.0,"Connect VS Code to Kaggle Jupyter sessions. Upload projects, edit remote files, run notebooks, monitor GPU usage, and integrate AI assistants through MCP."
+2026-12-19T02:23:35.903Z,marketbrief247-pixel.openapi-watch,marketbrief247-pixel,OpenAPI Watch — Breaking-Change Diff & SaaS API Monitor,0.1.0,"Compare OpenAPI / Swagger specs against Git HEAD or another file to catch silent breaking changes, plus browse daily breaking-change alerts across 22 major SaaS APIs."
+2026-12-19T02:41:32.44Z,izzyjs.vscode-edge-volar,izzyjs,Edge (Volar),0.1.0,"Edge templates with TypeScript: types, completion, hover, go-to and diagnostics, extensible by plug-ins."
+2026-12-19T02:54:14.243Z,MasterEnterprise.local-ai-zero-vscode-studio,MasterEnterprise,MASTER ENTERPRISE® Local Ai Zero,2.1.0,Run local or external AI in VS Code. This Standalone release does not connect to Bridge Monitor.
+2026-12-19T03:07:20.873Z,nmdavi.rattle-validator,nmdavi,Rattle Validator,0.1.0,Validates Rattle (.rt) files in VS Code using the Rattle CLI. Unofficial extension.
+2026-12-19T03:14:02.157Z,phppoint.phppoint-icon-theme,phppoint,PHPPOINT Extension Icon Theme,2.0.2,"A modern, colorful VS Code icon theme with custom icons for file extensions, programming languages, frameworks, and web development tools."
+2026-12-19T03:18:03.773Z,ali50m.jost,ali50m,Jost — JavaScript Host,1.1.1,在 VS Code 中加载、热更新并运行个人和项目 JavaScript 脚本
