@@ -12,26 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 06:20 UTC
+## Latest list — 2026-12-19 07:21 UTC
 
-New extensions published between 2026-12-19 04:20 UTC and 2026-12-19 06:20 UTC.
+New extensions published between 2026-12-19 05:21 UTC and 2026-12-19 07:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T06-20-13-76326Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T07-21-33-250737Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 05:28:08 | [PixelPilotAILabs.pixelpilot-cs2](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-cs2) | PixelPilot for CS2: AI agent for Counte… | 0.2.1 | AI agent for C# plugins of Counter-Strike 2 servers with CounterStrikeSharp. Pi… |
-| 2026-12-19 05:29:09 | [PixelPilotAILabs.pixelpilot-emu](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-emu) | PixelPilot Emulators: AI for rAthena, A… | 0.2.1 | AI agent for your own rAthena, Hercules, AzerothCore, TrinityCore or L2J server… |
-| 2026-12-19 05:29:53 | [PixelPilotAILabs.pixelpilot-gmod](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-gmod) | PixelPilot for Garry's Mod: AI agent fo… | 0.2.1 | AI agent for GLua addons, gamemodes and DarkRP modules for your server. PixelPi… |
-| 2026-12-19 05:30:18 | [PixelPilotAILabs.pixelpilot-godot](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-godot) | PixelPilot for Godot: AI for GDScript a… | 0.2.1 | AI agent for GDScript 4, .tscn scenes and .tres resources, with the API of your… |
-| 2026-12-19 05:31:26 | [PixelPilotAILabs.pixelpilot-minecraft](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-minecraft) | PixelPilot for Minecraft: AI for plugin… | 0.2.1 | AI agent for Paper/Spigot plugins, Fabric/NeoForge mods, datapacks and Bedrock… |
-| 2026-12-19 05:31:54 | [PixelPilotAILabs.pixelpilot-ot](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-ot) | PixelPilot OT: AI agent for Canary, TFS… | 0.2.1 | AI agent for Open Tibia servers: Canary, TFS and OTClient. PixelPilot is Indepe… |
-| 2026-12-19 05:32:24 | [PixelPilotAILabs.pixelpilot-redm](https://marketplace.visualstudio.com/items?itemName=PixelPilotAILabs.pixelpilot-redm) | PixelPilot for RedM: AI agent for RDR3… | 0.2.1 | AI agent for RedM scripts: RDR3 natives, VORP, RSG and REDEM:RP, with fxmanifes… |
-| 2026-12-19 05:38:34 | [auto-org.aorg](https://marketplace.visualstudio.com/items?itemName=auto-org.aorg) | Autonomous Organization Language (.aorg) | 1.2.0 | Visual topology graph, formal counterexample debugger, live diagnostics, CodeLe… |
-| 2026-12-19 05:48:44 | [UsageLimitAlertforClaude.claude-limit-alert](https://marketplace.visualstudio.com/items?itemName=UsageLimitAlertforClaude.claude-limit-alert) | Usage Limit Alert for Claude | 1.1.0 | Daily budget, progress bars and alerts for your Claude weekly limit. Unofficial. |
-| 2026-12-19 05:55:34 | [ywl-tool.codex-desktop-drop](https://marketplace.visualstudio.com/items?itemName=ywl-tool.codex-desktop-drop) | Codex Desktop Drop | 1.0.3 | 从 Windows 桌面拖入文件到 Codex 对话。Drag files from Windows Explorer into Codex with a f… |
-| 2026-12-19 05:57:21 | [tangshi.tang-theme-pro](https://marketplace.visualstudio.com/items?itemName=tangshi.tang-theme-pro) | Tang Theme Pro | 1.0.0 | tang theme pro theme for VS Code |
-| 2026-12-19 06:16:16 | [emirdesing.lean-issues-for-jira](https://marketplace.visualstudio.com/items?itemName=emirdesing.lean-issues-for-jira) | Lean Issues for Jira | 0.1.0 | Fast, Jira-only sidebar: your issues, details, status changes, comments and bra… |
+| 2026-12-19 06:25:16 | [Deviation.openvoice](https://marketplace.visualstudio.com/items?itemName=Deviation.openvoice) | OpenVoice — Local Voice to Terminal & A… | 0.2.1 | Speak your prompt instead of typing it. OpenVoice types straight into OpenCode,… |
+| 2026-12-19 06:32:46 | [TraceMason.tracemason-one](https://marketplace.visualstudio.com/items?itemName=TraceMason.tracemason-one) | TraceMasonOne | 0.0.2 | Manage Codex, Claude Code, Antigravity, and Gemini CLI routes, cross-project se… |
+| 2026-12-19 06:39:49 | [karwisoft.devflow-activity-tracker](https://marketplace.visualstudio.com/items?itemName=karwisoft.devflow-activity-tracker) | DevFlow Activity Tracker | 0.5.0 | DevFlow work timer and privacy-first activity tracking for VS Code, Cursor, Kir… |
+| 2026-12-19 06:52:35 | [songxiao.seed-vision-toolkit-vscode-copilot](https://marketplace.visualstudio.com/items?itemName=songxiao.seed-vision-toolkit-vscode-copilot) | Seed Image Understanding and Generation | 0.3.3 | Seedream 5.5 / Seed 2.2 Turbo image generation and understanding via an auto-re… |
+| 2026-12-19 07:10:55 | [BullModel.bullmodel-gateway](https://marketplace.visualstudio.com/items?itemName=BullModel.bullmodel-gateway) | BullModel API Hub & Pricing | 1.1.1 | Unified LLM gateway companion for VS Code, Cursor & Windsurf: 1-click setup for… |
 
 ## Data source
 

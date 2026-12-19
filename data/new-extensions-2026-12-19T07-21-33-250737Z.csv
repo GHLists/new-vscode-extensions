@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T06:25:16.823Z,Deviation.openvoice,Deviation,OpenVoice — Local Voice to Terminal & AI Chat,0.2.1,"Speak your prompt instead of typing it. OpenVoice types straight into OpenCode, Claude Code, Aider, Cursor, or any editor — 100% local, offline, no API keys, no subscription."
+2026-12-19T06:32:46.613Z,TraceMason.tracemason-one,TraceMason,TraceMasonOne,0.0.2,"Manage Codex, Claude Code, Antigravity, and Gemini CLI routes, cross-project sessions, unified skills, 7-kind E2EE backups, and MCP handoffs natively inside VS Code."
+2026-12-19T06:39:49.31Z,karwisoft.devflow-activity-tracker,karwisoft,DevFlow Activity Tracker,0.5.0,"DevFlow work timer and privacy-first activity tracking for VS Code, Cursor, Kiro and Antigravity."
+2026-12-19T06:52:35.723Z,songxiao.seed-vision-toolkit-vscode-copilot,songxiao,Seed Image Understanding and Generation,0.3.3,Seedream 5.5 / Seed 2.2 Turbo image generation and understanding via an auto-registered MCP server for GitHub Copilot.
+2026-12-19T07:10:55.72Z,BullModel.bullmodel-gateway,BullModel,BullModel API Hub & Pricing,1.1.1,"Unified LLM gateway companion for VS Code, Cursor & Windsurf: 1-click setup for Cline, Roo Code, Claude Code & Codex CLI, live 220+ model rates, and $1 token budget simulator."
