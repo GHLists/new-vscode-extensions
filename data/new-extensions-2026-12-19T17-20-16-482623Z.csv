@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T16:15:36.167Z,icvuln.quotarail,icvuln,QuotaRail,0.1.8,在状态栏查看 EasyCLIProxyAPI 订阅剩余额度 | Local ECPA and CLIProxyAPI quota in the VS Code status bar
+2026-12-19T16:29:21.633Z,mategent.mategent,mategent,Mategent,0.1.0,"Build your workspace's plugins, autopilots and skills as AI-native projects: pull, push, tasks, check, test and preview."
+2026-12-19T16:33:58.573Z,docv.docv-markdown-review,docv,DocV – Markdown 変更履歴,1.0.0,Git の履歴と編集中の Markdown を比較。Mermaid・PlantUML の図を見ながら、文章へのコメントや要求ごとの実装・テストの変更を確認できます。
+2026-12-19T16:37:57.027Z,YasirArafat.free-pi,YasirArafat,Free Pi AI Chat (Unofficial),0.5.3,"Free Pi AI chat in VS Code: the free AI coding agent (free-pi-cli, freepi.ai) in a sidebar chat or terminal tab. Free models like DeepSeek, Qwen, Kimi and GLM, sessions, @file mentions, MCP servers and AI commit messages. Unofficial."
+2026-12-19T16:39:44.757Z,dopbase.dopbase,dopbase,Dopbase,0.1.0,"Run, debug and read code with your Dopbase secrets, without .env files."
+2026-12-19T16:42:47.123Z,remote-codex-lab.remote-codex,remote-codex-lab,Remote Codex · 常驻助手,0.1.10,本地 Windows、WSL 和 SSH 多窗口实时共享 Codex 会话，关窗后继续执行，支持追加指令、回答和审批。
+2026-12-19T16:52:57.04Z,AliMikaeili.account-switcher-for-codex,AliMikaeili,Account Switcher for Codex: Multiple Logins & Usage,0.2.0,"Switch between work, school and personal Codex logins in one click from the status bar, and see each account's 5-hour and weekly usage. Local only. Not affiliated with OpenAI."
+2026-12-19T17:09:14.88Z,AnterionDev.auto-language-runner,AnterionDev,Auto.Language.Runner,1.0.0,"All-language runner (C#, C++, C, Python, Java, JS, TS/TSX, Rust, Go) with program-only RAM/CPU/GPU monitor, ML memory-leak guard, encrypted Sense AI, and auto-rollback backups."
+2026-12-19T17:13:46.477Z,lowcode-np.conduit-agent,lowcode-np,Conduit Agent,3.4.0,"Free & open-source coding agent for any web AI (Gemini Enterprise, M365 Copilot, ChatGPT, Claude, Gemini, DeepSeek, Grok, Qwen and 25+ more). No API key."
