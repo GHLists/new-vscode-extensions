@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T04:20:39.52Z,gimnathperera.whodidthis,gimnathperera,"WhoDidThis — Git Blame, Simply",0.1.0,"Who changed it? When? Why? Lightweight current-line Git blame, hover details, diffs, file history and selection contributors. Local, private, zero config."
+2026-12-19T04:22:57.65Z,AliFurkanKalay.tex-eye,AliFurkanKalay,TeX Eye,0.8.0,"Overleaf-style visual editor for LaTeX in VS Code: math, headings, references, tables, figures, and live git diffs with per-change revert."
+2026-12-19T04:32:09.203Z,JebCode.jebcode-ai-code,JebCode,JebCode AI Code,0.0.2,"Desenvolva, analise, teste e melhore seus projetos com inteligência artificial."
+2026-12-19T04:35:53.94Z,minefinity.expanselang,minefinity,ExpanseLang,0.1.0,"Write ExpanseLang, catch errors in .exl files and game.toml, and preview menus and models as you edit."
+2026-12-19T04:38:04.683Z,rohit-chandra.openhub-voice,rohit-chandra,OpenHub Voice,0.1.0,Microphone and on-device speech-to-text for OpenHub's dictation. Installed only when you choose it in OpenHub.
+2026-12-19T04:43:54.943Z,sinowealth-semiconductor.sh8914-ide,sinowealth-semiconductor,SH8914 IDE,1.0.23,"Sets up the SH8914 SDK for SinoWealth SH87F8914 boards on Windows, Windows + WSL2 and Linux: Git, the SDK, the build tools, VS Code extensions and AI agents, in one page."
+2026-12-19T04:59:35.477Z,sbteruru.simd-lens,sbteruru,SIMD Lens,0.1.0,"Shows which loops the compiler vectorized, and which hot loops it did not, right in the editor."
+2026-12-19T05:03:29.037Z,lilout.terminal-branch,lilout,Terminal Branch,0.1.0,Show the git branch of the active terminal's directory in the status bar
+2026-12-19T05:06:48.03Z,nixpluvia.nix-formatter,nixpluvia,nix-formatter,0.3.1,"CSS 속성을 정렬하고 한 줄과 여러 줄을 전환합니다. 주석과 region을 만들고 일반 스타일, 인터랙션, 미디어 쿼리를 그룹별로 정리합니다."
+2026-12-19T05:07:08.303Z,ChetanyaSharma.pixelbound-platformer,ChetanyaSharma,Pixelbound Platformer,0.6.2,A ten-level hardcore pixel platformer and endless arcade run inside VS Code.
