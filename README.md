@@ -12,17 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 11:20 UTC
+## Latest list — 2026-12-19 12:21 UTC
 
-New extensions published between 2026-12-19 09:20 UTC and 2026-12-19 11:20 UTC.
+New extensions published between 2026-12-19 10:21 UTC and 2026-12-19 12:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-19T11-20-59-217857Z.csv)
+[Full CSV](data/new-extensions-2026-12-19T12-21-09-802715Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-19 10:19:25 | [syndicate-ai.syndicate](https://marketplace.visualstudio.com/items?itemName=syndicate-ai.syndicate) | Syndicate AI | 0.1.61 | Client di syndicate-core (spike Fase 0): avvia il sidecar e parla JSON-RPC su s… |
-| 2026-12-19 10:37:31 | [KaushalCoder.kc-document-stats](https://marketplace.visualstudio.com/items?itemName=KaushalCoder.kc-document-stats) | Document Stats | 0.0.1 | A VS Code extension built on a layered, feature-based scaffold. |
-| 2026-12-19 11:08:50 | [BrBr9331.github-math-lint](https://marketplace.visualstudio.com/items?itemName=BrBr9331.github-math-lint) | GitHub 公式边界检查 | 0.12.0 | 检查不会被 GitHub 渲染的 Markdown 公式：$ 边界、$$ 块空行、下划线强调、\lVert 范数、反斜杠命令等；支持一键修复与 GitHub… |
+| 2026-12-19 11:49:36 | [soldevtools.llm-cost-lens](https://marketplace.visualstudio.com/items?itemName=soldevtools.llm-cost-lens) | LLM Token & API Cost Lens | 1.0.0 | Live token count and estimated API cost (GPT-4o, Claude, DeepSeek, Gemini) in y… |
+| 2026-12-19 11:58:21 | [MuXue1230-owo.modernindustry-plc](https://marketplace.visualstudio.com/items?itemName=MuXue1230-owo.modernindustry-plc) | ModernIndustry PLC | 0.1.1 | Build, check and simulate ModernIndustry PLC programs for RISC and CISC control… |
 
 ## Data source
 
