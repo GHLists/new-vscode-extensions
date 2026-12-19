@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T10:19:25.177Z,syndicate-ai.syndicate,syndicate-ai,Syndicate AI,0.1.61,Client di syndicate-core (spike Fase 0): avvia il sidecar e parla JSON-RPC su stdio.
+2026-12-19T10:37:31.637Z,KaushalCoder.kc-document-stats,KaushalCoder,Document Stats,0.0.1,"A VS Code extension built on a layered, feature-based scaffold."
+2026-12-19T11:08:50.65Z,BrBr9331.github-math-lint,BrBr9331,GitHub 公式边界检查,0.12.0,检查不会被 GitHub 渲染的 Markdown 公式：$ 边界、$$ 块空行、下划线强调、\lVert 范数、反斜杠命令等；支持一键修复与 GitHub API 校验。
