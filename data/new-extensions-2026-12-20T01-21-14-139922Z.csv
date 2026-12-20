@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T00:24:25.463Z,KollinMurphy.confirm-debug-stop,KollinMurphy,Confirm Debug Stop,0.1.1,"Asks for confirmation before stopping, disconnecting, or restarting a debug session."
+2026-12-20T00:38:19.493Z,SysGraph.sysgraph-vscode,SysGraph,SysGraph — Architecture & System Graph,0.1.2,Local-first WebGL2 visual system & codebase graph companion with 3-way MCP agent integration and live architectural Git diffs.
+2026-12-20T00:41:40.26Z,jzqazken.clean-paste-python,jzqazken,Clean Paste for Python,0.1.1,"Fix indentation and remove junk when pasting code from books, PDFs and web pages into Python files."
+2026-12-20T00:53:40.517Z,jasperrosales.freeway,jasperrosales,Freeway: OmniRoute & FreeLLMAPI configurator for OpenCode,0.1.1,One button that gives OpenCode a pool of free AI models. Runs FreeLLMAPI and OmniRoute on Node (no Docker) and points OpenCode at them.
+2026-12-20T00:56:55.897Z,imzala.imzala-hukuk,imzala,"imzala.net — Türk İçtihat, Mevzuat ve Dilekçe Denetçisi (MCP)",1.0.0,"GÜNLÜK GÜNCELLENİR, HEP TAZE. 11,7M Türk yargı/kurul kararı, mevzuat, künye/alıntı doğrulama (karşı oy kontrolü), UETS süre & hesap motoru (26 MCP aracı)."
+2026-12-20T01:04:43.047Z,fabnotes.fabnotes,fabnotes,FabNotes,0.1.0,Your FabNotes notes in VS Code: see your Fabricademy weeks next to your website and keep them in step.
+2026-12-20T01:08:44.437Z,AntonyDalmiere.pane-link,AntonyDalmiere,Pane Link,0.4.1,"Automatically sync scrolling in rendered diffs, with optional linking for matching side-by-side previews."
+2026-12-20T01:10:41.247Z,nott-theme.nott-theme,nott-theme,NOTT Theme,1.0.0,"Dark and light color themes from NOTT: Nótt for the night, Dagr for the day."
