@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T17:24:47.69Z,ghkod.gh-ai,ghkod,GH Yapay Zeka,1.0.2,VS Code için Türkçe yapay zekâ kodlama asistanı.
+2026-12-20T17:25:06.337Z,MahamSultana.pitviper,MahamSultana,Pitviper for Rattle & AnTT,0.1.1,"Unofficial support for the Rattle language and the AnTT proof assistant: type symbols by name, see goals beside your proof, read contracts on hover, with highlighting, snippets and a language client."
+2026-12-20T17:35:33.353Z,ronaikovacs.csd-vscode,ronaikovacs,C# Diagram (CSD),1.0.0,UML class diagrams written as C#: edit .csd files as drag-and-drop diagrams.
+2026-12-20T17:44:01.09Z,Gavroman.text-to-cad-viewer,Gavroman,Text-to-CAD Viewer,1.3.0,"Open local STL, STEP, 3MF, GLB, XBF and DXF models in VS Code with the Text-to-CAD CLI."
+2026-12-20T17:52:51.59Z,NicoTrummer.dunderstory,NicoTrummer,Dunderstory — Python Code Explorer,0.2.0,"Explore Python structure, trace dependencies and calls, and find cognitive complexity hotspots with Griffe and Complexipy."
+2026-12-20T17:54:11.823Z,verticalbar.crosscheck,verticalbar,CrossCheck for NetSuite,0.1.0,Offline-first NetSuite SDF static analyzer with 9 NetSuite-measured checks and deploy impact graph.

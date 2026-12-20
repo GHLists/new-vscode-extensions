@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 17:20 UTC
+## Latest list — 2026-12-20 18:21 UTC
 
-New extensions published between 2026-12-20 15:20 UTC and 2026-12-20 17:20 UTC.
+New extensions published between 2026-12-20 16:21 UTC and 2026-12-20 18:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T17-20-59-092269Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T18-21-34-421557Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 16:23:12 | [wyxu95.intelli-version-control](https://marketplace.visualstudio.com/items?itemName=wyxu95.intelli-version-control) | Intelli Version Control | 0.3.3 | Browse Git history, compare changed files and filter by branch or tag in Source… |
-| 2026-12-20 16:39:33 | [Rustam33.ridea](https://marketplace.visualstudio.com/items?itemName=Rustam33.ridea) | RIdea | 0.7.3 | Browse Java packages, search classes and members, follow Spring bean injections… |
-| 2026-12-20 16:44:46 | [SolisCode.sunbeam](https://marketplace.visualstudio.com/items?itemName=SolisCode.sunbeam) | Sunbeam | 1.0.0 | Supervise multiple AI coding sessions in VS Code through the Agent Client Proto… |
-| 2026-12-20 16:46:45 | [wyxu95.paper-copilot](https://marketplace.visualstudio.com/items?itemName=wyxu95.paper-copilot) | Paper Copilot | 0.8.24 | Annotate your paper, revise with local Codex or Claude, and review live TeXpres… |
-| 2026-12-20 16:57:04 | [ronlievens.idea-double-shift](https://marketplace.visualstudio.com/items?itemName=ronlievens.idea-double-shift) | IDEA Double Shift | 1.0.0 | IDEA-style Double Shift search in a floating VS Code workbench overlay. |
-| 2026-12-20 16:59:19 | [ha-ni12.bidi-lens](https://marketplace.visualstudio.com/items?itemName=ha-ni12.bidi-lens) | Bidi Lens | 0.5.0 | Content-level bidi linter for HTML and CSS: unisolated emails, URLs and phone n… |
+| 2026-12-20 17:24:47 | [ghkod.gh-ai](https://marketplace.visualstudio.com/items?itemName=ghkod.gh-ai) | GH Yapay Zeka | 1.0.2 | VS Code için Türkçe yapay zekâ kodlama asistanı. |
+| 2026-12-20 17:25:06 | [MahamSultana.pitviper](https://marketplace.visualstudio.com/items?itemName=MahamSultana.pitviper) | Pitviper for Rattle & AnTT | 0.1.1 | Unofficial support for the Rattle language and the AnTT proof assistant: type s… |
+| 2026-12-20 17:35:33 | [ronaikovacs.csd-vscode](https://marketplace.visualstudio.com/items?itemName=ronaikovacs.csd-vscode) | C# Diagram (CSD) | 1.0.0 | UML class diagrams written as C#: edit .csd files as drag-and-drop diagrams. |
+| 2026-12-20 17:44:01 | [Gavroman.text-to-cad-viewer](https://marketplace.visualstudio.com/items?itemName=Gavroman.text-to-cad-viewer) | Text-to-CAD Viewer | 1.3.0 | Open local STL, STEP, 3MF, GLB, XBF and DXF models in VS Code with the Text-to-… |
+| 2026-12-20 17:52:51 | [NicoTrummer.dunderstory](https://marketplace.visualstudio.com/items?itemName=NicoTrummer.dunderstory) | Dunderstory — Python Code Explorer | 0.2.0 | Explore Python structure, trace dependencies and calls, and find cognitive comp… |
+| 2026-12-20 17:54:11 | [verticalbar.crosscheck](https://marketplace.visualstudio.com/items?itemName=verticalbar.crosscheck) | CrossCheck for NetSuite | 0.1.0 | Offline-first NetSuite SDF static analyzer with 9 NetSuite-measured checks and… |
 
 ## Data source
 
