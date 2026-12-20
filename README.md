@@ -12,24 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 07:20 UTC
+## Latest list — 2026-12-20 08:21 UTC
 
-New extensions published between 2026-12-20 05:20 UTC and 2026-12-20 07:20 UTC.
+New extensions published between 2026-12-20 06:21 UTC and 2026-12-20 08:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T07-20-10-37318Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T08-21-31-069944Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 06:23:01 | [kumarvinay.aura-glow-theme](https://marketplace.visualstudio.com/items?itemName=kumarvinay.aura-glow-theme) | Aura Glow | 1.0.0 | Aura Glow: a deep purple theme for full-stack web and Android development, in t… |
-| 2026-12-20 06:24:49 | [benpaddlejones.codespace-caffeine](https://marketplace.visualstudio.com/items?itemName=benpaddlejones.codespace-caffeine) | Codespace Caffeine | 0.9.0 | Keeps a GitHub Codespace awake while an AI coding agent (Claude Code, Copilot,… |
-| 2026-12-20 06:31:45 | [nbkdevs.aksara-jawa](https://marketplace.visualstudio.com/items?itemName=nbkdevs.aksara-jawa) | Aksara Jawa | 1.0.0 | Cek dan hitung karakter Aksara Jawa (Unicode U+A980–U+A9DF) di berkas atau pili… |
-| 2026-12-20 06:35:44 | [AhogeK.code-time-tracker-vscode](https://marketplace.visualstudio.com/items?itemName=AhogeK.code-time-tracker-vscode) | Code Time Tracker for VS Code | 0.15.8 | Automatically tracks your coding time and provides comprehensive analytics to h… |
-| 2026-12-20 06:36:09 | [kahvitarjous.kilohinta](https://marketplace.visualstudio.com/items?itemName=kahvitarjous.kilohinta) | Kilohinta — Price per Kilo Calculator | 1.0.0 | Compare coffee and grocery offers by price per kilo (€/kg) inside VS Code. Finn… |
-| 2026-12-20 06:36:46 | [TuanDuong.exception-fishing](https://marketplace.visualstudio.com/items?itemName=TuanDuong.exception-fishing) | Exception Fishing | 0.0.1 | A calm, mouse-only fishing game in the sidebar that looks like a log viewer. |
-| 2026-12-20 06:40:10 | [havelen.launchguard](https://marketplace.visualstudio.com/items?itemName=havelen.launchguard) | LaunchGuard | 1.0.0 | Pre-launch security checks for Supabase RLS migrations, client secrets, and bil… |
-| 2026-12-20 06:49:08 | [let-me.let-me-manage-mr](https://marketplace.visualstudio.com/items?itemName=let-me.let-me-manage-mr) | Let me Manage MR | 0.3.9 | Review GitLab merge requests and compare commits in VS Code |
-| 2026-12-20 07:02:05 | [pkaylabs.pipelinelens](https://marketplace.visualstudio.com/items?itemName=pkaylabs.pipelinelens) | PipelineLens | 0.1.0 | Edit GitHub Actions workflows as a graph. Preview YAML changes, spot dependency… |
-| 2026-12-20 07:12:18 | [DSLab.lecture-control-student](https://marketplace.visualstudio.com/items?itemName=DSLab.lecture-control-student) | Lecture Control Student | 0.0.1 | Lecture Control Tower 수강생 연결 및 조교 호출 확장 프로그램 |
+| 2026-12-20 07:11:00 | [YazdaanAliMirza.ez-labs](https://marketplace.visualstudio.com/items?itemName=YazdaanAliMirza.ez-labs) | EZ-LabTasks | 1.3.2 | EZ Labs by Yazdaan Ali Mirza: lab PDF to questions, run code in C, C++, Python,… |
+| 2026-12-20 07:12:57 | [Janvier.axelor-bridge](https://marketplace.visualstudio.com/items?itemName=Janvier.axelor-bridge) | Axelor Bridge | 0.1.1 | Modifier le code d'Axelor Studio dans VS Code (d'après GhostText for VS Code de… |
+| 2026-12-20 07:27:09 | [bracodev.bdev-git-auto-commit](https://marketplace.visualstudio.com/items?itemName=bracodev.bdev-git-auto-commit) | Git Auto Commit — Zero AI | 0.1.1 | Deterministic, zero-AI commit message generator for Visual Studio Code using ex… |
+| 2026-12-20 07:34:36 | [hornbill-foundry.json5-inline-sql](https://marketplace.visualstudio.com/items?itemName=hornbill-foundry.json5-inline-sql) | Spectra JSON5 Formatter | 0.1.10 | Format JSON5 documents and embedded Oracle SQL with SQL Developer. |
+| 2026-12-20 07:36:40 | [axom-lang.axom-lang](https://marketplace.visualstudio.com/items?itemName=axom-lang.axom-lang) | AXOM LANG | 1.3.0 | Full language support, IntelliSense, LSP diagnostics, syntax highlighting, snip… |
+| 2026-12-20 07:40:54 | [MXScriptsServices.mx-42-flake](https://marketplace.visualstudio.com/items?itemName=MXScriptsServices.mx-42-flake) | MX 42 Flake8 | 1.0.0 | Run Flake8 on Python files when saved, with inline highlighting and hover diagn… |
+| 2026-12-20 07:42:07 | [DSLab.lecture-control-tower](https://marketplace.visualstudio.com/items?itemName=DSLab.lecture-control-tower) | Lecture Control Tower | 0.0.1 | Lecture Control Tower 수강생 연결 및 조교 호출 확장 프로그램 |
+| 2026-12-20 07:50:15 | [Sam3360.secretshield-vsc](https://marketplace.visualstudio.com/items?itemName=Sam3360.secretshield-vsc) | SecretShield by Sam3360 | 0.1.0 | Local-first secret scanning for Visual Studio Code, powered by the SecretShield… |
+| 2026-12-20 08:07:29 | [Lamimwork.session-desk](https://marketplace.visualstudio.com/items?itemName=Lamimwork.session-desk) | Session Desk for Claude Code | 1.4.1 | A desk for your Claude Code sessions: real names, live status, unread replies,… |
+| 2026-12-20 08:12:00 | [jvav.jvav](https://marketplace.visualstudio.com/items?itemName=jvav.jvav) | Jvav | 0.1.14 | Write, build and debug Jvav programs with the Mamba compiler and language serve… |
 
 ## Data source
 
