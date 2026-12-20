@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T18:13:29.74Z,nipulsh.codemap-trace,nipulsh,Handler Map,0.1.0,"Interactive code architecture visualizer for React, Next.js, and TypeScript"
+2026-12-20T18:32:24.08Z,ChristianLarsen.ibmi-member-lock,ChristianLarsen,IBM i Member Lock,0.1.0,"Locks IBM i source members while they are edited with Code for IBM i, through a lock manager job on the IBM i."
+2026-12-20T18:35:23.47Z,JinfaOvKla.jinfa-ai-code,JinfaOvKla,JINFA AI CODE,1.6.0,"JINFA AI CODE — a Cline-style AI coding agent for VS Code: chat with every JINFA AI model, Plan/Act modes, persistent resumable tasks, checkpoints, task history, @mentions, MCP tools, Full control over real files and shell commands, or review every diff first."
+2026-12-20T18:51:13.3Z,tipandtale.bt21-pets,tipandtale,BT21 Pets - BTS Coding Pets,0.0.2,"All seven BT21 coding pets walk together in your VS Code sidebar: Koya, Cooky, RJ, Shooky, Mang, Chimmy and Tata. Sky follows your clock, plus a Korean quiz."
+2026-12-20T19:05:37.49Z,tcrypt.rhellative-lines,tcrypt,Rhellative Lines,0.1.0,Adds Zsh-style scope-relative line numbers next to the standard line number strip.
+2026-12-20T19:05:40.167Z,tcrypt.basic-zsh,tcrypt,basic ZSH,0.1.0,Zsh support with advanced features like comment toggling.
