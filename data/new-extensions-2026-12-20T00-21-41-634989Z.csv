@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-19T23:17:37.957Z,evoal.evoal-languages,evoal,EvoAl,0.9.53,Editor for the languages of EvoAl and commands that run EvoAl. Needs EvoAl 2027.4.0 or later.
+2026-12-19T23:19:50.463Z,justinkek.review-comments-kek,justinkek,Review Comments (Kek),0.0.1,"A pull request's review threads in VS Code's comment boxes on text files and diffs, and in a list in the bottom panel."
+2026-12-19T23:19:52.093Z,justinkek.better-git,justinkek,Better Git (Kek),0.0.1,"A Commits view of its own in the activity bar, grouped by day with each commit's avatars, checks and pull request, with a lane graph, search and author and date filters: click one to see its changes, drag to reorder them, and right-click to squash, edit a message, reset, revert, cherry-pick or branc"
+2026-12-19T23:19:54.137Z,justinkek.better-search-kek,justinkek,Better Search (Kek),0.0.1,Find All References and Find in Files with the results listed above a preview of the file.
+2026-12-19T23:19:56.023Z,justinkek.disk-cleanup,justinkek,Disk Space and Cleanup (Kek),0.0.1,"The space free on the disk in the status bar, what fills it, and commands that clear caches and prune VS Code's storage of folders that are gone."
+2026-12-19T23:19:57.663Z,justinkek.fold-levels,justinkek,Fold Levels (Kek),0.0.1,"Fold everything, then unfold one level at a time."
+2026-12-19T23:19:59.293Z,justinkek.html-preview-kek,justinkek,HTML Preview (Kek),0.0.1,"An HTML file opens as Microsoft's Live Preview instead of its code, and the preview's Show source button opens the code."
+2026-12-19T23:20:01.073Z,justinkek.layout-modes,justinkek,Layout Modes (Kek),0.0.1,"Editor, source control and side bar view modes, kept the same in every folder and worktree."
+2026-12-19T23:21:16.113Z,dwidevelopes.daya-language,dwidevelopes,Daya Language (.dya),2.5.0,"Daya (.dya) language support: syntax highlighting, straight indent guides, live syntax-error diagnostics (DYxxx codes), formatter, file icons, Windows association and one-click Run."
+2026-12-19T23:49:26.107Z,OPENBATT.solidcraft-opener,OPENBATT,Open in SolidCraft,0.3.0,"Open local .sc files in SolidCraft on Linux, macOS and Windows."
+2026-12-19T23:49:34.53Z,OPENBATT.bambu-opener,OPENBATT,Open in Bambu Studio,0.3.0,"Open local .3mf files in Bambu Studio on Linux, macOS and Windows."
+2026-12-19T23:53:56.497Z,distronode.bridgewatch,distronode,Bridgewatch,2.3.0,"Did your push deploy? The bridgewatch verdict for GitLab CI and GitHub Actions in the status bar, through the bridgewatch CLI you already use."
