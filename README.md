@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 22:20 UTC
+## Latest list — 2026-12-20 23:19 UTC
 
-New extensions published between 2026-12-20 20:20 UTC and 2026-12-20 22:20 UTC.
+New extensions published between 2026-12-20 21:19 UTC and 2026-12-20 23:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T22-20-08-987118Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T23-19-13-998871Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 21:11:55 | [benpaddlejones.kill-my-port](https://marketplace.visualstudio.com/items?itemName=benpaddlejones.kill-my-port) | Kill My Port | 1.0.0 | See the apps you started from a VS Code terminal, the ports they use, and stop… |
-| 2026-12-20 21:19:59 | [HamidBadi.rython-revit](https://marketplace.visualstudio.com/items?itemName=HamidBadi.rython-revit) | Rython Connect | 0.1.0 | Run Python inside Autodesk Revit from VS Code, through Rython: REPL, run file o… |
-| 2026-12-20 21:33:41 | [NYNCORE.sidelings](https://marketplace.visualstudio.com/items?itemName=NYNCORE.sidelings) | Sidelings: Pets for Claude Code | 1.0.2 | Little pets drawn in dots that sit beside your Claude Code prompt and react to… |
-| 2026-12-20 21:40:35 | [EmmanuelGonzalezLopez17.salesforce-smart-devops](https://marketplace.visualstudio.com/items?itemName=EmmanuelGonzalezLopez17.salesforce-smart-devops) | Salesforce Smart DevOps | 0.5.4 | Local Salesforce migration assistant |
-| 2026-12-20 21:50:13 | [intentional-lang.i-language](https://marketplace.visualstudio.com/items?itemName=intentional-lang.i-language) | i, the intentional language | 0.1.0 | Write what your product does in .i files, click Compile, and an agent of any ha… |
-| 2026-12-20 21:52:35 | [CemAktas.tracebuddy](https://marketplace.visualstudio.com/items?itemName=CemAktas.tracebuddy) | TraceBuddy | 1.0.0 | Never debug alone. Trace ASP.NET Core requests, profile C# methods and follow S… |
-| 2026-12-20 22:15:27 | [nishad10.json-flow-viewer](https://marketplace.visualstudio.com/items?itemName=nishad10.json-flow-viewer) | JSON Flow Viewer | 1.0.0 | Fast, scalable JSON / JSONL flowchart viewer — indexes and navigates million-no… |
+| 2026-12-20 22:32:06 | [kidoz.dotprolog](https://marketplace.visualstudio.com/items?itemName=kidoz.dotprolog) | DotProlog | 1.1.0 | Prolog on .NET: diagnostics, completion, hover, navigation and predicate rename. |
+| 2026-12-20 22:33:32 | [Edgemodders.edgeanim](https://marketplace.visualstudio.com/items?itemName=Edgemodders.edgeanim) | EDGEanim for Cyberpunk 2077 | 0.1.0 | Make, edit and preview animations for Cyberpunk 2077 mods: start from scratch,… |
+| 2026-12-20 23:03:50 | [thapliyalatul19.agent-diff-review](https://marketplace.visualstudio.com/items?itemName=thapliyalatul19.agent-diff-review) | Diff Review for Claude Code and Codex | 0.1.0 | Review terminal-agent file changes in VS Code with per-file and per-hunk Keep o… |
+| 2026-12-20 23:13:55 | [BenjaminTresler.essentials-for-dev](https://marketplace.visualstudio.com/items?itemName=BenjaminTresler.essentials-for-dev) | Essentials For Dev | 0.0.1 | Détecte et installe en un clic les outils essentiels : Git, Python, Node.js, et… |
 
 ## Data source
 

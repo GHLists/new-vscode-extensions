@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T22:32:06.473Z,kidoz.dotprolog,kidoz,DotProlog,1.1.0,"Prolog on .NET: diagnostics, completion, hover, navigation and predicate rename."
+2026-12-20T22:33:32.533Z,Edgemodders.edgeanim,Edgemodders,EDGEanim for Cyberpunk 2077,0.1.0,"Make, edit and preview animations for Cyberpunk 2077 mods: start from scratch, from words, from a GLB or from the game's own, on a body in 3D with a timeline, and two people moving together. Works over REDcode."
+2026-12-20T23:03:50.373Z,thapliyalatul19.agent-diff-review,thapliyalatul19,Diff Review for Claude Code and Codex,0.1.0,"Review terminal-agent file changes in VS Code with per-file and per-hunk Keep or Undo, using Codex Undo snapshots."
+2026-12-20T23:13:55.433Z,BenjaminTresler.essentials-for-dev,BenjaminTresler,Essentials For Dev,0.0.1,"Détecte et installe en un clic les outils essentiels : Git, Python, Node.js, et plus."
