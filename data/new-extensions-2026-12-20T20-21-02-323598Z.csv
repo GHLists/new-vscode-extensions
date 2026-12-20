@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T19:27:57.74Z,kkqm-shadow.kkqm-shadow-backend,kkqm-shadow,KKQM Shadow Backend,1.0.0,VS Code extension with Python backend for GitHub release integration and auto code work
+2026-12-20T19:32:05.823Z,luizmipc.tex-manager,luizmipc,TeX Manager,0.13.0,"LaTeX papers and dissertations: references with Zotero tags and filters, outline with writing progress, tables, figures and cross-references."
+2026-12-20T19:32:52.383Z,meruno39.treepad,meruno39,Treepad,0.0.1,View and edit Markdown as an interactive tree beside your editor.
+2026-12-20T19:35:59.123Z,neon-devtools.har-offline-studio,neon-devtools,"HAR Viewer & HAR Sanitizer — Offline HTTP Archive, Diff & cURL",1.0.0,"100% offline, zero-upload HAR Viewer & HAR File Analyzer for .har HTTP Archive captures. Visual network waterfall, request/response JSON inspector & cURL copy, plus Pro 1-Click Secret/Cookie Sanitizer, Side-by-Side HAR Diff, Batch Playwright/Fetch/Python Export & Security Audit."
+2026-12-20T19:42:46.077Z,VMA-studio.vma-analyzer,VMA-studio,VMA Static Analyzer,0.3.0,Underlines issues found by the VMA-Studio static analyzer directly in C/C++ code.
+2026-12-20T19:59:09.377Z,Chistiq.chistiq-extension-pack,Chistiq,Chistiq Extension Pack,0.1.0,A curated collection of extensions published by Chistiq for Visual Studio Code.
+2026-12-20T19:59:24.297Z,AngelSix.angelsix-compact-xaml,AngelSix,AngelSix Compact XAML,0.5.1,"Compact Avalonia views, widgets, theme tokens and bindings for AngelSix Theme Engine."
+2026-12-20T20:11:48.023Z,QuantumTImeControl.quantum-marcador,QuantumTImeControl,Quantum — Marcador de tempo,0.1.0,Cronômetro do Quantum no VS Code: inicia na atividade do Jira da branch aberta (ex.: feature/KAN-123).
+2026-12-20T20:13:51.343Z,andriilukashevych.black-metal-burzum,andriilukashevych,Black Metal (Burzum),0.1.0,"Base16 Black Metal (Burzum) adapted from the Zed theme, with legibility fixes."
