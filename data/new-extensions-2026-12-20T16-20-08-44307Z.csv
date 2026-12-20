@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T15:17:06.377Z,qirashi.ascii-view,qirashi,ASCII View,1.0.0,Binary text viewer with ASCII control-byte labels
+2026-12-20T15:22:48.4Z,devchew.chgame-designer,devchew,CHGame UI Designer,0.1.0,"Draw CHGame (CH32X035 RISC-V handheld) screens and sprites in VS Code: .chgscr scenes become gfx_* drawing code, .chgspr sprites become C headers."
+2026-12-20T15:30:27.397Z,svroot.sv-devtools,svroot,Dev Tool,1.0.0,"Developer toolbox and AI workbench: converters, diff, regex, JSON, colour lab, API client, secret scanner, and chat with Claude Code, Codex, Copilot or an API model."
+2026-12-20T15:34:49.39Z,SoftForge.softforge-painter,SoftForge,SoftForge Painter,0.2.0,"Open a picture and change it, right where you work: draw, fill, erase, pick colors, and save it as PNG, JPEG or BMP."
+2026-12-20T15:42:59.307Z,ronlievens.idea-toggle-case,ronlievens,IDEA Toggle Case,1.0.0,Toggle case using IDEA-style behavior.
+2026-12-20T15:44:25.117Z,streetsidesoftware.caret-annotations,streetsidesoftware,Caret Annotations,1.0.0,"Syntax highlighting for .caret files, which show the output of parsers, grammars and colorizers"
+2026-12-20T15:47:45.833Z,arcmantle.gittiller,arcmantle,GitTiller,0.1.0,"Lightweight VS Code panel for workspace Git repositories, commits, branches, tags, and stashes."
+2026-12-20T15:48:16.373Z,AlgoshredTechnologies.timecampus-code-extension,AlgoshredTechnologies,TimeCampus,0.3.0,"The TimeCampus time-tracking workspace in your editor — projects, tasks, time entries, timesheet approvals, and Pomodoro focus sessions."
+2026-12-20T15:49:11.923Z,86HC.hk-company-kyb-mcp,86HC,86HC — Hong Kong Company KYB & MCP,1.0.0,"One-click Remote MCP setup for VS Code & Cursor plus Hong Kong company / 8-digit BRN (W-8BEN-E Foreign TIN) lookup, NAR1 checks, and Cap. 622 name screening."
+2026-12-20T16:01:28.113Z,codingoncatnip.warum,codingoncatnip,warum,0.7.2,"Shows why code looks the way it does: the reasons recorded in the repository, on hover and next to the code, a line's story on request, and records why lines are there."
+2026-12-20T16:04:50.163Z,misskey-dev.language-tsa,misskey-dev,language-tsa,0.1.0,
+2026-12-20T16:08:54.627Z,smartcontractauditor.smartcontractauditor-ai,smartcontractauditor,SmartContractAuditor.ai: Smart Contract Security Scanner,1.1.0,"Scan Solidity, Vyper and Solana (Anchor) contracts for security issues from the editor. Findings show inline with severity, line and a suggested fix."

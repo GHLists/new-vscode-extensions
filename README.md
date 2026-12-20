@@ -12,27 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 15:21 UTC
+## Latest list — 2026-12-20 16:20 UTC
 
-New extensions published between 2026-12-20 13:21 UTC and 2026-12-20 15:21 UTC.
+New extensions published between 2026-12-20 14:20 UTC and 2026-12-20 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T15-21-06-171053Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T16-20-08-44307Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 14:24:20 | [UdayKiranPamu.flat-log-viewer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.flat-log-viewer) | Flat Log Viewer | 1.0.0 | Read log files as a colorful, filterable table: errors, warnings and info stand… |
-| 2026-12-20 14:25:00 | [Insightjet.insightjet-vscode](https://marketplace.visualstudio.com/items?itemName=Insightjet.insightjet-vscode) | InsightJet | 0.1.2 | InsightJet's tickets, runs and tests next to your code: run checks and tests (t… |
-| 2026-12-20 14:31:44 | [marxdsd.snippets-html-js-php](https://marketplace.visualstudio.com/items?itemName=marxdsd.snippets-html-js-php) | Snippets HTML & JS and PHP | 0.0.13 | Snippets and cheat sheets for beginner web developers: PHP with MySQL, HTML, CS… |
-| 2026-12-20 14:34:53 | [zeiaibengkui.mylearn-vscode](https://marketplace.visualstudio.com/items?itemName=zeiaibengkui.mylearn-vscode) | Markdown Mine - MDMine | 0.3.6 | Browse a myLearn knowledge base and edit Markdown with Vditor. |
-| 2026-12-20 14:35:00 | [UdayKiranPamu.responsive-preview-studio](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.responsive-preview-studio) | Responsive Preview Studio | 1.0.2 | Preview HTML on phones, tablets and desktops side by side inside VS Code, with… |
-| 2026-12-20 14:40:50 | [Kristian-Gjertsen.react-atlas-vscode](https://marketplace.visualstudio.com/items?itemName=Kristian-Gjertsen.react-atlas-vscode) | React-Atlas | 0.1.0 | Navigate React pages and component trees, order files by component flow, and pr… |
-| 2026-12-20 14:43:56 | [saadfikri.rattle-mac](https://marketplace.visualstudio.com/items?itemName=saadfikri.rattle-mac) | Rattle (rattle-mac) | 0.1.1 | Rattle language support for macOS Apple Silicon. Syntax highlighting, diagnosti… |
-| 2026-12-20 14:55:59 | [tinytools-dev.smooth-font-zoom](https://marketplace.visualstudio.com/items?itemName=tinytools-dev.smooth-font-zoom) | Smooth Font Zoom | 0.1.1 | Smoothly zoom only your editor font size without scaling the entire UI. |
-| 2026-12-20 14:56:26 | [YukeshS.deadspot](https://marketplace.visualstudio.com/items?itemName=YukeshS.deadspot) | Deadspot | 1.0.0 | Deadspot highlights and removes unused functions, unused SCSS rules and comment… |
-| 2026-12-20 14:56:26 | [verticalbar.crosscheck-vscode](https://marketplace.visualstudio.com/items?itemName=verticalbar.crosscheck-vscode) | CrossCheck for VS Code | 0.1.0 | Offline-first NetSuite SDF static analyzer with 9 NetSuite-measured checks and… |
-| 2026-12-20 15:02:51 | [AlgoshredTechnologies.planmagnet-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.planmagnet-code-extension) | Planmagnet | 0.1.0 | The Planmagnet project & portfolio management platform in your editor — project… |
-| 2026-12-20 15:08:30 | [RobThomson.deepseek-for-vscode](https://marketplace.visualstudio.com/items?itemName=RobThomson.deepseek-for-vscode) | DeepSeek for VS Code (Unofficial) | 0.3.1 | A coding agent in its own side bar tab that runs on your DeepSeek API key. Inde… |
-| 2026-12-20 15:10:41 | [quanshumo.quanshumo-code-generator](https://marketplace.visualstudio.com/items?itemName=quanshumo.quanshumo-code-generator) | QuanShuMo Code Generator | 0.1.0 | QuanShuMo remote model/template code generation for VS Code |
+| 2026-12-20 15:17:06 | [qirashi.ascii-view](https://marketplace.visualstudio.com/items?itemName=qirashi.ascii-view) | ASCII View | 1.0.0 | Binary text viewer with ASCII control-byte labels |
+| 2026-12-20 15:22:48 | [devchew.chgame-designer](https://marketplace.visualstudio.com/items?itemName=devchew.chgame-designer) | CHGame UI Designer | 0.1.0 | Draw CHGame (CH32X035 RISC-V handheld) screens and sprites in VS Code: .chgscr… |
+| 2026-12-20 15:30:27 | [svroot.sv-devtools](https://marketplace.visualstudio.com/items?itemName=svroot.sv-devtools) | Dev Tool | 1.0.0 | Developer toolbox and AI workbench: converters, diff, regex, JSON, colour lab,… |
+| 2026-12-20 15:34:49 | [SoftForge.softforge-painter](https://marketplace.visualstudio.com/items?itemName=SoftForge.softforge-painter) | SoftForge Painter | 0.2.0 | Open a picture and change it, right where you work: draw, fill, erase, pick col… |
+| 2026-12-20 15:42:59 | [ronlievens.idea-toggle-case](https://marketplace.visualstudio.com/items?itemName=ronlievens.idea-toggle-case) | IDEA Toggle Case | 1.0.0 | Toggle case using IDEA-style behavior. |
+| 2026-12-20 15:44:25 | [streetsidesoftware.caret-annotations](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.caret-annotations) | Caret Annotations | 1.0.0 | Syntax highlighting for .caret files, which show the output of parsers, grammar… |
+| 2026-12-20 15:47:45 | [arcmantle.gittiller](https://marketplace.visualstudio.com/items?itemName=arcmantle.gittiller) | GitTiller | 0.1.0 | Lightweight VS Code panel for workspace Git repositories, commits, branches, ta… |
+| 2026-12-20 15:48:16 | [AlgoshredTechnologies.timecampus-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.timecampus-code-extension) | TimeCampus | 0.3.0 | The TimeCampus time-tracking workspace in your editor — projects, tasks, time e… |
+| 2026-12-20 15:49:11 | [86HC.hk-company-kyb-mcp](https://marketplace.visualstudio.com/items?itemName=86HC.hk-company-kyb-mcp) | 86HC — Hong Kong Company KYB & MCP | 1.0.0 | One-click Remote MCP setup for VS Code & Cursor plus Hong Kong company / 8-digi… |
+| 2026-12-20 16:01:28 | [codingoncatnip.warum](https://marketplace.visualstudio.com/items?itemName=codingoncatnip.warum) | warum | 0.7.2 | Shows why code looks the way it does: the reasons recorded in the repository, o… |
+| 2026-12-20 16:04:50 | [misskey-dev.language-tsa](https://marketplace.visualstudio.com/items?itemName=misskey-dev.language-tsa) | language-tsa | 0.1.0 |  |
+| 2026-12-20 16:08:54 | [smartcontractauditor.smartcontractauditor-ai](https://marketplace.visualstudio.com/items?itemName=smartcontractauditor.smartcontractauditor-ai) | SmartContractAuditor.ai: Smart Contract… | 1.1.0 | Scan Solidity, Vyper and Solana (Anchor) contracts for security issues from the… |
 
 ## Data source
 
