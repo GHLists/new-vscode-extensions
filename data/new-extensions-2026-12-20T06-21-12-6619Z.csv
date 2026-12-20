@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T05:47:05.05Z,wawasky.ai-draft-reviewer,wawasky,AI Reviewer（AI 稿件批注助手）,1.1.4,面向 AI 内容创作的 VS Code 文本批注插件：支持任意未保存/无后缀文件、划词即批注不改原文、高亮悬停查看、侧边栏管理、快捷批注、一键复制原文及批注给 AI。
+2026-12-20T05:50:30.107Z,studiofusion.agent-galaxy,studiofusion,Agent Galaxy,0.0.1,"Watch your coding agents (Claude Code, Codex, GitHub Copilot) work as stars in a quiet galaxy, and take a breath."
+2026-12-20T05:56:41.07Z,NaroTechStudio-India.pinecode,NaroTechStudio-India,PineCode,0.1.0,Local-first AI coding agent for Visual Studio Code supporting cloud and local AI providers. Built by Narotech Studio.
+2026-12-20T05:59:24.07Z,tama-create.sf-tools-vscode,tama-create,sf-tools（sft）,1.4.2,force-* の毎日の操作（Check・Dryrun・Deploy・Push & PR）を、サイドバーのボタンで動かす。判定の中身は持たず、プロジェクトに固定された版の sft を呼ぶだけ
+2026-12-20T06:12:39.043Z,Anticoder03.html-quicksnips,Anticoder03,HTML QuickSnips,1.0.0,Simple and useful HTML snippets for faster web development.
