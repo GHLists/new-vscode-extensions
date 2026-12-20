@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T02:28:58.99Z,knurl-theme.knurl,knurl-theme,Knurl Theme,1.0.5,Mid-century modernism for the working desk. A light and dark theme for VS Code.
+2026-12-20T02:29:14.593Z,jxrxsx.cnab240-highlight,jxrxsx,CNAB 240 Highlight,0.1.0,"Realce visual de campos CNAB 240 por posição, com cores pastel e hover, para layouts FEBRABAN e Sicredi."
+2026-12-20T03:14:08.197Z,jondoesdev.pokebuddy-ext,jondoesdev,PokéBuddy - Coding Companion,1.0.0,"A Pokémon coding companion that gains EXP, catches wild Pokémon, and evolves as you write code, fix bugs, save files, and commit in VS Code."
