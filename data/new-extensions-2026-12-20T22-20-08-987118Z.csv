@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T21:11:55.847Z,benpaddlejones.kill-my-port,benpaddlejones,Kill My Port,1.0.0,"See the apps you started from a VS Code terminal, the ports they use, and stop any of them in one click. Built for GitHub Codespaces."
+2026-12-20T21:19:59.603Z,HamidBadi.rython-revit,HamidBadi,Rython Connect,0.1.0,"Run Python inside Autodesk Revit from VS Code, through Rython: REPL, run file or selection, notebooks, live views of the model."
+2026-12-20T21:33:41.823Z,NYNCORE.sidelings,NYNCORE,Sidelings: Pets for Claude Code,1.0.2,Little pets drawn in dots that sit beside your Claude Code prompt and react to your work.
+2026-12-20T21:40:35.047Z,EmmanuelGonzalezLopez17.salesforce-smart-devops,EmmanuelGonzalezLopez17,Salesforce Smart DevOps,0.5.4,Local Salesforce migration assistant
+2026-12-20T21:50:13.347Z,intentional-lang.i-language,intentional-lang,"i, the intentional language",0.1.0,"Write what your product does in .i files, click Compile, and an agent of any harness and any model changes the code to match."
+2026-12-20T21:52:35.45Z,CemAktas.tracebuddy,CemAktas,TraceBuddy,1.0.0,"Never debug alone. Trace ASP.NET Core requests, profile C# methods and follow SQL and HTTP calls in a visual workflow."
+2026-12-20T22:15:27.817Z,nishad10.json-flow-viewer,nishad10,JSON Flow Viewer,1.0.0,"Fast, scalable JSON / JSONL flowchart viewer — indexes and navigates million-node log files, renders the expanded region on Canvas."

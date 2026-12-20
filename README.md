@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 21:19 UTC
+## Latest list — 2026-12-20 22:20 UTC
 
-New extensions published between 2026-12-20 19:19 UTC and 2026-12-20 21:19 UTC.
+New extensions published between 2026-12-20 20:20 UTC and 2026-12-20 22:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T21-19-00-405199Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T22-20-08-987118Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 20:06:48 | [hackerware.continuity](https://marketplace.visualstudio.com/items?itemName=hackerware.continuity) | Continuity | 3.1.4 | Persistent decision memory for Claude Code, Cursor, and Copilot — stop re-expla… |
-| 2026-12-20 20:19:46 | [HishamSanjag.swapdeck](https://marketplace.visualstudio.com/items?itemName=HishamSanjag.swapdeck) | SwapDeck — AI Account Switcher | 1.0.0 | Multi-account switcher, live quota monitor, and auto-switch panel for Claude Co… |
-| 2026-12-20 20:26:14 | [wcharysz.charlotte](https://marketplace.visualstudio.com/items?itemName=wcharysz.charlotte) | Charlotte: HTTPS & MCP Proxy | 1.0.0 | Let Copilot read the HTTPS traffic your app actually sent. Connects VS Code to… |
-| 2026-12-20 20:33:21 | [KiranKumarBairi.muse-code](https://marketplace.visualstudio.com/items?itemName=KiranKumarBairi.muse-code) | Muse Code Panel (Unofficial) | 1.0.0 | Unofficial VS Code panel for the Muse Code CLI you already run. Review edits, p… |
-| 2026-12-20 21:00:22 | [chatpatch-dev.chatpatch](https://marketplace.visualstudio.com/items?itemName=chatpatch-dev.chatpatch) | ChatPatch | 1.0.0 | Save AI chat tokens and limits with precision Search/Replace and JSON code patc… |
-| 2026-12-20 21:06:53 | [selfproduction.aibox](https://marketplace.visualstudio.com/items?itemName=selfproduction.aibox) | AI-boxen | 0.3.0 | Arbeta med filerna på din AI-box och klona dess git-repon i VS Code. |
-| 2026-12-20 21:08:14 | [ufteers.xml-embedded-languages](https://marketplace.visualstudio.com/items?itemName=ufteers.xml-embedded-languages) | XML Embedded Languages | 0.1.1 | Highlight HLSL, JavaScript, SQL and other languages in XML CDATA using lang or… |
+| 2026-12-20 21:11:55 | [benpaddlejones.kill-my-port](https://marketplace.visualstudio.com/items?itemName=benpaddlejones.kill-my-port) | Kill My Port | 1.0.0 | See the apps you started from a VS Code terminal, the ports they use, and stop… |
+| 2026-12-20 21:19:59 | [HamidBadi.rython-revit](https://marketplace.visualstudio.com/items?itemName=HamidBadi.rython-revit) | Rython Connect | 0.1.0 | Run Python inside Autodesk Revit from VS Code, through Rython: REPL, run file o… |
+| 2026-12-20 21:33:41 | [NYNCORE.sidelings](https://marketplace.visualstudio.com/items?itemName=NYNCORE.sidelings) | Sidelings: Pets for Claude Code | 1.0.2 | Little pets drawn in dots that sit beside your Claude Code prompt and react to… |
+| 2026-12-20 21:40:35 | [EmmanuelGonzalezLopez17.salesforce-smart-devops](https://marketplace.visualstudio.com/items?itemName=EmmanuelGonzalezLopez17.salesforce-smart-devops) | Salesforce Smart DevOps | 0.5.4 | Local Salesforce migration assistant |
+| 2026-12-20 21:50:13 | [intentional-lang.i-language](https://marketplace.visualstudio.com/items?itemName=intentional-lang.i-language) | i, the intentional language | 0.1.0 | Write what your product does in .i files, click Compile, and an agent of any ha… |
+| 2026-12-20 21:52:35 | [CemAktas.tracebuddy](https://marketplace.visualstudio.com/items?itemName=CemAktas.tracebuddy) | TraceBuddy | 1.0.0 | Never debug alone. Trace ASP.NET Core requests, profile C# methods and follow S… |
+| 2026-12-20 22:15:27 | [nishad10.json-flow-viewer](https://marketplace.visualstudio.com/items?itemName=nishad10.json-flow-viewer) | JSON Flow Viewer | 1.0.0 | Fast, scalable JSON / JSONL flowchart viewer — indexes and navigates million-no… |
 
 ## Data source
 
