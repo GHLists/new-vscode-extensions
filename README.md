@@ -12,20 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 04:19 UTC
+## Latest list — 2026-12-20 05:21 UTC
 
-New extensions published between 2026-12-20 02:19 UTC and 2026-12-20 04:19 UTC.
+New extensions published between 2026-12-20 03:21 UTC and 2026-12-20 05:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T04-19-18-039099Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T05-21-30-830986Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 03:30:16 | [gangli02.springtint](https://marketplace.visualstudio.com/items?itemName=gangli02.springtint) | Springtint | 1.0.1 | A refreshing green theme for VS Code, inspired by the classic Source Insight co… |
-| 2026-12-20 03:32:30 | [RadwanAlmsora.aps-devops-manager](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.aps-devops-manager) | APS (Forge) DevOps Manager | 1.0.0 | Browse OSS buckets and hubs, launch Model Derivative translations and Design Au… |
-| 2026-12-20 03:42:49 | [YashJM.which-window](https://marketplace.visualstudio.com/items?itemName=YashJM.which-window) | Which Window | 0.3.0 | Know which VS Code window is which. Project names in window titles, live Claude… |
-| 2026-12-20 03:56:57 | [rcc6688899.codkoi-offline-local-agent](https://marketplace.visualstudio.com/items?itemName=rcc6688899.codkoi-offline-local-agent) | CodKoi Offline Local Agent — 鳕鱼锦鲤离线AI助手 | 0.6.8 | CodKoi Offline Local Agent（鳕鱼锦鲤离线AI助手）：完全本地运行的 VS Code 编程 Agent，只连接你自己的 OpenAI… |
-| 2026-12-20 04:00:42 | [scottbarrett.lfg-theme](https://marketplace.visualstudio.com/items?itemName=scottbarrett.lfg-theme) | LFG by Scott Barrett | 1.0.0 | A dark theme for following code. Gold functions, lavender parameters and quiet… |
-| 2026-12-20 04:10:34 | [aymendev.code-heckler](https://marketplace.visualstudio.com/items?itemName=aymendev.code-heckler) | Code Heckler | 1.0.0 | Your editor heckles you: airhorns when you commit, a sad trombone when the buil… |
+| 2026-12-20 04:59:31 | [aiekick.hmon](https://marketplace.visualstudio.com/items?itemName=aiekick.hmon) | Host Monitor | 0.0.1 | A good-looking htop in an editor tab: CPU, memory, network, disks and processes… |
+| 2026-12-20 04:59:41 | [Henlang.hen-programming-language](https://marketplace.visualstudio.com/items?itemName=Henlang.hen-programming-language) | Hen Programming Language | 0.1.0 | Hen programming language support: syntax highlighting, and the hls language ser… |
 
 ## Data source
 
