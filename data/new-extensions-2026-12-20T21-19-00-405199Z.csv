@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T20:06:48.67Z,hackerware.continuity,hackerware,Continuity,3.1.4,"Persistent decision memory for Claude Code, Cursor, and Copilot — stop re-explaining your architecture every session."
+2026-12-20T20:19:46.12Z,HishamSanjag.swapdeck,HishamSanjag,SwapDeck — AI Account Switcher,1.0.0,"Multi-account switcher, live quota monitor, and auto-switch panel for Claude Code, Codex, and more — powered by ccswap / claude-swap."
+2026-12-20T20:26:14.107Z,wcharysz.charlotte,wcharysz,Charlotte: HTTPS & MCP Proxy,1.0.0,Let Copilot read the HTTPS traffic your app actually sent. Connects VS Code to the Charlotte app from the Mac App Store or Microsoft Store.
+2026-12-20T20:33:21.983Z,KiranKumarBairi.muse-code,KiranKumarBairi,Muse Code Panel (Unofficial),1.0.0,"Unofficial VS Code panel for the Muse Code CLI you already run. Review edits, pick a permission mode, rewind files, and see usage. Not made or endorsed by Meta."
+2026-12-20T21:00:22.103Z,chatpatch-dev.chatpatch,chatpatch-dev,ChatPatch,1.0.0,Save AI chat tokens and limits with precision Search/Replace and JSON code patches
+2026-12-20T21:06:53.383Z,selfproduction.aibox,selfproduction,AI-boxen,0.3.0,Arbeta med filerna på din AI-box och klona dess git-repon i VS Code.
+2026-12-20T21:08:14.23Z,ufteers.xml-embedded-languages,ufteers,XML Embedded Languages,0.1.1,"Highlight HLSL, JavaScript, SQL and other languages in XML CDATA using lang or language attributes."
