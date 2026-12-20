@@ -12,17 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 11:20 UTC
+## Latest list — 2026-12-20 12:21 UTC
 
-New extensions published between 2026-12-20 09:20 UTC and 2026-12-20 11:20 UTC.
+New extensions published between 2026-12-20 10:21 UTC and 2026-12-20 12:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T11-20-46-034671Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T12-21-14-583596Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 10:34:54 | [TwistedtamarinLtd.recss-vscode-plugin](https://marketplace.visualstudio.com/items?itemName=TwistedtamarinLtd.recss-vscode-plugin) | recss sense | 0.8.7 | Utility completions, token-aware hovers, and read-only color swatches for recss… |
-| 2026-12-20 10:55:35 | [harshilZore.falconlang-ide](https://marketplace.visualstudio.com/items?itemName=harshilZore.falconlang-ide) | Falcon Language (v4.0) | 2.0.0 | Official Falcon v4.0 Language extension: OOP classes, pattern matching, pipelin… |
-| 2026-12-20 10:57:59 | [xmikedigital.web-snippets-pack](https://marketplace.visualstudio.com/items?itemName=xmikedigital.web-snippets-pack) | Web Snippets Pack — HTML CSS JS by xMik… | 1.0.0 | 100 fast HTML, CSS and JavaScript snippets for web developers: boilerplates, la… |
+| 2026-12-20 11:19:24 | [lilinhuang.paper-compendium-theme](https://marketplace.visualstudio.com/items?itemName=lilinhuang.paper-compendium-theme) | Paper & Compendium Theme | 1.0.0 | Three vintage paper palettes as VS Code variants: Terracotta Compendium, Honey… |
+| 2026-12-20 11:46:11 | [ronlievens.editor-maximizer](https://marketplace.visualstudio.com/items?itemName=ronlievens.editor-maximizer) | Editor Maximizer | 1.0.0 | Maximize editor space by hiding the sidebars and terminal panel, then restore w… |
+| 2026-12-20 11:54:48 | [MevltK.usage-status-for-claude-code](https://marketplace.visualstudio.com/items?itemName=MevltK.usage-status-for-claude-code) | Usage Traffic Light for Claude Code | 0.1.3 | Shows how much of your Claude Code plan limits you have used, in the status bar. |
+| 2026-12-20 12:12:16 | [nitinkumardev09.baryon-language](https://marketplace.visualstudio.com/items?itemName=nitinkumardev09.baryon-language) | Baryon (.brn) Language & IntelliSense | 0.5.0 | Official Baryon (.brn) language support: live red-squiggle compile & @verified… |
 
 ## Data source
 
