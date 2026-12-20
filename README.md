@@ -12,26 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 13:19 UTC
+## Latest list — 2026-12-20 14:20 UTC
 
-New extensions published between 2026-12-20 11:19 UTC and 2026-12-20 13:19 UTC.
+New extensions published between 2026-12-20 12:20 UTC and 2026-12-20 14:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T13-19-04-843897Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T14-20-01-6495Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 12:22:51 | [gengdy1545.texpane](https://marketplace.visualstudio.com/items?itemName=gengdy1545.texpane) | TeXPane | 0.2.0 | LaTeX compilation, PDF preview with SyncTeX navigation, outline, diagnostics an… |
-| 2026-12-20 12:23:08 | [tedem.aven](https://marketplace.visualstudio.com/items?itemName=tedem.aven) | Aven | 0.2.1 | A quiet aqua theme with light and dark modes |
-| 2026-12-20 12:31:09 | [aztechaz357.mermaid-canvas](https://marketplace.visualstudio.com/items?itemName=aztechaz357.mermaid-canvas) | Mermaid Canvas | 0.1.0 | Edit Mermaid flowcharts, state diagrams and sequence diagrams in the code and i… |
-| 2026-12-20 12:35:32 | [knspap.biosignal-viewer](https://marketplace.visualstudio.com/items?itemName=knspap.biosignal-viewer) | Biosignal Viewer | 0.1.1 | EDF viewer for VS Code: open EDF, EDF+ and BDF recordings (EEG, ECG, EMG, sleep… |
-| 2026-12-20 12:36:13 | [minabeyrami.envguard-secret-scanner](https://marketplace.visualstudio.com/items?itemName=minabeyrami.envguard-secret-scanner) | EnvGuard â€” Secret Scanner & .env Sync | 1.0.2 | Real-time API key & secret leak detector, 1-click .env.example generator, scree… |
-| 2026-12-20 12:37:15 | [minabeyrami.mockpulse-api-server](https://marketplace.visualstudio.com/items?itemName=minabeyrami.mockpulse-api-server) | MockPulse â€” Instant Local Mock API Se… | 1.0.1 | Spin up a zero-config local REST Mock API server directly from any JSON file or… |
-| 2026-12-20 12:37:39 | [minabeyrami.contextpack-ai](https://marketplace.visualstudio.com/items?itemName=minabeyrami.contextpack-ai) | ContextPack AI â€” Pack Files & Tokens… | 1.0.0 | Right-click any folder or files to pack a clean Markdown tree + code + token co… |
-| 2026-12-20 12:37:58 | [minabeyrami.localepulse-i18n-sync](https://marketplace.visualstudio.com/items?itemName=minabeyrami.localepulse-i18n-sync) | LocalePulse â€” i18n Key Sync & Missing… | 1.0.0 | Find missing translation keys across JSON locale files, auto-sort keys, and ext… |
-| 2026-12-20 12:54:05 | [lilinhuang.honey-journal-theme](https://marketplace.visualstudio.com/items?itemName=lilinhuang.honey-journal-theme) | Honey & Journal Theme | 1.0.0 | Six vintage amber and honey palettes as VS Code variants: Amber Catalogue, Hone… |
-| 2026-12-20 13:09:07 | [Senna-21.llm-cli-launch](https://marketplace.visualstudio.com/items?itemName=Senna-21.llm-cli-launch) | LLM CLI Launch | 1.2.0 | Open Codex, Claude Code and Antigravity in separate terminals for the same proj… |
-| 2026-12-20 13:09:33 | [zu67.warehouse-guard](https://marketplace.visualstudio.com/items?itemName=zu67.warehouse-guard) | warehouse-guard | 0.1.1 | Inline SQL, Python, and dbt guardrails for Databricks, Snowflake, and warehouse… |
-| 2026-12-20 13:09:47 | [zu67.sfdb-lint](https://marketplace.visualstudio.com/items?itemName=zu67.sfdb-lint) | sfdb-lint | 0.1.1 | Real-time Snowflake → Databricks SQL linting for .sql and dbt/Jinja models. Inl… |
+| 2026-12-20 13:24:10 | [gbl-vscode.gbl-vscode](https://marketplace.visualstudio.com/items?itemName=gbl-vscode.gbl-vscode) | gbl-vscode | 0.1.0 | VS Code development support extension for the GBL framework |
+| 2026-12-20 13:31:16 | [VnBizSolutions.pr-engineering-copilot](https://marketplace.visualstudio.com/items?itemName=VnBizSolutions.pr-engineering-copilot) | PR & Engineering Copilot | 1.0.0 | Investigate exceptions, verify branch standards & tests, audit PRs against User… |
+| 2026-12-20 13:40:35 | [ai2x.gh-workflow-studio](https://marketplace.visualstudio.com/items?itemName=ai2x.gh-workflow-studio) | Workflow Studio for GitHub | 0.1.1 | CI/CD & Actions visual GUI for GitHub: guided pipelines, Agentic Workflows (gh-… |
+| 2026-12-20 13:42:54 | [wasim-shaikh25.agentstudio](https://marketplace.visualstudio.com/items?itemName=wasim-shaikh25.agentstudio) | AgentStudio | 0.2.12 | One chat panel over external coding agents (ACP, stream-json CLIs, terminals) —… |
+| 2026-12-20 13:48:01 | [JonasDias10.noctra-theme](https://marketplace.visualstudio.com/items?itemName=JonasDias10.noctra-theme) | Noctra | 0.1.2 | A minimal OLED black theme with vivid syntax colors. |
+| 2026-12-20 13:56:58 | [ramsesyok.ddq-template-vscode](https://marketplace.visualstudio.com/items?itemName=ramsesyok.ddq-template-vscode) | DDQ Template | 0.1.0 | 設計書テンプレート ddq の執筆支援。設計書リポジトリの作成、PDF / HTML の作成（mermaid の図も拡張が描く）、表エディタ |
+| 2026-12-20 14:04:03 | [lilinhuang.forest-gazette-theme](https://marketplace.visualstudio.com/items?itemName=lilinhuang.forest-gazette-theme) | Forest & Gazette Theme | 1.0.0 | Six botanical green palettes as VS Code variants: Gold Fusion, Timberwolf, MSU… |
+| 2026-12-20 14:08:04 | [UdayKiranPamu.airflow-dag-visualizer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.airflow-dag-visualizer) | Airflow DAG Visualizer | 1.0.2 | See Apache Airflow DAGs as interactive graphs without running Airflow. Parses c… |
+| 2026-12-20 14:08:22 | [UdayKiranPamu.data-lineage-mapper](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.data-lineage-mapper) | Data Lineage Mapper | 1.0.2 | Map table-level and S3-level data lineage across your repo from SQL, PySpark, A… |
+| 2026-12-20 14:08:42 | [UdayKiranPamu.pyspark-lens](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.pyspark-lens) | PySpark Lens | 1.0.2 | Static analyzer for PySpark & AWS Glue jobs: 20 performance, reliability and se… |
+| 2026-12-20 14:08:56 | [UdayKiranPamu.spark-eventlog-analyzer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.spark-eventlog-analyzer) | Spark Event Log Analyzer | 1.0.2 | Spark History Server in your editor: analyze Spark event logs from EMR, Glue, D… |
+| 2026-12-20 14:09:10 | [UdayKiranPamu.spark-plan-visualizer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.spark-plan-visualizer) | Spark Plan Visualizer | 1.0.2 | Turn Spark explain() output into an interactive execution graph: shuffles, join… |
 
 ## Data source
 
