@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T08:22:33.283Z,heyalgo.heyalgo-mcp,heyalgo,HeyAlgo MCP - B2B Outbound & GTM,1.0.0,"Connect VS Code, Cursor, Windsurf, Kiro, and Trae directly to HeyAlgo's hosted Streamable HTTP MCP server (OAuth 2.1, zero API keys) for B2B buying-signal research, verified email enrichment, review-gated outreach drafts, and Master Inbox triage."
+2026-12-20T08:22:44.297Z,JitQTechnologies.qyra-studio,JitQTechnologies,Qyra Studio,7.8.27,"Enterprise AI-powered coding assistant with intelligent agents, code generation, debugging and workspace automation."
+2026-12-20T08:30:39.217Z,PorusLaboratory.porus-latex-studio,PorusLaboratory,Porus LaTeX Studio,1.1.0,"TeXstudio for VS Code: TeXstudio's build system (meta commands, txs:/// chains, placeholders, auto-rerun, bibliography detection), internal PDF viewer with SyncTeX, TeXstudio highlighting, symbol palette, structure view and wizards. By Porus Laboratory."
+2026-12-20T08:42:42.403Z,voyaxs-lab.kgl-vscode,voyaxs-lab,KGL,0.2.1,"KGL (Knowledge Graph Language) for VS Code: highlighting, a live diagram preview, and diagnostics, completion, navigation, rename and formatting from the kgl-lsp language server"
+2026-12-20T09:07:24.197Z,shubhranka.tunneldrive,shubhranka,TunnelDrive,0.1.0,The TunnelDrive AI terminal in VS Code's terminal panel

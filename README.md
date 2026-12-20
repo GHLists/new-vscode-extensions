@@ -12,24 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 08:21 UTC
+## Latest list — 2026-12-20 09:20 UTC
 
-New extensions published between 2026-12-20 06:21 UTC and 2026-12-20 08:21 UTC.
+New extensions published between 2026-12-20 07:20 UTC and 2026-12-20 09:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T08-21-31-069944Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T09-20-44-436946Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 07:11:00 | [YazdaanAliMirza.ez-labs](https://marketplace.visualstudio.com/items?itemName=YazdaanAliMirza.ez-labs) | EZ-LabTasks | 1.3.2 | EZ Labs by Yazdaan Ali Mirza: lab PDF to questions, run code in C, C++, Python,… |
-| 2026-12-20 07:12:57 | [Janvier.axelor-bridge](https://marketplace.visualstudio.com/items?itemName=Janvier.axelor-bridge) | Axelor Bridge | 0.1.1 | Modifier le code d'Axelor Studio dans VS Code (d'après GhostText for VS Code de… |
-| 2026-12-20 07:27:09 | [bracodev.bdev-git-auto-commit](https://marketplace.visualstudio.com/items?itemName=bracodev.bdev-git-auto-commit) | Git Auto Commit — Zero AI | 0.1.1 | Deterministic, zero-AI commit message generator for Visual Studio Code using ex… |
-| 2026-12-20 07:34:36 | [hornbill-foundry.json5-inline-sql](https://marketplace.visualstudio.com/items?itemName=hornbill-foundry.json5-inline-sql) | Spectra JSON5 Formatter | 0.1.10 | Format JSON5 documents and embedded Oracle SQL with SQL Developer. |
-| 2026-12-20 07:36:40 | [axom-lang.axom-lang](https://marketplace.visualstudio.com/items?itemName=axom-lang.axom-lang) | AXOM LANG | 1.3.0 | Full language support, IntelliSense, LSP diagnostics, syntax highlighting, snip… |
-| 2026-12-20 07:40:54 | [MXScriptsServices.mx-42-flake](https://marketplace.visualstudio.com/items?itemName=MXScriptsServices.mx-42-flake) | MX 42 Flake8 | 1.0.0 | Run Flake8 on Python files when saved, with inline highlighting and hover diagn… |
-| 2026-12-20 07:42:07 | [DSLab.lecture-control-tower](https://marketplace.visualstudio.com/items?itemName=DSLab.lecture-control-tower) | Lecture Control Tower | 0.0.1 | Lecture Control Tower 수강생 연결 및 조교 호출 확장 프로그램 |
-| 2026-12-20 07:50:15 | [Sam3360.secretshield-vsc](https://marketplace.visualstudio.com/items?itemName=Sam3360.secretshield-vsc) | SecretShield by Sam3360 | 0.1.0 | Local-first secret scanning for Visual Studio Code, powered by the SecretShield… |
-| 2026-12-20 08:07:29 | [Lamimwork.session-desk](https://marketplace.visualstudio.com/items?itemName=Lamimwork.session-desk) | Session Desk for Claude Code | 1.4.1 | A desk for your Claude Code sessions: real names, live status, unread replies,… |
-| 2026-12-20 08:12:00 | [jvav.jvav](https://marketplace.visualstudio.com/items?itemName=jvav.jvav) | Jvav | 0.1.14 | Write, build and debug Jvav programs with the Mamba compiler and language serve… |
+| 2026-12-20 08:22:33 | [heyalgo.heyalgo-mcp](https://marketplace.visualstudio.com/items?itemName=heyalgo.heyalgo-mcp) | HeyAlgo MCP - B2B Outbound & GTM | 1.0.0 | Connect VS Code, Cursor, Windsurf, Kiro, and Trae directly to HeyAlgo's hosted… |
+| 2026-12-20 08:22:44 | [JitQTechnologies.qyra-studio](https://marketplace.visualstudio.com/items?itemName=JitQTechnologies.qyra-studio) | Qyra Studio | 7.8.27 | Enterprise AI-powered coding assistant with intelligent agents, code generation… |
+| 2026-12-20 08:30:39 | [PorusLaboratory.porus-latex-studio](https://marketplace.visualstudio.com/items?itemName=PorusLaboratory.porus-latex-studio) | Porus LaTeX Studio | 1.1.0 | TeXstudio for VS Code: TeXstudio's build system (meta commands, txs:/// chains,… |
+| 2026-12-20 08:42:42 | [voyaxs-lab.kgl-vscode](https://marketplace.visualstudio.com/items?itemName=voyaxs-lab.kgl-vscode) | KGL | 0.2.1 | KGL (Knowledge Graph Language) for VS Code: highlighting, a live diagram previe… |
+| 2026-12-20 09:07:24 | [shubhranka.tunneldrive](https://marketplace.visualstudio.com/items?itemName=shubhranka.tunneldrive) | TunnelDrive | 0.1.0 | The TunnelDrive AI terminal in VS Code's terminal panel |
 
 ## Data source
 
