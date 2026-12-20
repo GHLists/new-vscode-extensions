@@ -12,26 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:20 UTC
+## Latest list — 2026-12-20 17:20 UTC
 
-New extensions published between 2026-12-20 14:20 UTC and 2026-12-20 16:20 UTC.
+New extensions published between 2026-12-20 15:20 UTC and 2026-12-20 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T16-20-08-44307Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T17-20-59-092269Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 15:17:06 | [qirashi.ascii-view](https://marketplace.visualstudio.com/items?itemName=qirashi.ascii-view) | ASCII View | 1.0.0 | Binary text viewer with ASCII control-byte labels |
-| 2026-12-20 15:22:48 | [devchew.chgame-designer](https://marketplace.visualstudio.com/items?itemName=devchew.chgame-designer) | CHGame UI Designer | 0.1.0 | Draw CHGame (CH32X035 RISC-V handheld) screens and sprites in VS Code: .chgscr… |
-| 2026-12-20 15:30:27 | [svroot.sv-devtools](https://marketplace.visualstudio.com/items?itemName=svroot.sv-devtools) | Dev Tool | 1.0.0 | Developer toolbox and AI workbench: converters, diff, regex, JSON, colour lab,… |
-| 2026-12-20 15:34:49 | [SoftForge.softforge-painter](https://marketplace.visualstudio.com/items?itemName=SoftForge.softforge-painter) | SoftForge Painter | 0.2.0 | Open a picture and change it, right where you work: draw, fill, erase, pick col… |
-| 2026-12-20 15:42:59 | [ronlievens.idea-toggle-case](https://marketplace.visualstudio.com/items?itemName=ronlievens.idea-toggle-case) | IDEA Toggle Case | 1.0.0 | Toggle case using IDEA-style behavior. |
-| 2026-12-20 15:44:25 | [streetsidesoftware.caret-annotations](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.caret-annotations) | Caret Annotations | 1.0.0 | Syntax highlighting for .caret files, which show the output of parsers, grammar… |
-| 2026-12-20 15:47:45 | [arcmantle.gittiller](https://marketplace.visualstudio.com/items?itemName=arcmantle.gittiller) | GitTiller | 0.1.0 | Lightweight VS Code panel for workspace Git repositories, commits, branches, ta… |
-| 2026-12-20 15:48:16 | [AlgoshredTechnologies.timecampus-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.timecampus-code-extension) | TimeCampus | 0.3.0 | The TimeCampus time-tracking workspace in your editor — projects, tasks, time e… |
-| 2026-12-20 15:49:11 | [86HC.hk-company-kyb-mcp](https://marketplace.visualstudio.com/items?itemName=86HC.hk-company-kyb-mcp) | 86HC — Hong Kong Company KYB & MCP | 1.0.0 | One-click Remote MCP setup for VS Code & Cursor plus Hong Kong company / 8-digi… |
-| 2026-12-20 16:01:28 | [codingoncatnip.warum](https://marketplace.visualstudio.com/items?itemName=codingoncatnip.warum) | warum | 0.7.2 | Shows why code looks the way it does: the reasons recorded in the repository, o… |
-| 2026-12-20 16:04:50 | [misskey-dev.language-tsa](https://marketplace.visualstudio.com/items?itemName=misskey-dev.language-tsa) | language-tsa | 0.1.0 |  |
-| 2026-12-20 16:08:54 | [smartcontractauditor.smartcontractauditor-ai](https://marketplace.visualstudio.com/items?itemName=smartcontractauditor.smartcontractauditor-ai) | SmartContractAuditor.ai: Smart Contract… | 1.1.0 | Scan Solidity, Vyper and Solana (Anchor) contracts for security issues from the… |
+| 2026-12-20 16:23:12 | [wyxu95.intelli-version-control](https://marketplace.visualstudio.com/items?itemName=wyxu95.intelli-version-control) | Intelli Version Control | 0.3.3 | Browse Git history, compare changed files and filter by branch or tag in Source… |
+| 2026-12-20 16:39:33 | [Rustam33.ridea](https://marketplace.visualstudio.com/items?itemName=Rustam33.ridea) | RIdea | 0.7.3 | Browse Java packages, search classes and members, follow Spring bean injections… |
+| 2026-12-20 16:44:46 | [SolisCode.sunbeam](https://marketplace.visualstudio.com/items?itemName=SolisCode.sunbeam) | Sunbeam | 1.0.0 | Supervise multiple AI coding sessions in VS Code through the Agent Client Proto… |
+| 2026-12-20 16:46:45 | [wyxu95.paper-copilot](https://marketplace.visualstudio.com/items?itemName=wyxu95.paper-copilot) | Paper Copilot | 0.8.24 | Annotate your paper, revise with local Codex or Claude, and review live TeXpres… |
+| 2026-12-20 16:57:04 | [ronlievens.idea-double-shift](https://marketplace.visualstudio.com/items?itemName=ronlievens.idea-double-shift) | IDEA Double Shift | 1.0.0 | IDEA-style Double Shift search in a floating VS Code workbench overlay. |
+| 2026-12-20 16:59:19 | [ha-ni12.bidi-lens](https://marketplace.visualstudio.com/items?itemName=ha-ni12.bidi-lens) | Bidi Lens | 0.5.0 | Content-level bidi linter for HTML and CSS: unisolated emails, URLs and phone n… |
 
 ## Data source
 

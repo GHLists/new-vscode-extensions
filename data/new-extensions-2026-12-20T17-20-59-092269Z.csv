@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T16:23:12.913Z,wyxu95.intelli-version-control,wyxu95,Intelli Version Control,0.3.3,"Browse Git history, compare changed files and filter by branch or tag in Source Control."
+2026-12-20T16:39:33.213Z,Rustam33.ridea,Rustam33,RIdea,0.7.3,"Browse Java packages, search classes and members, follow Spring bean injections, and run Spring Boot profiles in VS Code."
+2026-12-20T16:44:46.737Z,SolisCode.sunbeam,SolisCode,Sunbeam,1.0.0,Supervise multiple AI coding sessions in VS Code through the Agent Client Protocol.
+2026-12-20T16:46:45.59Z,wyxu95.paper-copilot,wyxu95,Paper Copilot,0.8.24,"Annotate your paper, revise with local Codex or Claude, and review live TeXpresso previews."
+2026-12-20T16:57:04.923Z,ronlievens.idea-double-shift,ronlievens,IDEA Double Shift,1.0.0,IDEA-style Double Shift search in a floating VS Code workbench overlay.
+2026-12-20T16:59:19.14Z,ha-ni12.bidi-lens,ha-ni12,Bidi Lens,0.5.0,"Content-level bidi linter for HTML and CSS: unisolated emails, URLs and phone numbers, unbalanced controls, range direction, and safe quick fixes."
