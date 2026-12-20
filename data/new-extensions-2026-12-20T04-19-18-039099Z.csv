@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T03:30:16.163Z,gangli02.springtint,gangli02,Springtint,1.0.1,"A refreshing green theme for VS Code, inspired by the classic Source Insight color palette."
+2026-12-20T03:32:30.067Z,RadwanAlmsora.aps-devops-manager,RadwanAlmsora,APS (Forge) DevOps Manager,1.0.0,"Browse OSS buckets and hubs, launch Model Derivative translations and Design Automation work items, manage webhooks and OAuth keys for Autodesk Platform Services (Forge) - with your own keys, stored in the OS keychain."
+2026-12-20T03:42:49.1Z,YashJM.which-window,YashJM,Which Window,0.3.0,"Know which VS Code window is which. Project names in window titles, live Claude Code status across every open project, and a tinted title bar that fits your theme."
+2026-12-20T03:56:57.04Z,rcc6688899.codkoi-offline-local-agent,rcc6688899,CodKoi Offline Local Agent — 鳕鱼锦鲤离线AI助手,0.6.8,CodKoi Offline Local Agent（鳕鱼锦鲤离线AI助手）：完全本地运行的 VS Code 编程 Agent，只连接你自己的 OpenAI 兼容 / vLLM / Ollama / 自定义模型端点，内置代码开发与测试工具、规则/技能/记忆、安全沙箱、任务并行与文件变更审批。
+2026-12-20T04:00:42.7Z,scottbarrett.lfg-theme,scottbarrett,LFG by Scott Barrett,1.0.0,"A dark theme for following code. Gold functions, lavender parameters and quiet sage comments on deep charcoal."
+2026-12-20T04:10:34.523Z,aymendev.code-heckler,aymendev,Code Heckler,1.0.0,"Your editor heckles you: airhorns when you commit, a sad trombone when the build fails, meme-style animations and roasts over your code. Bring your own sounds too."
