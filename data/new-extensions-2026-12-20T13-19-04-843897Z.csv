@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-20T12:22:51.16Z,gengdy1545.texpane,gengdy1545,TeXPane,0.2.0,"LaTeX compilation, PDF preview with SyncTeX navigation, outline, diagnostics and bilingual word counts in VS Code, locally or on a Remote SSH workspace host."
+2026-12-20T12:23:08.377Z,tedem.aven,tedem,Aven,0.2.1,A quiet aqua theme with light and dark modes
+2026-12-20T12:31:09.483Z,aztechaz357.mermaid-canvas,aztechaz357,Mermaid Canvas,0.1.0,"Edit Mermaid flowcharts, state diagrams and sequence diagrams in the code and in the diagram"
+2026-12-20T12:35:32.81Z,knspap.biosignal-viewer,knspap,Biosignal Viewer,0.1.1,"EDF viewer for VS Code: open EDF, EDF+ and BDF recordings (EEG, ECG, EMG, sleep and other biosignals) as scrollable signal traces."
+2026-12-20T12:36:13.327Z,minabeyrami.envguard-secret-scanner,minabeyrami,EnvGuard â€” Secret Scanner & .env Sync,1.0.2,"Real-time API key & secret leak detector, 1-click .env.example generator, screen-share masking, and encrypted .env sharing for VS Code & Cursor."
+2026-12-20T12:37:15.86Z,minabeyrami.mockpulse-api-server,minabeyrami,MockPulse â€” Instant Local Mock API Server,1.0.1,Spin up a zero-config local REST Mock API server directly from any JSON file or selection in VS Code & Cursor.
+2026-12-20T12:37:39.547Z,minabeyrami.contextpack-ai,minabeyrami,ContextPack AI â€” Pack Files & Tokens for LLMs,1.0.0,"Right-click any folder or files to pack a clean Markdown tree + code + token count with auto secret redaction for Cursor, Claude & ChatGPT."
+2026-12-20T12:37:58.697Z,minabeyrami.localepulse-i18n-sync,minabeyrami,LocalePulse â€” i18n Key Sync & Missing Translation Finder,1.0.0,"Find missing translation keys across JSON locale files, auto-sort keys, and extract hardcoded JSX/TSX strings in VS Code & Cursor."
+2026-12-20T12:54:05.91Z,lilinhuang.honey-journal-theme,lilinhuang,Honey & Journal Theme,1.0.0,"Six vintage amber and honey palettes as VS Code variants: Amber Catalogue, Honey Compendium, Amber Workbook, Honey Canvas, Honey Journal and Sand Panel."
+2026-12-20T13:09:07.447Z,Senna-21.llm-cli-launch,Senna-21,LLM CLI Launch,1.2.0,"Open Codex, Claude Code and Antigravity in separate terminals for the same project. Choose which tools start together."
+2026-12-20T13:09:33.923Z,zu67.warehouse-guard,zu67,warehouse-guard,0.1.1,"Inline SQL, Python, and dbt guardrails for Databricks, Snowflake, and warehouse CLIs. Blocks DROP, TRUNCATE, unbounded DELETE/UPDATE, dbt --full-refresh, and production writes — powered by the warehouse-guard CLI."
+2026-12-20T13:09:47.303Z,zu67.sfdb-lint,zu67,sfdb-lint,0.1.1,"Real-time Snowflake → Databricks SQL linting for .sql and dbt/Jinja models. Inline diagnostics, hover, and safe quick-fixes via the sfdb-lint CLI."
