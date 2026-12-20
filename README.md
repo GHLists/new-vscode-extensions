@@ -12,26 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 14:20 UTC
+## Latest list — 2026-12-20 15:21 UTC
 
-New extensions published between 2026-12-20 12:20 UTC and 2026-12-20 14:20 UTC.
+New extensions published between 2026-12-20 13:21 UTC and 2026-12-20 15:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T14-20-01-6495Z.csv)
+[Full CSV](data/new-extensions-2026-12-20T15-21-06-171053Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 13:24:10 | [gbl-vscode.gbl-vscode](https://marketplace.visualstudio.com/items?itemName=gbl-vscode.gbl-vscode) | gbl-vscode | 0.1.0 | VS Code development support extension for the GBL framework |
-| 2026-12-20 13:31:16 | [VnBizSolutions.pr-engineering-copilot](https://marketplace.visualstudio.com/items?itemName=VnBizSolutions.pr-engineering-copilot) | PR & Engineering Copilot | 1.0.0 | Investigate exceptions, verify branch standards & tests, audit PRs against User… |
-| 2026-12-20 13:40:35 | [ai2x.gh-workflow-studio](https://marketplace.visualstudio.com/items?itemName=ai2x.gh-workflow-studio) | Workflow Studio for GitHub | 0.1.1 | CI/CD & Actions visual GUI for GitHub: guided pipelines, Agentic Workflows (gh-… |
-| 2026-12-20 13:42:54 | [wasim-shaikh25.agentstudio](https://marketplace.visualstudio.com/items?itemName=wasim-shaikh25.agentstudio) | AgentStudio | 0.2.12 | One chat panel over external coding agents (ACP, stream-json CLIs, terminals) —… |
-| 2026-12-20 13:48:01 | [JonasDias10.noctra-theme](https://marketplace.visualstudio.com/items?itemName=JonasDias10.noctra-theme) | Noctra | 0.1.2 | A minimal OLED black theme with vivid syntax colors. |
-| 2026-12-20 13:56:58 | [ramsesyok.ddq-template-vscode](https://marketplace.visualstudio.com/items?itemName=ramsesyok.ddq-template-vscode) | DDQ Template | 0.1.0 | 設計書テンプレート ddq の執筆支援。設計書リポジトリの作成、PDF / HTML の作成（mermaid の図も拡張が描く）、表エディタ |
-| 2026-12-20 14:04:03 | [lilinhuang.forest-gazette-theme](https://marketplace.visualstudio.com/items?itemName=lilinhuang.forest-gazette-theme) | Forest & Gazette Theme | 1.0.0 | Six botanical green palettes as VS Code variants: Gold Fusion, Timberwolf, MSU… |
-| 2026-12-20 14:08:04 | [UdayKiranPamu.airflow-dag-visualizer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.airflow-dag-visualizer) | Airflow DAG Visualizer | 1.0.2 | See Apache Airflow DAGs as interactive graphs without running Airflow. Parses c… |
-| 2026-12-20 14:08:22 | [UdayKiranPamu.data-lineage-mapper](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.data-lineage-mapper) | Data Lineage Mapper | 1.0.2 | Map table-level and S3-level data lineage across your repo from SQL, PySpark, A… |
-| 2026-12-20 14:08:42 | [UdayKiranPamu.pyspark-lens](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.pyspark-lens) | PySpark Lens | 1.0.2 | Static analyzer for PySpark & AWS Glue jobs: 20 performance, reliability and se… |
-| 2026-12-20 14:08:56 | [UdayKiranPamu.spark-eventlog-analyzer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.spark-eventlog-analyzer) | Spark Event Log Analyzer | 1.0.2 | Spark History Server in your editor: analyze Spark event logs from EMR, Glue, D… |
-| 2026-12-20 14:09:10 | [UdayKiranPamu.spark-plan-visualizer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.spark-plan-visualizer) | Spark Plan Visualizer | 1.0.2 | Turn Spark explain() output into an interactive execution graph: shuffles, join… |
+| 2026-12-20 14:24:20 | [UdayKiranPamu.flat-log-viewer](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.flat-log-viewer) | Flat Log Viewer | 1.0.0 | Read log files as a colorful, filterable table: errors, warnings and info stand… |
+| 2026-12-20 14:25:00 | [Insightjet.insightjet-vscode](https://marketplace.visualstudio.com/items?itemName=Insightjet.insightjet-vscode) | InsightJet | 0.1.2 | InsightJet's tickets, runs and tests next to your code: run checks and tests (t… |
+| 2026-12-20 14:31:44 | [marxdsd.snippets-html-js-php](https://marketplace.visualstudio.com/items?itemName=marxdsd.snippets-html-js-php) | Snippets HTML & JS and PHP | 0.0.13 | Snippets and cheat sheets for beginner web developers: PHP with MySQL, HTML, CS… |
+| 2026-12-20 14:34:53 | [zeiaibengkui.mylearn-vscode](https://marketplace.visualstudio.com/items?itemName=zeiaibengkui.mylearn-vscode) | Markdown Mine - MDMine | 0.3.6 | Browse a myLearn knowledge base and edit Markdown with Vditor. |
+| 2026-12-20 14:35:00 | [UdayKiranPamu.responsive-preview-studio](https://marketplace.visualstudio.com/items?itemName=UdayKiranPamu.responsive-preview-studio) | Responsive Preview Studio | 1.0.2 | Preview HTML on phones, tablets and desktops side by side inside VS Code, with… |
+| 2026-12-20 14:40:50 | [Kristian-Gjertsen.react-atlas-vscode](https://marketplace.visualstudio.com/items?itemName=Kristian-Gjertsen.react-atlas-vscode) | React-Atlas | 0.1.0 | Navigate React pages and component trees, order files by component flow, and pr… |
+| 2026-12-20 14:43:56 | [saadfikri.rattle-mac](https://marketplace.visualstudio.com/items?itemName=saadfikri.rattle-mac) | Rattle (rattle-mac) | 0.1.1 | Rattle language support for macOS Apple Silicon. Syntax highlighting, diagnosti… |
+| 2026-12-20 14:55:59 | [tinytools-dev.smooth-font-zoom](https://marketplace.visualstudio.com/items?itemName=tinytools-dev.smooth-font-zoom) | Smooth Font Zoom | 0.1.1 | Smoothly zoom only your editor font size without scaling the entire UI. |
+| 2026-12-20 14:56:26 | [YukeshS.deadspot](https://marketplace.visualstudio.com/items?itemName=YukeshS.deadspot) | Deadspot | 1.0.0 | Deadspot highlights and removes unused functions, unused SCSS rules and comment… |
+| 2026-12-20 14:56:26 | [verticalbar.crosscheck-vscode](https://marketplace.visualstudio.com/items?itemName=verticalbar.crosscheck-vscode) | CrossCheck for VS Code | 0.1.0 | Offline-first NetSuite SDF static analyzer with 9 NetSuite-measured checks and… |
+| 2026-12-20 15:02:51 | [AlgoshredTechnologies.planmagnet-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.planmagnet-code-extension) | Planmagnet | 0.1.0 | The Planmagnet project & portfolio management platform in your editor — project… |
+| 2026-12-20 15:08:30 | [RobThomson.deepseek-for-vscode](https://marketplace.visualstudio.com/items?itemName=RobThomson.deepseek-for-vscode) | DeepSeek for VS Code (Unofficial) | 0.3.1 | A coding agent in its own side bar tab that runs on your DeepSeek API key. Inde… |
+| 2026-12-20 15:10:41 | [quanshumo.quanshumo-code-generator](https://marketplace.visualstudio.com/items?itemName=quanshumo.quanshumo-code-generator) | QuanShuMo Code Generator | 0.1.0 | QuanShuMo remote model/template code generation for VS Code |
 
 ## Data source
 
