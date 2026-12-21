@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 07:21 UTC
+## Latest list — 2026-12-21 08:19 UTC
 
-New extensions published between 2026-12-21 05:21 UTC and 2026-12-21 07:21 UTC.
+New extensions published between 2026-12-21 06:19 UTC and 2026-12-21 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T07-21-57-164534Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T08-19-32-44743Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 06:17:38 | [MaxXvll.maxhive-themes](https://marketplace.visualstudio.com/items?itemName=MaxXvll.maxhive-themes) | MaxHive Themes | 1.5.0 | Two dark themes with colorful comments, optional typing effects, JetBrains Mono… |
-| 2026-12-21 06:37:53 | [LambdaJAS.ettme](https://marketplace.visualstudio.com/items?itemName=LambdaJAS.ettme) | ettme | 0.1.0 | AI agent code walkthroughs inside VS Code |
-| 2026-12-21 06:42:53 | [thanhpham0406.vscode-md-diff](https://marketplace.visualstudio.com/items?itemName=thanhpham0406.vscode-md-diff) | Markdown Rich Diff Preview | 0.4.0 | Review Git diffs of Markdown files in rendered preview mode with Inline, Side-b… |
-| 2026-12-21 07:00:42 | [WerEduTool.wereduhelper](https://marketplace.visualstudio.com/items?itemName=WerEduTool.wereduhelper) | wereduhelper (weh) | 2077.0.0 | Makes judging, compiling, and downloading problems for competitve programming e… |
-| 2026-12-21 07:01:52 | [disgmetidev.ristrel](https://marketplace.visualstudio.com/items?itemName=disgmetidev.ristrel) | Ristrel | 0.1.1 | Completion, hover documentation, snippets and diagnostics for the Ristrel CSS l… |
-| 2026-12-21 07:03:38 | [flovst.paraflow](https://marketplace.visualstudio.com/items?itemName=flovst.paraflow) | ParaFlow | 0.1.0 | A Markdown editor for VS Code. |
-| 2026-12-21 07:04:23 | [zetomatoz.remote-ahp](https://marketplace.visualstudio.com/items?itemName=zetomatoz.remote-ahp) | Remote - AHP | 0.2.0 | Connect VS Code Agents to remote workspaces on your own infrastructure over AHP… |
-| 2026-12-21 07:06:43 | [hubilang.hubi-vscode](https://marketplace.visualstudio.com/items?itemName=hubilang.hubi-vscode) | Hubi | 0.0.1 | File icon and language support for .hubi files. |
-| 2026-12-21 07:14:46 | [zzz-nv.orion-workstation](https://marketplace.visualstudio.com/items?itemName=zzz-nv.orion-workstation) | orion workstation | 1.0.0 | The Developer Cockpit. |
+| 2026-12-21 07:19:10 | [mamarizayev-mashrab.filigree-icons](https://marketplace.visualstudio.com/items?itemName=mamarizayev-mashrab.filigree-icons) | Filigree Icons | 1.1.1 | File and folder icons for every language GitHub knows: flat Material-style colo… |
+| 2026-12-21 07:21:17 | [taskfunk.taskfunk](https://marketplace.visualstudio.com/items?itemName=taskfunk.taskfunk) | Taskfunk | 0.1.2 | Deine Taskfunk-Tickets und die Zeiterfassung direkt in VS Code |
+| 2026-12-21 07:27:29 | [lartpang.retex-workshop](https://marketplace.visualstudio.com/items?itemName=lartpang.retex-workshop) | ReTeX Workshop | 0.5.4 | Build LaTeX projects with ReTeX or native TeX Live, preview PDFs with SyncTeX,… |
+| 2026-12-21 07:33:02 | [xuemingqi.git-workbench-zh](https://marketplace.visualstudio.com/items?itemName=xuemingqi.git-workbench-zh) | Git-X | 1.4.0 | 在底部查看分支和提交图，按文件提交，逐行追溯代码。Visual Git history, file-based commits and line blame… |
+| 2026-12-21 07:35:04 | [quamis.vscodeqgitgraph](https://marketplace.visualstudio.com/items?itemName=quamis.vscodeqgitgraph) | vsCodeQGitGraph | 1.20261221.1093302 | View a Git Graph of your repository, and easily perform Git actions from the gr… |
+| 2026-12-21 08:06:50 | [albertMink.abap-auto-logon](https://marketplace.visualstudio.com/items?itemName=albertMink.abap-auto-logon) | ABAP Auto Logon for ADT | 0.0.1 | Log on to your ABAP destinations automatically at startup, using the ADT for VS… |
 
 ## Data source
 
