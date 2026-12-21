@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T09:13:55.09Z,memoryrouter.memoryrouter,memoryrouter,MemoryRouter,0.2.1,在侧栏或浏览器跟踪任务、记录决策。可选用 TRAE 项目 Hooks 和自行配置的模型自动整理进度。
+2026-12-21T09:25:39.85Z,RattleLanguage.rattle-language,RattleLanguage,Rattle Language,0.1.0,"Edit Rattle contracts and AnTT proofs. Explore completions, inspect proof goals and check your toolchain. By Bool Platforms."
+2026-12-21T09:26:08.413Z,muse-skin.muse-theme,muse-skin,Muse Theme,0.4.0,"Theme tối và trang đọc Markdown dễ đọc: cột chữ ở giữa, phân cấp rõ, bảng kẻ ô. Có sẵn font và biểu tượng file kiểu JetBrains."
+2026-12-21T09:28:03.207Z,minabeyrami.spendguard-ai-cost-guard,minabeyrami,SpendGuard AI - API Cost & Infinite-Loop Guard,1.0.0,"Catch expensive OpenAI, Anthropic, and Gemini API infinite loops, missing max_tokens caps, and runaway useEffect calls before you burn your API budget."
+2026-12-21T09:28:21.48Z,sockel12.fracht,sockel12,fracht,0.1.0,"fracht, the package manager and build tool for C++, in VS Code: build, test, run and debug packages, their tests in the Testing view, problems from the compiler and clang-tidy, and a language server for Fracht.toml."
+2026-12-21T09:38:23Z,KaungKhantKo.kiiideploy,KaungKhantKo,KiiiDeploy,0.1.4,"Publish projects to GitHub and deploy static websites from VS Code, with file review and secure authentication."
+2026-12-21T09:39:44.433Z,khoand7.vscode-uuid-reference,khoand7,UUID Reference,0.3.0,"Show human-readable descriptions for UUIDs from your own JSON definition files — via hover, the status bar on selection, and quick lookup commands."
+2026-12-21T09:40:51.743Z,Harasya.pointedit,Harasya,Pointedit,0.2.13,Inspect page sections and let AI edit project source with diff approval.
+2026-12-21T10:15:05.693Z,nag-akrs.file-change-watcher,nag-akrs,File Change Watcher,0.0.1,Watches open files for external changes and shows a notification with a Reload action (like Sakura Editor's file update monitoring).
+2026-12-21T10:15:33.463Z,codetin.bookmark-plus,codetin,Bookmark Plus,0.1.0,"Follow code as you edit, restore moved bookmarks and review ambiguous locations."
+2026-12-21T10:16:50.273Z,homoho.robotic3dviewer,homoho,Robotic 3D Viewer,0.1.0,"Preview URDF robots, STL meshes, and GLB/glTF scenes in VS Code. Adjust joints, hide links, inspect wireframes, and export PNG snapshots."

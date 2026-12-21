@@ -12,26 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 09:22 UTC
+## Latest list — 2026-12-21 10:23 UTC
 
-New extensions published between 2026-12-21 07:22 UTC and 2026-12-21 09:22 UTC.
+New extensions published between 2026-12-21 08:23 UTC and 2026-12-21 10:23 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T09-22-29-448747Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T10-23-01-523041Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 08:15:29 | [mrooze.zentick](https://marketplace.visualstudio.com/items?itemName=mrooze.zentick) | ZenTick — 港股 · 美股 · A股实时看盘 | 2.2.15 | 极简灵动的 VS Code 港股、美股、A股实时看盘扩展：状态栏实时轮播、A股涨跌分布柱状图、分时/K线走势、自选股走势缩略图与优先置顶。 |
-| 2026-12-21 08:27:14 | [Assafsub.threeplay-bridge](https://marketplace.visualstudio.com/items?itemName=Assafsub.threeplay-bridge) | ThreePlayBridge | 0.0.1 | nan |
-| 2026-12-21 08:35:24 | [ElLoko.torchlight](https://marketplace.visualstudio.com/items?itemName=ElLoko.torchlight) | Torchlight — PyTorch Engineering Suite | 0.0.1 | Inspect PyTorch models (shapes, sizes, FLOPs, the layer that breaks), check whe… |
-| 2026-12-21 08:40:21 | [NebularStreams.nebular-world-scripting](https://marketplace.visualstudio.com/items?itemName=NebularStreams.nebular-world-scripting) | Nebular World Scripts | 0.1.56 | Script authoring tools for Nebular World. |
-| 2026-12-21 08:41:14 | [alwaygit-dev.alwaygit](https://marketplace.visualstudio.com/items?itemName=alwaygit-dev.alwaygit) | AlwayGit | 1.11.1 | Explore Git history, compare branches, review text and image diffs, and stage c… |
-| 2026-12-21 08:41:15 | [DanushkaMadushan.axon-vscode](https://marketplace.visualstudio.com/items?itemName=DanushkaMadushan.axon-vscode) | Axon MCP | 1.5.0 | Run axon in VS Code with an integrated control center, editor tools and managed… |
-| 2026-12-21 08:43:06 | [NXPSemiconductors.ddr](https://marketplace.visualstudio.com/items?itemName=NXPSemiconductors.ddr) | DDR Tool for VS Code | 26.12.0 | Run memory tests on memory devices connected to your NXP MPU board using Visual… |
-| 2026-12-21 08:53:20 | [neon-devtools.cert-keystore-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.cert-keystore-offline-studio) | X.509 Certificate Viewer, PEM & Keystor… | 1.0.0 | 100% offline, zero-upload X.509 Certificate Viewer, PEM / CRT / DER / CSR Decod… |
-| 2026-12-21 09:02:39 | [nazimuddin.pg-helper](https://marketplace.visualstudio.com/items?itemName=nazimuddin.pg-helper) | PG Helper — PL/pgSQL Toolkit | 0.2.0 | Error checking, linting, navigation, completion and formatting for PostgreSQL P… |
-| 2026-12-21 09:11:10 | [NoelJose.cool-it](https://marketplace.visualstudio.com/items?itemName=NoelJose.cool-it) | cool.it — Kaeya Theme | 1.5.0 | A cool, icy theme collection for Visual Studio Code inspired by Kaeya. |
-| 2026-12-21 09:13:50 | [rusmanplatd.markdown-pdf-book](https://marketplace.visualstudio.com/items?itemName=rusmanplatd.markdown-pdf-book) | Markdown PDF Book | 2.3.2 | Convert Markdown to PDF |
-| 2026-12-21 09:16:46 | [homoho.robot-3d-viewer](https://marketplace.visualstudio.com/items?itemName=homoho.robot-3d-viewer) | 具身相关的 3D 模型预览 (STL / GLB / URDF) | 0.1.0 | 在 VS Code 内直接预览 STL、GLB/glTF 与 URDF 机器人模型，支持关节调节、线框、截图。 |
+| 2026-12-21 09:13:55 | [memoryrouter.memoryrouter](https://marketplace.visualstudio.com/items?itemName=memoryrouter.memoryrouter) | MemoryRouter | 0.2.1 | 在侧栏或浏览器跟踪任务、记录决策。可选用 TRAE 项目 Hooks 和自行配置的模型自动整理进度。 |
+| 2026-12-21 09:25:39 | [RattleLanguage.rattle-language](https://marketplace.visualstudio.com/items?itemName=RattleLanguage.rattle-language) | Rattle Language | 0.1.0 | Edit Rattle contracts and AnTT proofs. Explore completions, inspect proof goals… |
+| 2026-12-21 09:26:08 | [muse-skin.muse-theme](https://marketplace.visualstudio.com/items?itemName=muse-skin.muse-theme) | Muse Theme | 0.4.0 | Theme tối và trang đọc Markdown dễ đọc: cột chữ ở giữa, phân cấp rõ, bảng kẻ ô.… |
+| 2026-12-21 09:28:03 | [minabeyrami.spendguard-ai-cost-guard](https://marketplace.visualstudio.com/items?itemName=minabeyrami.spendguard-ai-cost-guard) | SpendGuard AI - API Cost & Infinite-Loo… | 1.0.0 | Catch expensive OpenAI, Anthropic, and Gemini API infinite loops, missing max_t… |
+| 2026-12-21 09:28:21 | [sockel12.fracht](https://marketplace.visualstudio.com/items?itemName=sockel12.fracht) | fracht | 0.1.0 | fracht, the package manager and build tool for C++, in VS Code: build, test, ru… |
+| 2026-12-21 09:38:23 | [KaungKhantKo.kiiideploy](https://marketplace.visualstudio.com/items?itemName=KaungKhantKo.kiiideploy) | KiiiDeploy | 0.1.4 | Publish projects to GitHub and deploy static websites from VS Code, with file r… |
+| 2026-12-21 09:39:44 | [khoand7.vscode-uuid-reference](https://marketplace.visualstudio.com/items?itemName=khoand7.vscode-uuid-reference) | UUID Reference | 0.3.0 | Show human-readable descriptions for UUIDs from your own JSON definition files… |
+| 2026-12-21 09:40:51 | [Harasya.pointedit](https://marketplace.visualstudio.com/items?itemName=Harasya.pointedit) | Pointedit | 0.2.13 | Inspect page sections and let AI edit project source with diff approval. |
+| 2026-12-21 10:15:05 | [nag-akrs.file-change-watcher](https://marketplace.visualstudio.com/items?itemName=nag-akrs.file-change-watcher) | File Change Watcher | 0.0.1 | Watches open files for external changes and shows a notification with a Reload… |
+| 2026-12-21 10:15:33 | [codetin.bookmark-plus](https://marketplace.visualstudio.com/items?itemName=codetin.bookmark-plus) | Bookmark Plus | 0.1.0 | Follow code as you edit, restore moved bookmarks and review ambiguous locations. |
+| 2026-12-21 10:16:50 | [homoho.robotic3dviewer](https://marketplace.visualstudio.com/items?itemName=homoho.robotic3dviewer) | Robotic 3D Viewer | 0.1.0 | Preview URDF robots, STL meshes, and GLB/glTF scenes in VS Code. Adjust joints,… |
 
 ## Data source
 
