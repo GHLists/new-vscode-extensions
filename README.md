@@ -12,20 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 11:19 UTC
+## Latest list — 2026-12-21 12:20 UTC
 
-New extensions published between 2026-12-21 09:19 UTC and 2026-12-21 11:19 UTC.
+New extensions published between 2026-12-21 10:20 UTC and 2026-12-21 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T11-19-02-32661Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T12-20-40-108625Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 10:22:26 | [catalonec.oracle-sql-tidy](https://marketplace.visualstudio.com/items?itemName=catalonec.oracle-sql-tidy) | Oracle SQL Tidy | 1.0.0 | Formatter for Oracle SQL and PL/SQL: keyword case, indentation, leading or trai… |
-| 2026-12-21 10:31:25 | [minabeyrami.typesnap-json-to-ts-zod](https://marketplace.visualstudio.com/items?itemName=minabeyrami.typesnap-json-to-ts-zod) | TypeSnap - JSON to TypeScript & Zod Gen… | 1.0.0 | Convert any JSON or API response into clean TypeScript interfaces and Zod valid… |
-| 2026-12-21 10:36:10 | [modiprabal.quick-image-cropper](https://marketplace.visualstudio.com/items?itemName=modiprabal.quick-image-cropper) | Quick Image Cropper | 0.1.0 | Fast, offline visual image cropper inside VS Code with customizable aspect rati… |
-| 2026-12-21 10:38:03 | [loomrail.loomrail](https://marketplace.visualstudio.com/items?itemName=loomrail.loomrail) | Loomrail | 0.1.0 | Your Loomrail agents in your editor. Ask, and they read, edit and test the code… |
-| 2026-12-21 10:51:47 | [ohtoson.secretguard-pro](https://marketplace.visualstudio.com/items?itemName=ohtoson.secretguard-pro) | SecretGuard — Real-time API Key & Secre… | 1.0.0 | Real-time detection of API keys, tokens and secrets as you type: squiggly warni… |
-| 2026-12-21 11:13:18 | [nicola-maria-dangelo.pds-viewer](https://marketplace.visualstudio.com/items?itemName=nicola-maria-dangelo.pds-viewer) | PDS Viewer: PDS3 and PDS4 Products | 0.1.0 | View PDS3 and PDS4 Planetary Data Products (NASA PDS, ESA PSA) in VS Code. |
+| 2026-12-21 11:16:41 | [NYNCORE.session-helper](https://marketplace.visualstudio.com/items?itemName=NYNCORE.session-helper) | Session Helper: Limits and Context for… | 1.0.0 | A helper for Claude Code: context, session and weekly limits with their resets,… |
+| 2026-12-21 11:21:39 | [Trulic.trulic](https://marketplace.visualstudio.com/items?itemName=Trulic.trulic) | Trulic | 0.4.0 | Language support for Trulic — syntax highlighting, diagnostics, go-to-definitio… |
+| 2026-12-21 11:27:29 | [ziadjendi.spring-run-buttons](https://marketplace.visualstudio.com/items?itemName=ziadjendi.spring-run-buttons) | Spring Run Buttons | 0.3.1 | Run, Debug and Stop buttons that appear only in Spring Boot projects (Kotlin or… |
+| 2026-12-21 11:27:57 | [RVAnveshana.vinyasa-vscode](https://marketplace.visualstudio.com/items?itemName=RVAnveshana.vinyasa-vscode) | Vinyasa UI Studio & Preview | 0.1.0 | Live visual preview, JSON schema autocomplete, layout diagnostics, and coding-a… |
+| 2026-12-21 11:48:58 | [ShubhamGuptaSF.apex-review-report](https://marketplace.visualstudio.com/items?itemName=ShubhamGuptaSF.apex-review-report) | Apex Review Report | 0.1.0 | Per-method code review report for the open Apex class: SOQL, DML, emails, callo… |
+| 2026-12-21 11:50:55 | [streamline-analytics.streamline-pbip](https://marketplace.visualstudio.com/items?itemName=streamline-analytics.streamline-pbip) | Streamline PBIP — Power BI PBIR & TMDL… | 0.2.1 | Zero-dependency pure-Rust Power BI PBIP/PBIR/TMDL validator (30+ Desktop-frown… |
+| 2026-12-21 12:01:10 | [schaltpult-dev.schaltpult](https://marketplace.visualstudio.com/items?itemName=schaltpult-dev.schaltpult) | Schaltpult | 0.5.29 | Schaltpult — an Agent Client Protocol client for VS Code: run AI coding agents… |
+| 2026-12-21 12:10:41 | [MaximSereda.verum-vscode](https://marketplace.visualstudio.com/items?itemName=MaximSereda.verum-vscode) | Verum for VS Code | 0.4.0 | Verum editing, script and project tasks, semantic highlighting, diagnostics, la… |
+| 2026-12-21 12:11:23 | [liuguowei4.px-to-units-vscode](https://marketplace.visualstudio.com/items?itemName=liuguowei4.px-to-units-vscode) | PX to Units | 0.1.0 | 在样式中预览和转换 px 尺寸，支持多选区、多光标、快捷键和自定义设计稿尺寸。 |
 
 ## Data source
 
