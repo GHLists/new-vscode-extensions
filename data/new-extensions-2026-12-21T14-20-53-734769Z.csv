@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T13:24:40.963Z,vscode-atcoder.vscode-atcoder,vscode-atcoder,vscode-atcoder,0.10.21,"AtCoder toolkit for VS Code: browse contests & problems, view submissions and judge results, view standings, register for contests, AI-translate statements (custom OpenAI-compatible endpoint with auto model detection / Youdao / Google), and one-click transfer to cph-ng. 在 VS Code 中使用 AtCoder：浏览比赛与题目"
+2026-12-21T13:32:45.87Z,tylencarroll.operation-warp-speed,tylencarroll,Warp Speed Code,0.7.1,"Bring code context to your AI chat, inspect proposed edits in VS Code, and check the results against your Git diff."
+2026-12-21T13:33:49.573Z,blackburnlabs.wiremark-vscode,blackburnlabs,Wiremark for VS Code,0.1.2,Render Wiremark wireframes from wireframe and wiremark code blocks in VS Code's built-in Markdown preview
+2026-12-21T13:44:42.327Z,Saraph1nes.better-git-graph,Saraph1nes,Better Git Graph,0.2.3,"Explore commit graphs, nested repositories and file diffs in the VS Code panel."
+2026-12-21T13:52:59.33Z,unbentai.unbent,unbentai,Unbent — AI Engineering Studio,1.0.0,"Formal architecture contracts for AI-assisted development: violations in the Problems panel, contracts for Claude Code and Codex over MCP, governed agent tasks, verification and evidence."
+2026-12-21T14:00:45.35Z,jishu-lab.ping-notes,jishu-lab,PingNotes,0.1.0,Capture a project thought in plain language and have PingNotes bring that sentence back.
+2026-12-21T14:07:17.66Z,naderdweik.dualcode,naderdweik,DualCode,0.5.0,"Run Claude Code, Codex, Gemini CLI and any coding CLI as one team: role-based routing across your subscriptions, real plan usage, and work that survives limits."
+2026-12-21T14:10:24.07Z,Diego430.dark-minimal-revived,Diego430,Dark Minimal Revived,1.0.0,"Fork of the Dark Minimal theme by SIRILMP, extended for the VS Code Modern UI."
+2026-12-21T14:11:07.173Z,songxiao.seed-vision-toolkit-trae,songxiao,Doubao Vision Toolkit for TRAE,0.5.5,Doubao Vision Toolkit - image understanding and generation via MCP for TRAE.
