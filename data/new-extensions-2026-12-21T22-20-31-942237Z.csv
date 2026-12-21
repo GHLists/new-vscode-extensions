@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T21:18:12.24Z,ant2012.sqltools-driver-dynamodb,ant2012,DynamoDB for SQLTools,0.2.2,Query Amazon DynamoDB with PartiQL and browse its tables in SQLTools.
+2026-12-21T21:22:11.247Z,Kronkel.cvc-vscode,Kronkel,Kronkel CVC,0.8.2,"Track AI-assisted coding context alongside code changes. For the VS Code workflow, the extension reads GitHub Copilot chat session files stored locally by VS Code."
+2026-12-21T21:26:51.087Z,praisekeyz.baton-accounts,praisekeyz,Baton: Multi-Account Chat (Powered by Claude),1.0.0,"Several Claude accounts signed in at once. Pick which one answers, and carry a conversation from one account to another, in a native VS Code chat panel."
+2026-12-21T21:44:26.383Z,EstevamSouza.barreira-appledouble,EstevamSouza,Barreira ._ (sem arquivos AppleDouble),1.0.0,"Impede que arquivos ._ (AppleDouble do macOS) fiquem na pasta do projeto, em disco interno ou externo (exFAT, FAT32, rede). Apaga na hora os que o sistema cria ao salvar, esconde do Explorer e da busca e evita que o terminal os gere."
+2026-12-21T21:52:45.397Z,poyeshsoftware.record-width,poyeshsoftware,Record Width,0.1.0,"Check CSV, TSV and semicolon files for ragged records and malformed quoting, locally in the editor."
+2026-12-21T22:07:38.377Z,GaryC-246.ml-training-live-monitor,GaryC-246,ML Training Live Monitor,0.1.0,"Streams ML training task logs live in a Webview panel and extracts metrics (epoch, loss, val_loss, accuracy, lr) with an inline SVG sparkline chart."
+2026-12-21T22:09:57.14Z,joellemd.glimpse-preview,joellemd,Glimpse Preview,0.4.4,"Hover your UI code to see it render, inside your own app. React, Preact, Solid, Qwik, Vue, Svelte, Angular, Lit, Astro, HTML, Markdown, MDX, SVG and Flutter."
+2026-12-21T22:16:24.833Z,uedworks.goose-parade,uedworks,GOOSE PARADE,0.12.1,"View and edit Parquet and CSV files offline. Filter rows, run SQL queries, and save changes to a new file."
