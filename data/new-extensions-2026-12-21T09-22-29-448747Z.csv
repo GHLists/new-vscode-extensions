@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T08:15:29.47Z,mrooze.zentick,mrooze,ZenTick — 港股 · 美股 · A股实时看盘,2.2.15,极简灵动的 VS Code 港股、美股、A股实时看盘扩展：状态栏实时轮播、A股涨跌分布柱状图、分时/K线走势、自选股走势缩略图与优先置顶。
+2026-12-21T08:27:14.627Z,Assafsub.threeplay-bridge,Assafsub,ThreePlayBridge,0.0.1,nan
+2026-12-21T08:35:24.87Z,ElLoko.torchlight,ElLoko,Torchlight — PyTorch Engineering Suite,0.0.1,"Inspect PyTorch models (shapes, sizes, FLOPs, the layer that breaks), check whether they fit on your device, and watch CPU, GPU and memory live while you train."
+2026-12-21T08:40:21.66Z,NebularStreams.nebular-world-scripting,NebularStreams,Nebular World Scripts,0.1.56,Script authoring tools for Nebular World.
+2026-12-21T08:41:14.643Z,alwaygit-dev.alwaygit,alwaygit-dev,AlwayGit,1.11.1,"Explore Git history, compare branches, review text and image diffs, and stage changes across repositories and worktrees."
+2026-12-21T08:41:15.177Z,DanushkaMadushan.axon-vscode,DanushkaMadushan,Axon MCP,1.5.0,"Run axon in VS Code with an integrated control center, editor tools and managed remote tunnels."
+2026-12-21T08:43:06.353Z,NXPSemiconductors.ddr,NXPSemiconductors,DDR Tool for VS Code,26.12.0,Run memory tests on memory devices connected to your NXP MPU board using Visual Studio Code
+2026-12-21T08:53:20.037Z,neon-devtools.cert-keystore-offline-studio,neon-devtools,"X.509 Certificate Viewer, PEM & Keystore Studio — Offline SSL & JKS",1.0.0,"100% offline, zero-upload X.509 Certificate Viewer, PEM / CRT / DER / CSR Decoder & Java KeyStore (.jks / .p12) Inspector. Instant expiry badges, SANs, chain tree & SHA-256 fingerprints, plus Pro Chain & Key-Match Audit, Cert/Keystore Diff, Public-Chain Sanitizer & Workspace Expiry Scanner."
+2026-12-21T09:02:39.997Z,nazimuddin.pg-helper,nazimuddin,PG Helper — PL/pgSQL Toolkit,0.2.0,"Error checking, linting, navigation, completion and formatting for PostgreSQL PL/pgSQL projects (Flyway-friendly)."
+2026-12-21T09:11:10.99Z,NoelJose.cool-it,NoelJose,cool.it — Kaeya Theme,1.5.0,"A cool, icy theme collection for Visual Studio Code inspired by Kaeya."
+2026-12-21T09:13:50.283Z,rusmanplatd.markdown-pdf-book,rusmanplatd,Markdown PDF Book,2.3.2,Convert Markdown to PDF
+2026-12-21T09:16:46.33Z,homoho.robot-3d-viewer,homoho,具身相关的 3D 模型预览 (STL / GLB / URDF),0.1.0,在 VS Code 内直接预览 STL、GLB/glTF 与 URDF 机器人模型，支持关节调节、线框、截图。

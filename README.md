@@ -12,20 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 08:19 UTC
+## Latest list — 2026-12-21 09:22 UTC
 
-New extensions published between 2026-12-21 06:19 UTC and 2026-12-21 08:19 UTC.
+New extensions published between 2026-12-21 07:22 UTC and 2026-12-21 09:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T08-19-32-44743Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T09-22-29-448747Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 07:19:10 | [mamarizayev-mashrab.filigree-icons](https://marketplace.visualstudio.com/items?itemName=mamarizayev-mashrab.filigree-icons) | Filigree Icons | 1.1.1 | File and folder icons for every language GitHub knows: flat Material-style colo… |
-| 2026-12-21 07:21:17 | [taskfunk.taskfunk](https://marketplace.visualstudio.com/items?itemName=taskfunk.taskfunk) | Taskfunk | 0.1.2 | Deine Taskfunk-Tickets und die Zeiterfassung direkt in VS Code |
-| 2026-12-21 07:27:29 | [lartpang.retex-workshop](https://marketplace.visualstudio.com/items?itemName=lartpang.retex-workshop) | ReTeX Workshop | 0.5.4 | Build LaTeX projects with ReTeX or native TeX Live, preview PDFs with SyncTeX,… |
-| 2026-12-21 07:33:02 | [xuemingqi.git-workbench-zh](https://marketplace.visualstudio.com/items?itemName=xuemingqi.git-workbench-zh) | Git-X | 1.4.0 | 在底部查看分支和提交图，按文件提交，逐行追溯代码。Visual Git history, file-based commits and line blame… |
-| 2026-12-21 07:35:04 | [quamis.vscodeqgitgraph](https://marketplace.visualstudio.com/items?itemName=quamis.vscodeqgitgraph) | vsCodeQGitGraph | 1.20261221.1093302 | View a Git Graph of your repository, and easily perform Git actions from the gr… |
-| 2026-12-21 08:06:50 | [albertMink.abap-auto-logon](https://marketplace.visualstudio.com/items?itemName=albertMink.abap-auto-logon) | ABAP Auto Logon for ADT | 0.0.1 | Log on to your ABAP destinations automatically at startup, using the ADT for VS… |
+| 2026-12-21 08:15:29 | [mrooze.zentick](https://marketplace.visualstudio.com/items?itemName=mrooze.zentick) | ZenTick — 港股 · 美股 · A股实时看盘 | 2.2.15 | 极简灵动的 VS Code 港股、美股、A股实时看盘扩展：状态栏实时轮播、A股涨跌分布柱状图、分时/K线走势、自选股走势缩略图与优先置顶。 |
+| 2026-12-21 08:27:14 | [Assafsub.threeplay-bridge](https://marketplace.visualstudio.com/items?itemName=Assafsub.threeplay-bridge) | ThreePlayBridge | 0.0.1 | nan |
+| 2026-12-21 08:35:24 | [ElLoko.torchlight](https://marketplace.visualstudio.com/items?itemName=ElLoko.torchlight) | Torchlight — PyTorch Engineering Suite | 0.0.1 | Inspect PyTorch models (shapes, sizes, FLOPs, the layer that breaks), check whe… |
+| 2026-12-21 08:40:21 | [NebularStreams.nebular-world-scripting](https://marketplace.visualstudio.com/items?itemName=NebularStreams.nebular-world-scripting) | Nebular World Scripts | 0.1.56 | Script authoring tools for Nebular World. |
+| 2026-12-21 08:41:14 | [alwaygit-dev.alwaygit](https://marketplace.visualstudio.com/items?itemName=alwaygit-dev.alwaygit) | AlwayGit | 1.11.1 | Explore Git history, compare branches, review text and image diffs, and stage c… |
+| 2026-12-21 08:41:15 | [DanushkaMadushan.axon-vscode](https://marketplace.visualstudio.com/items?itemName=DanushkaMadushan.axon-vscode) | Axon MCP | 1.5.0 | Run axon in VS Code with an integrated control center, editor tools and managed… |
+| 2026-12-21 08:43:06 | [NXPSemiconductors.ddr](https://marketplace.visualstudio.com/items?itemName=NXPSemiconductors.ddr) | DDR Tool for VS Code | 26.12.0 | Run memory tests on memory devices connected to your NXP MPU board using Visual… |
+| 2026-12-21 08:53:20 | [neon-devtools.cert-keystore-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.cert-keystore-offline-studio) | X.509 Certificate Viewer, PEM & Keystor… | 1.0.0 | 100% offline, zero-upload X.509 Certificate Viewer, PEM / CRT / DER / CSR Decod… |
+| 2026-12-21 09:02:39 | [nazimuddin.pg-helper](https://marketplace.visualstudio.com/items?itemName=nazimuddin.pg-helper) | PG Helper — PL/pgSQL Toolkit | 0.2.0 | Error checking, linting, navigation, completion and formatting for PostgreSQL P… |
+| 2026-12-21 09:11:10 | [NoelJose.cool-it](https://marketplace.visualstudio.com/items?itemName=NoelJose.cool-it) | cool.it — Kaeya Theme | 1.5.0 | A cool, icy theme collection for Visual Studio Code inspired by Kaeya. |
+| 2026-12-21 09:13:50 | [rusmanplatd.markdown-pdf-book](https://marketplace.visualstudio.com/items?itemName=rusmanplatd.markdown-pdf-book) | Markdown PDF Book | 2.3.2 | Convert Markdown to PDF |
+| 2026-12-21 09:16:46 | [homoho.robot-3d-viewer](https://marketplace.visualstudio.com/items?itemName=homoho.robot-3d-viewer) | 具身相关的 3D 模型预览 (STL / GLB / URDF) | 0.1.0 | 在 VS Code 内直接预览 STL、GLB/glTF 与 URDF 机器人模型，支持关节调节、线框、截图。 |
 
 ## Data source
 
