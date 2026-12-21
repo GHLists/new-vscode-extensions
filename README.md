@@ -12,22 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 20:21 UTC
+## Latest list — 2026-12-21 21:22 UTC
 
-New extensions published between 2026-12-21 18:21 UTC and 2026-12-21 20:21 UTC.
+New extensions published between 2026-12-21 19:22 UTC and 2026-12-21 21:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T20-21-12-222741Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T21-22-46-4307Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 19:17:44 | [fatihmuhamadridho.laravel-propsense](https://marketplace.visualstudio.com/items?itemName=fatihmuhamadridho.laravel-propsense) | Laravel PropSense | 0.0.1 | Autocomplete props and allowed values in anonymous Laravel Blade components. |
-| 2026-12-21 19:23:20 | [ziadjendi.import-tidy](https://marketplace.visualstudio.com/items?itemName=ziadjendi.import-tidy) | Import Tidy: Kotlin + TypeScript | 0.1.0 | Keeps Kotlin and TypeScript imports tidy and out of the way: folds the import l… |
-| 2026-12-21 19:26:01 | [Sparse-Labs.sparse-workspace-navigator](https://marketplace.visualstudio.com/items?itemName=Sparse-Labs.sparse-workspace-navigator) | Sparse Workspace Navigator | 0.1.0 | Curated hierarchical navigation and scoped search for large workspaces. Does no… |
-| 2026-12-21 19:37:47 | [openwork.openwork-ext](https://marketplace.visualstudio.com/items?itemName=openwork.openwork-ext) | OpenWork Runner | 0.1.0 | Language support for OpenWork .ow files: syntax highlighting, snippets, diagnos… |
-| 2026-12-21 19:45:44 | [Neperion.nox-vscode](https://marketplace.visualstudio.com/items?itemName=Neperion.nox-vscode) | Nox for VS Code | 0.9.0 | Rich language support for the Nox programming language |
-| 2026-12-21 19:46:40 | [nzelia.nzelia](https://marketplace.visualstudio.com/items?itemName=nzelia.nzelia) | NZELIA — agent de code africain | 0.3.1 | L'Agent NZELIA, l'intelligence artificielle africaine, dans VS Code : cherche e… |
-| 2026-12-21 20:00:48 | [getconfess.confess-code](https://marketplace.visualstudio.com/items?itemName=getconfess.confess-code) | Confess — Your Code Talks Back | 0.4.4 | Your code confesses its security sins out loud: vulnerabilities, leaked secrets… |
-| 2026-12-21 20:04:02 | [ziadjendi.import-assist](https://marketplace.visualstudio.com/items?itemName=ziadjendi.import-assist) | Import Assist: Kotlin + TypeScript | 0.1.0 | Imports the exact class, function or type you use, from the right library, with… |
+| 2026-12-21 20:36:00 | [tipandtale.Cortis-pastel-green-tipandtale](https://marketplace.visualstudio.com/items?itemName=tipandtale.Cortis-pastel-green-tipandtale) | Cortis Pastel Green Dark Theme | 0.0.2 | A dreamy Cortis-inspired dark VS Code theme with pastel green, sage, soft mauve… |
+| 2026-12-21 20:46:21 | [GarikHarutyunyan.re-svg](https://marketplace.visualstudio.com/items?itemName=GarikHarutyunyan.re-svg) | Re Svg | 0.1.0 | Browse generated Re Svg icons, search by ID and copy names, constants or JSX fr… |
+| 2026-12-21 21:01:07 | [ronlievens.idea-git-graph](https://marketplace.visualstudio.com/items?itemName=ronlievens.idea-git-graph) | IDEA Git Graph | 1.0.0 | A git graph with a workflow inspired by IntelliJ IDEA. |
+| 2026-12-21 21:13:51 | [dripgrep.dripdb-mcp](https://marketplace.visualstudio.com/items?itemName=dripgrep.dripdb-mcp) | DripDB MCP — MySQL, MariaDB & PostgreSQ… | 0.1.0 | MySQL, MariaDB, and PostgreSQL MCP server for VS Code Copilot reusing DripDB co… |
 
 ## Data source
 

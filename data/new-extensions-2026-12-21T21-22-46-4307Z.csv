@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T20:36:00.757Z,tipandtale.Cortis-pastel-green-tipandtale,tipandtale,Cortis Pastel Green Dark Theme,0.0.2,"A dreamy Cortis-inspired dark VS Code theme with pastel green, sage, soft mauve, and butter-yellow accents."
+2026-12-21T20:46:21.29Z,GarikHarutyunyan.re-svg,GarikHarutyunyan,Re Svg,0.1.0,"Browse generated Re Svg icons, search by ID and copy names, constants or JSX from a local project."
+2026-12-21T21:01:07.67Z,ronlievens.idea-git-graph,ronlievens,IDEA Git Graph,1.0.0,A git graph with a workflow inspired by IntelliJ IDEA.
+2026-12-21T21:13:51.617Z,dripgrep.dripdb-mcp,dripgrep,"DripDB MCP — MySQL, MariaDB & PostgreSQL MCP Server",0.1.0,"MySQL, MariaDB, and PostgreSQL MCP server for VS Code Copilot reusing DripDB connections (read-only by default, with per-tool confirmation gates and opt-in writes)"
