@@ -12,16 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 04:21 UTC
+## Latest list — 2026-12-21 05:19 UTC
 
-New extensions published between 2026-12-21 02:21 UTC and 2026-12-21 04:21 UTC.
+New extensions published between 2026-12-21 03:19 UTC and 2026-12-21 05:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T04-21-30-753889Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T05-19-49-84042Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 04:04:45 | [ohtoson.contextpack](https://marketplace.visualstudio.com/items?itemName=ohtoson.contextpack) | ContextPack | 1.0.1 | Copy files and folders as AI-ready context with a file tree, code blocks and to… |
-| 2026-12-21 04:09:00 | [AlgoshredTechnologies.movethewheels-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.movethewheels-code-extension) | MoveTheWheels | 0.1.0 | The Movethewheels logistics & fleet platform in your editor — drivers, vehicles… |
+| 2026-12-21 04:20:02 | [k1yr5.mcpxray](https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray) | MCPXray | 0.1.0 | See which MCP servers silently eat your context window. Local token profiler, s… |
+| 2026-12-21 04:46:21 | [ldystudio.bun-lint-format](https://marketplace.visualstudio.com/items?itemName=ldystudio.bun-lint-format) | Bun Lint & Format | 0.3.0 | See Bun lint diagnostics as you type and apply safe fixes with Bun formatting o… |
 
 ## Data source
 

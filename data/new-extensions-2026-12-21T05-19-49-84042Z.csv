@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T04:20:02.31Z,k1yr5.mcpxray,k1yr5,MCPXray,0.1.0,"See which MCP servers silently eat your context window. Local token profiler, secret audit, switchboard profiles, and redacted SVG budget cards."
+2026-12-21T04:46:21.087Z,ldystudio.bun-lint-format,ldystudio,Bun Lint & Format,0.3.0,See Bun lint diagnostics as you type and apply safe fixes with Bun formatting on save.
