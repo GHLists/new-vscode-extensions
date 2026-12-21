@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T00:29:02.26Z,iambulldog.multi-ssh-deck,iambulldog,Multi SSH Deck,0.2.1,"Work on many SSH servers at once: files, terminals and ports of every server in one window, or one Remote-SSH window for each with a single click"
+2026-12-21T00:30:11.16Z,fishan.chronex,fishan,Chronex — Code Time Machine,0.0.4,"100% local Code Time Machine for VS Code & AI agents (AI Mode + 34 MCP tools), visual Evolution Map, inline Margin Notes, Workshop & Pro Explorer."
+2026-12-21T01:07:08.667Z,k1yr5.howcode,k1yr5,HOWCODE,0.2.0,"Understand every line. Know every decision. Local-first code archeology, deletion impact analysis, history timeline, and project architecture explorer for VS Code."
+2026-12-21T01:12:07.9Z,vasu-h10.cnt-machine,vasu-h10,CNT Machine,0.1.0,"Convert .cnt files to .result with words, set_str, box, values, entries, obj rules"

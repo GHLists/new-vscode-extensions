@@ -12,18 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 00:20 UTC
+## Latest list — 2026-12-21 01:19 UTC
 
-New extensions published between 2026-12-20 22:20 UTC and 2026-12-21 00:20 UTC.
+New extensions published between 2026-12-20 23:19 UTC and 2026-12-21 01:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T00-20-55-273778Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T01-19-15-323606Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 23:23:09 | [vikgamov.calliope-paper](https://marketplace.visualstudio.com/items?itemName=vikgamov.calliope-paper) | Calliope Paper | 1.0.1 | A paper-and-ink light theme inspired by Calliope's writing room at gamov.io/cal… |
-| 2026-12-20 23:24:44 | [k1yr5.db-navigator](https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator) | DB Navigator | 0.3.0 | Browse MySQL, PostgreSQL, and SQLite databases, inspect table schemas, preview… |
-| 2026-12-20 23:25:42 | [Edgemodders.edgefx](https://marketplace.visualstudio.com/items?itemName=Edgemodders.edgefx) | EDGEfx | 0.1.0 | An effects editor for Cyberpunk 2077: find the game's sparks, fire, smoke and t… |
-| 2026-12-20 23:40:58 | [farigab.wake-lock](https://marketplace.visualstudio.com/items?itemName=farigab.wake-lock) | Wake Lock | 0.0.3 | Keep your computer awake while AI agents work in VS Code. |
+| 2026-12-21 00:29:02 | [iambulldog.multi-ssh-deck](https://marketplace.visualstudio.com/items?itemName=iambulldog.multi-ssh-deck) | Multi SSH Deck | 0.2.1 | Work on many SSH servers at once: files, terminals and ports of every server in… |
+| 2026-12-21 00:30:11 | [fishan.chronex](https://marketplace.visualstudio.com/items?itemName=fishan.chronex) | Chronex — Code Time Machine | 0.0.4 | 100% local Code Time Machine for VS Code & AI agents (AI Mode + 34 MCP tools),… |
+| 2026-12-21 01:07:08 | [k1yr5.howcode](https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode) | HOWCODE | 0.2.0 | Understand every line. Know every decision. Local-first code archeology, deleti… |
+| 2026-12-21 01:12:07 | [vasu-h10.cnt-machine](https://marketplace.visualstudio.com/items?itemName=vasu-h10.cnt-machine) | CNT Machine | 0.1.0 | Convert .cnt files to .result with words, set_str, box, values, entries, obj ru… |
 
 ## Data source
 
