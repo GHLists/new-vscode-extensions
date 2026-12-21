@@ -12,27 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 18:22 UTC
+## Latest list — 2026-12-21 19:22 UTC
 
-New extensions published between 2026-12-21 16:22 UTC and 2026-12-21 18:22 UTC.
+New extensions published between 2026-12-21 17:22 UTC and 2026-12-21 19:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T18-22-07-022569Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T19-22-00-811391Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 17:24:14 | [drsurfer.labwindows-cvi-tools](https://marketplace.visualstudio.com/items?itemName=drsurfer.labwindows-cvi-tools) | LabWindows/CVI Tools | 0.1.2 | Manage, build (Ninja or compile.exe), and debug National Instruments LabWindows… |
-| 2026-12-21 17:35:49 | [datoria.dkit](https://marketplace.visualstudio.com/items?itemName=datoria.dkit) | dkit | 0.1.0 | SQL and dbt tooling by Datoria. Formats SQL files and dbt models with dkit fmt:… |
-| 2026-12-21 17:36:20 | [agentV.agentv-shield](https://marketplace.visualstudio.com/items?itemName=agentV.agentv-shield) | AgentV Shield | 0.9.0 | See what AI coding agents do in this workspace: warnings, paused actions, sessi… |
-| 2026-12-21 17:41:51 | [johnml1135.fwmd](https://marketplace.visualstudio.com/items?itemName=johnml1135.fwmd) | FieldWorks Markdown | 0.2.0 | Multi-language preview, WYSIWYG live editor, diagnostics, and syntax highlighti… |
-| 2026-12-21 17:44:28 | [kgraph-ai.codex-sessions-plus](https://marketplace.visualstudio.com/items?itemName=kgraph-ai.codex-sessions-plus) | Codex Sessions Plus | 0.1.0 | Browse Codex sessions by project, search history, read transcripts and manage a… |
-| 2026-12-21 17:51:34 | [ziadjendi.jvm-dark-themes](https://marketplace.visualstudio.com/items?itemName=ziadjendi.jvm-dark-themes) | JVM Dark Themes: Dark Kotlin + Dark TS | 0.1.1 | Two dark themes for Kotlin, Java, Spring Boot and TypeScript: Dark Kotlin, with… |
-| 2026-12-21 17:52:29 | [BlobyCZ.rediv-rsx](https://marketplace.visualstudio.com/items?itemName=BlobyCZ.rediv-rsx) | Rediv RSX - Framework for Rust | 0.3.3 | Syntax highlighting, IntelliSense completions, hovers, signature help, diagnost… |
-| 2026-12-21 17:57:36 | [t04dJ14n9.vscodian-editor](https://marketplace.visualstudio.com/items?itemName=t04dJ14n9.vscodian-editor) | VSCodian — Obsidian-style Markdown Edit… | 0.2.2 | Edit Markdown in Live Preview, follow wikilinks and backlinks, and annotate PDF… |
-| 2026-12-21 18:01:33 | [JinfaOvKla.jinfa-hacking](https://marketplace.visualstudio.com/items?itemName=JinfaOvKla.jinfa-hacking) | Jinfa Hacking | 2.0.0 | Jinfa Hacking — a Cline-style AI hacking & coding agent for VS Code: Hack mode… |
-| 2026-12-21 18:02:41 | [CodeNHeels.huss-huss](https://marketplace.visualstudio.com/items?itemName=CodeNHeels.huss-huss) | Huss Huss | 1.1.2 | A colorful Huss Huss sound and cursor effect when you press Enter. |
-| 2026-12-21 18:06:19 | [Tectal.tectal](https://marketplace.visualstudio.com/items?itemName=Tectal.tectal) | Tectal — Local-First AI Coding | 1.0.2 | Local-first AI pair-programmer for VS Code and compatible editors. Free runs 10… |
-| 2026-12-21 18:06:50 | [modelbilgiislem.anadil-remote](https://marketplace.visualstudio.com/items?itemName=modelbilgiislem.anadil-remote) | Anadil Remote | 0.1.2 | Model Bilgi İşlem tarafından geliştirilen Anadil Remote: proje oluşturma, dil d… |
-| 2026-12-21 18:14:23 | [aimednexuslab.codex-sessions-manager](https://marketplace.visualstudio.com/items?itemName=aimednexuslab.codex-sessions-manager) | Codex Sessions Manager | 0.1.0 | Manage local Codex sessions by project, filter subagent and index-only sessions… |
+| 2026-12-21 18:22:43 | [fazzatti.rattle-soroban](https://marketplace.visualstudio.com/items?itemName=fazzatti.rattle-soroban) | Rattle for Soroban | 0.1.0 | Language support for Rattle (.rt) on Soroban with live diagnostics, code comple… |
+| 2026-12-21 18:25:30 | [TahaKotwal.karigar](https://marketplace.visualstudio.com/items?itemName=TahaKotwal.karigar) | Karigar | 0.1.0 | AI coding agent that works with any LLM provider and proves its work. |
+| 2026-12-21 18:27:57 | [Jv01jooao.ferro-intellisense](https://marketplace.visualstudio.com/items?itemName=Jv01jooao.ferro-intellisense) | Ferro IntelliSense | 0.1.0 | IntelliSense support for Ferro language (.fe files) - autocomplete, hover, diag… |
+| 2026-12-21 18:28:15 | [rodrigueskaua.dockion](https://marketplace.visualstudio.com/items?itemName=rodrigueskaua.dockion) | dockion - Docker & Compose | 0.2.0 | Manage Docker containers grouped by Compose project: status, ports, logs and de… |
+| 2026-12-21 18:29:32 | [ziadjendi.usages-lens](https://marketplace.visualstudio.com/items?itemName=ziadjendi.usages-lens) | Usages Lens: Kotlin + TypeScript | 0.1.0 | Usage and implementation counts next to every class, interface, object, functio… |
+| 2026-12-21 18:37:49 | [Anticoder03.dependifyx](https://marketplace.visualstudio.com/items?itemName=Anticoder03.dependifyx) | DependifyX | 0.0.1 | Trace code dependencies and understand the potential impact of changes. |
+| 2026-12-21 18:41:19 | [sinapsi-wiki.sinapsi](https://marketplace.visualstudio.com/items?itemName=sinapsi-wiki.sinapsi) | Sinapsi: shared memory for AI agents | 0.0.5 | One memory for your team and your coding agents. Connects Copilot and other age… |
+| 2026-12-21 18:52:18 | [SadeepWeerasinghe.explorer-crosshair](https://marketplace.visualstudio.com/items?itemName=SadeepWeerasinghe.explorer-crosshair) | Explorer Crosshair - Select Opened File | 1.0.0 | Click the crosshair in VS Code’s Explorer to reveal and select the active file.… |
+| 2026-12-21 18:53:19 | [bhavesh-panchal.topspin-standards](https://marketplace.visualstudio.com/items?itemName=bhavesh-panchal.topspin-standards) | Topspin Standards | 0.0.1 | Answer a few questions and get a project standards file and Claude skill for yo… |
+| 2026-12-21 18:53:49 | [Jv01jooao.compiler-ferro-new](https://marketplace.visualstudio.com/items?itemName=Jv01jooao.compiler-ferro-new) | Ferro Compiler & Run - New | 0.1.1 | Compiler for Ferro language (.fe files) with build integration |
+| 2026-12-21 18:57:04 | [lewiseman.flutterwise](https://marketplace.visualstudio.com/items?itemName=lewiseman.flutterwise) | Flutterwise | 0.0.1 | Create Flutter projects, pair Android phones over Wi-Fi and mirror their screen… |
+| 2026-12-21 19:09:25 | [paralleldev.paralleldev](https://marketplace.visualstudio.com/items?itemName=paralleldev.paralleldev) | ParallelDev | 0.9.0 | Work on several isolated tasks at once with ParallelDev Engine (pde): task work… |
+| 2026-12-21 19:09:58 | [acadus.acadus](https://marketplace.visualstudio.com/items?itemName=acadus.acadus) | Acadus | 3.0.0 | Keeps a LaTeX research manuscript in step with the code that produced its resul… |
 
 ## Data source
 

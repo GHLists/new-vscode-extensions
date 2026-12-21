@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T18:22:43.247Z,fazzatti.rattle-soroban,fazzatti,Rattle for Soroban,0.1.0,"Language support for Rattle (.rt) on Soroban with live diagnostics, code completion, SDK navigation and on-demand verification."
+2026-12-21T18:25:30.483Z,TahaKotwal.karigar,TahaKotwal,Karigar,0.1.0,AI coding agent that works with any LLM provider and proves its work.
+2026-12-21T18:27:57.51Z,Jv01jooao.ferro-intellisense,Jv01jooao,Ferro IntelliSense,0.1.0,"IntelliSense support for Ferro language (.fe files) - autocomplete, hover, diagnostics"
+2026-12-21T18:28:15.903Z,rodrigueskaua.dockion,rodrigueskaua,dockion - Docker & Compose,0.2.0,"Manage Docker containers grouped by Compose project: status, ports, logs and details in the sidebar. Works with OrbStack, Docker Desktop and Colima."
+2026-12-21T18:29:32.663Z,ziadjendi.usages-lens,ziadjendi,Usages Lens: Kotlin + TypeScript,0.1.0,"Usage and implementation counts next to every class, interface, object, function and property in Kotlin and TypeScript, inline or IntelliJ-style above. Click a count to see where it is used."
+2026-12-21T18:37:49.873Z,Anticoder03.dependifyx,Anticoder03,DependifyX,0.0.1,Trace code dependencies and understand the potential impact of changes.
+2026-12-21T18:41:19.713Z,sinapsi-wiki.sinapsi,sinapsi-wiki,Sinapsi: shared memory for AI agents,0.0.5,"One memory for your team and your coding agents. Connects Copilot and other agents to your Sinapsi space over MCP, and shows what was already tried and failed."
+2026-12-21T18:52:18.52Z,SadeepWeerasinghe.explorer-crosshair,SadeepWeerasinghe,Explorer Crosshair - Select Opened File,1.0.0,Click the crosshair in VS Code’s Explorer to reveal and select the active file. Keep Auto Reveal off and your folder tree in place as you switch tabs.
+2026-12-21T18:53:19.217Z,bhavesh-panchal.topspin-standards,bhavesh-panchal,Topspin Standards,0.0.1,Answer a few questions and get a project standards file and Claude skill for your AI coding agent.
+2026-12-21T18:53:49.61Z,Jv01jooao.compiler-ferro-new,Jv01jooao,Ferro Compiler & Run - New,0.1.1,Compiler for Ferro language (.fe files) with build integration
+2026-12-21T18:57:04.19Z,lewiseman.flutterwise,lewiseman,Flutterwise,0.0.1,"Create Flutter projects, pair Android phones over Wi-Fi and mirror their screens and start emulators from VS Code, with Flutter icons for vscode-icons"
+2026-12-21T19:09:25.717Z,paralleldev.paralleldev,paralleldev,ParallelDev,0.9.0,"Work on several isolated tasks at once with ParallelDev Engine (pde): task workspaces, builds, AI sessions, task memory, diffs and pull requests, inside VS Code."
+2026-12-21T19:09:58.967Z,acadus.acadus,acadus,Acadus,3.0.0,Keeps a LaTeX research manuscript in step with the code that produced its results.
