@@ -12,24 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 16:21 UTC
+## Latest list — 2026-12-21 17:22 UTC
 
-New extensions published between 2026-12-21 14:21 UTC and 2026-12-21 16:21 UTC.
+New extensions published between 2026-12-21 15:22 UTC and 2026-12-21 17:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T16-21-58-626354Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T17-22-03-182284Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 15:20:26 | [coreforge10.coreforge-cf10](https://marketplace.visualstudio.com/items?itemName=coreforge10.coreforge-cf10) | CoreForge 10 | 0.4.1 | Local 2-tool cf10-agent MCP wrapper for Cursor, Windsurf, and VS Code. Sealed C… |
-| 2026-12-21 15:25:15 | [LargeStack.largestack](https://marketplace.visualstudio.com/items?itemName=LargeStack.largestack) | LargeStack | 1.0.0 | AI coding agent that builds and changes whole projects from plain words. One AI… |
-| 2026-12-21 15:31:39 | [ai-kido.tameshigiri](https://marketplace.visualstudio.com/items?itemName=ai-kido.tameshigiri) | TAMeshigiri AI Contract Test | 0.3.2 | Development steered by contract, tests that prove: requirements, contracts, sce… |
-| 2026-12-21 15:34:25 | [DynamicHealthIT.tie-core-scripting](https://marketplace.visualstudio.com/items?itemName=DynamicHealthIT.tie-core-scripting) | TIE Core Scripting | 1.0.0 | Edit, run and debug TIE interface scripts in JavaScript, C# and VBScript, opene… |
-| 2026-12-21 15:38:03 | [rayhansayedi.uconnect](https://marketplace.visualstudio.com/items?itemName=rayhansayedi.uconnect) | UConnect | 1.0.0 | All-in-one Unreal Engine C++ development for VS Code: engine discovery, UBT bui… |
-| 2026-12-21 15:54:38 | [mebiusagency.crossminify](https://marketplace.visualstudio.com/items?itemName=mebiusagency.crossminify) | CrossMinify | 1.0.0 | Project-wide minification, cross-file obfuscation and file renaming. Free for p… |
-| 2026-12-21 16:02:31 | [ChristianCFranca.sysmvp](https://marketplace.visualstudio.com/items?itemName=ChristianCFranca.sysmvp) | SysMVP – SysML v2 modeling for VS Code | 0.9.0 | SysML v2 and KerML editor that checks your model against the specification as y… |
-| 2026-12-21 16:07:28 | [AucoinStatsInc.zig-extra-symbols](https://marketplace.visualstudio.com/items?itemName=AucoinStatsInc.zig-extra-symbols) | Zig Extra Symbols | 0.0.1 | An experimental extension that contributes symbol information for Zig structure… |
-| 2026-12-21 16:09:46 | [yadukrishnan.python-visual-learning](https://marketplace.visualstudio.com/items?itemName=yadukrishnan.python-visual-learning) | Python Visual Learning – Robot Debugger… | 0.3.1 | Learn how Python really runs: a friendly 3D robot walks through your actual pro… |
-| 2026-12-21 16:14:11 | [xmikedigital.json-formatter-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.json-formatter-tools) | JSON Formatter & Validator — Offline To… | 1.0.0 | Format, minify, sort keys and validate JSON with exact error line/column and pl… |
+| 2026-12-21 16:26:59 | [dotoki2k.dbz-ssj2-arena](https://marketplace.visualstudio.com/items?itemName=dotoki2k.dbz-ssj2-arena) | DBZ Arena: Goku vs Vegeta (SSJ2) | 0.2.3 | Watch 32-bit Super Saiyan 2 Goku and Vegeta clash with high-speed melee combos,… |
+| 2026-12-21 16:43:29 | [PapasBikeWorks.openscad-extension-pack](https://marketplace.visualstudio.com/items?itemName=PapasBikeWorks.openscad-extension-pack) | OpenSCAD Extension Pack | 1.0.0 | A curated collection of extensions for OpenSCAD development, combining intellig… |
+| 2026-12-21 16:51:42 | [nosmow.nosmow-themes](https://marketplace.visualstudio.com/items?itemName=nosmow.nosmow-themes) | Nosmow Themes | 1.1.2 | Six calm, low-contrast themes (Dusk, Abyss, Ember, Aurora, Dawn, Frost) with bu… |
+| 2026-12-21 16:55:02 | [xanderia.window-layouts](https://marketplace.visualstudio.com/items?itemName=xanderia.window-layouts) | Window Layouts | 0.3.0 | Arranges the main window into a named layout: editor columns for Claude Code ch… |
+| 2026-12-21 16:59:56 | [origin-hrms.ori](https://marketplace.visualstudio.com/items?itemName=origin-hrms.ori) | Ori — AI coding assistant by Origin | 0.2.0 | Chat with Ori in your editor: explain, fix and write code in any language, usin… |
+| 2026-12-21 17:04:24 | [SharifulIslam.twosistech-codescope](https://marketplace.visualstudio.com/items?itemName=SharifulIslam.twosistech-codescope) | CodeScope — Visual Code Intelligence | 0.1.0 | Visual Intelligence for Production Code. Whole-repository graphs and evidence-b… |
+| 2026-12-21 17:07:08 | [agent-nau.vscmcp](https://marketplace.visualstudio.com/items?itemName=agent-nau.vscmcp) | VSCMCP | 1.0.0 | VS Code as an MCP server — expose workspace file tools over the Model Context P… |
+| 2026-12-21 17:07:28 | [web3coverage.web3coverage](https://marketplace.visualstudio.com/items?itemName=web3coverage.web3coverage) | web3coverage crypto | 1.0.0 | Bitcoin price in the status bar, plus crypto prices, news, market overview and… |
+| 2026-12-21 17:07:56 | [fennereduardo.gherkin-ai](https://marketplace.visualstudio.com/items?itemName=fennereduardo.gherkin-ai) | gherkin-ai | 0.1.0 | Gherkin specs as executable contracts in the editor: live lint and quick fixes,… |
 
 ## Data source
 
