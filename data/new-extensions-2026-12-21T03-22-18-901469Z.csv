@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T02:21:53.43Z,k1yr5.deadwood,k1yr5,Deadwood,0.1.0,"Find unused JS/TS code with local scans, editor diagnostics, evidence and a read-only MCP server."
+2026-12-21T02:51:24.883Z,jabulang.jabu,jabulang,Jabu,0.3.0,"Syntax highlighting, snippets, a run button and a theme for the Jabu programming language"
+2026-12-21T03:17:05.397Z,LaunchFrameStudio.codeshot-studio,LaunchFrameStudio,CodeShot Studio — Beautiful Code Screenshots,1.0.0,"Capture crisp, share-ready code screenshots directly inside VS Code with syntax highlighting, curated backgrounds, and live selection sync. Pro adds 2x–4x Retina PNG & SVG export, social presets, line highlights, diff markers, and no watermark."
+2026-12-21T03:17:25.36Z,LaunchFrameStudio.datasheet-studio,LaunchFrameStudio,"DataSheet Studio — Parquet, CSV & JSONL Viewer",1.0.0,"Fast, theme-native table viewer for Parquet, CSV, TSV and JSONL/NDJSON files with search, sorting, column stats. Pro adds SQL queries, export and full paging."
+2026-12-21T03:18:11.41Z,OverJT.csfmt,OverJT,"csfmt — C# Formatter, Linter & LSP",0.1.1,"Fast, native Rust C# formatter, linter, and Language Server (.editorconfig, CSL*, IDE1006, unused usings, go-to-definition, references, hover)."
