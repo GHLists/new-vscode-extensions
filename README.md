@@ -12,27 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 19:22 UTC
+## Latest list — 2026-12-21 20:21 UTC
 
-New extensions published between 2026-12-21 17:22 UTC and 2026-12-21 19:22 UTC.
+New extensions published between 2026-12-21 18:21 UTC and 2026-12-21 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T19-22-00-811391Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T20-21-12-222741Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 18:22:43 | [fazzatti.rattle-soroban](https://marketplace.visualstudio.com/items?itemName=fazzatti.rattle-soroban) | Rattle for Soroban | 0.1.0 | Language support for Rattle (.rt) on Soroban with live diagnostics, code comple… |
-| 2026-12-21 18:25:30 | [TahaKotwal.karigar](https://marketplace.visualstudio.com/items?itemName=TahaKotwal.karigar) | Karigar | 0.1.0 | AI coding agent that works with any LLM provider and proves its work. |
-| 2026-12-21 18:27:57 | [Jv01jooao.ferro-intellisense](https://marketplace.visualstudio.com/items?itemName=Jv01jooao.ferro-intellisense) | Ferro IntelliSense | 0.1.0 | IntelliSense support for Ferro language (.fe files) - autocomplete, hover, diag… |
-| 2026-12-21 18:28:15 | [rodrigueskaua.dockion](https://marketplace.visualstudio.com/items?itemName=rodrigueskaua.dockion) | dockion - Docker & Compose | 0.2.0 | Manage Docker containers grouped by Compose project: status, ports, logs and de… |
-| 2026-12-21 18:29:32 | [ziadjendi.usages-lens](https://marketplace.visualstudio.com/items?itemName=ziadjendi.usages-lens) | Usages Lens: Kotlin + TypeScript | 0.1.0 | Usage and implementation counts next to every class, interface, object, functio… |
-| 2026-12-21 18:37:49 | [Anticoder03.dependifyx](https://marketplace.visualstudio.com/items?itemName=Anticoder03.dependifyx) | DependifyX | 0.0.1 | Trace code dependencies and understand the potential impact of changes. |
-| 2026-12-21 18:41:19 | [sinapsi-wiki.sinapsi](https://marketplace.visualstudio.com/items?itemName=sinapsi-wiki.sinapsi) | Sinapsi: shared memory for AI agents | 0.0.5 | One memory for your team and your coding agents. Connects Copilot and other age… |
-| 2026-12-21 18:52:18 | [SadeepWeerasinghe.explorer-crosshair](https://marketplace.visualstudio.com/items?itemName=SadeepWeerasinghe.explorer-crosshair) | Explorer Crosshair - Select Opened File | 1.0.0 | Click the crosshair in VS Code’s Explorer to reveal and select the active file.… |
-| 2026-12-21 18:53:19 | [bhavesh-panchal.topspin-standards](https://marketplace.visualstudio.com/items?itemName=bhavesh-panchal.topspin-standards) | Topspin Standards | 0.0.1 | Answer a few questions and get a project standards file and Claude skill for yo… |
-| 2026-12-21 18:53:49 | [Jv01jooao.compiler-ferro-new](https://marketplace.visualstudio.com/items?itemName=Jv01jooao.compiler-ferro-new) | Ferro Compiler & Run - New | 0.1.1 | Compiler for Ferro language (.fe files) with build integration |
-| 2026-12-21 18:57:04 | [lewiseman.flutterwise](https://marketplace.visualstudio.com/items?itemName=lewiseman.flutterwise) | Flutterwise | 0.0.1 | Create Flutter projects, pair Android phones over Wi-Fi and mirror their screen… |
-| 2026-12-21 19:09:25 | [paralleldev.paralleldev](https://marketplace.visualstudio.com/items?itemName=paralleldev.paralleldev) | ParallelDev | 0.9.0 | Work on several isolated tasks at once with ParallelDev Engine (pde): task work… |
-| 2026-12-21 19:09:58 | [acadus.acadus](https://marketplace.visualstudio.com/items?itemName=acadus.acadus) | Acadus | 3.0.0 | Keeps a LaTeX research manuscript in step with the code that produced its resul… |
+| 2026-12-21 19:17:44 | [fatihmuhamadridho.laravel-propsense](https://marketplace.visualstudio.com/items?itemName=fatihmuhamadridho.laravel-propsense) | Laravel PropSense | 0.0.1 | Autocomplete props and allowed values in anonymous Laravel Blade components. |
+| 2026-12-21 19:23:20 | [ziadjendi.import-tidy](https://marketplace.visualstudio.com/items?itemName=ziadjendi.import-tidy) | Import Tidy: Kotlin + TypeScript | 0.1.0 | Keeps Kotlin and TypeScript imports tidy and out of the way: folds the import l… |
+| 2026-12-21 19:26:01 | [Sparse-Labs.sparse-workspace-navigator](https://marketplace.visualstudio.com/items?itemName=Sparse-Labs.sparse-workspace-navigator) | Sparse Workspace Navigator | 0.1.0 | Curated hierarchical navigation and scoped search for large workspaces. Does no… |
+| 2026-12-21 19:37:47 | [openwork.openwork-ext](https://marketplace.visualstudio.com/items?itemName=openwork.openwork-ext) | OpenWork Runner | 0.1.0 | Language support for OpenWork .ow files: syntax highlighting, snippets, diagnos… |
+| 2026-12-21 19:45:44 | [Neperion.nox-vscode](https://marketplace.visualstudio.com/items?itemName=Neperion.nox-vscode) | Nox for VS Code | 0.9.0 | Rich language support for the Nox programming language |
+| 2026-12-21 19:46:40 | [nzelia.nzelia](https://marketplace.visualstudio.com/items?itemName=nzelia.nzelia) | NZELIA — agent de code africain | 0.3.1 | L'Agent NZELIA, l'intelligence artificielle africaine, dans VS Code : cherche e… |
+| 2026-12-21 20:00:48 | [getconfess.confess-code](https://marketplace.visualstudio.com/items?itemName=getconfess.confess-code) | Confess — Your Code Talks Back | 0.4.4 | Your code confesses its security sins out loud: vulnerabilities, leaked secrets… |
+| 2026-12-21 20:04:02 | [ziadjendi.import-assist](https://marketplace.visualstudio.com/items?itemName=ziadjendi.import-assist) | Import Assist: Kotlin + TypeScript | 0.1.0 | Imports the exact class, function or type you use, from the right library, with… |
 
 ## Data source
 
