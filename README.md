@@ -12,23 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 12:20 UTC
+## Latest list — 2026-12-21 13:22 UTC
 
-New extensions published between 2026-12-21 10:20 UTC and 2026-12-21 12:20 UTC.
+New extensions published between 2026-12-21 11:22 UTC and 2026-12-21 13:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T12-20-40-108625Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T13-22-39-70436Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 11:16:41 | [NYNCORE.session-helper](https://marketplace.visualstudio.com/items?itemName=NYNCORE.session-helper) | Session Helper: Limits and Context for… | 1.0.0 | A helper for Claude Code: context, session and weekly limits with their resets,… |
-| 2026-12-21 11:21:39 | [Trulic.trulic](https://marketplace.visualstudio.com/items?itemName=Trulic.trulic) | Trulic | 0.4.0 | Language support for Trulic — syntax highlighting, diagnostics, go-to-definitio… |
-| 2026-12-21 11:27:29 | [ziadjendi.spring-run-buttons](https://marketplace.visualstudio.com/items?itemName=ziadjendi.spring-run-buttons) | Spring Run Buttons | 0.3.1 | Run, Debug and Stop buttons that appear only in Spring Boot projects (Kotlin or… |
-| 2026-12-21 11:27:57 | [RVAnveshana.vinyasa-vscode](https://marketplace.visualstudio.com/items?itemName=RVAnveshana.vinyasa-vscode) | Vinyasa UI Studio & Preview | 0.1.0 | Live visual preview, JSON schema autocomplete, layout diagnostics, and coding-a… |
-| 2026-12-21 11:48:58 | [ShubhamGuptaSF.apex-review-report](https://marketplace.visualstudio.com/items?itemName=ShubhamGuptaSF.apex-review-report) | Apex Review Report | 0.1.0 | Per-method code review report for the open Apex class: SOQL, DML, emails, callo… |
-| 2026-12-21 11:50:55 | [streamline-analytics.streamline-pbip](https://marketplace.visualstudio.com/items?itemName=streamline-analytics.streamline-pbip) | Streamline PBIP — Power BI PBIR & TMDL… | 0.2.1 | Zero-dependency pure-Rust Power BI PBIP/PBIR/TMDL validator (30+ Desktop-frown… |
-| 2026-12-21 12:01:10 | [schaltpult-dev.schaltpult](https://marketplace.visualstudio.com/items?itemName=schaltpult-dev.schaltpult) | Schaltpult | 0.5.29 | Schaltpult — an Agent Client Protocol client for VS Code: run AI coding agents… |
-| 2026-12-21 12:10:41 | [MaximSereda.verum-vscode](https://marketplace.visualstudio.com/items?itemName=MaximSereda.verum-vscode) | Verum for VS Code | 0.4.0 | Verum editing, script and project tasks, semantic highlighting, diagnostics, la… |
-| 2026-12-21 12:11:23 | [liuguowei4.px-to-units-vscode](https://marketplace.visualstudio.com/items?itemName=liuguowei4.px-to-units-vscode) | PX to Units | 0.1.0 | 在样式中预览和转换 px 尺寸，支持多选区、多光标、快捷键和自定义设计稿尺寸。 |
+| 2026-12-21 12:25:27 | [honhsi.honhsi-pdf](https://marketplace.visualstudio.com/items?itemName=honhsi.honhsi-pdf) | Honhsi PDF | 0.0.1 | 在 VS Code 中舒适阅读 PDF：本地渲染、全屏阅读、页内书签、文档目录与一键生成目录、可自定义的纸张配色，并可跟随 VS Code 主题。 |
+| 2026-12-21 12:25:44 | [tomoyukinakama.xamlpane](https://marketplace.visualstudio.com/items?itemName=tomoyukinakama.xamlpane) | XamlPane | 0.4.2 | Unofficial live XAML previewer and editing tools for Avalonia® apps: preview re… |
+| 2026-12-21 12:33:58 | [mmontagnana.basic-print](https://marketplace.visualstudio.com/items?itemName=mmontagnana.basic-print) | Basic Print | 1.0.0 | Print Markdown (Mermaid diagrams and formulas included), Jupyter notebooks, CSV… |
+| 2026-12-21 12:35:12 | [CuberTianyu.luogu-embedded-judge](https://marketplace.visualstudio.com/items?itemName=CuberTianyu.luogu-embedded-judge) | Luogu Embedded Judge / 洛谷嵌入评测 | 1.0.4 | View Luogu problems and run sample tests in VS Code. / 在 VS Code 中查看洛谷题目并运行样例。 |
+| 2026-12-21 12:38:38 | [bumbread.bake-language](https://marketplace.visualstudio.com/items?itemName=bumbread.bake-language) | Bake build system scripting language su… | 0.1.2 | Syntax highlighting, word pattern, and bracket matching for the Bake language (… |
+| 2026-12-21 12:38:52 | [GsonSoft-development.eventrunner](https://marketplace.visualstudio.com/items?itemName=GsonSoft-development.eventrunner) | EventRunner | 0.1.1 | EventScript syntax highlighting for EventRunner (.es) rule files for Home Assis… |
+| 2026-12-21 12:51:07 | [inkmap.aigccheck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.aigccheck-vscode) | AIGC Check & AI Detector · AigcCheck | 0.1.0 | AIGC check and AI detector for Chinese papers: score every thesis paragraph on… |
+| 2026-12-21 12:51:17 | [inkmap.defensedeck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.defensedeck-vscode) | Thesis Defense PPT & Slides · DefenseDe… | 0.1.0 | Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint… |
+| 2026-12-21 12:58:38 | [EnfocusSW.switch-scripting](https://marketplace.visualstudio.com/items?itemName=EnfocusSW.switch-scripting) | Enfocus Switch Scripting | 0.9.1 | Create, pack, and manage Enfocus Switch scripts and apps from VS Code. |
+| 2026-12-21 13:02:02 | [receiptedit.receiptedit](https://marketplace.visualstudio.com/items?itemName=receiptedit.receiptedit) | ReceiptEdit: Receipt Maker, Invoice Gen… | 1.0.0 | Free receipt maker and invoice generator for Copilot agent mode: the ReceiptEdi… |
+| 2026-12-21 13:07:00 | [inkmap.paperplot-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.paperplot-vscode) | Journal Figure & Three-Line Table · Pap… | 0.1.0 | Journal figure and three-line table maker: scientific plots for a thesis or pap… |
+| 2026-12-21 13:07:03 | [inkmap.copyreg-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.copyreg-vscode) | Software Copyright & Source Code · Copy… | 0.1.0 | Software copyright and source code PDF for China copyright registration: turn a… |
+| 2026-12-21 13:15:17 | [local-pasta-demo.pasta-chef](https://marketplace.visualstudio.com/items?itemName=local-pasta-demo.pasta-chef) | Pasta Chef | 0.1.0 | Plan a pasta dinner in Copilot Chat with a custom agent and a reusable recipe s… |
 
 ## Data source
 
