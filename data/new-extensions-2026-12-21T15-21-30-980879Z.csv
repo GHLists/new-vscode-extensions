@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T14:21:24.237Z,VivekKarunakaran.simple-csv-preview,VivekKarunakaran,Simple CSV Preview,0.2.1,"High-performance Rust-powered CSV preview, column profiler, and HiDPI chart viewer for VS Code."
+2026-12-21T14:23:17.163Z,victorm.qctidy-vscode,victorm,QCTidy Visual Studio Code Extension,0.0.1,AST Analyzer for QCTidy
+2026-12-21T14:37:20.043Z,salamidrus.sunnah-wait,salamidrus,Sunnah Wait,1.0.0,"High-impact hadith cards while waiting for AI answers, with bilingual ID/EN support and accurate prayer time countdowns."
+2026-12-21T14:46:02.697Z,scarfaze.scarscript,scarfaze,ScarScript,0.0.1,Official VS Code language support for ScarScript
+2026-12-21T14:48:47.2Z,iranon.focus-glide,iranon,Focus Glide · 焦点框,0.1.1,为 Windows 版 VS Code 的焦点控件添加平滑移动的彩色轮廓，可调粗细、圆角和速度。
+2026-12-21T14:51:32.3Z,o-sofos.fia,o-sofos,Fia,0.8.1,"Fia's compile-time checks as you type: the mistakes TypeScript's types can't see, like p(count.value), underlined with the fix and a link to the errors page."
+2026-12-21T14:52:41.977Z,specls.specls,specls,specls,0.5.0,"RPM spec files: the findings of rpmlint as you type, completion, navigation and highlighting"
+2026-12-21T14:54:41.883Z,DynamicHealthIT.tie-scripting,DynamicHealthIT,TIE Scripting,1.0.0,"Edit, run and debug TIE interface scripts in JavaScript, C# and VBScript, opened straight from TIE Core."
+2026-12-21T15:12:47.887Z,NordicMoonlight.quotalight,NordicMoonlight,Quotalight,1.0.10,"Status bar button for Quotalight, the Mac menu bar and Windows taskbar app that shows your Claude Code, ChatGPT/Codex, Manus and Grok usage limits (5-hour and weekly) and when each resets."
+2026-12-21T15:14:51.283Z,alex-KeYi.semantic-diff-review,alex-KeYi,Semantic Diff Review,0.1.0,"Review large PRs and big diffs by seeing only which functions, classes, and methods changed."
