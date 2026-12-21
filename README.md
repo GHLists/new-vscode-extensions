@@ -12,18 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 23:19 UTC
+## Latest list — 2026-12-21 00:20 UTC
 
-New extensions published between 2026-12-20 21:19 UTC and 2026-12-20 23:19 UTC.
+New extensions published between 2026-12-20 22:20 UTC and 2026-12-21 00:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-20T23-19-13-998871Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T00-20-55-273778Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-20 22:32:06 | [kidoz.dotprolog](https://marketplace.visualstudio.com/items?itemName=kidoz.dotprolog) | DotProlog | 1.1.0 | Prolog on .NET: diagnostics, completion, hover, navigation and predicate rename. |
-| 2026-12-20 22:33:32 | [Edgemodders.edgeanim](https://marketplace.visualstudio.com/items?itemName=Edgemodders.edgeanim) | EDGEanim for Cyberpunk 2077 | 0.1.0 | Make, edit and preview animations for Cyberpunk 2077 mods: start from scratch,… |
-| 2026-12-20 23:03:50 | [thapliyalatul19.agent-diff-review](https://marketplace.visualstudio.com/items?itemName=thapliyalatul19.agent-diff-review) | Diff Review for Claude Code and Codex | 0.1.0 | Review terminal-agent file changes in VS Code with per-file and per-hunk Keep o… |
-| 2026-12-20 23:13:55 | [BenjaminTresler.essentials-for-dev](https://marketplace.visualstudio.com/items?itemName=BenjaminTresler.essentials-for-dev) | Essentials For Dev | 0.0.1 | Détecte et installe en un clic les outils essentiels : Git, Python, Node.js, et… |
+| 2026-12-20 23:23:09 | [vikgamov.calliope-paper](https://marketplace.visualstudio.com/items?itemName=vikgamov.calliope-paper) | Calliope Paper | 1.0.1 | A paper-and-ink light theme inspired by Calliope's writing room at gamov.io/cal… |
+| 2026-12-20 23:24:44 | [k1yr5.db-navigator](https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator) | DB Navigator | 0.3.0 | Browse MySQL, PostgreSQL, and SQLite databases, inspect table schemas, preview… |
+| 2026-12-20 23:25:42 | [Edgemodders.edgefx](https://marketplace.visualstudio.com/items?itemName=Edgemodders.edgefx) | EDGEfx | 0.1.0 | An effects editor for Cyberpunk 2077: find the game's sparks, fire, smoke and t… |
+| 2026-12-20 23:40:58 | [farigab.wake-lock](https://marketplace.visualstudio.com/items?itemName=farigab.wake-lock) | Wake Lock | 0.0.3 | Keep your computer awake while AI agents work in VS Code. |
 
 ## Data source
 
