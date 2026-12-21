@@ -12,22 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 06:19 UTC
+## Latest list — 2026-12-21 07:21 UTC
 
-New extensions published between 2026-12-21 04:19 UTC and 2026-12-21 06:19 UTC.
+New extensions published between 2026-12-21 05:21 UTC and 2026-12-21 07:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-21T06-19-30-082085Z.csv)
+[Full CSV](data/new-extensions-2026-12-21T07-21-57-164534Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 05:16:26 | [kalaninja.kaalang](https://marketplace.visualstudio.com/items?itemName=kalaninja.kaalang) | kaalang | 0.1.0 | Language support for kaalang, a visual flow dialect of Rust: live diagrams of f… |
-| 2026-12-21 05:20:20 | [ShunsukeF.ocr-xray](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.ocr-xray) | OCR-X-RAY | 0.1.0 | AI-agent OCR gate for images and scanned PDFs with repository glossary groundin… |
-| 2026-12-21 05:29:07 | [atkivisolutioninstadotnetmodelgenerator.react-gui-designer](https://marketplace.visualstudio.com/items?itemName=atkivisolutioninstadotnetmodelgenerator.react-gui-designer) | React GUI Designer (WinForms style) | 1.0.0 | Visual Studio / WinForms style drag-and-drop designer for React (JSX, TSX, JS,… |
-| 2026-12-21 05:29:47 | [bluefrog.magic-tools-vscode](https://marketplace.visualstudio.com/items?itemName=bluefrog.magic-tools-vscode) | Magic Tools | 1.5.0 | 开发者工具箱: 类型转换 / 编解码 / 加解密 / 值计算 / 格式化 / 生成器 / 网络工具 / 站长工具 等 154 个工具, 左侧活动栏一键进入 |
-| 2026-12-21 05:42:36 | [aaron-qin.ezprompt](https://marketplace.visualstudio.com/items?itemName=aaron-qin.ezprompt) | EzPrompt | 0.1.0 | Queue prompts for Claude Code and Codex and have them typed into the terminal w… |
-| 2026-12-21 05:50:12 | [WangdadiLab.mcpbridge](https://marketplace.visualstudio.com/items?itemName=WangdadiLab.mcpbridge) | MCPBridge — MCP Config Scanner & Migrat… | 1.0.0 | Scan every MCP config on your machine (VS Code, Cursor, Claude Code, Copilot),… |
-| 2026-12-21 06:01:02 | [leekh.hossam-notebook-theme](https://marketplace.visualstudio.com/items?itemName=leekh.hossam-notebook-theme) | Hossam Notebook Theme | 0.1.0 | Shows rendered Jupyter notebook markdown cells in the Hossam MD Viewer (Indigo)… |
-| 2026-12-21 06:09:50 | [AzuraLight.crowfoot](https://marketplace.visualstudio.com/items?itemName=AzuraLight.crowfoot) | Crowfoot — ERD from SQL | 1.0.0 | An ERD from your .sql file: tables and relations in crow's-foot notation, read… |
+| 2026-12-21 06:17:38 | [MaxXvll.maxhive-themes](https://marketplace.visualstudio.com/items?itemName=MaxXvll.maxhive-themes) | MaxHive Themes | 1.5.0 | Two dark themes with colorful comments, optional typing effects, JetBrains Mono… |
+| 2026-12-21 06:37:53 | [LambdaJAS.ettme](https://marketplace.visualstudio.com/items?itemName=LambdaJAS.ettme) | ettme | 0.1.0 | AI agent code walkthroughs inside VS Code |
+| 2026-12-21 06:42:53 | [thanhpham0406.vscode-md-diff](https://marketplace.visualstudio.com/items?itemName=thanhpham0406.vscode-md-diff) | Markdown Rich Diff Preview | 0.4.0 | Review Git diffs of Markdown files in rendered preview mode with Inline, Side-b… |
+| 2026-12-21 07:00:42 | [WerEduTool.wereduhelper](https://marketplace.visualstudio.com/items?itemName=WerEduTool.wereduhelper) | wereduhelper (weh) | 2077.0.0 | Makes judging, compiling, and downloading problems for competitve programming e… |
+| 2026-12-21 07:01:52 | [disgmetidev.ristrel](https://marketplace.visualstudio.com/items?itemName=disgmetidev.ristrel) | Ristrel | 0.1.1 | Completion, hover documentation, snippets and diagnostics for the Ristrel CSS l… |
+| 2026-12-21 07:03:38 | [flovst.paraflow](https://marketplace.visualstudio.com/items?itemName=flovst.paraflow) | ParaFlow | 0.1.0 | A Markdown editor for VS Code. |
+| 2026-12-21 07:04:23 | [zetomatoz.remote-ahp](https://marketplace.visualstudio.com/items?itemName=zetomatoz.remote-ahp) | Remote - AHP | 0.2.0 | Connect VS Code Agents to remote workspaces on your own infrastructure over AHP… |
+| 2026-12-21 07:06:43 | [hubilang.hubi-vscode](https://marketplace.visualstudio.com/items?itemName=hubilang.hubi-vscode) | Hubi | 0.0.1 | File icon and language support for .hubi files. |
+| 2026-12-21 07:14:46 | [zzz-nv.orion-workstation](https://marketplace.visualstudio.com/items?itemName=zzz-nv.orion-workstation) | orion workstation | 1.0.0 | The Developer Cockpit. |
 
 ## Data source
 
