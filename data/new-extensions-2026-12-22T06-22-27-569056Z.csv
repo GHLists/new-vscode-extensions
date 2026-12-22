@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T05:17:15.78Z,vibingstudio.clique-componente,vibingstudio,Clique no componente,0.3.2,Abre o app Angular no navegador integrado e leva do clique ao arquivo do componente.
+2026-12-22T05:23:28.587Z,poseybutter.keydocs-vscode,poseybutter,keydocs,0.0.1,한국어로 검색해서 프론트엔드 라이브러리 옵션과 스니펫을 바로 넣기
+2026-12-22T05:24:22Z,Amad1-cyber.animacraft2-vscode,Amad1-cyber,AnimaCraft 2: 3D Animation Creator,2.0.0,"Describe an animation or bring a 3D model, and AnimaCraft 2 makes it: characters wave, walk and dance; objects bounce, spin and fly. Fine-tune it with simple or advanced controls, then export MP4, WebM, GLB/glTF or PNG."
+2026-12-22T05:32:58.427Z,Amad1-cyber.animacraft1,Amad1-cyber,AnimaCraft1,0.1.0,"Describe a 2D animation or import your own images, and Claude animates it. Watch it play in VS Code, refine it in plain words, and export GIF, WebM or PNG."
+2026-12-22T05:39:22.767Z,ShivamParab.pin-point-snippets,ShivamParab,Pin Point Snippets,1.0.0,Branch-aware line pins that follow your edits.
+2026-12-22T05:46:22.267Z,oieduardorabelo.sqlite-viewer-grid-sql-er,oieduardorabelo,"SQLite Viewer: Grid, SQL & ER Diagram",0.2.1,"Fast, read-only SQLite viewer with data grid, cell inspector, SQL query editor, interactive ER diagram, charts, and CSV/JSON export."
+2026-12-22T05:47:15.09Z,HashimThePassionate.md-cumulative-stepper,HashimThePassionate,Markdown Cumulative Stepper,0.1.0,"Interactive VS Code Markdown Preview with cumulative list stepping, permanent yellow highlights, reading progress bar, floating HUD, outline drawer, dark code blocks, and image lightbox."
+2026-12-22T05:49:29.983Z,BreE2e.file-chat,BreE2e,文件对话 · File Chat,1.0.0,在左侧 in.md 写下问题，手动保存，在右侧 out.txt 阅读回复。需要可访问的 File Chat 主机和连接密钥。
+2026-12-22T05:56:11.563Z,zion-tech.zion-mail-viewer,zion-tech,Zion Mail Viewer – Open EML & Outlook MSG Files,1.0.0,"Read .eml and Outlook .msg email files in VS Code: sender, recipients, the formatted message and its attachments. Remote images stay blocked until you allow them."
+2026-12-22T06:00:49.07Z,PewPew4U.local-markdown-reader,PewPew4U,Local Markdown Reader for Kokoro,0.1.1,"Read Markdown aloud with local Kokoro voices, sentence highlighting and playback controls. Requires separate engine setup on Windows x64."
+2026-12-22T06:02:10.533Z,Mewton1.kurz-lang,Mewton1,Kurz Language,0.0.1,"Run Kurz programs with one click, with colours for Kurz code. Keeps the Kurz language up to date."
+2026-12-22T06:05:45.167Z,zaccomode.not-shit-markdown,zaccomode,Not Shit Markdown,1.0.0,"A rich Markdown editor for VS Code: edit the document itself, see what Copilot and Git changed in it, and send any passage to chat."
+2026-12-22T06:14:07.9Z,edwrdq.tui-layout,edwrdq,TUI Layout,0.1.1,"system24-style boxed panels with labels on the border, for any VS Code color theme"
