@@ -12,24 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 17:21 UTC
+## Latest list — 2026-12-22 18:19 UTC
 
-New extensions published between 2026-12-22 15:21 UTC and 2026-12-22 17:21 UTC.
+New extensions published between 2026-12-22 16:19 UTC and 2026-12-22 18:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T17-21-33-382651Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T18-19-59-945079Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 16:20:17 | [Anticoder03.devlensex](https://marketplace.visualstudio.com/items?itemName=Anticoder03.devlensex) | DevLensX | 0.0.1 | Trace code dependencies and understand the potential impact of changes. |
-| 2026-12-22 16:23:00 | [servicewell.service-well-terminology-editor](https://marketplace.visualstudio.com/items?itemName=servicewell.service-well-terminology-editor) | Service Well Terminology Editor | 0.9.3 | Edit FHIR CodeSystems, ValueSets and ConceptMaps visually in a SUSHI guide. Rev… |
-| 2026-12-22 16:23:46 | [SirPaulO.sops-dotenv-editor](https://marketplace.visualstudio.com/items?itemName=SirPaulO.sops-dotenv-editor) | SOPS Dotenv Editor | 0.1.0 | Edita .env encriptados con SOPS y los usa para correr y debuggear, sin escribir… |
-| 2026-12-22 16:28:51 | [alessandro-pinto.latex-paper-designer](https://marketplace.visualstudio.com/items?itemName=alessandro-pinto.latex-paper-designer) | LaTeX Paper Designer | 1.3.0 | Write LaTeX papers visually in VS Code. Edit equations, cite BibTeX entries, ad… |
-| 2026-12-22 16:38:17 | [plotix.plotix](https://marketplace.visualstudio.com/items?itemName=plotix.plotix) | Plotix | 0.1.0 | Watch your coding agent draw the system design live, in a Plotix tab beside you… |
-| 2026-12-22 16:43:23 | [gsanole.lingr](https://marketplace.visualstudio.com/items?itemName=gsanole.lingr) | Lingr | 0.9.0 | Code that lingers. See code being added, code being removed, and code removed i… |
-| 2026-12-22 16:48:46 | [JoshueDev.dark-orion-theme](https://marketplace.visualstudio.com/items?itemName=JoshueDev.dark-orion-theme) | Dark Orion | 0.1.1 | A soft dark theme with a blue primary and amber functions: violet control flow,… |
-| 2026-12-22 16:48:52 | [darealpsl.inkmark](https://marketplace.visualstudio.com/items?itemName=darealpsl.inkmark) | Inkmark | 0.0.1 | A better way to work with code comments. |
-| 2026-12-22 16:52:43 | [sparkamita90.tmux-spark](https://marketplace.visualstudio.com/items?itemName=sparkamita90.tmux-spark) | tmux SPark | 0.1.0 | Lightweight tmux session management for VS Code. |
-| 2026-12-22 17:10:13 | [tj-barry.cursor-for-vscode](https://marketplace.visualstudio.com/items?itemName=tj-barry.cursor-for-vscode) | Cursor SDK Assistant for VS Code (unoff… | 0.7.7 | Independent AI coding assistant for desktop VS Code using your own Cursor accou… |
+| 2026-12-22 17:18:09 | [almasumdev.claude-codex-limits](https://marketplace.visualstudio.com/items?itemName=almasumdev.claude-codex-limits) | AI Usage: Claude and Codex Limits | 0.3.1 | Claude Code and Codex usage limits in the status bar: 5 hour and weekly limits,… |
+| 2026-12-22 17:21:44 | [faelzsolutions.servicenow-developer-tools](https://marketplace.visualstudio.com/items?itemName=faelzsolutions.servicenow-developer-tools) | AI Developer Tools for ServiceNow | 0.26.0 | Browse and edit ServiceNow scripts from VS Code, and let Claude Code review, ch… |
+| 2026-12-22 17:26:49 | [qaclique.vscode-gplint](https://marketplace.visualstudio.com/items?itemName=qaclique.vscode-gplint) | GPLint | 0.0.2 | Integrates GPLint Gherkin/Feature linting into Visual Studio Code. |
+| 2026-12-22 17:30:19 | [sonatype-demo.policy-demo](https://marketplace.visualstudio.com/items?itemName=sonatype-demo.policy-demo) | Sonatype Policy Demo | 1.3.0 | A demo extension for testing Sonatype policy features. It does nothing useful a… |
+| 2026-12-22 17:40:59 | [alvrzan.ts-interface-mock-generator](https://marketplace.visualstudio.com/items?itemName=alvrzan.ts-interface-mock-generator) | TS Interface Mock Generator | 0.0.1 | Generate realistic mock data directly from TypeScript interfaces with customiza… |
+| 2026-12-22 17:44:28 | [Airu.airu-coding-agent](https://marketplace.visualstudio.com/items?itemName=Airu.airu-coding-agent) | Airu — AI Coding Agent | 0.3.3 | AI Coding Agent для VS Code / Cursor / Windsurf с нативными лимитами подписок,… |
+| 2026-12-22 17:53:32 | [rarisma.rt4vsc](https://marketplace.visualstudio.com/items?itemName=rarisma.rt4vsc) | RT4VSC | 1.0.0 | Rarisma Tweaks for Visual Studio Code: Obsidian-style markdown editing, a Zoter… |
+| 2026-12-22 18:02:51 | [Ollyxar.vscode-git-ui](https://marketplace.visualstudio.com/items?itemName=Ollyxar.vscode-git-ui) | Ollyxar Git UI | 1.0.0 | JetBrains-style Git log, graph and clickable file annotations for VS Code |
+| 2026-12-22 18:02:53 | [clickbox.clickbox-sql](https://marketplace.visualstudio.com/items?itemName=clickbox.clickbox-sql) | Clickbox SQL | 0.1.0 | ClickHouse SQL editing for Clickbox projects |
+| 2026-12-22 18:04:41 | [bruno-ns.harbour-xharbour-community](https://marketplace.visualstudio.com/items?itemName=bruno-ns.harbour-xharbour-community) | Harbour & xHarbour (Community) | 1.6.2 | Harbour and xHarbour languages support for visual studio code |
+| 2026-12-22 18:05:42 | [agentforge.agentforge](https://marketplace.visualstudio.com/items?itemName=agentforge.agentforge) | AgentForge | 0.1.16 | Local-first AI agent workflow, configuration, and handoff manager for VS Code. |
 
 ## Data source
 
