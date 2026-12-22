@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T13:13:15.133Z,ZohoCorporation.zoho-creator,ZohoCorporation,Zoho Creator (Beta),0.1.0,"Generate Zoho Creator DS files from natural language using an LLM agent, with full Deluge language server support"
+2026-12-22T13:24:04.94Z,bugbelt-dev.bugbelt,bugbelt-dev,Bugbelt,1.4.0,"Makes debugging visual and beginner-friendly: see the whole route of your code as a 3D factory, find the root cause of an error and get a suggested fix."
+2026-12-22T13:30:44.877Z,gorilla-lang.gorilla-lang,gorilla-lang,Gorilla,0.1.0,"Gorilla language support: syntax highlighting, editor behavior, and the gorilla lsp language server."
+2026-12-22T13:34:10.363Z,GyurCrainer.essentials-for-dev-test,GyurCrainer,Essentials For Dev (test),0.0.7,"Détecte et installe en un clic les outils essentiels : Git, Python, Node.js, et plus."
+2026-12-22T13:38:42.277Z,mcarvin8.aplint-vscode,mcarvin8,aplint - Salesforce Linter,0.1.1,"Fast Salesforce linting with live diagnostics and safe fixes for Apex, Flow metadata and project files."
+2026-12-22T13:51:28.79Z,difftutor.git-diff-explainer,difftutor,DiffTutor,0.5.0,"Review Git diffs faster, trace changes to source and tests, and learn as you code. 更快审阅改动，掌握项目细节，在 AI 编程中持续精进。"
+2026-12-22T13:51:51.65Z,VivekKarunakaran.turbo-csv,VivekKarunakaran,TurboCSV — Fast Rust CSV Preview & Analyzer,0.2.2,"High-performance Rust-powered CSV preview, column profiler, and HiDPI chart viewer for VS Code."
+2026-12-22T13:54:31.603Z,maik-kluwe.dart-reference-lens,maik-kluwe,Dart Reference Lens,0.1.0,"Shows reference counts, implementations and inheritance markers above classes, methods, fields and more in Dart/Flutter files."
+2026-12-22T13:55:19.287Z,maik-kluwe.tablevault,maik-kluwe,TableVault – MySQL/MariaDB/PostgreSQL,0.8.0,"View and safely edit tables and users on MySQL, MariaDB and PostgreSQL servers."
+2026-12-22T13:56:53.177Z,prfox.prfox,prfox,prfox: Understand PRs and Agent Code,0.9.0,"Explains code changes you didn't write, step by step in the diff, with mockups of the UI."
+2026-12-22T13:59:28.023Z,himanvic.cmantic-modern,himanvic,C-mantic Modern,1.0.0,C/C++ refactorings & C++20/23/Modules/draft C++26 code generation (maintained fork of BigBahss/vscode-cmantic).
+2026-12-22T14:03:06.867Z,rhysdong.markflowy,rhysdong,MarkFlowy Markdown Editor,0.0.10,Preview and edit Markdown in one view in VS Code or open files in MarkFlowy for desktop.
+2026-12-22T14:06:52.227Z,predorock.awx-vscode,predorock,AWX,0.1.0,Manage AWX instances and launch job templates from VS Code.
+2026-12-22T14:07:00.857Z,gramaziokohler.joint-editor,gramaziokohler,Joint Editor,0.2.0,"Live loop for developing compas_timber joints: edit a Joint Module, see the resulting beam geometry update as you type."
+2026-12-22T14:13:27.373Z,branchsync.branchsync,branchsync,BranchSync — Git Branch Compare & Sync,0.2.0,"Compare a Git branch with your working tree, preview file changes, and restore selected files without switching branches."
