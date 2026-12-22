@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-21T23:17:58.733Z,ash-lang.ash-lang,ash-lang,Ash Language Extension,0.1.2,"Language support for ash: syntax highlighting, errors while you type and on save, completion, go to definition, rename, formatting, run and build."
+2026-12-21T23:22:55.203Z,lucxsbueno.requirement-hover,lucxsbueno,"Requirement Hover: hover, highlight and go to requirement definitions (RF, RN, RNF, Spec Kit, BMAD, Kiro, OpenSpec)",0.3.0,"Hover, highlight and go to requirement definitions across your workspace, including requirement IDs such as RF, RN and RNF, and Spec-Driven Development formats from GitHub Spec Kit, BMAD, Kiro and OpenSpec."
+2026-12-21T23:26:54.25Z,codeonym-oss.envcharter,codeonym-oss,envcharter,0.1.0,"Contracts for env files: highlighting, validation, completion, secret generation and rotation for specs and the env files they describe."
+2026-12-21T23:37:56.107Z,yadukrishnan.keypulse-fx,yadukrishnan,KeyPulse FX,1.4.0,"Every Keystroke. Every Impact. Cinematic shake, VFX and low-latency sound effects for typing in VS Code — using only official APIs."
+2026-12-21T23:41:01.01Z,qwertycode.clickable-markdown-checkboxes,qwertycode,Clickable Markdown Preview Checkboxes,1.0.0,Tick task list checkboxes by clicking them in the built-in Markdown preview. The change is written back to the file.
