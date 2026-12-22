@@ -1,0 +1,20 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T19:10:49.997Z,hero-instruments.ble-hero,hero-instruments,BLE Hero Workbench,0.0.60,"Test Bluetooth LE without leaving your editor: scan, explore GATT, pair, emulate devices, run workflows, and let Harald operate it all."
+2026-12-22T19:15:52.71Z,igorrius.rabbithole,igorrius,rabbithole: code review,0.75.0,"Review a branch or a merge request by following the code from its entry points, without leaving the editor."
+2026-12-22T19:18:47.823Z,MevltK.usage-traffic-light-for-microsoft-foundry,MevltK,Usage Traffic Light for Microsoft Foundry,0.1.0,"Shows how much of your monthly Microsoft Foundry budget you have spent, in the status bar."
+2026-12-22T19:19:30.877Z,damunga.timecodin,damunga,TimeCodin,0.6.0,"Track your coding time with TimeCodin, the time tracker you run yourself."
+2026-12-22T19:19:32.843Z,owkayeee.meyka-plus,owkayeee,Meyka+,0.1.2,Meyka+ is a colorful theme for VSCode.
+2026-12-22T19:22:37.313Z,webcraft.webcraft,webcraft,WebCraft — конструктор сайтов по тематике,2.0.0,"Создаёт готовый адаптивный сайт одной командой: три уровня сложности (простой, средний, мощный) и 12 тематик — расширение само подбирает палитру, шрифты и тексты под введённую тему."
+2026-12-22T19:27:03.16Z,muraqib-core.muraqib-vscode,muraqib-core,Muraqib,0.1.0,"Run Muraqib security, performance and configuration audits from VS Code, with results in the Problems panel and an RTL-friendly report view."
+2026-12-22T19:34:22.467Z,Mapc1.vscode-cpp-class-creator,Mapc1,Better C++ Class Creator,1.0.1,A better cpp class creator
+2026-12-22T19:44:33.927Z,pyxl-lang.pyxl-desktop-language,pyxl-lang,Pyxl,0.5.1,"Build native Windows apps in Pyxl. Run .pyxl files, check errors and create executables with the included compiler."
+2026-12-22T19:48:41.607Z,Drake53.war3net,Drake53,War3Net Toolkit,7.0.0,"Warcraft III modding support, powered by War3Net."
+2026-12-22T19:48:49.053Z,OmarMallah.chesscode-review-vscode,OmarMallah,ChessCode Review for VS Code,1.0.1,"Rates each line of your C++, Java or Python like a move in a chess game review, and suggests fixes. Works offline, with no account or API key."
+2026-12-22T19:51:53.123Z,bencoden.text-to-speech-for-markdown,bencoden,Markdown Read Aloud,0.1.5,"Click-to-read text-to-speech for Markdown, with plain-English reading of C# and XML code blocks."
+2026-12-22T19:55:08.21Z,Tsyplakov-Labs.artisyn-log-hub,Tsyplakov-Labs,Artisyn Log Hub,0.0.3,"Run a local Artisyn Log Hub, connect your projects to it and watch live Claude Code telemetry without leaving VS Code."
+2026-12-22T19:58:24.53Z,EliezerBwana.eikon,EliezerBwana,Eikon for .NET MAUI,0.0.3,"Compose/SwiftUI-style [Preview] canvas for .NET MAUI. Renders your views live as you type, without running or debugging the app."
+2026-12-22T20:03:36.2Z,vrnrn.scope-vscode,vrnrn,Scope Diagrams,0.3.1,"Architecture diagrams you can zoom into, written as plain text. A live preview that follows your cursor, click to source, outline, diagnostics, and diagrams in Markdown."
+2026-12-22T20:09:13.293Z,modiprabal.quick-video-editor,modiprabal,Quick Video Editor,0.1.0,"Play MP4, MOV, MKV, and WebM videos with working AAC audio inside VS Code, plus visual timeline trimming with audio waveform, video cropping, frame capture, GIF export, and <10MB GitHub compression."
+2026-12-22T20:09:45.787Z,pepys.pepys-transcribe,pepys,Pepys Transcribe,1.0.0,"Adds the Pepys Transcribe MCP server to VS Code so Copilot agent mode can transcribe audio and video, search transcripts and export SRT, VTT, TXT, Markdown or JSON."
+2026-12-22T20:12:09.96Z,nexusai.nexusai-os-dev,nexusai,NexusAI OS Development Tools,0.2.0,"Build and test NexusAI OS, scaffold signed EL0/EL1 drivers, assemble app projects for AI coding agents, write and deploy agent workflow files and packages, and deploy apps and drivers with nxdev."
+2026-12-22T20:13:37.88Z,Elementic.elementic,Elementic,Elementic,0.6.1,"Edit Elementic projects, sync drafts and compile on the server. Optional PlatformIO integration for local builds and uploads."
