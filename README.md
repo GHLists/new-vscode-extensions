@@ -12,28 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:21 UTC
+## Latest list — 2026-12-22 17:21 UTC
 
-New extensions published between 2026-12-22 14:21 UTC and 2026-12-22 16:21 UTC.
+New extensions published between 2026-12-22 15:21 UTC and 2026-12-22 17:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T16-21-15-706348Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T17-21-33-382651Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 15:22:34 | [goroute.goroute-einvoicing](https://marketplace.visualstudio.com/items?itemName=goroute.goroute-einvoicing) | GoRoute E-Invoicing | 0.2.0 | Check, preview and send e-invoices (Peppol, KSeF, Fawtara, Verifactu and more)… |
-| 2026-12-22 15:27:51 | [menumenu.menumenu-bridge](https://marketplace.visualstudio.com/items?itemName=menumenu.menumenu-bridge) | MenuMenu Bridge | 0.3.0 | Local proof-of-concept bridge for MenuMenu on Linux. |
-| 2026-12-22 15:29:17 | [EdenViz.typetangle](https://marketplace.visualstudio.com/items?itemName=EdenViz.typetangle) | TypeTangle — Untangle TypeScript type e… | 0.1.2 | Turn nested type errors into readable paths: what's missing, what's mismatched,… |
-| 2026-12-22 15:30:12 | [drawman.drawman](https://marketplace.visualstudio.com/items?itemName=drawman.drawman) | Drawman: draw.io on steroids | 0.2.13 | Ask Copilot for an architecture, flowchart, sequence, state, class or ER diagra… |
-| 2026-12-22 15:30:55 | [lazyrows.simple-sheet-viewer](https://marketplace.visualstudio.com/items?itemName=lazyrows.simple-sheet-viewer) | Simple Sheet Viewer | 0.7.1 | Minimal table view for CSV/TSV (sort, filter, edit), read-only Excel and Parque… |
-| 2026-12-22 15:31:06 | [lazyrows.simple-markdown-reader](https://marketplace.visualstudio.com/items?itemName=lazyrows.simple-markdown-reader) | Simple Markdown Reader | 0.4.0 | Adds zoom and a centred, resizable text column to VS Code's built-in Markdown p… |
-| 2026-12-22 15:32:24 | [nedcrest.patchlens4agents](https://marketplace.visualstudio.com/items?itemName=nedcrest.patchlens4agents) | PatchLens for Agents | 0.3.0 | See what your AI coding agent (Claude Code or any skill-reading agent) read, pr… |
-| 2026-12-22 15:39:17 | [sharpscratch.edmx-update](https://marketplace.visualstudio.com/items?itemName=sharpscratch.edmx-update) | EDMX Update: Entity Framework 6 Models… | 0.1.0 | Browse .edmx models and update them from SQL Server without Visual Studio: comp… |
-| 2026-12-22 15:42:16 | [noirmoon.noira-vscode](https://marketplace.visualstudio.com/items?itemName=noirmoon.noira-vscode) | Noira | 0.0.2 | VS Code extension for Noira, the AI-first game language made for NoirEngine. Sy… |
-| 2026-12-22 15:51:49 | [MarcelloPagano.mock-data-gen](https://marketplace.visualstudio.com/items?itemName=MarcelloPagano.mock-data-gen) | MockDataGen | 0.0.2 | Procedural mockup data generator |
-| 2026-12-22 15:59:50 | [margielewski.tonepeek](https://marketplace.visualstudio.com/items?itemName=margielewski.tonepeek) | TonePeek — Audio Preview | 0.1.0 | Play M4A, AAC, MP3, WAV, FLAC and OGG audio with a live waveform. Long files st… |
-| 2026-12-22 16:00:33 | [caldrin.caldrin-search](https://marketplace.visualstudio.com/items?itemName=caldrin.caldrin-search) | Caldrin Search | 1.0.0 | Adds the Caldrin Search MCP server to VS Code so Copilot agent mode can check A… |
-| 2026-12-22 16:06:13 | [amdluigi.sdlc-dashboard](https://marketplace.visualstudio.com/items?itemName=amdluigi.sdlc-dashboard) | SDLC Execution Dashboard | 0.5.4 | Optional native execution dashboard that attaches automatically to SDLC skill s… |
-| 2026-12-22 16:12:19 | [LunarHUE.nixls](https://marketplace.visualstudio.com/items?itemName=LunarHUE.nixls) | nixls: Nix language server | 0.0.7 | Completion, checks, quick fixes, rename and hover for Nix, NixOS and flakes. Th… |
+| 2026-12-22 16:20:17 | [Anticoder03.devlensex](https://marketplace.visualstudio.com/items?itemName=Anticoder03.devlensex) | DevLensX | 0.0.1 | Trace code dependencies and understand the potential impact of changes. |
+| 2026-12-22 16:23:00 | [servicewell.service-well-terminology-editor](https://marketplace.visualstudio.com/items?itemName=servicewell.service-well-terminology-editor) | Service Well Terminology Editor | 0.9.3 | Edit FHIR CodeSystems, ValueSets and ConceptMaps visually in a SUSHI guide. Rev… |
+| 2026-12-22 16:23:46 | [SirPaulO.sops-dotenv-editor](https://marketplace.visualstudio.com/items?itemName=SirPaulO.sops-dotenv-editor) | SOPS Dotenv Editor | 0.1.0 | Edita .env encriptados con SOPS y los usa para correr y debuggear, sin escribir… |
+| 2026-12-22 16:28:51 | [alessandro-pinto.latex-paper-designer](https://marketplace.visualstudio.com/items?itemName=alessandro-pinto.latex-paper-designer) | LaTeX Paper Designer | 1.3.0 | Write LaTeX papers visually in VS Code. Edit equations, cite BibTeX entries, ad… |
+| 2026-12-22 16:38:17 | [plotix.plotix](https://marketplace.visualstudio.com/items?itemName=plotix.plotix) | Plotix | 0.1.0 | Watch your coding agent draw the system design live, in a Plotix tab beside you… |
+| 2026-12-22 16:43:23 | [gsanole.lingr](https://marketplace.visualstudio.com/items?itemName=gsanole.lingr) | Lingr | 0.9.0 | Code that lingers. See code being added, code being removed, and code removed i… |
+| 2026-12-22 16:48:46 | [JoshueDev.dark-orion-theme](https://marketplace.visualstudio.com/items?itemName=JoshueDev.dark-orion-theme) | Dark Orion | 0.1.1 | A soft dark theme with a blue primary and amber functions: violet control flow,… |
+| 2026-12-22 16:48:52 | [darealpsl.inkmark](https://marketplace.visualstudio.com/items?itemName=darealpsl.inkmark) | Inkmark | 0.0.1 | A better way to work with code comments. |
+| 2026-12-22 16:52:43 | [sparkamita90.tmux-spark](https://marketplace.visualstudio.com/items?itemName=sparkamita90.tmux-spark) | tmux SPark | 0.1.0 | Lightweight tmux session management for VS Code. |
+| 2026-12-22 17:10:13 | [tj-barry.cursor-for-vscode](https://marketplace.visualstudio.com/items?itemName=tj-barry.cursor-for-vscode) | Cursor SDK Assistant for VS Code (unoff… | 0.7.7 | Independent AI coding assistant for desktop VS Code using your own Cursor accou… |
 
 ## Data source
 
