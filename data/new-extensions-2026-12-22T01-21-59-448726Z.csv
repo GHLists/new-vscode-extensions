@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T00:27:42.723Z,GreenGrassBeat.css-line-formatter,GreenGrassBeat,CSS Line Formatter,1.0.0,"One CSS rule per line, with custom properties expanded. CSS-правила и переменные построчно."
+2026-12-22T00:37:46.4Z,Darshsukrit.cn-lab-programs,Darshsukrit,CN Lab Programs,1.0.0,"Computer Networks (BCS502) Lab Programs 1-10 in order, ready to copy-paste."
+2026-12-22T00:38:35.073Z,TracyyT.cacao-cream,TracyyT,Cacao Cream,0.1.0,"A refined cacao-inspired theme for Visual Studio Code, pairing rich chocolate tones and creamy surfaces with crisp, expressive syntax highlighting. Available in coordinated light and dark editions."
+2026-12-22T00:43:12.267Z,tork.tork,tork,Tork,0.2.0,"Tork language support: syntax highlighting, snippets, language server (tork lsp), debugger (tork debug --dap), Test Explorer, inline evaluation, and tasks."
+2026-12-22T01:08:38.383Z,8wx.status-token-counter,8wx,Token Counter Status Bar,1.0.0,Shows the approximate Claude token count of the current file or selection in the status bar.

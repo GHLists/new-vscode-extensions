@@ -12,19 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 00:21 UTC
+## Latest list — 2026-12-22 01:21 UTC
 
-New extensions published between 2026-12-21 22:21 UTC and 2026-12-22 00:21 UTC.
+New extensions published between 2026-12-21 23:21 UTC and 2026-12-22 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T00-21-28-940064Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T01-21-59-448726Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-21 23:17:58 | [ash-lang.ash-lang](https://marketplace.visualstudio.com/items?itemName=ash-lang.ash-lang) | Ash Language Extension | 0.1.2 | Language support for ash: syntax highlighting, errors while you type and on sav… |
-| 2026-12-21 23:22:55 | [lucxsbueno.requirement-hover](https://marketplace.visualstudio.com/items?itemName=lucxsbueno.requirement-hover) | Requirement Hover: hover, highlight and… | 0.3.0 | Hover, highlight and go to requirement definitions across your workspace, inclu… |
-| 2026-12-21 23:26:54 | [codeonym-oss.envcharter](https://marketplace.visualstudio.com/items?itemName=codeonym-oss.envcharter) | envcharter | 0.1.0 | Contracts for env files: highlighting, validation, completion, secret generatio… |
-| 2026-12-21 23:37:56 | [yadukrishnan.keypulse-fx](https://marketplace.visualstudio.com/items?itemName=yadukrishnan.keypulse-fx) | KeyPulse FX | 1.4.0 | Every Keystroke. Every Impact. Cinematic shake, VFX and low-latency sound effec… |
-| 2026-12-21 23:41:01 | [qwertycode.clickable-markdown-checkboxes](https://marketplace.visualstudio.com/items?itemName=qwertycode.clickable-markdown-checkboxes) | Clickable Markdown Preview Checkboxes | 1.0.0 | Tick task list checkboxes by clicking them in the built-in Markdown preview. Th… |
+| 2026-12-22 00:27:42 | [GreenGrassBeat.css-line-formatter](https://marketplace.visualstudio.com/items?itemName=GreenGrassBeat.css-line-formatter) | CSS Line Formatter | 1.0.0 | One CSS rule per line, with custom properties expanded. CSS-правила и переменны… |
+| 2026-12-22 00:37:46 | [Darshsukrit.cn-lab-programs](https://marketplace.visualstudio.com/items?itemName=Darshsukrit.cn-lab-programs) | CN Lab Programs | 1.0.0 | Computer Networks (BCS502) Lab Programs 1-10 in order, ready to copy-paste. |
+| 2026-12-22 00:38:35 | [TracyyT.cacao-cream](https://marketplace.visualstudio.com/items?itemName=TracyyT.cacao-cream) | Cacao Cream | 0.1.0 | A refined cacao-inspired theme for Visual Studio Code, pairing rich chocolate t… |
+| 2026-12-22 00:43:12 | [tork.tork](https://marketplace.visualstudio.com/items?itemName=tork.tork) | Tork | 0.2.0 | Tork language support: syntax highlighting, snippets, language server (tork lsp… |
+| 2026-12-22 01:08:38 | [8wx.status-token-counter](https://marketplace.visualstudio.com/items?itemName=8wx.status-token-counter) | Token Counter Status Bar | 1.0.0 | Shows the approximate Claude token count of the current file or selection in th… |
 
 ## Data source
 
