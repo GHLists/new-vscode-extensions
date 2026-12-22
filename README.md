@@ -12,20 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 04:20 UTC
+## Latest list — 2026-12-22 05:22 UTC
 
-New extensions published between 2026-12-22 02:20 UTC and 2026-12-22 04:20 UTC.
+New extensions published between 2026-12-22 03:22 UTC and 2026-12-22 05:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T04-20-51-884669Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T05-22-32-869423Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 03:31:15 | [baitalong-jennie.warm-paper](https://marketplace.visualstudio.com/items?itemName=baitalong-jennie.warm-paper) | Warm Paper Theme | 1.1.0 | Four light themes for VS Code, from warm ivory to crisp mint. Matching editor,… |
-| 2026-12-22 03:31:52 | [uniqueoss.diffreceipt](https://marketplace.visualstudio.com/items?itemName=uniqueoss.diffreceipt) | DiffReceipt — Agent Code Review | 0.1.0 | Review AI coding changes with risk hotspots, real test evidence and an honest u… |
-| 2026-12-22 03:38:12 | [Amad1-cyber.beatcraft-ai](https://marketplace.visualstudio.com/items?itemName=Amad1-cyber.beatcraft-ai) | BeatCraft AI | 0.1.0 | Describe a song, loop or sound effect in plain words and BeatCraft composes it… |
-| 2026-12-22 03:45:04 | [delta-forge.subsurface-qc](https://marketplace.visualstudio.com/items?itemName=delta-forge.subsurface-qc) | DeltaForge Subsurface QC | 1.9.0 | Write the acceptance rules for well logs, seismic files and models with GitHub… |
-| 2026-12-22 03:52:23 | [linwm.scriptgo](https://marketplace.visualstudio.com/items?itemName=linwm.scriptgo) | ScriptGo | 0.2.3 | 在活动栏发现并管理当前工作区的项目脚本。 |
-| 2026-12-22 03:58:05 | [CosmicEphemeris.cosmic-ephemeris](https://marketplace.visualstudio.com/items?itemName=CosmicEphemeris.cosmic-ephemeris) | Cosmic Ephemeris | 0.1.0 | Connect GitHub Copilot to 81 astronomy and astrology tools: planetary positions… |
+| 2026-12-22 04:34:35 | [ChanduM.code-d-buggy](https://marketplace.visualstudio.com/items?itemName=ChanduM.code-d-buggy) | Code-D-Buggy | 1.4.0 | Step through your code and watch stack frames, objects and data structures chan… |
+| 2026-12-22 04:35:36 | [ziadjendi.file-deck](https://marketplace.visualstudio.com/items?itemName=ziadjendi.file-deck) | File Deck: SVG, JSON, Images and QR Cod… | 0.1.0 | Opens SVG, JSON and image files in a useful view: clean and check SVGs, browse… |
 
 ## Data source
 
