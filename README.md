@@ -12,30 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 11:19 UTC
+## Latest list — 2026-12-22 12:19 UTC
 
-New extensions published between 2026-12-22 09:19 UTC and 2026-12-22 11:19 UTC.
+New extensions published between 2026-12-22 10:19 UTC and 2026-12-22 12:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T11-19-50-219449Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T12-19-23-380208Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 10:20:14 | [Duwebs.framecode](https://marketplace.visualstudio.com/items?itemName=Duwebs.framecode) | FrameCode | 0.1.0 | Fast, modern, watermark-free code screenshots. Turn selected code into beautifu… |
-| 2026-12-22 10:20:34 | [saeris.markdown-cjk-breaks](https://marketplace.visualstudio.com/items?itemName=saeris.markdown-cjk-breaks) | Markdown CJK Line Breaks | 0.1.0 | Removes line breaks inside Chinese and Japanese text from VSCode's markdown pre… |
-| 2026-12-22 10:20:46 | [saeris.markdown-cjk-friendly](https://marketplace.visualstudio.com/items?itemName=saeris.markdown-cjk-friendly) | Markdown CJK-Friendly Emphasis | 0.1.0 | Makes emphasis and other inline markup work beside Chinese, Japanese and Korean… |
-| 2026-12-22 10:21:01 | [saeris.markdown-data-tables](https://marketplace.visualstudio.com/items?itemName=saeris.markdown-data-tables) | Markdown Data Tables | 0.1.0 | Colors the numbers of a table in VSCode's markdown preview when a header cell h… |
-| 2026-12-22 10:23:48 | [baozilaji.spine-2d-preview](https://marketplace.visualstudio.com/items?itemName=baozilaji.spine-2d-preview) | Spine 2D 骨骼动画预览 | 0.1.6 | 在 VSCode 中直接预览 Spine 2D 骨骼动画（.json / .skel + .atlas + 贴图） |
-| 2026-12-22 10:27:48 | [ElPaul0.vscode-im7-viewer](https://marketplace.visualstudio.com/items?itemName=ElPaul0.vscode-im7-viewer) | IM7 Viewer | 0.1.1 | Open and inspect LaVision DaVis IM7 PIV images in Visual Studio Code. |
-| 2026-12-22 10:30:18 | [SallyAwwad.linejump](https://marketplace.visualstudio.com/items?itemName=SallyAwwad.linejump) | LineJump | 0.2.1 | Opens a file of a folder you have open at a range of lines, selected and highli… |
-| 2026-12-22 10:32:14 | [naya-lang.naya-lang](https://marketplace.visualstudio.com/items?itemName=naya-lang.naya-lang) | Naya | 0.1.1 | Naya language support: syntax colouring, compiler errors underlined on save, ru… |
-| 2026-12-22 10:41:47 | [MevltK.usage-traffic-light-for-github-copilot](https://marketplace.visualstudio.com/items?itemName=MevltK.usage-traffic-light-for-github-copilot) | Usage Traffic Light for GitHub Copilot | 0.1.0 | Shows how much of your monthly GitHub Copilot allowance you have used, in the s… |
-| 2026-12-22 10:42:07 | [MevltK.usage-traffic-light-for-codex](https://marketplace.visualstudio.com/items?itemName=MevltK.usage-traffic-light-for-codex) | Usage Traffic Light for Codex | 0.1.0 | Shows how much of your Codex usage limits you have used, in the status bar. |
-| 2026-12-22 10:49:26 | [soc-csharp-navigation.soc-csharp-navigation](https://marketplace.visualstudio.com/items?itemName=soc-csharp-navigation.soc-csharp-navigation) | SOC C# 源码导航 | 1.0.3 | 用同一个 Roslyn 工作区浏览 SOC 客户端、服务端和公共 C# 源码。 |
-| 2026-12-22 10:49:34 | [unleash-wp.easy-fields-snippets](https://marketplace.visualstudio.com/items?itemName=unleash-wp.easy-fields-snippets) | Easy Fields Snippets | 1.0.0 | PHP and JavaScript snippets for Easy Fields: blocks, fields, field groups, opti… |
-| 2026-12-22 10:50:18 | [crossbase.crossbase](https://marketplace.visualstudio.com/items?itemName=crossbase.crossbase) | Crossbase | 0.1.0 | One client for all your data sources in VS Code. Browse schemas, run SQL, edit… |
-| 2026-12-22 10:58:26 | [cigalis.twig-intellisense](https://marketplace.visualstudio.com/items?itemName=cigalis.twig-intellisense) | Twig IntelliSense by Cigalis | 0.1.1 | Twig for VS Code that keeps every HTML feature: Emmet, HTML/CSS/JS completion,… |
-| 2026-12-22 11:09:28 | [tricore-tools.tricore-miniwiggler-debuger](https://marketplace.visualstudio.com/items?itemName=tricore-tools.tricore-miniwiggler-debuger) | tricore-miniwiggler-debuger | 0.5.20 | Source-level TriCore debugging with MiniWiggler through DAS/MCD and HEX firmwar… |
-| 2026-12-22 11:11:10 | [Archsync.archsync](https://marketplace.visualstudio.com/items?itemName=Archsync.archsync) | ArchSync | 0.1.0 | Automatically generate and update ARCHITECTURE.md |
+| 2026-12-22 11:12:36 | [dtcode-dev.chaomao](https://marketplace.visualstudio.com/items?itemName=dtcode-dev.chaomao) | Chaomao | 0.11.1 | Manage accounts, track usage limits, and open chats or terminals for Claude Cod… |
+| 2026-12-22 11:15:58 | [visionxixlabs.v19](https://marketplace.visualstudio.com/items?itemName=visionxixlabs.v19) | V19 — Accountable changes | 0.1.0 | See where the commit you're on stands in V19, what needs you, and approve from… |
+| 2026-12-22 11:17:58 | [Gssr.inkvox](https://marketplace.visualstudio.com/items?itemName=Gssr.inkvox) | Inkvox | 0.1.0 | Dictate into a handwritten notebook: speak and it writes paragraphs, tables, di… |
+| 2026-12-22 11:18:08 | [SouravKundu703.apibybit](https://marketplace.visualstudio.com/items?itemName=SouravKundu703.apibybit) | APIByBit | 1.0.0 | Learn REST APIs through 60 interactive, offline challenges in VS Code. |
+| 2026-12-22 11:19:27 | [AmrDeveloper.cmake-guru-toolchain](https://marketplace.visualstudio.com/items?itemName=AmrDeveloper.cmake-guru-toolchain) | Cmake Guru toolchain | 0.1.0 | CMake language suppport for Visual Studio Code |
+| 2026-12-22 11:42:29 | [id0min.ai-chat-plus](https://marketplace.visualstudio.com/items?itemName=id0min.ai-chat-plus) | AI Chat + | 0.3.8 | AI Chat Plus (AI Chat +): one chat UI for Claude Code, OpenAI Codex, GitHub Cop… |
+| 2026-12-22 11:45:44 | [rogerg.grouped-tasks](https://marketplace.visualstudio.com/items?itemName=rogerg.grouped-tasks) | Grouped Tasks | 1.2.3 | Load VS Code tasks into the status bar, with groups that open as a list. |
+| 2026-12-22 12:08:34 | [PlainDo.gtdtxt-vscode](https://marketplace.visualstudio.com/items?itemName=PlainDo.gtdtxt-vscode) | GTD.txt | 0.1.2 | GTD.txt file recognition and syntax highlighting with the PlainDo colors. |
+| 2026-12-22 12:14:11 | [houssem-fakhfakh.spring-angular-contract-guard](https://marketplace.visualstudio.com/items?itemName=houssem-fakhfakh.spring-angular-contract-guard) | Spring-Angular Contract Guard | 0.1.0 | Scan Spring RestControllers and guard Angular contracts. |
 
 ## Data source
 

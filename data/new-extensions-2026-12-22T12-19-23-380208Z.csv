@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T11:12:36.47Z,dtcode-dev.chaomao,dtcode-dev,Chaomao,0.11.1,"Manage accounts, track usage limits, and open chats or terminals for Claude Code, Codex, and Antigravity."
+2026-12-22T11:15:58.703Z,visionxixlabs.v19,visionxixlabs,V19 — Accountable changes,0.1.0,"See where the commit you're on stands in V19, what needs you, and approve from the editor. Every decision lands in the same V19 trail."
+2026-12-22T11:17:58.747Z,Gssr.inkvox,Gssr,Inkvox,0.1.0,"Dictate into a handwritten notebook: speak and it writes paragraphs, tables, diagrams and code, and edits them when you ask. Works with Groq or any OpenAI-compatible server, including local models."
+2026-12-22T11:18:08.537Z,SouravKundu703.apibybit,SouravKundu703,APIByBit,1.0.0,"Learn REST APIs through 60 interactive, offline challenges in VS Code."
+2026-12-22T11:19:27.007Z,AmrDeveloper.cmake-guru-toolchain,AmrDeveloper,Cmake Guru toolchain,0.1.0,CMake language suppport for Visual Studio Code
+2026-12-22T11:42:29.433Z,id0min.ai-chat-plus,id0min,AI Chat +,0.3.8,"AI Chat Plus (AI Chat +): one chat UI for Claude Code, OpenAI Codex, GitHub Copilot, Gemini and other ACP agents, with in-chat approvals, per-turn diffs and usage insights."
+2026-12-22T11:45:44.407Z,rogerg.grouped-tasks,rogerg,Grouped Tasks,1.2.3,"Load VS Code tasks into the status bar, with groups that open as a list."
+2026-12-22T12:08:34.407Z,PlainDo.gtdtxt-vscode,PlainDo,GTD.txt,0.1.2,GTD.txt file recognition and syntax highlighting with the PlainDo colors.
+2026-12-22T12:14:11.96Z,houssem-fakhfakh.spring-angular-contract-guard,houssem-fakhfakh,Spring-Angular Contract Guard,0.1.0,Scan Spring RestControllers and guard Angular contracts.
