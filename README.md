@@ -12,21 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 09:21 UTC
+## Latest list — 2026-12-22 10:21 UTC
 
-New extensions published between 2026-12-22 07:21 UTC and 2026-12-22 09:21 UTC.
+New extensions published between 2026-12-22 08:21 UTC and 2026-12-22 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T09-21-43-285559Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T10-21-37-491548Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 08:21:14 | [dktmzdf.commit-review-memo](https://marketplace.visualstudio.com/items?itemName=dktmzdf.commit-review-memo) | Commit Review Memo | 0.2.1 | Select code, write a one-line memo, and collect it in REVIEW.md with the commit… |
-| 2026-12-22 08:26:31 | [IndicStack.indicstack](https://marketplace.visualstudio.com/items?itemName=IndicStack.indicstack) | IndicStack | 0.1.0 | Use IndicStack models in VS Code chat and agent mode, with India-hosted options… |
-| 2026-12-22 08:27:34 | [bank131.bank131-api-assistant](https://marketplace.visualstudio.com/items?itemName=bank131.bank131-api-assistant) | Bank 131 API Assistant | 0.1.0 | Inline API documentation, autocompletion, and code examples for Bank 131 API |
-| 2026-12-22 08:38:24 | [DhruvBhirud.pixel-weather-live](https://marketplace.visualstudio.com/items?itemName=DhruvBhirud.pixel-weather-live) | Pixel Weather Live | 1.0.0 | A living pixel-art weather scene for your sidebar or panel, driven by real weat… |
-| 2026-12-22 08:52:34 | [xxq-dev.rn-click-to-code](https://marketplace.visualstudio.com/items?itemName=xxq-dev.rn-click-to-code) | RN Click to Code | 0.2.4 | 在 React Native App 中点击任意组件，自动跳转到 VS Code 对应源码行（支持组件层级选择与双向点选开关） |
-| 2026-12-22 08:55:04 | [karigar.karigar-agent](https://marketplace.visualstudio.com/items?itemName=karigar.karigar-agent) | Karigar: Open-Source Coding Agent | 0.3.0 | An open-source agent that reads, edits and runs code in your workspace. |
-| 2026-12-22 09:02:32 | [robot-tools.siasun-spf](https://marketplace.visualstudio.com/items?itemName=robot-tools.siasun-spf) | SPF Assistant for SIASUN | 0.1.1 | Write SIASUN RC4 and RC5 robot programs with offline syntax checks, snippets, i… |
+| 2026-12-22 09:18:50 | [celluwork.celluwork-remote](https://marketplace.visualstudio.com/items?itemName=celluwork.celluwork-remote) | CelluWork Cloud Workspaces | 0.1.0 | Open assigned CelluWork workspaces over SSH, run project servers and access for… |
+| 2026-12-22 09:21:10 | [NATUNOAStudio.sqliteviewer](https://marketplace.visualstudio.com/items?itemName=NATUNOAStudio.sqliteviewer) | SQLite Viewer for Huge Databases | 1.0.1 | Lightweight read-only SQLite viewer that stays fast even on huge databases. Bro… |
+| 2026-12-22 09:21:14 | [commitcost.commitcost](https://marketplace.visualstudio.com/items?itemName=commitcost.commitcost) | CommitCost | 0.7.0 | Estimate GitHub Actions costs in YAML, compare Git revisions, review runner cha… |
+| 2026-12-22 09:23:28 | [SanketYadav.backtrack-claude-sessions](https://marketplace.visualstudio.com/items?itemName=SanketYadav.backtrack-claude-sessions) | Backtrack: Claude Code Session Finder | 1.0.0 | Never lose a Claude Code session. Find, search, read and resume all your Claude… |
+| 2026-12-22 09:30:34 | [celluwork.cellustack](https://marketplace.visualstudio.com/items?itemName=celluwork.cellustack) | CelluStack | 0.1.1 | AI coding agent for VS Code — chat, streaming, diffs, snapshots. |
+| 2026-12-22 09:42:33 | [htcnxt-maige.maige-code-review](https://marketplace.visualstudio.com/items?itemName=htcnxt-maige.maige-code-review) | MAiGE Code Review | 1.1.1 | AI-powered code review inside VS Code. Finds bugs, security issues and code qua… |
+| 2026-12-22 09:43:20 | [ya-w.fold-inactive-regions](https://marketplace.visualstudio.com/items?itemName=ya-w.fold-inactive-regions) | Fold Inactive C/C++ | 0.0.12 | Fold #if 0 and other inactive preprocessor regions in C/C++ files. |
+| 2026-12-22 09:43:31 | [SanketYadav.commit-to-task](https://marketplace.visualstudio.com/items?itemName=SanketYadav.commit-to-task) | Commit → Task | 1.0.0 | Turn any git commit into a ready-to-paste task title and description. Finds the… |
+| 2026-12-22 09:51:11 | [aucejom.holotyp](https://marketplace.visualstudio.com/items?itemName=aucejom.holotyp) | Holotyp | 0.1.0 | A personal knowledge environment for Typst |
+| 2026-12-22 09:51:12 | [felsenhower.kaboa](https://marketplace.visualstudio.com/items?itemName=felsenhower.kaboa) | Kaboa | 0.1.0 | Language support for Kaboa recipe files |
+| 2026-12-22 09:54:45 | [chenzk.csharp-devtool](https://marketplace.visualstudio.com/items?itemName=chenzk.csharp-devtool) | C#开发工具 | 1.0.0 | Explorer right-click Build, Rebuild, Clean, Restore, and Solution Switching for… |
+| 2026-12-22 10:12:53 | [FantoX.droidlens](https://marketplace.visualstudio.com/items?itemName=FantoX.droidlens) | DroidLens | 0.8.6 | Mirror and control Android devices, install APKs and inspect logs from VS Code. |
 
 ## Data source
 

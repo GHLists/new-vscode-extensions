@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T09:18:50.493Z,celluwork.celluwork-remote,celluwork,CelluWork Cloud Workspaces,0.1.0,"Open assigned CelluWork workspaces over SSH, run project servers and access forwarded ports from VS Code."
+2026-12-22T09:21:10.417Z,NATUNOAStudio.sqliteviewer,NATUNOAStudio,SQLite Viewer for Huge Databases,1.0.1,"Lightweight read-only SQLite viewer that stays fast even on huge databases. Browse large .db/.sqlite files with paged loading, virtual scrolling, and read-only SQL queries."
+2026-12-22T09:21:14.47Z,commitcost.commitcost,commitcost,CommitCost,0.7.0,"Estimate GitHub Actions costs in YAML, compare Git revisions, review runner changes and check CI budgets before merge."
+2026-12-22T09:23:28.203Z,SanketYadav.backtrack-claude-sessions,SanketYadav,Backtrack: Claude Code Session Finder,1.0.0,"Never lose a Claude Code session. Find, search, read and resume all your Claude Code sessions, grouped by the folder they were started in."
+2026-12-22T09:30:34.64Z,celluwork.cellustack,celluwork,CelluStack,0.1.1,"AI coding agent for VS Code — chat, streaming, diffs, snapshots."
+2026-12-22T09:42:33.117Z,htcnxt-maige.maige-code-review,htcnxt-maige,MAiGE Code Review,1.1.1,"AI-powered code review inside VS Code. Finds bugs, security issues and code quality problems, and suggests fixes. Part of HTC MAiGE OmniDev."
+2026-12-22T09:43:20.923Z,ya-w.fold-inactive-regions,ya-w,Fold Inactive C/C++,0.0.12,Fold #if 0 and other inactive preprocessor regions in C/C++ files.
+2026-12-22T09:43:31.283Z,SanketYadav.commit-to-task,SanketYadav,Commit → Task,1.0.0,Turn any git commit into a ready-to-paste task title and description. Finds the commit across all your repos and writes it with your Copilot model.
+2026-12-22T09:51:11.137Z,aucejom.holotyp,aucejom,Holotyp,0.1.0,A personal knowledge environment for Typst
+2026-12-22T09:51:12.84Z,felsenhower.kaboa,felsenhower,Kaboa,0.1.0,Language support for Kaboa recipe files
+2026-12-22T09:54:45.723Z,chenzk.csharp-devtool,chenzk,C#开发工具,1.0.0,"Explorer right-click Build, Rebuild, Clean, Restore, and Solution Switching for .csproj / .sln / .slnx files."
+2026-12-22T10:12:53.67Z,FantoX.droidlens,FantoX,DroidLens,0.8.6,"Mirror and control Android devices, install APKs and inspect logs from VS Code."
