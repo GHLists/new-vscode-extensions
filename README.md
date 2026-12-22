@@ -12,19 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 01:21 UTC
+## Latest list — 2026-12-22 02:20 UTC
 
-New extensions published between 2026-12-21 23:21 UTC and 2026-12-22 01:21 UTC.
+New extensions published between 2026-12-22 00:20 UTC and 2026-12-22 02:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T01-21-59-448726Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T02-20-51-209585Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 00:27:42 | [GreenGrassBeat.css-line-formatter](https://marketplace.visualstudio.com/items?itemName=GreenGrassBeat.css-line-formatter) | CSS Line Formatter | 1.0.0 | One CSS rule per line, with custom properties expanded. CSS-правила и переменны… |
-| 2026-12-22 00:37:46 | [Darshsukrit.cn-lab-programs](https://marketplace.visualstudio.com/items?itemName=Darshsukrit.cn-lab-programs) | CN Lab Programs | 1.0.0 | Computer Networks (BCS502) Lab Programs 1-10 in order, ready to copy-paste. |
-| 2026-12-22 00:38:35 | [TracyyT.cacao-cream](https://marketplace.visualstudio.com/items?itemName=TracyyT.cacao-cream) | Cacao Cream | 0.1.0 | A refined cacao-inspired theme for Visual Studio Code, pairing rich chocolate t… |
-| 2026-12-22 00:43:12 | [tork.tork](https://marketplace.visualstudio.com/items?itemName=tork.tork) | Tork | 0.2.0 | Tork language support: syntax highlighting, snippets, language server (tork lsp… |
-| 2026-12-22 01:08:38 | [8wx.status-token-counter](https://marketplace.visualstudio.com/items?itemName=8wx.status-token-counter) | Token Counter Status Bar | 1.0.0 | Shows the approximate Claude token count of the current file or selection in th… |
+| 2026-12-22 01:37:54 | [zion-tech.zion-docs](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-docs) | Zion Docs | 1.0.0 | View docx, xlsx, pptx, PDF and other files, and edit Markdown with a WYSIWYG ed… |
+| 2026-12-22 01:53:14 | [axonivy.vscode-designer-15-1](https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-15-1) | Axon Ivy PRO Designer 15.1 | 151.0.2026122201 | This extension gives you all the tools you need to design, automate and optimiz… |
 
 ## Data source
 
