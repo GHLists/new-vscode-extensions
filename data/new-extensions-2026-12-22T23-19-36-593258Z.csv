@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T22:33:18.38Z,cez.job-finder,cez,CEZ Job Finder: AI Resume Tailor and Job Tracker,0.51.0,"Job search with your own AI: tailor your resume to each posting, write a cover letter, track applications and get a daily job summary. Free. Setup downloads uv and Python. Your search goes to freehire.me, your resume to your own AI account and to employers you apply to."
+2026-12-22T22:41:24.8Z,darshilsomani.skill-desk,darshilsomani,Skill Desk,0.1.0,"Browse, create and lint Claude Code skills, sub-agents and slash commands from the sidebar. No telemetry; optional Pro license checks send only the key to Polar (US)."
+2026-12-22T22:43:59.043Z,kronossai.docflags,kronossai,DocFlags,0.1.0,Report unknown CLI options in Markdown with the installed DocFlags CLI.
+2026-12-22T22:48:51.57Z,marmenlind.marmennill,marmenlind,Marmennill (Crystal Language Server),0.21.1,"Crystal LSP and syntax highlighting with fast, accurate full semantic analysis."
+2026-12-22T22:51:27.397Z,samuelivx.extcheckup,samuelivx,ExtCheckup — Audit Your Installed Extensions,0.1.0,Audit the editor extensions already installed on this machine for supply-chain risk.
+2026-12-22T22:57:21.573Z,PRYSKY-Studio.antigravity-mobile-remote,PRYSKY-Studio,Antigravity Mobile Remote,2.0.37,"Coding from phone — independent mobile browser remote by PrySky Labs (not affiliated with Google) for Gemini in VS Code, Antigravity and Cursor. Reply by voice or text on iPhone & Android in Europe (EU, UK, CH), China & Asia without iOS 26 or App Store locks. Zero-knowledge E2EE, 15s QR."
+2026-12-22T23:03:39.357Z,armaanjhanji.sidetracked,armaanjhanji,Sidetracked,0.1.0,Control Spotify from your Explorer sidebar.
+2026-12-22T23:07:31.397Z,jordanohara.nocturne-theme,jordanohara,Nocturne OLED,1.0.0,Pure black OLED dark theme with #45A081 emerald accents and zero italics
+2026-12-22T23:10:30.883Z,cedzlabs.vscode-typehuman,cedzlabs,TypeHuman (.th),0.6.3,TypeHuman language support with Time/Space complexity suggestor dropdowns and provenance hints
