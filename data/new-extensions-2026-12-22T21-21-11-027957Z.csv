@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T20:16:27.627Z,silencesys.bifrost-webdav,silencesys,Bifröst WebDAV,1.1.0,Browse and edit WebDAV servers in VS Code.
+2026-12-22T20:19:22.11Z,MarcosVC.prisma-schema-quick-audit,MarcosVC,Prisma Schema Quick-Audit,1.0.0,"Zero-dependency static analyzer and linter for Prisma schemas. Detects missing foreign key indexes, missing primary keys, missing @updatedAt, unindexed unique lookup fields, and relations without explicit onDelete."
+2026-12-22T20:21:30.57Z,mehulgawde.code-tour-2,mehulgawde,Code Tour 2,0.0.59,"VS Code extension that allows you to record and playback guided tours of codebases, directly within the editor"
+2026-12-22T20:27:38.917Z,bariskekecoglu.frapcon-plotter,bariskekecoglu,FRAPCON Plotter,1.0.2,"Plot FRAPCON-3.4a .plot results: axial and radial profiles, heat map, run comparison, summary table, CSV and GIF export. No Python required (Windows)."
+2026-12-22T20:36:08.233Z,MarcosVC.docker-compose-quick-audit,MarcosVC,Docker Compose Quick-Audit,1.0.0,"Fast, zero-dependency security and best-practice linter for Docker Compose files (docker-compose.yml / compose.yaml) with Quick Fixes."
+2026-12-22T20:49:30.007Z,MarcosVC.nginx-caddy-hardener,MarcosVC,Nginx & Caddy Hardener,1.0.0,"Zero-dependency security auditor, quick-fix provider, and hardened config generator for Nginx and Caddy."
+2026-12-22T21:11:57.977Z,knowlesy.multi-file-compare,knowlesy,Multi-File Compare,0.1.0,"Compare two to four files at once, lined up against one base file."
