@@ -12,28 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 15:19 UTC
+## Latest list — 2026-12-22 16:21 UTC
 
-New extensions published between 2026-12-22 13:19 UTC and 2026-12-22 15:19 UTC.
+New extensions published between 2026-12-22 14:21 UTC and 2026-12-22 16:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T15-19-58-556705Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T16-21-15-706348Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 14:19:42 | [tj-barry.workspace-agent](https://marketplace.visualstudio.com/items?itemName=tj-barry.workspace-agent) | Cursor for VS Code (unofficial) | 0.7.6 | Independent AI coding assistant for desktop VS Code using your own Cursor accou… |
-| 2026-12-22 14:22:00 | [OliverMoland.varde](https://marketplace.visualstudio.com/items?itemName=OliverMoland.varde) | Varde | 0.1.0 | Write Varde: colours, errors as you type, completion, go to definition, rename,… |
-| 2026-12-22 14:24:00 | [albert-yu.visicode](https://marketplace.visualstudio.com/items?itemName=albert-yu.visicode) | visicode | 0.1.0 | View, edit, typecheck, and execute Excel workbooks (.xlsx, .xlsm, .xlsb) in VS… |
-| 2026-12-22 14:26:34 | [SayyedMohammadAdil.nidoqube](https://marketplace.visualstudio.com/items?itemName=SayyedMohammadAdil.nidoqube) | NidoQube - SonarQube Scanner & PR Checks | 1.0.2 | Local SonarQube auto-setup, Rust-powered code scanner, full report generator wi… |
-| 2026-12-22 14:29:21 | [teslo.teslo-qa](https://marketplace.visualstudio.com/items?itemName=teslo.teslo-qa) | Teslo — AI QA Workspace | 0.16.2 | Zero-friction AI QA inside VS Code, Cursor, Windsurf, and Antigravity. Turn Jir… |
-| 2026-12-22 14:30:22 | [OlgaBruhanova778237-232-4893.site-parts](https://marketplace.visualstudio.com/items?itemName=OlgaBruhanova778237-232-4893.site-parts) | site-parts | 0.0.1 | snippet to quickly create grid layout |
-| 2026-12-22 14:32:07 | [diducc.agent-center](https://marketplace.visualstudio.com/items?itemName=diducc.agent-center) | Agent Center by diducc | 0.1.0 | Monitor AI coding agents and subagents in VS Code. Unofficial OpenChamber fork. |
-| 2026-12-22 14:38:26 | [ziadjendi.query-lens](https://marketplace.visualstudio.com/items?itemName=ziadjendi.query-lens) | Query Lens: GraphQL, SQL and MongoDB in… | 0.1.0 | Colors, formats and opens the GraphQL, SQL and MongoDB queries inside Kotlin, J… |
-| 2026-12-22 14:47:12 | [putridparrot.loomrunner](https://marketplace.visualstudio.com/items?itemName=putridparrot.loomrunner) | Loom Runner | 0.1.1 | Edit, validate and run Loom workflows (workflow.loom.cs and *.loom.json) from V… |
-| 2026-12-22 14:51:41 | [Dflesh.jiranimo](https://marketplace.visualstudio.com/items?itemName=Dflesh.jiranimo) | Jiranimo: Jira Tickets in VS Code | 0.2.5 | Your Jira Cloud tickets in the sidebar: start work, open PRs and move tickets w… |
-| 2026-12-22 15:10:23 | [uib-tim.xlisp](https://marketplace.visualstudio.com/items?itemName=uib-tim.xlisp) | XLISP-PLUS | 0.4.0 | XLISP-PLUS for VS Code: syntax colours, lint, run files and a REPL with the xli… |
-| 2026-12-22 15:11:52 | [Aut0mat0n.dtu-exam-mode](https://marketplace.visualstudio.com/items?itemName=Aut0mat0n.dtu-exam-mode) | DTU Exam Mode | 1.8.0 | One-click setup for written exams at DTU (Technical University of Denmark) with… |
-| 2026-12-22 15:13:49 | [kimjy99.shinchangseop-popcat](https://marketplace.visualstudio.com/items?itemName=kimjy99.shinchangseop-popcat) | God Changseop PopCat | 1.0.0 | A God Changseop avatar that pops as you edit code. |
-| 2026-12-22 15:14:50 | [conqueror.conqueror-seo-agent](https://marketplace.visualstudio.com/items?itemName=conqueror.conqueror-seo-agent) | Conqueror: SEO Agent for VS Code | 1.0.0 | SEO agent for VS Code. Free SEO and AI search checks for the page you are editi… |
+| 2026-12-22 15:22:34 | [goroute.goroute-einvoicing](https://marketplace.visualstudio.com/items?itemName=goroute.goroute-einvoicing) | GoRoute E-Invoicing | 0.2.0 | Check, preview and send e-invoices (Peppol, KSeF, Fawtara, Verifactu and more)… |
+| 2026-12-22 15:27:51 | [menumenu.menumenu-bridge](https://marketplace.visualstudio.com/items?itemName=menumenu.menumenu-bridge) | MenuMenu Bridge | 0.3.0 | Local proof-of-concept bridge for MenuMenu on Linux. |
+| 2026-12-22 15:29:17 | [EdenViz.typetangle](https://marketplace.visualstudio.com/items?itemName=EdenViz.typetangle) | TypeTangle — Untangle TypeScript type e… | 0.1.2 | Turn nested type errors into readable paths: what's missing, what's mismatched,… |
+| 2026-12-22 15:30:12 | [drawman.drawman](https://marketplace.visualstudio.com/items?itemName=drawman.drawman) | Drawman: draw.io on steroids | 0.2.13 | Ask Copilot for an architecture, flowchart, sequence, state, class or ER diagra… |
+| 2026-12-22 15:30:55 | [lazyrows.simple-sheet-viewer](https://marketplace.visualstudio.com/items?itemName=lazyrows.simple-sheet-viewer) | Simple Sheet Viewer | 0.7.1 | Minimal table view for CSV/TSV (sort, filter, edit), read-only Excel and Parque… |
+| 2026-12-22 15:31:06 | [lazyrows.simple-markdown-reader](https://marketplace.visualstudio.com/items?itemName=lazyrows.simple-markdown-reader) | Simple Markdown Reader | 0.4.0 | Adds zoom and a centred, resizable text column to VS Code's built-in Markdown p… |
+| 2026-12-22 15:32:24 | [nedcrest.patchlens4agents](https://marketplace.visualstudio.com/items?itemName=nedcrest.patchlens4agents) | PatchLens for Agents | 0.3.0 | See what your AI coding agent (Claude Code or any skill-reading agent) read, pr… |
+| 2026-12-22 15:39:17 | [sharpscratch.edmx-update](https://marketplace.visualstudio.com/items?itemName=sharpscratch.edmx-update) | EDMX Update: Entity Framework 6 Models… | 0.1.0 | Browse .edmx models and update them from SQL Server without Visual Studio: comp… |
+| 2026-12-22 15:42:16 | [noirmoon.noira-vscode](https://marketplace.visualstudio.com/items?itemName=noirmoon.noira-vscode) | Noira | 0.0.2 | VS Code extension for Noira, the AI-first game language made for NoirEngine. Sy… |
+| 2026-12-22 15:51:49 | [MarcelloPagano.mock-data-gen](https://marketplace.visualstudio.com/items?itemName=MarcelloPagano.mock-data-gen) | MockDataGen | 0.0.2 | Procedural mockup data generator |
+| 2026-12-22 15:59:50 | [margielewski.tonepeek](https://marketplace.visualstudio.com/items?itemName=margielewski.tonepeek) | TonePeek — Audio Preview | 0.1.0 | Play M4A, AAC, MP3, WAV, FLAC and OGG audio with a live waveform. Long files st… |
+| 2026-12-22 16:00:33 | [caldrin.caldrin-search](https://marketplace.visualstudio.com/items?itemName=caldrin.caldrin-search) | Caldrin Search | 1.0.0 | Adds the Caldrin Search MCP server to VS Code so Copilot agent mode can check A… |
+| 2026-12-22 16:06:13 | [amdluigi.sdlc-dashboard](https://marketplace.visualstudio.com/items?itemName=amdluigi.sdlc-dashboard) | SDLC Execution Dashboard | 0.5.4 | Optional native execution dashboard that attaches automatically to SDLC skill s… |
+| 2026-12-22 16:12:19 | [LunarHUE.nixls](https://marketplace.visualstudio.com/items?itemName=LunarHUE.nixls) | nixls: Nix language server | 0.0.7 | Completion, checks, quick fixes, rename and hover for Nix, NixOS and flakes. Th… |
 
 ## Data source
 

@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T15:22:34.843Z,goroute.goroute-einvoicing,goroute,GoRoute E-Invoicing,0.2.0,"Check, preview and send e-invoices (Peppol, KSeF, Fawtara, Verifactu and more) from your editor, and add GoRoute to your AI chat."
+2026-12-22T15:27:51.907Z,menumenu.menumenu-bridge,menumenu,MenuMenu Bridge,0.3.0,Local proof-of-concept bridge for MenuMenu on Linux.
+2026-12-22T15:29:17.39Z,EdenViz.typetangle,EdenViz,TypeTangle — Untangle TypeScript type errors,0.1.2,"Turn nested type errors into readable paths: what's missing, what's mismatched, and what was expected."
+2026-12-22T15:30:12.67Z,drawman.drawman,drawman,Drawman: draw.io on steroids,0.2.13,"Ask Copilot for an architecture, flowchart, sequence, state, class or ER diagram and watch it build itself live in chat as an editable draw.io diagram."
+2026-12-22T15:30:55.853Z,lazyrows.simple-sheet-viewer,lazyrows,Simple Sheet Viewer,0.7.1,"Minimal table view for CSV/TSV (sort, filter, edit), read-only Excel and Parquet."
+2026-12-22T15:31:06.503Z,lazyrows.simple-markdown-reader,lazyrows,Simple Markdown Reader,0.4.0,"Adds zoom and a centred, resizable text column to VS Code's built-in Markdown preview."
+2026-12-22T15:32:24.697Z,nedcrest.patchlens4agents,nedcrest,PatchLens for Agents,0.3.0,"See what your AI coding agent (Claude Code or any skill-reading agent) read, proposes and changed, as tiles in a VS Code tab, and approve every commit, push and pull request first."
+2026-12-22T15:39:17Z,sharpscratch.edmx-update,sharpscratch,EDMX Update: Entity Framework 6 Models from Database,0.1.0,"Browse .edmx models and update them from SQL Server without Visual Studio: compare, preview every file, apply with a backup. C# classes included."
+2026-12-22T15:42:16.983Z,noirmoon.noira-vscode,noirmoon,Noira,0.0.2,"VS Code extension for Noira, the AI-first game language made for NoirEngine. Syntax colors, error checking and one-click run."
+2026-12-22T15:51:49.437Z,MarcelloPagano.mock-data-gen,MarcelloPagano,MockDataGen,0.0.2,Procedural mockup data generator
+2026-12-22T15:59:50.593Z,margielewski.tonepeek,margielewski,TonePeek — Audio Preview,0.1.0,"Play M4A, AAC, MP3, WAV, FLAC and OGG audio with a live waveform. Long files start instantly."
+2026-12-22T16:00:33.473Z,caldrin.caldrin-search,caldrin,Caldrin Search,1.0.0,"Adds the Caldrin Search MCP server to VS Code so Copilot agent mode can check AI visibility, rankings, backlinks and site audits."
+2026-12-22T16:06:13.543Z,amdluigi.sdlc-dashboard,amdluigi,SDLC Execution Dashboard,0.5.4,"Optional native execution dashboard that attaches automatically to SDLC skill sessions, with separate read-only exports and manager state."
+2026-12-22T16:12:19.74Z,LunarHUE.nixls,LunarHUE,nixls: Nix language server,0.0.7,"Completion, checks, quick fixes, rename and hover for Nix, NixOS and flakes. The server is included."
