@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T10:20:14.527Z,Duwebs.framecode,Duwebs,FrameCode,0.1.0,"Fast, modern, watermark-free code screenshots. Turn selected code into beautiful cards in one click."
+2026-12-22T10:20:34.007Z,saeris.markdown-cjk-breaks,saeris,Markdown CJK Line Breaks,0.1.0,"Removes line breaks inside Chinese and Japanese text from VSCode's markdown preview, where they would show as spaces"
+2026-12-22T10:20:46.76Z,saeris.markdown-cjk-friendly,saeris,Markdown CJK-Friendly Emphasis,0.1.0,"Makes emphasis and other inline markup work beside Chinese, Japanese and Korean punctuation in VSCode's markdown preview"
+2026-12-22T10:21:01.78Z,saeris.markdown-data-tables,saeris,Markdown Data Tables,0.1.0,"Colors the numbers of a table in VSCode's markdown preview when a header cell holds a direction arrow: ⬆️ higher is better, ⬇️ lower is better, ↕️ neither"
+2026-12-22T10:23:48.443Z,baozilaji.spine-2d-preview,baozilaji,Spine 2D 骨骼动画预览,0.1.6,在 VSCode 中直接预览 Spine 2D 骨骼动画（.json / .skel + .atlas + 贴图）
+2026-12-22T10:27:48.803Z,ElPaul0.vscode-im7-viewer,ElPaul0,IM7 Viewer,0.1.1,Open and inspect LaVision DaVis IM7 PIV images in Visual Studio Code.
+2026-12-22T10:30:18.413Z,SallyAwwad.linejump,SallyAwwad,LineJump,0.2.1,"Opens a file of a folder you have open at a range of lines, selected and highlighted, from a link on a web page."
+2026-12-22T10:32:14.1Z,naya-lang.naya-lang,naya-lang,Naya,0.1.1,"Naya language support: syntax colouring, compiler errors underlined on save, running programs, and opening Naya Lens result pages"
+2026-12-22T10:41:47.317Z,MevltK.usage-traffic-light-for-github-copilot,MevltK,Usage Traffic Light for GitHub Copilot,0.1.0,"Shows how much of your monthly GitHub Copilot allowance you have used, in the status bar."
+2026-12-22T10:42:07.767Z,MevltK.usage-traffic-light-for-codex,MevltK,Usage Traffic Light for Codex,0.1.0,"Shows how much of your Codex usage limits you have used, in the status bar."
+2026-12-22T10:49:26.537Z,soc-csharp-navigation.soc-csharp-navigation,soc-csharp-navigation,SOC C# 源码导航,1.0.3,用同一个 Roslyn 工作区浏览 SOC 客户端、服务端和公共 C# 源码。
+2026-12-22T10:49:34.73Z,unleash-wp.easy-fields-snippets,unleash-wp,Easy Fields Snippets,1.0.0,"PHP and JavaScript snippets for Easy Fields: blocks, fields, field groups, options pages and your own field types."
+2026-12-22T10:50:18.933Z,crossbase.crossbase,crossbase,Crossbase,0.1.0,"One client for all your data sources in VS Code. Browse schemas, run SQL, edit data, and build charts for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, and ClickHouse."
+2026-12-22T10:58:26.45Z,cigalis.twig-intellisense,cigalis,Twig IntelliSense by Cigalis,0.1.1,"Twig for VS Code that keeps every HTML feature: Emmet, HTML/CSS/JS completion, tag auto-closing, smart Enter. Adds Twig completion, diagnostics, Symfony integration and typed variables."
+2026-12-22T11:09:28.663Z,tricore-tools.tricore-miniwiggler-debuger,tricore-tools,tricore-miniwiggler-debuger,0.5.20,Source-level TriCore debugging with MiniWiggler through DAS/MCD and HEX firmware programming.
+2026-12-22T11:11:10.843Z,Archsync.archsync,Archsync,ArchSync,0.1.0,Automatically generate and update ARCHITECTURE.md
