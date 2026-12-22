@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T11:29:34.083Z,SouravKundu703.playbybit,SouravKundu703,PlayByBit,1.0.2,Hands-on Playwright learning in VS Code
+2026-12-22T12:20:33.75Z,RanNahmany.claude-code-rtl-hebrew,RanNahmany,Claude Code RTL Support (Hebrew),1.0.0,"RTL for Claude Code in VS Code: Hebrew, Arabic & Persian (Farsi) right-to-left in the chat, AskUserQuestion, Plan preview & prompt box. Code stays LTR. Works with the new look."
+2026-12-22T12:30:56.317Z,xmikedigital.word-counter-text-tools,xmikedigital,Word Counter & Text Tools — Offline,1.0.0,"Count words, characters and reading time for selection or document; convert case, slugify, remove duplicate lines and sort lines. Fully offline, no tracking."
+2026-12-22T12:39:41.423Z,euphmat.section-todo,euphmat,Section TODO,0.3.0,"A simple TODO list in your sidebar, organized into sections."
+2026-12-22T12:51:11.173Z,bkrs-dictionary.bkrs-dictionary,bkrs-dictionary,大БКРС Dictionary,0.1.0,Китайско-русский словарь 大БКРС: перевод при выделении китайского текста в редакторе. Данные: bkrs.info / dabkrs.com
+2026-12-22T12:57:13.703Z,ts511kev.sanshopdf-vscode,ts511kev,SanshoPDF,0.1.1,"PDF viewer with link previews, link frames, dark mode and SyncTeX."
+2026-12-22T12:59:16.423Z,alessandro-pinto.quarto-slide-designer,alessandro-pinto,Quarto Slide Designer,4.4.0,"Design Quarto Reveal.js presentations in VS Code. Switch between Markdown, editable slide cells and a visual canvas in the same .qmd file."
+2026-12-22T13:00:19.793Z,ziadjendi.markdown-press,ziadjendi,Markdown Press: PDF and HTML Export,0.1.0,"Turns Markdown into good-looking PDF and HTML files. Four looks, matching Mermaid diagrams, works offline."
+2026-12-22T13:04:49.373Z,GeekyOneProductions.worknotesmd,GeekyOneProductions,Work Notes MD,0.1.0,"Daily work notes by calendar, kept in a plain Markdown file and edited through forms: tasks, hours and Markdown notes for each day."
+2026-12-22T13:12:06.407Z,yuvrajsinghrathore12.physo-language,yuvrajsinghrathore12,Physo,0.1.0,A simple language for modeling and simulating scientific experiments.

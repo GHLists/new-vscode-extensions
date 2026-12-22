@@ -12,23 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 12:19 UTC
+## Latest list — 2026-12-22 13:21 UTC
 
-New extensions published between 2026-12-22 10:19 UTC and 2026-12-22 12:19 UTC.
+New extensions published between 2026-12-22 11:21 UTC and 2026-12-22 13:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T12-19-23-380208Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T13-21-14-228871Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 11:12:36 | [dtcode-dev.chaomao](https://marketplace.visualstudio.com/items?itemName=dtcode-dev.chaomao) | Chaomao | 0.11.1 | Manage accounts, track usage limits, and open chats or terminals for Claude Cod… |
-| 2026-12-22 11:15:58 | [visionxixlabs.v19](https://marketplace.visualstudio.com/items?itemName=visionxixlabs.v19) | V19 — Accountable changes | 0.1.0 | See where the commit you're on stands in V19, what needs you, and approve from… |
-| 2026-12-22 11:17:58 | [Gssr.inkvox](https://marketplace.visualstudio.com/items?itemName=Gssr.inkvox) | Inkvox | 0.1.0 | Dictate into a handwritten notebook: speak and it writes paragraphs, tables, di… |
-| 2026-12-22 11:18:08 | [SouravKundu703.apibybit](https://marketplace.visualstudio.com/items?itemName=SouravKundu703.apibybit) | APIByBit | 1.0.0 | Learn REST APIs through 60 interactive, offline challenges in VS Code. |
-| 2026-12-22 11:19:27 | [AmrDeveloper.cmake-guru-toolchain](https://marketplace.visualstudio.com/items?itemName=AmrDeveloper.cmake-guru-toolchain) | Cmake Guru toolchain | 0.1.0 | CMake language suppport for Visual Studio Code |
-| 2026-12-22 11:42:29 | [id0min.ai-chat-plus](https://marketplace.visualstudio.com/items?itemName=id0min.ai-chat-plus) | AI Chat + | 0.3.8 | AI Chat Plus (AI Chat +): one chat UI for Claude Code, OpenAI Codex, GitHub Cop… |
-| 2026-12-22 11:45:44 | [rogerg.grouped-tasks](https://marketplace.visualstudio.com/items?itemName=rogerg.grouped-tasks) | Grouped Tasks | 1.2.3 | Load VS Code tasks into the status bar, with groups that open as a list. |
-| 2026-12-22 12:08:34 | [PlainDo.gtdtxt-vscode](https://marketplace.visualstudio.com/items?itemName=PlainDo.gtdtxt-vscode) | GTD.txt | 0.1.2 | GTD.txt file recognition and syntax highlighting with the PlainDo colors. |
-| 2026-12-22 12:14:11 | [houssem-fakhfakh.spring-angular-contract-guard](https://marketplace.visualstudio.com/items?itemName=houssem-fakhfakh.spring-angular-contract-guard) | Spring-Angular Contract Guard | 0.1.0 | Scan Spring RestControllers and guard Angular contracts. |
+| 2026-12-22 11:29:34 | [SouravKundu703.playbybit](https://marketplace.visualstudio.com/items?itemName=SouravKundu703.playbybit) | PlayByBit | 1.0.2 | Hands-on Playwright learning in VS Code |
+| 2026-12-22 12:20:33 | [RanNahmany.claude-code-rtl-hebrew](https://marketplace.visualstudio.com/items?itemName=RanNahmany.claude-code-rtl-hebrew) | Claude Code RTL Support (Hebrew) | 1.0.0 | RTL for Claude Code in VS Code: Hebrew, Arabic & Persian (Farsi) right-to-left… |
+| 2026-12-22 12:30:56 | [xmikedigital.word-counter-text-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.word-counter-text-tools) | Word Counter & Text Tools — Offline | 1.0.0 | Count words, characters and reading time for selection or document; convert cas… |
+| 2026-12-22 12:39:41 | [euphmat.section-todo](https://marketplace.visualstudio.com/items?itemName=euphmat.section-todo) | Section TODO | 0.3.0 | A simple TODO list in your sidebar, organized into sections. |
+| 2026-12-22 12:51:11 | [bkrs-dictionary.bkrs-dictionary](https://marketplace.visualstudio.com/items?itemName=bkrs-dictionary.bkrs-dictionary) | 大БКРС Dictionary | 0.1.0 | Китайско-русский словарь 大БКРС: перевод при выделении китайского текста в редак… |
+| 2026-12-22 12:57:13 | [ts511kev.sanshopdf-vscode](https://marketplace.visualstudio.com/items?itemName=ts511kev.sanshopdf-vscode) | SanshoPDF | 0.1.1 | PDF viewer with link previews, link frames, dark mode and SyncTeX. |
+| 2026-12-22 12:59:16 | [alessandro-pinto.quarto-slide-designer](https://marketplace.visualstudio.com/items?itemName=alessandro-pinto.quarto-slide-designer) | Quarto Slide Designer | 4.4.0 | Design Quarto Reveal.js presentations in VS Code. Switch between Markdown, edit… |
+| 2026-12-22 13:00:19 | [ziadjendi.markdown-press](https://marketplace.visualstudio.com/items?itemName=ziadjendi.markdown-press) | Markdown Press: PDF and HTML Export | 0.1.0 | Turns Markdown into good-looking PDF and HTML files. Four looks, matching Merma… |
+| 2026-12-22 13:04:49 | [GeekyOneProductions.worknotesmd](https://marketplace.visualstudio.com/items?itemName=GeekyOneProductions.worknotesmd) | Work Notes MD | 0.1.0 | Daily work notes by calendar, kept in a plain Markdown file and edited through… |
+| 2026-12-22 13:12:06 | [yuvrajsinghrathore12.physo-language](https://marketplace.visualstudio.com/items?itemName=yuvrajsinghrathore12.physo-language) | Physo | 0.1.0 | A simple language for modeling and simulating scientific experiments. |
 
 ## Data source
 
