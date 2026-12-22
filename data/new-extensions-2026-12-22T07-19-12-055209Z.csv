@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T06:19:10.297Z,Neuramorphic.kilby,Neuramorphic,Kilby Code AI,0.4.5,"Kilby AI in your editor: it works on the code in your folder and on your Kilby workspace, and asks before every change."
+2026-12-22T06:19:27.53Z,enaium.hexpat-lsp,enaium,ImHex Pattern Language,1.0.0,Language support for the ImHex Pattern Language
+2026-12-22T06:25:43.347Z,synext-solution.synx-highlighting,synext-solution,Synx Code and Markdown,0.0.0,Synx syntax highlighting for source files and Markdown code fences.
+2026-12-22T06:47:53.11Z,baditra-ops.chat-with-github-repo,baditra-ops,Chat with GitHub Repo,0.1.0,Index the open GitHub repository and ask grounded questions via the FastAPI backend.
+2026-12-22T06:51:46.057Z,tanvirahmed1732.markdown-editor-highlighter,tanvirahmed1732,WYSIWYG Markdown Editor & Highlighter — Editable Preview,0.1.4,"WYSIWYG Markdown editor: edit .md files right in the rendered preview. Highlight and colour text, format with a notes-style toolbar and edit tables. Saves plain Markdown."
+2026-12-22T06:54:51.127Z,Stefanhank.dev-swiss,Stefanhank,DevSwiss,0.2.0,DevSwiss - 离线开发者瑞士军刀：JSON/Diff、时间戳、编解码、JWT、正则、UUID/密码/Hash、色值对比度、SQL 格式化、Cron 解析、cURL 转代码、ZPL 标签预览与 Git 辅助
+2026-12-22T06:57:54.293Z,FriedCode.google-antigravity-skills,FriedCode,Google Antigravity Skills,0.1.0,"Single-source curated library of top Google, Gemini, and Antigravity Agent Skills — sync globally to Antigravity or any workspace."
+2026-12-22T07:03:32.187Z,ahmed7code.samura-dark-theme,ahmed7code,Samurai Dark - Katana,0.1.2,Dark katana-inspired VS Code theme for late-night frontend engineering.
+2026-12-22T07:10:50.477Z,Ilya-MG.onec-forms-studio,Ilya-MG,1C Forms Studio,0.5.0,"Редактор управляемых форм 1С для выгрузки Конфигуратора: превью как в платформе, дерево элементов, палитра свойств, события, добавление и перенос элементов, проверка формы."
+2026-12-22T07:13:29.253Z,kivora.kivora,kivora,Kivora,0.1.0,"Chat, code editing and an agent in VS Code, powered by your Kivora account. Streaming answers, diff review of every change, safe tool use, English and French."
+2026-12-22T07:14:09.093Z,ashalkhakov.csverify,ashalkhakov,CsVerify,0.5.42,"Verifies C# with CsVerify when you save, and shows what it can't prove at the code."
