@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T08:21:14.393Z,dktmzdf.commit-review-memo,dktmzdf,Commit Review Memo,0.2.1,"Select code, write a one-line memo, and collect it in REVIEW.md with the commit hash, file and lines."
+2026-12-22T08:26:31.907Z,IndicStack.indicstack,IndicStack,IndicStack,0.1.0,"Use IndicStack models in VS Code chat and agent mode, with India-hosted options and one API key."
+2026-12-22T08:27:34.33Z,bank131.bank131-api-assistant,bank131,Bank 131 API Assistant,0.1.0,"Inline API documentation, autocompletion, and code examples for Bank 131 API"
+2026-12-22T08:38:24.427Z,DhruvBhirud.pixel-weather-live,DhruvBhirud,Pixel Weather Live,1.0.0,"A living pixel-art weather scene for your sidebar or panel, driven by real weather for your current or chosen location."
+2026-12-22T08:52:34.773Z,xxq-dev.rn-click-to-code,xxq-dev,RN Click to Code,0.2.4,在 React Native App 中点击任意组件，自动跳转到 VS Code 对应源码行（支持组件层级选择与双向点选开关）
+2026-12-22T08:55:04.47Z,karigar.karigar-agent,karigar,Karigar: Open-Source Coding Agent,0.3.0,"An open-source agent that reads, edits and runs code in your workspace."
+2026-12-22T09:02:32.213Z,robot-tools.siasun-spf,robot-tools,SPF Assistant for SIASUN,0.1.1,"Write SIASUN RC4 and RC5 robot programs with offline syntax checks, snippets, instruction help, and optional AI drafting."
