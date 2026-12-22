@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T07:16:53.897Z,project-baymax.baymax,project-baymax,Baymax,1.0.1,"Free AI pair programmer for any language: chat, autocomplete, inline edits, Git and terminal help. Runs locally with Ollama, so your code never leaves your computer."
+2026-12-22T07:19:30.643Z,luojing1336.svn-repo-browser,luojing1336,SVN Repo Browser,1.0.0,"Browse SVN repositories in a tree view, like TortoiseSVN Repo Browser."
+2026-12-22T07:28:38.083Z,AzuraLight.terminal-cd-click,AzuraLight,Terminal CD Click,0.2.0,Click directory names in the terminal to cd into them instantly.
+2026-12-22T07:34:24.96Z,fc-code.fc-goctl,fc-code,fc-goctl,0.0.4,goctl vscode plugin
+2026-12-22T07:41:55.297Z,RainLeaf.runwatch,RainLeaf,RunWatch,0.2.0,程序运行结束时在状态栏显示耗时（毫秒）
+2026-12-22T07:46:54.737Z,odzeli.immersive-code-review,odzeli,Immersive Code Review,0.1.1,"Review a branch or pull request in real diffs: review steps from cluster-changes, agent comments in the diff, and comment sync with Azure DevOps and GitHub pull requests."
