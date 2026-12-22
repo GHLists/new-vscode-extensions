@@ -12,21 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 21:21 UTC
+## Latest list — 2026-12-22 22:19 UTC
 
-New extensions published between 2026-12-22 19:21 UTC and 2026-12-22 21:21 UTC.
+New extensions published between 2026-12-22 20:19 UTC and 2026-12-22 22:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T21-21-11-027957Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T22-19-40-393839Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 20:16:27 | [silencesys.bifrost-webdav](https://marketplace.visualstudio.com/items?itemName=silencesys.bifrost-webdav) | Bifröst WebDAV | 1.1.0 | Browse and edit WebDAV servers in VS Code. |
-| 2026-12-22 20:19:22 | [MarcosVC.prisma-schema-quick-audit](https://marketplace.visualstudio.com/items?itemName=MarcosVC.prisma-schema-quick-audit) | Prisma Schema Quick-Audit | 1.0.0 | Zero-dependency static analyzer and linter for Prisma schemas. Detects missing… |
-| 2026-12-22 20:21:30 | [mehulgawde.code-tour-2](https://marketplace.visualstudio.com/items?itemName=mehulgawde.code-tour-2) | Code Tour 2 | 0.0.59 | VS Code extension that allows you to record and playback guided tours of codeba… |
-| 2026-12-22 20:27:38 | [bariskekecoglu.frapcon-plotter](https://marketplace.visualstudio.com/items?itemName=bariskekecoglu.frapcon-plotter) | FRAPCON Plotter | 1.0.2 | Plot FRAPCON-3.4a .plot results: axial and radial profiles, heat map, run compa… |
-| 2026-12-22 20:36:08 | [MarcosVC.docker-compose-quick-audit](https://marketplace.visualstudio.com/items?itemName=MarcosVC.docker-compose-quick-audit) | Docker Compose Quick-Audit | 1.0.0 | Fast, zero-dependency security and best-practice linter for Docker Compose file… |
-| 2026-12-22 20:49:30 | [MarcosVC.nginx-caddy-hardener](https://marketplace.visualstudio.com/items?itemName=MarcosVC.nginx-caddy-hardener) | Nginx & Caddy Hardener | 1.0.0 | Zero-dependency security auditor, quick-fix provider, and hardened config gener… |
-| 2026-12-22 21:11:57 | [knowlesy.multi-file-compare](https://marketplace.visualstudio.com/items?itemName=knowlesy.multi-file-compare) | Multi-File Compare | 0.1.0 | Compare two to four files at once, lined up against one base file. |
+| 2026-12-22 21:14:44 | [PhoHale.pho-action-buttons](https://marketplace.visualstudio.com/items?itemName=PhoHale.pho-action-buttons) | Pho Action Buttons (Fork) | 0.2.5 | Fork of VSCode Action Buttons Ext by jkearins, adding multi-root folder groups,… |
+| 2026-12-22 21:21:17 | [frankiemiku.sugoi-theme](https://marketplace.visualstudio.com/items?itemName=frankiemiku.sugoi-theme) | Sugoi Theme | 1.0.0 | SugoiLight and SugoiDark: silver, aqua and pink, inspired by early 2000s fan si… |
+| 2026-12-22 21:23:06 | [skeptrunedev.call4me](https://marketplace.visualstudio.com/items?itemName=skeptrunedev.call4me) | call4me — AI Phone Calls (MCP) | 1.0.0 | Give VS Code and GitHub Copilot a phone line: call businesses, book appointment… |
+| 2026-12-22 21:24:20 | [capimaker.stash-status-manager](https://marketplace.visualstudio.com/items?itemName=capimaker.stash-status-manager) | Stash Status Manager | 0.3.2 | Manage your Git stashes and organize them with statuses and colors. English and… |
+| 2026-12-22 21:32:48 | [eventium.eventium-vscode](https://marketplace.visualstudio.com/items?itemName=eventium.eventium-vscode) | Eventium Apex | 0.1.5 | Eventium Apex — governed engineering and execution, inside VS Code. |
+| 2026-12-22 21:40:20 | [yilmazarmagan.bun-tidy](https://marketplace.visualstudio.com/items?itemName=yilmazarmagan.bun-tidy) | Bun Tidy | 0.1.3 | Lint and format with bun lint and bun fmt: problems while you type, quick fixes… |
+| 2026-12-22 21:42:07 | [MervanA.moshell-language](https://marketplace.visualstudio.com/items?itemName=MervanA.moshell-language) | MoShell / AMOS Language Support | 0.1.0 | Syntax highlighting, hover docs, context-aware autocomplete, linting, and snipp… |
+| 2026-12-22 21:54:54 | [ThalesoMilas.reqlang](https://marketplace.visualstudio.com/items?itemName=ThalesoMilas.reqlang) | ReqLang (reqc) | 0.1.0 | Natural-language requirements with deterministic ambiguity, conflict and gap ch… |
+| 2026-12-22 21:56:34 | [tanmay0922.flowtrace-vscode](https://marketplace.visualstudio.com/items?itemName=tanmay0922.flowtrace-vscode) | flowtrace — frontend ↔ backend flows | 0.1.0 | See how each screen reaches the database: component → API call → endpoint → ser… |
+| 2026-12-22 22:03:18 | [super-cat-1128.super-cat-git-toolbox](https://marketplace.visualstudio.com/items?itemName=super-cat-1128.super-cat-git-toolbox) | Super Cat's Git Toolbox | 1.0.0 | Super Cat knows how to use Git, and here is its toolbox. |
+| 2026-12-22 22:03:52 | [frank9615.rename-window](https://marketplace.visualstudio.com/items?itemName=frank9615.rename-window) | Rename Window | 1.0.1 | Rename any VS Code window. Give each one its own name in the Dock, taskbar, Mis… |
 
 ## Data source
 
