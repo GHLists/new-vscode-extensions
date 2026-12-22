@@ -12,25 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 18:19 UTC
+## Latest list — 2026-12-22 19:21 UTC
 
-New extensions published between 2026-12-22 16:19 UTC and 2026-12-22 18:19 UTC.
+New extensions published between 2026-12-22 17:21 UTC and 2026-12-22 19:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T18-19-59-945079Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T19-21-37-0444Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 17:18:09 | [almasumdev.claude-codex-limits](https://marketplace.visualstudio.com/items?itemName=almasumdev.claude-codex-limits) | AI Usage: Claude and Codex Limits | 0.3.1 | Claude Code and Codex usage limits in the status bar: 5 hour and weekly limits,… |
-| 2026-12-22 17:21:44 | [faelzsolutions.servicenow-developer-tools](https://marketplace.visualstudio.com/items?itemName=faelzsolutions.servicenow-developer-tools) | AI Developer Tools for ServiceNow | 0.26.0 | Browse and edit ServiceNow scripts from VS Code, and let Claude Code review, ch… |
-| 2026-12-22 17:26:49 | [qaclique.vscode-gplint](https://marketplace.visualstudio.com/items?itemName=qaclique.vscode-gplint) | GPLint | 0.0.2 | Integrates GPLint Gherkin/Feature linting into Visual Studio Code. |
-| 2026-12-22 17:30:19 | [sonatype-demo.policy-demo](https://marketplace.visualstudio.com/items?itemName=sonatype-demo.policy-demo) | Sonatype Policy Demo | 1.3.0 | A demo extension for testing Sonatype policy features. It does nothing useful a… |
-| 2026-12-22 17:40:59 | [alvrzan.ts-interface-mock-generator](https://marketplace.visualstudio.com/items?itemName=alvrzan.ts-interface-mock-generator) | TS Interface Mock Generator | 0.0.1 | Generate realistic mock data directly from TypeScript interfaces with customiza… |
-| 2026-12-22 17:44:28 | [Airu.airu-coding-agent](https://marketplace.visualstudio.com/items?itemName=Airu.airu-coding-agent) | Airu — AI Coding Agent | 0.3.3 | AI Coding Agent для VS Code / Cursor / Windsurf с нативными лимитами подписок,… |
-| 2026-12-22 17:53:32 | [rarisma.rt4vsc](https://marketplace.visualstudio.com/items?itemName=rarisma.rt4vsc) | RT4VSC | 1.0.0 | Rarisma Tweaks for Visual Studio Code: Obsidian-style markdown editing, a Zoter… |
-| 2026-12-22 18:02:51 | [Ollyxar.vscode-git-ui](https://marketplace.visualstudio.com/items?itemName=Ollyxar.vscode-git-ui) | Ollyxar Git UI | 1.0.0 | JetBrains-style Git log, graph and clickable file annotations for VS Code |
-| 2026-12-22 18:02:53 | [clickbox.clickbox-sql](https://marketplace.visualstudio.com/items?itemName=clickbox.clickbox-sql) | Clickbox SQL | 0.1.0 | ClickHouse SQL editing for Clickbox projects |
-| 2026-12-22 18:04:41 | [bruno-ns.harbour-xharbour-community](https://marketplace.visualstudio.com/items?itemName=bruno-ns.harbour-xharbour-community) | Harbour & xHarbour (Community) | 1.6.2 | Harbour and xHarbour languages support for visual studio code |
-| 2026-12-22 18:05:42 | [agentforge.agentforge](https://marketplace.visualstudio.com/items?itemName=agentforge.agentforge) | AgentForge | 0.1.16 | Local-first AI agent workflow, configuration, and handoff manager for VS Code. |
+| 2026-12-22 18:16:21 | [karigo.karigo](https://marketplace.visualstudio.com/items?itemName=karigo.karigo) | Karigo: Open-Source Coding Agent | 0.8.1 | You imagine. Karigo builds. An open-source agent that reads, edits and runs cod… |
+| 2026-12-22 18:25:31 | [RishabhNegi.hookguard-webhook-monitor](https://marketplace.visualstudio.com/items?itemName=RishabhNegi.hookguard-webhook-monitor) | HookGuard Webhook Monitor | 1.0.0 | Monitor WooCommerce webhook health and dead-letter queue from VS Code. View fai… |
+| 2026-12-22 18:27:26 | [RichardTom.argonaut-wt](https://marketplace.visualstudio.com/items?itemName=RichardTom.argonaut-wt) | Argonaut WT | 1.2.0 | Argonaut (Windows Terminal) palette, ported from a LazyVim argonaut_wt colorsch… |
+| 2026-12-22 18:33:04 | [SakithLiyanage.groupgit-safesync](https://marketplace.visualstudio.com/items?itemName=SakithLiyanage.groupgit-safesync) | GroupGit - Team Git Made Safe | 1.0.2 | Beginner-friendly Git workflow, folder architecture enforcer, secret leak guard… |
+| 2026-12-22 18:34:28 | [Buffadoo.alloy-buffadoo](https://marketplace.visualstudio.com/items?itemName=Buffadoo.alloy-buffadoo) | Alloy (Buffadoo) | 0.2.4 | Write, run and visualize Alloy 6 models. Includes the analyzer, so Java is not… |
+| 2026-12-22 18:48:39 | [MevltK.usage-traffic-light-for-gemini](https://marketplace.visualstudio.com/items?itemName=MevltK.usage-traffic-light-for-gemini) | Usage Traffic Light for Gemini | 0.1.1 | Shows how much of your Gemini usage limits in Google Antigravity you have used,… |
+| 2026-12-22 18:49:29 | [AJPC.trailer](https://marketplace.visualstudio.com/items?itemName=AJPC.trailer) | TrAIler – usa lm-studio en VS Code | 0.49.0 | Agente de programación local para VS Code conectado directamente a LM Studio, s… |
+| 2026-12-22 18:51:39 | [stanleyo03.handtyped](https://marketplace.visualstudio.com/items?itemName=stanleyo03.handtyped) | Handtyped | 0.1.0 | Type the code your AI agent proposes before it lands, and learn it as you go. |
+| 2026-12-22 18:59:32 | [cosindra.cosindra-godot](https://marketplace.visualstudio.com/items?itemName=cosindra.cosindra-godot) | Cosindra for Godot | 0.1.1 | Let the agent you already use work in your open Godot 4.6+ project: 30 Godot to… |
+| 2026-12-22 19:13:46 | [jeonwooyoung.claude-limits-bar](https://marketplace.visualstudio.com/items?itemName=jeonwooyoung.claude-limits-bar) | Claude Limits Bar | 1.0.1 | Shows Claude Code's 5-hour and weekly usage limits in the center of the status… |
+| 2026-12-22 19:14:13 | [IISc-BNEW.eeg32-devenv](https://marketplace.visualstudio.com/items?itemName=IISc-BNEW.eeg32-devenv) | EEG32 Developer Environment | 0.1.0 | Develop, validate, build, and flash Core 1 applications for EEG32 BCI boards. |
 
 ## Data source
 

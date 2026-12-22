@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T18:16:21.41Z,karigo.karigo,karigo,Karigo: Open-Source Coding Agent,0.8.1,"You imagine. Karigo builds. An open-source agent that reads, edits and runs code in your workspace."
+2026-12-22T18:25:31.2Z,RishabhNegi.hookguard-webhook-monitor,RishabhNegi,HookGuard Webhook Monitor,1.0.0,"Monitor WooCommerce webhook health and dead-letter queue from VS Code. View failed webhooks, retry payloads, and get alerts when webhooks go silent."
+2026-12-22T18:27:26.95Z,RichardTom.argonaut-wt,RichardTom,Argonaut WT,1.2.0,"Argonaut (Windows Terminal) palette, ported from a LazyVim argonaut_wt colorscheme."
+2026-12-22T18:33:04.503Z,SakithLiyanage.groupgit-safesync,SakithLiyanage,GroupGit - Team Git Made Safe,1.0.2,"Beginner-friendly Git workflow, folder architecture enforcer, secret leak guard, guided conflict resolver, and submission packager for university group projects."
+2026-12-22T18:34:28.35Z,Buffadoo.alloy-buffadoo,Buffadoo,Alloy (Buffadoo),0.2.4,"Write, run and visualize Alloy 6 models. Includes the analyzer, so Java is not needed."
+2026-12-22T18:48:39.237Z,MevltK.usage-traffic-light-for-gemini,MevltK,Usage Traffic Light for Gemini,0.1.1,"Shows how much of your Gemini usage limits in Google Antigravity you have used, in the status bar."
+2026-12-22T18:49:29.683Z,AJPC.trailer,AJPC,TrAIler – usa lm-studio en VS Code,0.49.0,"Agente de programación local para VS Code conectado directamente a LM Studio, sin dependencias externas de IA."
+2026-12-22T18:51:39.52Z,stanleyo03.handtyped,stanleyo03,Handtyped,0.1.0,"Type the code your AI agent proposes before it lands, and learn it as you go."
+2026-12-22T18:59:32.137Z,cosindra.cosindra-godot,cosindra,Cosindra for Godot,0.1.1,"Let the agent you already use work in your open Godot 4.6+ project: 30 Godot tools over MCP for nodes, properties, scenes, materials, input actions and scripts. Copilot and Cursor's agent connected for you, Claude Code and Codex in one command. Needs a Cosindra account."
+2026-12-22T19:13:46.84Z,jeonwooyoung.claude-limits-bar,jeonwooyoung,Claude Limits Bar,1.0.1,Shows Claude Code's 5-hour and weekly usage limits in the center of the status bar. Unofficial.
+2026-12-22T19:14:13.92Z,IISc-BNEW.eeg32-devenv,IISc-BNEW,EEG32 Developer Environment,0.1.0,"Develop, validate, build, and flash Core 1 applications for EEG32 BCI boards."
