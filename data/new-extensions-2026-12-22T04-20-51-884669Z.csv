@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T03:31:15.68Z,baitalong-jennie.warm-paper,baitalong-jennie,Warm Paper Theme,1.1.0,"Four light themes for VS Code, from warm ivory to crisp mint. Matching editor, sidebar, terminal and GitLens colors."
+2026-12-22T03:31:52.133Z,uniqueoss.diffreceipt,uniqueoss,DiffReceipt — Agent Code Review,0.1.0,"Review AI coding changes with risk hotspots, real test evidence and an honest unverified flag. Works locally with Git."
+2026-12-22T03:38:12.89Z,Amad1-cyber.beatcraft-ai,Amad1-cyber,BeatCraft AI,0.1.0,"Describe a song, loop or sound effect in plain words and BeatCraft composes it with Claude, then renders WAV, MP3 and MIDI right inside VS Code."
+2026-12-22T03:45:04.847Z,delta-forge.subsurface-qc,delta-forge,DeltaForge Subsurface QC,1.9.0,"Write the acceptance rules for well logs, seismic files and models with GitHub Copilot or Claude Code, checked as you type. No DeltaForge account needed."
+2026-12-22T03:52:23.713Z,linwm.scriptgo,linwm,ScriptGo,0.2.3,在活动栏发现并管理当前工作区的项目脚本。
+2026-12-22T03:58:05.86Z,CosmicEphemeris.cosmic-ephemeris,CosmicEphemeris,Cosmic Ephemeris,0.1.0,"Connect GitHub Copilot to 81 astronomy and astrology tools: planetary positions, birth charts, transits and Moon phases. Requires a Cosmic account and API key."
