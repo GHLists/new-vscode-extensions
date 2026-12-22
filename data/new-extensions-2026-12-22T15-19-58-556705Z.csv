@@ -1,0 +1,15 @@
+created_at,extension,publisher,title,version,description
+2026-12-22T14:19:42.3Z,tj-barry.workspace-agent,tj-barry,Cursor for VS Code (unofficial),0.7.6,Independent AI coding assistant for desktop VS Code using your own Cursor account and the separately installed official SDK.
+2026-12-22T14:22:00.597Z,OliverMoland.varde,OliverMoland,Varde,0.1.0,"Write Varde: colours, errors as you type, completion, go to definition, rename, formatting and a debugger. The compiler is included."
+2026-12-22T14:24:00.157Z,albert-yu.visicode,albert-yu,visicode,0.1.0,"View, edit, typecheck, and execute Excel workbooks (.xlsx, .xlsm, .xlsb) in VS Code"
+2026-12-22T14:26:34.623Z,SayyedMohammadAdil.nidoqube,SayyedMohammadAdil,NidoQube - SonarQube Scanner & PR Checks,1.0.2,"Local SonarQube auto-setup, Rust-powered code scanner, full report generator with highlighted issues, manual Git commit, and GitHub PR raise + PR Checks integration."
+2026-12-22T14:29:21.293Z,teslo.teslo-qa,teslo,Teslo — AI QA Workspace,0.16.2,"Zero-friction AI QA inside VS Code, Cursor, Windsurf, and Antigravity. Turn Jira stories and OpenAPI/Postman/Bruno specs into TestRail cases, live-verified bug reports, and sprint test plans."
+2026-12-22T14:30:22.823Z,OlgaBruhanova778237-232-4893.site-parts,OlgaBruhanova778237-232-4893,site-parts,0.0.1,snippet to quickly create grid layout
+2026-12-22T14:32:07.303Z,diducc.agent-center,diducc,Agent Center by diducc,0.1.0,Monitor AI coding agents and subagents in VS Code. Unofficial OpenChamber fork.
+2026-12-22T14:38:26.96Z,ziadjendi.query-lens,ziadjendi,"Query Lens: GraphQL, SQL and MongoDB in Code",0.1.0,"Colors, formats and opens the GraphQL, SQL and MongoDB queries inside Kotlin, Java, TypeScript and JavaScript strings."
+2026-12-22T14:47:12.767Z,putridparrot.loomrunner,putridparrot,Loom Runner,0.1.1,"Edit, validate and run Loom workflows (workflow.loom.cs and *.loom.json) from VS Code."
+2026-12-22T14:51:41.477Z,Dflesh.jiranimo,Dflesh,Jiranimo: Jira Tickets in VS Code,0.2.5,"Your Jira Cloud tickets in the sidebar: start work, open PRs and move tickets without leaving VS Code."
+2026-12-22T15:10:23.39Z,uib-tim.xlisp,uib-tim,XLISP-PLUS,0.4.0,"XLISP-PLUS for VS Code: syntax colours, lint, run files and a REPL with the xlisp interpreter, completion and help from the XLISP-PLUS glossary."
+2026-12-22T15:11:52.5Z,Aut0mat0n.dtu-exam-mode,Aut0mat0n,DTU Exam Mode,1.8.0,"One-click setup for written exams at DTU (Technical University of Denmark) with all aids except internet and AI. Turns off AI assistants and VPN on macOS, blocks all internet except the DTU exam sites, and shows a live status light for each check."
+2026-12-22T15:13:49.817Z,kimjy99.shinchangseop-popcat,kimjy99,God Changseop PopCat,1.0.0,A God Changseop avatar that pops as you edit code.
+2026-12-22T15:14:50.77Z,conqueror.conqueror-seo-agent,conqueror,Conqueror: SEO Agent for VS Code,1.0.0,"SEO agent for VS Code. Free SEO and AI search checks for the page you are editing, with quick fixes, plus one click to connect Conqueror to rank on Google and get cited by AI."

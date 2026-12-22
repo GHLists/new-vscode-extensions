@@ -12,29 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 14:22 UTC
+## Latest list — 2026-12-22 15:19 UTC
 
-New extensions published between 2026-12-22 12:22 UTC and 2026-12-22 14:22 UTC.
+New extensions published between 2026-12-22 13:19 UTC and 2026-12-22 15:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T14-22-06-589204Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T15-19-58-556705Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 13:13:15 | [ZohoCorporation.zoho-creator](https://marketplace.visualstudio.com/items?itemName=ZohoCorporation.zoho-creator) | Zoho Creator (Beta) | 0.1.0 | Generate Zoho Creator DS files from natural language using an LLM agent, with f… |
-| 2026-12-22 13:24:04 | [bugbelt-dev.bugbelt](https://marketplace.visualstudio.com/items?itemName=bugbelt-dev.bugbelt) | Bugbelt | 1.4.0 | Makes debugging visual and beginner-friendly: see the whole route of your code… |
-| 2026-12-22 13:30:44 | [gorilla-lang.gorilla-lang](https://marketplace.visualstudio.com/items?itemName=gorilla-lang.gorilla-lang) | Gorilla | 0.1.0 | Gorilla language support: syntax highlighting, editor behavior, and the gorilla… |
-| 2026-12-22 13:34:10 | [GyurCrainer.essentials-for-dev-test](https://marketplace.visualstudio.com/items?itemName=GyurCrainer.essentials-for-dev-test) | Essentials For Dev (test) | 0.0.7 | Détecte et installe en un clic les outils essentiels : Git, Python, Node.js, et… |
-| 2026-12-22 13:38:42 | [mcarvin8.aplint-vscode](https://marketplace.visualstudio.com/items?itemName=mcarvin8.aplint-vscode) | aplint - Salesforce Linter | 0.1.1 | Fast Salesforce linting with live diagnostics and safe fixes for Apex, Flow met… |
-| 2026-12-22 13:51:28 | [difftutor.git-diff-explainer](https://marketplace.visualstudio.com/items?itemName=difftutor.git-diff-explainer) | DiffTutor | 0.5.0 | Review Git diffs faster, trace changes to source and tests, and learn as you co… |
-| 2026-12-22 13:51:51 | [VivekKarunakaran.turbo-csv](https://marketplace.visualstudio.com/items?itemName=VivekKarunakaran.turbo-csv) | TurboCSV — Fast Rust CSV Preview & Anal… | 0.2.2 | High-performance Rust-powered CSV preview, column profiler, and HiDPI chart vie… |
-| 2026-12-22 13:54:31 | [maik-kluwe.dart-reference-lens](https://marketplace.visualstudio.com/items?itemName=maik-kluwe.dart-reference-lens) | Dart Reference Lens | 0.1.0 | Shows reference counts, implementations and inheritance markers above classes,… |
-| 2026-12-22 13:55:19 | [maik-kluwe.tablevault](https://marketplace.visualstudio.com/items?itemName=maik-kluwe.tablevault) | TableVault – MySQL/MariaDB/PostgreSQL | 0.8.0 | View and safely edit tables and users on MySQL, MariaDB and PostgreSQL servers. |
-| 2026-12-22 13:56:53 | [prfox.prfox](https://marketplace.visualstudio.com/items?itemName=prfox.prfox) | prfox: Understand PRs and Agent Code | 0.9.0 | Explains code changes you didn't write, step by step in the diff, with mockups… |
-| 2026-12-22 13:59:28 | [himanvic.cmantic-modern](https://marketplace.visualstudio.com/items?itemName=himanvic.cmantic-modern) | C-mantic Modern | 1.0.0 | C/C++ refactorings & C++20/23/Modules/draft C++26 code generation (maintained f… |
-| 2026-12-22 14:03:06 | [rhysdong.markflowy](https://marketplace.visualstudio.com/items?itemName=rhysdong.markflowy) | MarkFlowy Markdown Editor | 0.0.10 | Preview and edit Markdown in one view in VS Code or open files in MarkFlowy for… |
-| 2026-12-22 14:06:52 | [predorock.awx-vscode](https://marketplace.visualstudio.com/items?itemName=predorock.awx-vscode) | AWX | 0.1.0 | Manage AWX instances and launch job templates from VS Code. |
-| 2026-12-22 14:07:00 | [gramaziokohler.joint-editor](https://marketplace.visualstudio.com/items?itemName=gramaziokohler.joint-editor) | Joint Editor | 0.2.0 | Live loop for developing compas_timber joints: edit a Joint Module, see the res… |
-| 2026-12-22 14:13:27 | [branchsync.branchsync](https://marketplace.visualstudio.com/items?itemName=branchsync.branchsync) | BranchSync — Git Branch Compare & Sync | 0.2.0 | Compare a Git branch with your working tree, preview file changes, and restore… |
+| 2026-12-22 14:19:42 | [tj-barry.workspace-agent](https://marketplace.visualstudio.com/items?itemName=tj-barry.workspace-agent) | Cursor for VS Code (unofficial) | 0.7.6 | Independent AI coding assistant for desktop VS Code using your own Cursor accou… |
+| 2026-12-22 14:22:00 | [OliverMoland.varde](https://marketplace.visualstudio.com/items?itemName=OliverMoland.varde) | Varde | 0.1.0 | Write Varde: colours, errors as you type, completion, go to definition, rename,… |
+| 2026-12-22 14:24:00 | [albert-yu.visicode](https://marketplace.visualstudio.com/items?itemName=albert-yu.visicode) | visicode | 0.1.0 | View, edit, typecheck, and execute Excel workbooks (.xlsx, .xlsm, .xlsb) in VS… |
+| 2026-12-22 14:26:34 | [SayyedMohammadAdil.nidoqube](https://marketplace.visualstudio.com/items?itemName=SayyedMohammadAdil.nidoqube) | NidoQube - SonarQube Scanner & PR Checks | 1.0.2 | Local SonarQube auto-setup, Rust-powered code scanner, full report generator wi… |
+| 2026-12-22 14:29:21 | [teslo.teslo-qa](https://marketplace.visualstudio.com/items?itemName=teslo.teslo-qa) | Teslo — AI QA Workspace | 0.16.2 | Zero-friction AI QA inside VS Code, Cursor, Windsurf, and Antigravity. Turn Jir… |
+| 2026-12-22 14:30:22 | [OlgaBruhanova778237-232-4893.site-parts](https://marketplace.visualstudio.com/items?itemName=OlgaBruhanova778237-232-4893.site-parts) | site-parts | 0.0.1 | snippet to quickly create grid layout |
+| 2026-12-22 14:32:07 | [diducc.agent-center](https://marketplace.visualstudio.com/items?itemName=diducc.agent-center) | Agent Center by diducc | 0.1.0 | Monitor AI coding agents and subagents in VS Code. Unofficial OpenChamber fork. |
+| 2026-12-22 14:38:26 | [ziadjendi.query-lens](https://marketplace.visualstudio.com/items?itemName=ziadjendi.query-lens) | Query Lens: GraphQL, SQL and MongoDB in… | 0.1.0 | Colors, formats and opens the GraphQL, SQL and MongoDB queries inside Kotlin, J… |
+| 2026-12-22 14:47:12 | [putridparrot.loomrunner](https://marketplace.visualstudio.com/items?itemName=putridparrot.loomrunner) | Loom Runner | 0.1.1 | Edit, validate and run Loom workflows (workflow.loom.cs and *.loom.json) from V… |
+| 2026-12-22 14:51:41 | [Dflesh.jiranimo](https://marketplace.visualstudio.com/items?itemName=Dflesh.jiranimo) | Jiranimo: Jira Tickets in VS Code | 0.2.5 | Your Jira Cloud tickets in the sidebar: start work, open PRs and move tickets w… |
+| 2026-12-22 15:10:23 | [uib-tim.xlisp](https://marketplace.visualstudio.com/items?itemName=uib-tim.xlisp) | XLISP-PLUS | 0.4.0 | XLISP-PLUS for VS Code: syntax colours, lint, run files and a REPL with the xli… |
+| 2026-12-22 15:11:52 | [Aut0mat0n.dtu-exam-mode](https://marketplace.visualstudio.com/items?itemName=Aut0mat0n.dtu-exam-mode) | DTU Exam Mode | 1.8.0 | One-click setup for written exams at DTU (Technical University of Denmark) with… |
+| 2026-12-22 15:13:49 | [kimjy99.shinchangseop-popcat](https://marketplace.visualstudio.com/items?itemName=kimjy99.shinchangseop-popcat) | God Changseop PopCat | 1.0.0 | A God Changseop avatar that pops as you edit code. |
+| 2026-12-22 15:14:50 | [conqueror.conqueror-seo-agent](https://marketplace.visualstudio.com/items?itemName=conqueror.conqueror-seo-agent) | Conqueror: SEO Agent for VS Code | 1.0.0 | SEO agent for VS Code. Free SEO and AI search checks for the page you are editi… |
 
 ## Data source
 
