@@ -12,16 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 02:20 UTC
+## Latest list — 2026-12-22 03:20 UTC
 
-New extensions published between 2026-12-22 00:20 UTC and 2026-12-22 02:20 UTC.
+New extensions published between 2026-12-22 01:20 UTC and 2026-12-22 03:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-22T02-20-51-209585Z.csv)
+[Full CSV](data/new-extensions-2026-12-22T03-20-35-084637Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 01:37:54 | [zion-tech.zion-docs](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-docs) | Zion Docs | 1.0.0 | View docx, xlsx, pptx, PDF and other files, and edit Markdown with a WYSIWYG ed… |
-| 2026-12-22 01:53:14 | [axonivy.vscode-designer-15-1](https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-15-1) | Axon Ivy PRO Designer 15.1 | 151.0.2026122201 | This extension gives you all the tools you need to design, automate and optimiz… |
+| 2026-12-22 02:14:32 | [IBM.bob-code](https://marketplace.visualstudio.com/items?itemName=IBM.bob-code) | IBM Bob | 2.4.0 |  |
+| 2026-12-22 02:36:31 | [tinyalg.llm-diff-applier](https://marketplace.visualstudio.com/items?itemName=tinyalg.llm-diff-applier) | LLM Diff Applier | 0.1.0 | Apply line-number-agnostic LLM diffs from the clipboard and review changes in t… |
+| 2026-12-22 02:48:27 | [Pyuibuilder.pyuibuilder](https://marketplace.visualstudio.com/items?itemName=Pyuibuilder.pyuibuilder) | PyUiBuilder: Python GUI Designer | 0.1.0 | Design Tkinter, CustomTkinter and PySide apps on a drag-and-drop canvas inside… |
 
 ## Data source
 
