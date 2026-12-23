@@ -1,0 +1,18 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T13:20:00.537Z,TomSavage.git-holograph,TomSavage,Git Holograph,1.2.0,"Zero-friction proof-of-composition for Markdown in VS Code. Silently logs save checkpoints to Git, shows save cadence in the status bar, and seals with Ed25519."
+2026-12-23T13:20:05.053Z,MarcelloPagano.bundlejuice,MarcelloPagano,BundleJuice,1.0.1,"Instant bundle size, image compression & 5G/4G/3G download time analyzer for files and folders, powered by esbuild."
+2026-12-23T13:23:35.477Z,ImusKaszuba.vscode-md-math-inline,ImusKaszuba,Markdown Formula Inline Renderer,0.1.1,Offline MathJax 3 inline SVG rendering and hover preview for VS Code's native Markdown editor.
+2026-12-23T13:24:11.743Z,ide-kit.ide-kit-git-blame,ide-kit,IDE Kit: Git Blame,0.3.0,"Annotate with Git Blame and Select in Git Log from the line number context menu, like in JetBrains IDEs. Uses GitLens."
+2026-12-23T13:25:21.097Z,ide-kit.ide-kit-git-branches,ide-kit,IDE Kit: Git Branches,0.2.14,"JetBrains-style branches popup in the status bar: checkout, new branch, merge, rebase, compare, delete; plus Push and Update Project."
+2026-12-23T13:26:59.96Z,ide-kit.ide-kit-changes-shelf,ide-kit,IDE Kit: Changes & Shelf,0.2.16,"JetBrains-style Changes view with commit, rollback and diff, a Shelf for parked changes, a merge conflict flow with a JetBrains-style merge window, and trailing whitespace trimmed only on changed lines."
+2026-12-23T13:33:18.697Z,yaam.proofrelay,yaam,Proofrelay,0.8.1,"Your AI coding team keeps working when one AI reaches its limit: Claude Code, Codex and local models share a project and test every requirement."
+2026-12-23T13:36:45.207Z,huydevops.devops-ide,huydevops,DevOps IDE,1.0.0,"Gợi ý, giải thích và báo lỗi cho GitLab CI, Jenkins, Dockerfile, Docker Compose, Helm, Kubernetes và shell (tiếng Việt)."
+2026-12-23T13:40:37.537Z,minhpham0211.chattally,minhpham0211,ChatTally: Usage by Chat,0.3.1,"See how much of your Session (5-hour) and Weekly limits each Claude Code chat uses, message by message, including tokens, skills, rules and cache. Works fully offline."
+2026-12-23T13:47:49.823Z,Laraplugs.laraplugs,Laraplugs,LaraPlugs,0.1.2,"Find your way around a Laravel project: open views, Livewire and Blade components, configs, routes and env keys from their names, get suggestions and warnings while you type, and run Artisan commands and tests. Also knows the modules of LaraPlugs."
+2026-12-23T13:53:41.313Z,fibber.mark-files-plus,fibber,Mark Files Plus,2.0.0,"Mark files in the explorer, one by one or every file in a folder at once. A fork of Mark Files."
+2026-12-23T13:53:56.81Z,fibber.empty-file-highlighter-plus,fibber,Empty File Highlighter Plus,0.1.0,"Marks empty files, and the folders holding them, in the Explorer. A fork of Empty File Highlighter."
+2026-12-23T13:57:12.657Z,devlaps.moxi-code,devlaps,Moxi Code,0.2.1,"Chat with Moxi and your Moxi agents about your code. They read, edit and run it, and ask you before they change anything."
+2026-12-23T14:01:37.46Z,SoftForge.softforge-agentic-notes,SoftForge,Agentic Notes,1.0.0,"Ask for software, watch it being made, and keep the proof on one page."
+2026-12-23T14:03:32.863Z,uniqueoss.ing,uniqueoss,ING,0.1.2,Edit ING requirement graphs and inspect explicitly selected local evidence summaries.
+2026-12-23T14:05:54.54Z,mimemin.agent-rollcall,mimemin,Agent Rollcall,0.8.0,"Shows the live Claude Code, Codex and GitHub Copilot sessions of each window as cards in the bottom panel: what each one is doing, and which ones are waiting for you."
+2026-12-23T14:07:18.167Z,frederick623.vscode-mcp-instance,frederick623,VSCode MCP Instance,1.1.0,Turns every VS Code window into an MCP server so windows (and external agents) can interact with each other's workspaces.
