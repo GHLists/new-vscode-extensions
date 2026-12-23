@@ -12,24 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 08:19 UTC
+## Latest list — 2026-12-23 09:22 UTC
 
-New extensions published between 2026-12-23 06:19 UTC and 2026-12-23 08:19 UTC.
+New extensions published between 2026-12-23 07:22 UTC and 2026-12-23 09:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T08-19-51-868816Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T09-22-19-439812Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 07:17:43 | [AwaisShabbir.socracode-vscode](https://marketplace.visualstudio.com/items?itemName=AwaisShabbir.socracode-vscode) | SocraCode | 0.2.0 | Learn to fix your own bugs in Python, Java and C++: step-by-step hints that ask… |
-| 2026-12-23 07:23:30 | [VeyraColors.veyra-colors-lang](https://marketplace.visualstudio.com/items?itemName=VeyraColors.veyra-colors-lang) | Veyra Colors Lang | 1.0.3 | Veyra syntax highlighting and dedicated color theme |
-| 2026-12-23 07:26:04 | [OldTechnologies.sifony](https://marketplace.visualstudio.com/items?itemName=OldTechnologies.sifony) | Sifony | 0.1.2 | One memory for all your AI agents — free, local, zero-token workspace activity… |
-| 2026-12-23 07:33:54 | [hitagl.majian-reader](https://marketplace.visualstudio.com/items?itemName=hitagl.majian-reader) | 码间阅读 | 0.1.0 | 在 VS Code 资源管理器中阅读本地 TXT 小说，支持跨章滚动、章节目录、自动续读和中文编码切换。 |
-| 2026-12-23 07:44:37 | [auranom.scrumira](https://marketplace.visualstudio.com/items?itemName=auranom.scrumira) | AURANOM Scrumira | 1.1.0 | Control over AI-written code: an AI Scrum team in VS Code builds, independent r… |
-| 2026-12-23 07:49:50 | [nassifpro.berliner-unicorn](https://marketplace.visualstudio.com/items?itemName=nassifpro.berliner-unicorn) | Berliner Unicorn | 0.1.0 | Dusty pastel glaze on Berlin concrete. A dark (Nacht) and a light (Puderzucker)… |
-| 2026-12-23 07:52:33 | [leonardo-albert.codeanimator](https://marketplace.visualstudio.com/items?itemName=leonardo-albert.codeanimator) | CodeAnimator | 0.1.0 | See your Python code run: animates the real execution step by step (call tree,… |
-| 2026-12-23 07:55:07 | [Widgetloom.widgetloom](https://marketplace.visualstudio.com/items?itemName=Widgetloom.widgetloom) | Widgetloom | 0.1.0 | Visual editor for existing Flutter apps: select a widget in the running app, ch… |
-| 2026-12-23 07:56:21 | [priyanshu1129.meanwhile-dev](https://marketplace.visualstudio.com/items?itemName=priyanshu1129.meanwhile-dev) | Meanwhile Dev | 0.1.0 | Put the phone down while your AI codes: quick DSA questions, questions about yo… |
-| 2026-12-23 07:59:38 | [jonathannaylor.thesis-word-count](https://marketplace.visualstudio.com/items?itemName=jonathannaylor.thesis-word-count) | Thesis Word Count | 1.0.0 | Counts dissertation words section by section in Markdown and LaTeX, leaving out… |
+| 2026-12-23 08:25:18 | [tutodecode.vscode-tdc-language](https://marketplace.visualstudio.com/items?itemName=tutodecode.vscode-tdc-language) | TUTODECODE Script (.tdc) Language Suppo… | 1.1.0 | Syntax highlighting, real-time diagnostics, autocompletion, hover docs, and 1-c… |
+| 2026-12-23 08:30:57 | [astrograph.astrograph-workspace](https://marketplace.visualstudio.com/items?itemName=astrograph.astrograph-workspace) | Astrograph | 0.2.0 | Map local JavaScript, TypeScript and Python imports in 2D and 3D. No server or… |
+| 2026-12-23 08:33:13 | [claspware.plainreq](https://marketplace.visualstudio.com/items?itemName=claspware.plainreq) | PlainReq — Local Git-Native API Client | 1.0.0 | 100% local, Git-native .http API client for VS Code, Cursor & VSCodium. Zero cl… |
+| 2026-12-23 08:36:05 | [fougo.fougo](https://marketplace.visualstudio.com/items?itemName=fougo.fougo) | FouGo | 0.1.0 | FouGo language support for .fou, .fs, and .fss |
+| 2026-12-23 08:48:48 | [dl-diwang.cherry-pick-studio](https://marketplace.visualstudio.com/items?itemName=dl-diwang.cherry-pick-studio) | Cherry-Pick Studio | 0.1.0 | 可视化地将一个远程分支的 commit cherry-pick 到另一个远程分支：支持预演检测冲突、逐提交执行、冲突接管、rebase 同步远程与安全回滚。 |
+| 2026-12-23 08:51:53 | [faizan2515.claude-switch-shared-chats](https://marketplace.visualstudio.com/items?itemName=faizan2515.claude-switch-shared-chats) | Claude Switch: switch accounts, keep th… | 1.0.0 | One Claude account per window, one shared chat history. Unofficial companion fo… |
+| 2026-12-23 08:55:37 | [EmirArslan.christmas-snowfall](https://marketplace.visualstudio.com/items?itemName=EmirArslan.christmas-snowfall) | Christmas Snowfall | 2.0.0 | Snow falls over your code and piles up when you take a break. Santa drops prese… |
+| 2026-12-23 09:00:30 | [sahabatservice.djong-toolkit](https://marketplace.visualstudio.com/items?itemName=sahabatservice.djong-toolkit) | Djong Toolkit (All 7 Languages) | 0.1.0 | Unified VS Code extension for the Djong Ecosystem: .djong (DjongLang) syntax hi… |
+| 2026-12-23 09:02:43 | [ckk.ckk-git](https://marketplace.visualstudio.com/items?itemName=ckk.ckk-git) | CKK Git | 2.0.0 | 面向 VS Code 的 Git 工作台：提交图谱、文件历史、Diff、暂存与冲突处理。 |
+| 2026-12-23 09:03:39 | [t04dJ14n9.beekeeper-host](https://marketplace.visualstudio.com/items?itemName=t04dJ14n9.beekeeper-host) | Beekeeper: Agent Notifier (host) | 0.5.0 | Reports the Claude, Codex and Cursor CLI sessions on this machine to the Beekee… |
+| 2026-12-23 09:04:10 | [Guoli.snapcode-pro](https://marketplace.visualstudio.com/items?itemName=Guoli.snapcode-pro) | Snapcode Pro | 2.0.0 | Turn selected code into a syntax-highlighted PNG with a transparent background… |
+| 2026-12-23 09:04:22 | [t04dJ14n9.beekeeper](https://marketplace.visualstudio.com/items?itemName=t04dJ14n9.beekeeper) | Beekeeper: Agent Notifier | 0.5.0 | See and answer all your Claude Code, Codex and Cursor CLI sessions in one small… |
+| 2026-12-23 09:08:43 | [promptlio.league-ai-shield](https://marketplace.visualstudio.com/items?itemName=promptlio.league-ai-shield) | League AI Shield | 0.3.0 | Keeps .env secrets out of AI assistants' reach: real values move to an encrypte… |
 
 ## Data source
 

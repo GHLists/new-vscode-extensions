@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T08:25:18.133Z,tutodecode.vscode-tdc-language,tutodecode,TUTODECODE Script (.tdc) Language Support,1.1.0,"Syntax highlighting, real-time diagnostics, autocompletion, hover docs, and 1-click open in TDC Studio."
+2026-12-23T08:30:57.353Z,astrograph.astrograph-workspace,astrograph,Astrograph,0.2.0,"Map local JavaScript, TypeScript and Python imports in 2D and 3D. No server or terminal required."
+2026-12-23T08:33:13.46Z,claspware.plainreq,claspware,PlainReq — Local Git-Native API Client,1.0.0,"100% local, Git-native .http API client for VS Code, Cursor & VSCodium. Zero cloud, zero login, zero subscription."
+2026-12-23T08:36:05.867Z,fougo.fougo,fougo,FouGo,0.1.0,"FouGo language support for .fou, .fs, and .fss"
+2026-12-23T08:48:48.13Z,dl-diwang.cherry-pick-studio,dl-diwang,Cherry-Pick Studio,0.1.0,可视化地将一个远程分支的 commit cherry-pick 到另一个远程分支：支持预演检测冲突、逐提交执行、冲突接管、rebase 同步远程与安全回滚。
+2026-12-23T08:51:53.503Z,faizan2515.claude-switch-shared-chats,faizan2515,"Claude Switch: switch accounts, keep the chat",1.0.0,"One Claude account per window, one shared chat history. Unofficial companion for the Claude Code extension."
+2026-12-23T08:55:37.777Z,EmirArslan.christmas-snowfall,EmirArslan,Christmas Snowfall,2.0.0,"Snow falls over your code and piles up when you take a break. Santa drops presents, kids build a snowman and have a snowball fight, and Christmas music plays."
+2026-12-23T09:00:30.043Z,sahabatservice.djong-toolkit,sahabatservice,Djong Toolkit (All 7 Languages),0.1.0,"Unified VS Code extension for the Djong Ecosystem: .djong (DjongLang) syntax highlighting, snippets for DjongJS/DjongPY/DjongPHP/DjongNET/DjongGO/DjongRS, and quick generator commands."
+2026-12-23T09:02:43.347Z,ckk.ckk-git,ckk,CKK Git,2.0.0,面向 VS Code 的 Git 工作台：提交图谱、文件历史、Diff、暂存与冲突处理。
+2026-12-23T09:03:39.217Z,t04dJ14n9.beekeeper-host,t04dJ14n9,Beekeeper: Agent Notifier (host),0.5.0,"Reports the Claude, Codex and Cursor CLI sessions on this machine to the Beekeeper widget and opens their terminals."
+2026-12-23T09:04:10.017Z,Guoli.snapcode-pro,Guoli,Snapcode Pro,2.0.0,Turn selected code into a syntax-highlighted PNG with a transparent background and a soft shadow.
+2026-12-23T09:04:22.2Z,t04dJ14n9.beekeeper,t04dJ14n9,Beekeeper: Agent Notifier,0.5.0,"See and answer all your Claude Code, Codex and Cursor CLI sessions in one small Windows widget."
+2026-12-23T09:08:43.203Z,promptlio.league-ai-shield,promptlio,League AI Shield,0.3.0,"Keeps .env secrets out of AI assistants' reach: real values move to an encrypted vault on your computer, files keep placeholders, and your app still gets the real values. Also flags hardcoded secrets and risky MCP configs. Runs locally."
