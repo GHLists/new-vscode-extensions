@@ -12,27 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 09:22 UTC
+## Latest list — 2026-12-23 10:21 UTC
 
-New extensions published between 2026-12-23 07:22 UTC and 2026-12-23 09:22 UTC.
+New extensions published between 2026-12-23 08:21 UTC and 2026-12-23 10:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T09-22-19-439812Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T10-21-21-840627Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 08:25:18 | [tutodecode.vscode-tdc-language](https://marketplace.visualstudio.com/items?itemName=tutodecode.vscode-tdc-language) | TUTODECODE Script (.tdc) Language Suppo… | 1.1.0 | Syntax highlighting, real-time diagnostics, autocompletion, hover docs, and 1-c… |
-| 2026-12-23 08:30:57 | [astrograph.astrograph-workspace](https://marketplace.visualstudio.com/items?itemName=astrograph.astrograph-workspace) | Astrograph | 0.2.0 | Map local JavaScript, TypeScript and Python imports in 2D and 3D. No server or… |
-| 2026-12-23 08:33:13 | [claspware.plainreq](https://marketplace.visualstudio.com/items?itemName=claspware.plainreq) | PlainReq — Local Git-Native API Client | 1.0.0 | 100% local, Git-native .http API client for VS Code, Cursor & VSCodium. Zero cl… |
-| 2026-12-23 08:36:05 | [fougo.fougo](https://marketplace.visualstudio.com/items?itemName=fougo.fougo) | FouGo | 0.1.0 | FouGo language support for .fou, .fs, and .fss |
-| 2026-12-23 08:48:48 | [dl-diwang.cherry-pick-studio](https://marketplace.visualstudio.com/items?itemName=dl-diwang.cherry-pick-studio) | Cherry-Pick Studio | 0.1.0 | 可视化地将一个远程分支的 commit cherry-pick 到另一个远程分支：支持预演检测冲突、逐提交执行、冲突接管、rebase 同步远程与安全回滚。 |
-| 2026-12-23 08:51:53 | [faizan2515.claude-switch-shared-chats](https://marketplace.visualstudio.com/items?itemName=faizan2515.claude-switch-shared-chats) | Claude Switch: switch accounts, keep th… | 1.0.0 | One Claude account per window, one shared chat history. Unofficial companion fo… |
-| 2026-12-23 08:55:37 | [EmirArslan.christmas-snowfall](https://marketplace.visualstudio.com/items?itemName=EmirArslan.christmas-snowfall) | Christmas Snowfall | 2.0.0 | Snow falls over your code and piles up when you take a break. Santa drops prese… |
-| 2026-12-23 09:00:30 | [sahabatservice.djong-toolkit](https://marketplace.visualstudio.com/items?itemName=sahabatservice.djong-toolkit) | Djong Toolkit (All 7 Languages) | 0.1.0 | Unified VS Code extension for the Djong Ecosystem: .djong (DjongLang) syntax hi… |
-| 2026-12-23 09:02:43 | [ckk.ckk-git](https://marketplace.visualstudio.com/items?itemName=ckk.ckk-git) | CKK Git | 2.0.0 | 面向 VS Code 的 Git 工作台：提交图谱、文件历史、Diff、暂存与冲突处理。 |
-| 2026-12-23 09:03:39 | [t04dJ14n9.beekeeper-host](https://marketplace.visualstudio.com/items?itemName=t04dJ14n9.beekeeper-host) | Beekeeper: Agent Notifier (host) | 0.5.0 | Reports the Claude, Codex and Cursor CLI sessions on this machine to the Beekee… |
-| 2026-12-23 09:04:10 | [Guoli.snapcode-pro](https://marketplace.visualstudio.com/items?itemName=Guoli.snapcode-pro) | Snapcode Pro | 2.0.0 | Turn selected code into a syntax-highlighted PNG with a transparent background… |
-| 2026-12-23 09:04:22 | [t04dJ14n9.beekeeper](https://marketplace.visualstudio.com/items?itemName=t04dJ14n9.beekeeper) | Beekeeper: Agent Notifier | 0.5.0 | See and answer all your Claude Code, Codex and Cursor CLI sessions in one small… |
-| 2026-12-23 09:08:43 | [promptlio.league-ai-shield](https://marketplace.visualstudio.com/items?itemName=promptlio.league-ai-shield) | League AI Shield | 0.3.0 | Keeps .env secrets out of AI assistants' reach: real values move to an encrypte… |
+| 2026-12-23 09:20:55 | [bariskekecoglu.relap5-tools](https://marketplace.visualstudio.com/items?itemName=bariskekecoglu.relap5-tools) | RELAP5 Tools | 1.0.1 | RELAP5 and SCDAP/RELAP5 input decks: highlighting, card help on hover, input ch… |
+| 2026-12-23 09:21:04 | [xchX.openocd-live-debug](https://marketplace.visualstudio.com/items?itemName=xchX.openocd-live-debug) | STM32 OpenOCD Live Debug | 0.1.17 | OpenOCD live debug, variable watch, RTT waveform, firmware flashing and built-i… |
+| 2026-12-23 09:21:49 | [samoyedsun.luaview](https://marketplace.visualstudio.com/items?itemName=samoyedsun.luaview) | Lua View | 0.0.1 | Lua 脚本可视化视图：原生编辑器 + 编辑器页签可视化面板（表格 / 值 / 代码） |
+| 2026-12-23 09:27:46 | [lucaura-infotech.droidcapture](https://marketplace.visualstudio.com/items?itemName=lucaura-infotech.droidcapture) | DroidCapture | 0.1.1 | Capture screenshots and screen recordings from a physical Android device withou… |
+| 2026-12-23 09:29:13 | [mohammedalgzeri.arabic-markdown-studio](https://marketplace.visualstudio.com/items?itemName=mohammedalgzeri.arabic-markdown-studio) | Arabic Markdown Studio | 1.1.0 | Smart RTL & LTR (Arabic, Persian, Hebrew, Urdu & English) Auto-BiDi Markdown vi… |
+| 2026-12-23 09:41:13 | [tomatoinfo.tomatoinfo-orchestrator-cursor](https://marketplace.visualstudio.com/items?itemName=tomatoinfo.tomatoinfo-orchestrator-cursor) | VAITeam | 0.2.3 | VAITeam 平台的编辑器插件：在 VS Code / Cursor / Trae 里认领平台派的编码任务、拿任务上下文、提交推送（平台模型写提交说明）、交… |
+| 2026-12-23 09:54:05 | [prooflane.variantscope](https://marketplace.visualstudio.com/items?itemName=prooflane.variantscope) | VariantScope – Shopify CSV Checker | 1.0.0 | Check Shopify product CSV imports, compare store exports and flag duplicate var… |
+| 2026-12-23 10:01:23 | [alexander-drogin.bc-extension-manager](https://marketplace.visualstudio.com/items?itemName=alexander-drogin.bc-extension-manager) | BC Extension Manager | 0.1.0 | Manage Business Central apps across SaaS and OnPrem environments: dependency gr… |
+| 2026-12-23 10:01:44 | [YuanhaoLiu.kiro-auto-approve](https://marketplace.visualstudio.com/items?itemName=YuanhaoLiu.kiro-auto-approve) | Kiro Auto Approve | 1.0.4 | 默认只在 Kiro 用户权限文件中添加允许规则。可按需启用审批 Hook、提问代答和模型偏好。自动审批可能执行命令或改写文件。 |
 
 ## Data source
 

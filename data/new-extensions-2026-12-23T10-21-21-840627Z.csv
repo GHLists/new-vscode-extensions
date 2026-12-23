@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T09:20:55.32Z,bariskekecoglu.relap5-tools,bariskekecoglu,RELAP5 Tools,1.0.1,"RELAP5 and SCDAP/RELAP5 input decks: highlighting, card help on hover, input checks, nodalization diagram, one-click run and result plots."
+2026-12-23T09:21:04.68Z,xchX.openocd-live-debug,xchX,STM32 OpenOCD Live Debug,0.1.17,"OpenOCD live debug, variable watch, RTT waveform, firmware flashing and built-in STM32C5 runtime for VS Code"
+2026-12-23T09:21:49.47Z,samoyedsun.luaview,samoyedsun,Lua View,0.0.1,Lua 脚本可视化视图：原生编辑器 + 编辑器页签可视化面板（表格 / 值 / 代码）
+2026-12-23T09:27:46.5Z,lucaura-infotech.droidcapture,lucaura-infotech,DroidCapture,0.1.1,Capture screenshots and screen recordings from a physical Android device without leaving VS Code.
+2026-12-23T09:29:13.597Z,mohammedalgzeri.arabic-markdown-studio,mohammedalgzeri,Arabic Markdown Studio,1.1.0,"Smart RTL & LTR (Arabic, Persian, Hebrew, Urdu & English) Auto-BiDi Markdown viewer and editor for VS Code & Antigravity IDE — with proper RTL table alignment, GitHub Alerts, Mermaid diagrams, interactive checklists, and TOC."
+2026-12-23T09:41:13.84Z,tomatoinfo.tomatoinfo-orchestrator-cursor,tomatoinfo,VAITeam,0.2.3,VAITeam 平台的编辑器插件：在 VS Code / Cursor / Trae 里认领平台派的编码任务、拿任务上下文、提交推送（平台模型写提交说明）、交审核、交还 AI、审核别人的改动
+2026-12-23T09:54:05.813Z,prooflane.variantscope,prooflane,VariantScope – Shopify CSV Checker,1.0.0,"Check Shopify product CSV imports, compare store exports and flag duplicate variants, cleared fields, price drops and SKU changes locally."
+2026-12-23T10:01:23.067Z,alexander-drogin.bc-extension-manager,alexander-drogin,BC Extension Manager,0.1.0,"Manage Business Central apps across SaaS and OnPrem environments: dependency graph, install, uninstall, publish and unpublish with dependency impact analysis."
+2026-12-23T10:01:44.727Z,YuanhaoLiu.kiro-auto-approve,YuanhaoLiu,Kiro Auto Approve,1.0.4,默认只在 Kiro 用户权限文件中添加允许规则。可按需启用审批 Hook、提问代答和模型偏好。自动审批可能执行命令或改写文件。
