@@ -1,0 +1,27 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T12:20:43.8Z,spotgoldvalue-tools.jewelry-notes,spotgoldvalue-tools,Jewelry Notes: Gold Value on Hover,0.1.0,"Hover over notes like ""7.4g 14K"" to see the melt value, or total a whole selection. Works offline with a gold price you set."
+2026-12-23T12:22:00.863Z,lkzcover.datacrab,lkzcover,DataCrab,0.0.1,"Browse PostgreSQL and Microsoft SQL Server tables, inspect columns and run SQL in VS Code."
+2026-12-23T12:23:10.333Z,UmarBalak.vanillanets-monitor,UmarBalak,VanillaNets Monitor,0.3.1,"Track VanillaNets training in VS Code. Compare training and validation curves, inspect gradients and trace individual weight updates."
+2026-12-23T12:30:32.863Z,NATUNOAStudio.typerank,NATUNOAStudio,TypeRank — Live Input Ranking,1.0.0,"A live rolling leaderboard for your actual VS Code typing: 1 min, 5 min, 30 min, 1 hour and 24 hours. Opt-in and anonymous — only keystroke counts are sent."
+2026-12-23T12:31:56.693Z,xmikedigital.csv-json-converter-tools,xmikedigital,CSV to JSON Converter — Offline Tools,1.0.0,"Convert CSV to JSON and JSON to CSV in the editor: delimiter auto-detection, quoted fields, type inference, decimal commas. Fully offline, no tracking."
+2026-12-23T12:32:12.823Z,review-flow.review-flow,review-flow,Review Flow,0.0.2,A lightweight code review companion that guides you through source files line by line.
+2026-12-23T12:33:52.58Z,zinn-digital.zinn,zinn-digital,Zinn Digital,1.0.0,"Deploy, roll back and watch your Zinn® Deploy apps and sites from the editor, and give your editor's AI the Zinn MCP server."
+2026-12-23T12:36:13.66Z,TPsoftorg.outliner,TPsoftorg,Outliner,0.0.1,"Navigate PHP symbols in a dedicated tree with visibility colors, static indicators and cursor tracking."
+2026-12-23T12:37:01.783Z,Tangibool.tangibool,Tangibool,Tangibool,1.0.0,"Explain, tabulate, simplify, and compare a condition where it is written, and keep its cases with the code. Everything runs on this machine."
+2026-12-23T12:38:29.807Z,gmuz.GMUZ,gmuz,C++ Emmet,1.0.0,C++ code generatori
+2026-12-23T12:51:22.537Z,LeoZhangJST.dev-pilot,LeoZhangJST,Dev Pilot — Full-stack Workbench,0.1.0,"Pilot your full stack: one workbench to orchestrate services, debug, and hot reload Java, Kotlin, and web apps in VS Code"
+2026-12-23T12:52:55.147Z,wanluosanjin.aimacs,wanluosanjin,AImacs,0.1.1,Personal two-mode (Normal / Input) modal editing and Explorer navigation for VS Code.
+2026-12-23T12:54:22.967Z,rakibulhaquesardar.codehawk-for-dart-flutter,rakibulhaquesardar,CodeHawk for Dart & Flutter,1.4.3,"CodeHawk for Dart & Flutter is an offline, read-only code reviewer with Flutter-aware checks, local syntax analysis, release readiness and review history."
+2026-12-23T12:54:47.6Z,cobolt.cobolt,cobolt,CoBolt for VS Code,0.0.1,CoBolt is an agentic coding connector for VS Code (Early Access). Configure your workspace endpoint and connect to CoBolt cloud services.
+2026-12-23T12:55:06.413Z,ide-kit.debug-console,ide-kit,IDE Kit: Debug Console Scroll,0.2.3,"Scroll to Top and Scroll to Bottom buttons in the Debug Console toolbar, so long debugger output is easy to jump through."
+2026-12-23T12:55:09.327Z,SeraphineSoftware.heartbeat-love,SeraphineSoftware,Heartbeat for LÖVE,0.2.2,"A frame profiler for LÖVE games: open a .heartbeat capture as a tab, see where each frame's time went, and go to the code."
+2026-12-23T12:56:06.607Z,ide-kit.test-folders,ide-kit,IDE Kit: Test Folders,0.2.6,"Test sources in green and excluded folders in grey in the explorer and tabs, with their own VCS colors, like test roots in JetBrains IDEs."
+2026-12-23T12:57:16.787Z,ide-kit.navigation-bar,ide-kit,IDE Kit: Navigation Bar,0.2.3,"File path and symbol breadcrumbs in the status bar with a Navigate to popup, like the JetBrains navigation bar."
+2026-12-23T13:00:07.83Z,Themeshopy.crawlhunt-seo-fixer,Themeshopy,CrawlHunt SEO Fixer,0.1.0,"Find SEO issues on your live website and fix them in your code (Next.js, React, Nuxt, Vue, SvelteKit, Astro, Angular, HTML and more), with a diff you approve first."
+2026-12-23T13:04:22.017Z,RahulChaube.blyx-fd-pseudo-huber,RahulChaube,Blyx Pseudo Huber (Flightdeck),0.2.0,Use a smooth robust regression objective and its bounded influence function with scale one.
+2026-12-23T13:04:23.75Z,RahulChaube.blyx-fd-quantile-fit,RahulChaube,Blyx Quantile Fit (Flightdeck),0.2.0,Train conditional quantiles with pinball loss. Supply a quantile between zero and one. Use zero subgradient at a tie.
+2026-12-23T13:04:25.667Z,RahulChaube.blyx-fd-reglu-backward,RahulChaube,Blyx Reglu Backward (Flightdeck),0.2.0,Route feed-forward activations through a ReLU gate. At a zero gate choose the zero subgradient.
+2026-12-23T13:04:27.39Z,RahulChaube.blyx-fd-residual-rms,RahulChaube,Blyx Residual Rms (Flightdeck),0.2.0,Fuse a residual addition with pre-normalization and return the combined residual stream and scaled output.
+2026-12-23T13:04:29.46Z,RahulChaube.blyx-fd-rmsnorm-backward,RahulChaube,Blyx Rmsnorm Backward (Flightdeck),0.2.0,Apply row RMS normalization with per-feature gain and return the input gradient and per-row gain contribution.
+2026-12-23T13:04:30.89Z,RahulChaube.blyx-fd-rmsprop-step,RahulChaube,Blyx Rmsprop Step (Flightdeck),0.2.0,Smooth squared gradients with decay 0.99 and update parameters with a scale-adjusted step.
+2026-12-23T13:05:00.063Z,ide-kit.ide-kit-search-files,ide-kit,IDE Kit: Search Files,0.2.5,A Search Files popup (Shift Shift) that previews files in one reusable tab and returns you where you started.
