@@ -12,25 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 16:21 UTC
+## Latest list — 2026-12-23 17:22 UTC
 
-New extensions published between 2026-12-23 14:21 UTC and 2026-12-23 16:21 UTC.
+New extensions published between 2026-12-23 15:22 UTC and 2026-12-23 17:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T16-21-19-259547Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T17-22-05-407166Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 15:16:46 | [Natsuki.spindle](https://marketplace.visualstudio.com/items?itemName=Natsuki.spindle) | Spindle | 0.1.0 | Inline completion for emails and Slack messages, grounded in your Claude Code c… |
-| 2026-12-23 15:22:17 | [oxstyle.oxstyle-vscode](https://marketplace.visualstudio.com/items?itemName=oxstyle.oxstyle-vscode) | oxstyle | 0.3.0 | CSS, SCSS, Sass and Less linter for Visual Studio Code, compatible with Styleli… |
-| 2026-12-23 15:31:11 | [KukisamaTeam.chatfolio](https://marketplace.visualstudio.com/items?itemName=KukisamaTeam.chatfolio) | Chatfolio — Chat to HTML | 0.2.1 | Export local Copilot chats as offline HTML with code, screenshots, and optional… |
-| 2026-12-23 15:32:36 | [Ziggler.test-regex](https://marketplace.visualstudio.com/items?itemName=Ziggler.test-regex) | TestRegEx | 0.0.1 | Let you test text in a convenient and quick way |
-| 2026-12-23 15:33:07 | [Ziggler.space-defender](https://marketplace.visualstudio.com/items?itemName=Ziggler.space-defender) | SpaceDefender | 0.0.1 | A small survival mini-game playable directly inside Visual Studio Code |
-| 2026-12-23 15:34:01 | [MarcelloPagano.status-symbol](https://marketplace.visualstudio.com/items?itemName=MarcelloPagano.status-symbol) | Status Symbol | 1.0.0 | Low-impact status bar monitor showing CPU, disk space, date, and time with visu… |
-| 2026-12-23 15:37:22 | [KukisamaTeam.agent-melody](https://marketplace.visualstudio.com/items?itemName=KukisamaTeam.agent-melody) | Agent Melody · 智能提示音 | 0.2.0 | 为 VS Code Agent 提供可试听、可切换、可导入且不会丢失旧音频的任务完成提示音库。 |
-| 2026-12-23 15:38:03 | [qagent-lab.qagent-local](https://marketplace.visualstudio.com/items?itemName=qagent-lab.qagent-local) | QAgent Local | 0.21.0 | Python 호출 관계와 구현 이유를 한국어로 확인하세요. 로컬 모델을 연결하면 리뷰와 수정안을 받고 Diff, 격리 테스트, 승인 적용과 복… |
-| 2026-12-23 15:47:49 | [pevd950.yadm-vscode](https://marketplace.visualstudio.com/items?itemName=pevd950.yadm-vscode) | yadm Manager | 0.0.3 | Browse, track, and stop tracking yadm-managed dotfiles in VS Code — without sca… |
-| 2026-12-23 15:57:54 | [XiayongLi.pi-nook](https://marketplace.visualstudio.com/items?itemName=XiayongLi.pi-nook) | Pi Nook | 0.1.0 | Pi Nook — use Pi (the coding agent) inside VS Code, locally or on remote server… |
-| 2026-12-23 16:06:51 | [daedalyze.daedalyze-vscode](https://marketplace.visualstudio.com/items?itemName=daedalyze.daedalyze-vscode) | Daedalyze | 0.1.1 | Analyse the agentic harness of a repository: components, context budgets, findi… |
+| 2026-12-23 16:19:57 | [popovoleksandr.relaunch-in-place](https://marketplace.visualstudio.com/items?itemName=popovoleksandr.relaunch-in-place) | Relaunch in Place | 0.2.0 | When a rebuild restarts the app you are testing, its window reopens where you l… |
+| 2026-12-23 16:32:05 | [hasmukhgehlot.commandcuts](https://marketplace.visualstudio.com/items?itemName=hasmukhgehlot.commandcuts) | Command Cuts | 1.2.1 | Save and run your favorite terminal and VS Code commands from clickable menus. |
+| 2026-12-23 16:32:30 | [Stabia.stabia](https://marketplace.visualstudio.com/items?itemName=Stabia.stabia) | Stabia | 0.1.2 | The Stabia coding agent in VS Code: chat, approvals and the selection, over `st… |
+| 2026-12-23 16:33:01 | [moialbla.vscnetextensions-profiler](https://marketplace.visualstudio.com/items?itemName=moialbla.vscnetextensions-profiler) | .NET Profiler | 0.1.16 | Live .NET CPU, memory and networking charts, customizable blocks, filterable lo… |
+| 2026-12-23 16:38:49 | [moialbla.vscnetextensions-test](https://marketplace.visualstudio.com/items?itemName=moialbla.vscnetextensions-test) | .NET Live Testing | 0.1.16 | Discover .NET test projects automatically, run affected tests after a 2-second… |
+| 2026-12-23 16:38:53 | [Apakottur.unref](https://marketplace.visualstudio.com/items?itemName=Apakottur.unref) | unref | 0.1.0 | Find unused Python code with unref. |
+| 2026-12-23 16:43:24 | [ahmed7code.f-vampire](https://marketplace.visualstudio.com/items?itemName=ahmed7code.f-vampire) | f-vampire | 0.1.0 | Gothic Vampire dark theme |
+| 2026-12-23 16:44:30 | [zinn-digital.zinn-hosting](https://marketplace.visualstudio.com/items?itemName=zinn-digital.zinn-hosting) | Zinn Hosting | 1.0.0 | Your Zinn Digital hosted sites in the editor: open a site or its panel, purge i… |
+| 2026-12-23 16:44:41 | [beatahumeniuk.artifactory-synchronizer](https://marketplace.visualstudio.com/items?itemName=beatahumeniuk.artifactory-synchronizer) | Artifactory Synchronizer | 1.0.0 | See the newest version of every <dependency> in pom.xml and any other XML file,… |
+| 2026-12-23 16:49:44 | [kodarr.kodarr-extension](https://marketplace.visualstudio.com/items?itemName=kodarr.kodarr-extension) | Kodarr | 0.3.0 | An assistant that works on the servers behind your code: ask about a server, ha… |
+| 2026-12-23 16:51:38 | [SafaRimeh.json-compass](https://marketplace.visualstudio.com/items?itemName=SafaRimeh.json-compass) | JSON Compass: Validate, Explore & Edit… | 1.0.0 | Explain and fix JSON errors, explore and edit JSON as a searchable tree, format… |
+| 2026-12-23 16:53:01 | [ahmed7code.The-Blood-Elafi-Layan](https://marketplace.visualstudio.com/items?itemName=ahmed7code.The-Blood-Elafi-Layan) | Elafi Blood Devil Layan | 2.0.5 | A luxury dark crimson and black theme crafted for Elaf |
+| 2026-12-23 16:53:55 | [WNSTRM.skadi-syntax](https://marketplace.visualstudio.com/items?itemName=WNSTRM.skadi-syntax) | Skadi Syntax | 1.3.0 | Syntax highlighting for the current Skadi language surface |
+| 2026-12-23 16:55:51 | [sunh2-byte.inline-review](https://marketplace.visualstudio.com/items?itemName=sunh2-byte.inline-review) | Inline Review | 1.4.3 | Review Codex edits line by line in the original file. Keep, undo, or reopen a d… |
+| 2026-12-23 16:57:07 | [VirinchiSaiAthmakuri.session-dispatcher](https://marketplace.visualstudio.com/items?itemName=VirinchiSaiAthmakuri.session-dispatcher) | Session Dispatcher for Claude Code | 0.2.1 | A live pixel office for your Claude Code sessions: see what each one is doing,… |
+| 2026-12-23 17:00:17 | [FluxiForm.reqlet-vscode](https://marketplace.visualstudio.com/items?itemName=FluxiForm.reqlet-vscode) | Reqlet — Git-Native API & MCP Client | 0.1.1 | Explore, validate, and run Git-native YAML API collections, generate collection… |
 
 ## Data source
 
