@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T10:18:39.107Z,JoniKorpelin.clojure-dark,JoniKorpelin,Clojure Dark,0.1.0,"A dark VS Code theme with distinct colors for Clojure forms, keywords, and function names."
+2026-12-23T10:22:58.763Z,FlorianWiedenbein.big-o-inlay-lens,FlorianWiedenbein,Big-O Inlay Lens,0.1.0,"Local, zero-setup heuristic Big-O complexity inlay hints and hover explanations powered by bundled web-tree-sitter WASM."
+2026-12-23T10:25:57.067Z,superintelligence.superintelligence-coding,superintelligence,Superintelligence,0.1.0,"A local-first, codebase-aware coding assistant with reviewed edits and sandboxed tests."
+2026-12-23T10:31:12.743Z,bytewright.stowage,bytewright,Stowage,0.43.2,Language support for stowage database declarations (.pg)
+2026-12-23T10:43:50.51Z,Nouni2.material-you-dynamic,Nouni2,Material You Dynamic,1.0.0,"Colours the VS Code interface with Material 3 palettes generated from your wallpaper, a colour you choose or a colour for each project."
+2026-12-23T10:50:08.56Z,assistantcabinet.assistant-cabinet-coder,assistantcabinet,Assistant Cabinet Coder,1.0.0,A coding agent in a chat panel for the models of your own Assistant Cabinet server. Needs that server and its licence; sends your code to no other host.
+2026-12-23T10:50:38.093Z,ahmz1833.raasta,ahmz1833,Raasta: Persian & RTL Markdown Editor,0.1.0,"Edit Markdown and MDX visually, as source or side by side, with correct Persian, RTL and mixed-direction text."
+2026-12-23T11:07:55.713Z,karim-ch.cdklens,karim-ch,cdkLens,0.11.1,"Like Argo CD and OpenLens, for AWS CDK: sync and health of every stack, the line of code behind each resource, and what an edit would change. Only reads from AWS."
