@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T06:18:02.8Z,sumitailabs.ai-security-gate-sumitailabs,sumitailabs,AISG - AI Security Scanner,0.2.5,"Local-first security diagnostics for AI-agent projects, powered by the AISG Python scanner."
+2026-12-23T06:18:35.813Z,wenxingyu.quotabar,wenxingyu,QuotaBar,1.0.0,在 VS Code 状态栏查看 GLM、MiniMax 套餐余量和 DeepSeek 余额，追踪 Claude Code 会话的 Token 用量、缓存命中率与生成速度。
+2026-12-23T06:21:11.813Z,thekrush.ignition-opencode,thekrush,Ignition for OpenCode,1.0.0,"Bring OpenCode into VS Code with integrated AI chat, model selection, and session management."
+2026-12-23T06:22:59.66Z,NATUNOAStudio.tiny-aquarium,NATUNOAStudio,Tiny Aquarium — 小さな水槽,1.0.0,"A tiny, calming aquarium that lives in a VS Code tab. Drop food, add fish, and take a quiet little break."
+2026-12-23T06:24:25.107Z,ksj1995.trae-project-manager,ksj1995,项目管理器·中文分组,0.1.1,给项目起中文名、按多级分组管理、一键打开，不改动原目录
+2026-12-23T06:40:23.093Z,nbkdevs.letras-diferentes,nbkdevs,Letras Diferentes,1.0.0,"Converta texto selecionado em 20 estilos Unicode (negrito, cursiva, gotica, monoespacada, circulada), aplique molduras decorativas e normalize texto estilizado offline."
+2026-12-23T06:41:34.763Z,rufat.claude-chats-browser,rufat,Claude Chats Browser,0.3.0,"Browse local Claude Code conversations (current project or all) as a list with the latest messages of each chat, search, filter by project, read a full transcript, open a chat in the Claude Code side bar or resume it in a terminal — in the Activity Bar, Explorer or secondary side bar of VS Code and"
+2026-12-23T06:54:24.45Z,MrudulMistri.mldock,MrudulMistri,MLDock: Machine Learning & Data Science Snippets,1.0.1,"200 searchable Python machine learning snippets: pandas, NumPy, scikit-learn, XGBoost. Data cleaning, EDA, classification, regression, tuning."
+2026-12-23T06:54:42.983Z,supply4u.devarmory-json-to-code,supply4u,"DevArmory: JSON to Zod, TypeScript, Pydantic & Go",1.0.0,"Paste JSON as a Zod schema, TypeScript interface, Pydantic model, Go struct or SQL table. Spots optional and nullable fields. Works offline."
+2026-12-23T06:57:18.427Z,vamshi0104.sparko,vamshi0104,Sparko – PySpark Performance Diagnostics,0.1.0,"Local-first, read-only PySpark diagnostics for performance analysis, cache decisions, and evidence-backed recommendations."
+2026-12-23T06:57:57.693Z,wanghaigang.gd-water-meter-dev,wanghaigang,光大水质仪表开发助手,0.16.41,多产品 MicroPython 仪表开发/构建/发布助手（Trae 扩展）
+2026-12-23T07:02:41.133Z,vexlang.vexlang,vexlang,Vexlang Support,0.2.0,"Vex language support: highlighting, code completion, errors as you type, formatting, running, debugging, tests, tasks and project tools."
+2026-12-23T07:03:40.263Z,MarcelloPagano.8bitty,MarcelloPagano,8bitty,1.0.0,"Authentic 8-bit home computer themes (Commodore 64, ZX Spectrum, Apple II, Amstrad CPC, MSX, Atari 800) with quick switcher."
