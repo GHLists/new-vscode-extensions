@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 22:22 UTC
+## Latest list — 2026-12-23 23:19 UTC
 
-New extensions published between 2026-12-23 20:22 UTC and 2026-12-23 22:22 UTC.
+New extensions published between 2026-12-23 21:19 UTC and 2026-12-23 23:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T22-22-46-898239Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T23-19-35-599002Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 21:22:57 | [KlingeSean.flowstate-indigo](https://marketplace.visualstudio.com/items?itemName=KlingeSean.flowstate-indigo) | FlowState Indigo | 1.0.0 | A deep, near-black dark theme with indigo accents and clearly separated colors… |
-| 2026-12-23 21:43:57 | [its99studios.gate-gatepp-vscode](https://marketplace.visualstudio.com/items?itemName=its99studios.gate-gatepp-vscode) | GATE/GATE++ | 1.0.1 | GATE/GATE++ language support for VSCode |
-| 2026-12-23 21:58:06 | [JinfaOvKla.jinfa-ai](https://marketplace.visualstudio.com/items?itemName=JinfaOvKla.jinfa-ai) | Jinfa AI | 3.0.0 | Jinfa AI — professional AI coding agent for VS Code: FAST/SMART/DEEP execution… |
-| 2026-12-23 22:02:10 | [ion-v5.ion-v5](https://marketplace.visualstudio.com/items?itemName=ion-v5.ion-v5) | Ion for VEX V5 | 0.2.0 | Build, upload, debug and simulate VEX V5 programs on the Ion kernel |
+| 2026-12-23 22:27:17 | [vikas-singh.linktoorg](https://marketplace.visualstudio.com/items?itemName=vikas-singh.linktoorg) | LinkToOrg – Session Link Login for Sale… | 0.4.0 | Authorize a Salesforce org by pasting a single session ID link and giving the o… |
+| 2026-12-23 22:33:46 | [meridian-devtools.json-csv-converter](https://marketplace.visualstudio.com/items?itemName=meridian-devtools.json-csv-converter) | Meridian — JSON to CSV & CSV to JSON Co… | 0.1.0 | Convert JSON to CSV and CSV to JSON locally in VS Code, Cursor and Windsurf. Ha… |
+| 2026-12-23 22:34:44 | [meridian-devtools.cron-debugger](https://marketplace.visualstudio.com/items?itemName=meridian-devtools.cron-debugger) | Meridian — Cron & Timezone Schedule Deb… | 0.1.0 | Explain cron expressions in plain English on hover, preview the next runs in an… |
+| 2026-12-23 22:35:40 | [meridian-devtools.meridian-env-guard](https://marketplace.visualstudio.com/items?itemName=meridian-devtools.meridian-env-guard) | Meridian — .env Validator, Diff & Examp… | 0.1.0 | Validate .env files as you type, catch secrets pasted into .env.example, and ge… |
+| 2026-12-23 22:35:46 | [meridian-devtools.meridian-jwt-inspector](https://marketplace.visualstudio.com/items?itemName=meridian-devtools.meridian-jwt-inspector) | Meridian — JWT & Webhook Payload Inspec… | 0.1.0 | Decode JWTs on hover, check expiry and alg:none risks, and decode base64 payloa… |
+| 2026-12-23 22:56:48 | [xpay.xpay-payments](https://marketplace.visualstudio.com/items?itemName=xpay.xpay-payments) | XPay Payments | 1.0.0 | Read XPay network capabilities, inspect Base transaction records and estimate U… |
 
 ## Data source
 
