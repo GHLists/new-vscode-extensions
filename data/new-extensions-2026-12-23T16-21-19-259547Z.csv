@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T15:16:46.467Z,Natsuki.spindle,Natsuki,Spindle,0.1.0,"Inline completion for emails and Slack messages, grounded in your Claude Code conversation"
+2026-12-23T15:22:17.477Z,oxstyle.oxstyle-vscode,oxstyle,oxstyle,0.3.0,"CSS, SCSS, Sass and Less linter for Visual Studio Code, compatible with Stylelint configuration"
+2026-12-23T15:31:11.83Z,KukisamaTeam.chatfolio,KukisamaTeam,Chatfolio — Chat to HTML,0.2.1,"Export local Copilot chats as offline HTML with code, screenshots, and optional tool receipts."
+2026-12-23T15:32:36.227Z,Ziggler.test-regex,Ziggler,TestRegEx,0.0.1,Let you test text in a convenient and quick way
+2026-12-23T15:33:07.77Z,Ziggler.space-defender,Ziggler,SpaceDefender,0.0.1,A small survival mini-game playable directly inside Visual Studio Code
+2026-12-23T15:34:01.95Z,MarcelloPagano.status-symbol,MarcelloPagano,Status Symbol,1.0.0,"Low-impact status bar monitor showing CPU, disk space, date, and time with visual alerts."
+2026-12-23T15:37:22.83Z,KukisamaTeam.agent-melody,KukisamaTeam,Agent Melody · 智能提示音,0.2.0,为 VS Code Agent 提供可试听、可切换、可导入且不会丢失旧音频的任务完成提示音库。
+2026-12-23T15:38:03.263Z,qagent-lab.qagent-local,qagent-lab,QAgent Local,0.21.0,"Python 호출 관계와 구현 이유를 한국어로 확인하세요. 로컬 모델을 연결하면 리뷰와 수정안을 받고 Diff, 격리 테스트, 승인 적용과 복원을 진행할 수 있습니다."
+2026-12-23T15:47:49.5Z,pevd950.yadm-vscode,pevd950,yadm Manager,0.0.3,"Browse, track, and stop tracking yadm-managed dotfiles in VS Code — without scanning your entire home directory."
+2026-12-23T15:57:54.803Z,XiayongLi.pi-nook,XiayongLi,Pi Nook,0.1.0,"Pi Nook — use Pi (the coding agent) inside VS Code, locally or on remote servers and containers, with a native chat UI."
+2026-12-23T16:06:51.443Z,daedalyze.daedalyze-vscode,daedalyze,Daedalyze,0.1.1,"Analyse the agentic harness of a repository: components, context budgets, findings and sessions of Claude Code and Codex"
