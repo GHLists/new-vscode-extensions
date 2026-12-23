@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T18:17:07.99Z,v0idcraft.noteanchor,v0idcraft,NoteAnchor,0.1.0,Attach persistent hierarchical sticky notes and AI-powered code explanations to your workspace.
+2026-12-23T18:17:17.617Z,omnitool.plantuml-viewer,omnitool,PlantUML Renderer,1.0.0,Render PlantUML diagrams in VS Code Markdown preview.
+2026-12-23T18:17:24.53Z,omnitool.review-track,omnitool,Review Track,1.0.0,Track reviewed files in the workspace
+2026-12-23T18:17:31.157Z,omnitool.omnitool-extension-pack,omnitool,OmniTool Extension Pack,1.0.0,Install all OmniTool extensions for Visual Studio Code.
+2026-12-23T18:17:49.51Z,YD359Team.jasssharp,YD359Team,JASS#,0.2.0,Подсветка и сборка JASS# (.w3js) в Lua
+2026-12-23T18:25:55.457Z,baf-lang.baf-lang,baf-lang,Baf Language,0.1.0,"Syntax highlighting, snippets, hover, completion, automatic imports, definition navigation, symbol rename, formatting, test and benchmark CodeLens, and live compiler diagnostics for the Baf programming language."
+2026-12-23T18:32:21.187Z,iqson.iqson-coder,iqson,IQ Son Coder,1.0.8,"Paste your IQ Son coding key and give it a task. A simple AI coding agent for VS Code, paid from your IQ Son wallet."
+2026-12-23T18:51:19.987Z,cifview.cifview,cifview,CIFView,0.4.0,"Ultra-fast zero-dependency 3D viewer for crystals, molecules, proteins and MD trajectories (CIF/mmCIF, PDB, XYZ/extxyz, VASP, LAMMPS) with VESTA aesthetics and OVITO-style WebGL2 impostor rendering."
+2026-12-23T19:06:09.19Z,Parallight.openlabs-alms,Parallight,OpenLabs ALMS,0.2.5,OpenLabs AI Learning Management System:选课程和小节让 AI 老师在 VSCode 里现场讲、现场写代码(字幕、配音、暂停);一键运行 / 逐行运行 / 调试 / 终端;提交作业拿到自动批改。装在自己电脑的 VS Code 里也能用:登录 OpenLabs、选云端运行环境、Claude Code 自动配好。
+2026-12-23T19:07:33.607Z,turbo-notify.whatsapp,turbo-notify,WhatsApp by Turbo Notify,1.5.15,"Send and read WhatsApp messages from your own number in VS Code agent chat: answer customers, send reminders, read groups. Sign in with your account, no API key."
+2026-12-23T19:08:45.19Z,soloworker.mcp-scope,soloworker,MCP Scope — MCP Inspector & Token Profiler,1.0.0,"100% local MCP server inspector, per-tool context-window token profiler, interactive JSON-RPC tool runner, schema-drift diff, and 1-click config profile switcher."
+2026-12-23T19:10:54.297Z,react-pdf-levelup.react-pdf-levelup,react-pdf-levelup,React PDF Levelup,0.1.2,"Vista previa en vivo de plantillas react-pdf-levelup dentro de VS Code, usando el editor de VS Code en vez de Monaco."
+2026-12-23T19:11:06.297Z,zecro.templateline,zecro,Templateline,0.1.0,"Free trial: 10 explanations, then Pro ($9.99 one-time license key). Click any node in your XSLT output to see which template produced it and why that template matched, offline, with nothing to install."
