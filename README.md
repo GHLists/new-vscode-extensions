@@ -12,31 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 20:21 UTC
+## Latest list — 2026-12-23 21:21 UTC
 
-New extensions published between 2026-12-23 18:21 UTC and 2026-12-23 20:21 UTC.
+New extensions published between 2026-12-23 19:21 UTC and 2026-12-23 21:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T20-21-35-968975Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T21-21-50-47953Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 19:20:26 | [quantbit.quantbit-lang](https://marketplace.visualstudio.com/items?itemName=quantbit.quantbit-lang) | QuantBit (QB) Language & Debugger | 2.0.0 | Official QuantBit (.qb) IDE Suite — Native Time-Travel Debugger (DAP), Zero-Dep… |
-| 2026-12-23 19:20:51 | [miguelacaceresr.positive-presence](https://marketplace.visualstudio.com/items?itemName=miguelacaceresr.positive-presence) | Positive Presence | 0.1.0 | Discord Rich Presence that never goes blank: language, project and session time… |
-| 2026-12-23 19:21:14 | [honestarchitector.aine-iris](https://marketplace.visualstudio.com/items?itemName=honestarchitector.aine-iris) | Iris (All In Eye) | 0.1.0 | Iris (by All In Eye) — architectural X-ray & structural context for VS Code and… |
-| 2026-12-23 19:21:32 | [honestarchitector.iris-csharp](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-csharp) | Iris: C# | 0.1.0 | Adds native C# analysis to Iris (All In Eye): Architecture View (6 patterns), T… |
-| 2026-12-23 19:21:50 | [honestarchitector.iris-go](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-go) | Iris: Go | 0.1.0 | Adds native Go analysis to Iris (All In Eye): Architecture View (6 patterns), T… |
-| 2026-12-23 19:22:03 | [honestarchitector.iris-java](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-java) | Iris: Java | 0.1.0 | Adds native Java analysis to Iris (All In Eye): Architecture View (6 patterns),… |
-| 2026-12-23 19:23:54 | [honestarchitector.iris-kotlin](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-kotlin) | Iris: Kotlin | 0.1.0 | Adds native Kotlin analysis to Iris (All In Eye): Architecture View (6 patterns… |
-| 2026-12-23 19:24:09 | [digitalsolutions-it.stabia-agent](https://marketplace.visualstudio.com/items?itemName=digitalsolutions-it.stabia-agent) | Stabia Agent | 0.1.2 | The Stabia coding agent in VS Code: chat, approvals and the selection, over `st… |
-| 2026-12-23 19:24:17 | [honestarchitector.iris-python](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-python) | Iris: Python | 0.1.0 | Adds native Python analysis to Iris (All In Eye): Architecture View (6 patterns… |
-| 2026-12-23 19:24:27 | [honestarchitector.iris-ruby](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-ruby) | Iris: Ruby | 0.1.0 | Adds native Ruby analysis to Iris (All In Eye): Architecture View (6 patterns),… |
-| 2026-12-23 19:33:36 | [saeedmosavyzadeh.laravel-split-browser](https://marketplace.visualstudio.com/items?itemName=saeedmosavyzadeh.laravel-split-browser) | Laravel Split Browser | 1.0.0 | Open your Laravel app in VS Code's integrated browser, side by side with your c… |
-| 2026-12-23 19:50:06 | [quotarium.quotarium](https://marketplace.visualstudio.com/items?itemName=quotarium.quotarium) | Quotarium: usage limits for Claude Code | 1.1.0 | See your Claude plan limits, when they'll run out, tokens by project and renewa… |
-| 2026-12-23 19:51:04 | [techmcwiki.authoring](https://marketplace.visualstudio.com/items?itemName=techmcwiki.authoring) | GTMC Authoring Tools | 0.1.0 | Preview GTMC Markdown, inspect Litematica schematics and edit microtiming inter… |
-| 2026-12-23 19:52:25 | [onlyutkarsh.nexttrain](https://marketplace.visualstudio.com/items?itemName=onlyutkarsh.nexttrain) | Next Train: Live Rail Departures | 1.0.0 | Live departures for Great Britain, Caltrain and BART in the VS Code status bar… |
-| 2026-12-23 19:53:24 | [visualgate.automcode](https://marketplace.visualstudio.com/items?itemName=visualgate.automcode) | AutomCode | 0.6.0 | A coding agent for VS Code that runs against your own LLM server. Any chat mode… |
-| 2026-12-23 20:02:04 | [Mikail.codetreeviewer](https://marketplace.visualstudio.com/items?itemName=Mikail.codetreeviewer) | CodeTreeViewer | 1.0.0 | See where C# code goes: an interactive call tree from controller, minimal API o… |
-| 2026-12-23 20:07:42 | [Janvier.indent-rainbow-plus](https://marketplace.visualstudio.com/items?itemName=Janvier.indent-rainbow-plus) | Indent Rainbow Plus | 1.0.0 | Colorful indentation guides that continue cleanly across empty and word-wrapped… |
+| 2026-12-23 20:16:36 | [hacitural.serpent-charmer](https://marketplace.visualstudio.com/items?itemName=hacitural.serpent-charmer) | Serpent Charmer – Serpent 2 Language Su… | 1.0.0 | Write, check and run Serpent 2 inputs, with help in English and Turkish. Unoffi… |
+| 2026-12-23 20:26:49 | [spedlabs.headful](https://marketplace.visualstudio.com/items?itemName=spedlabs.headful) | Headful: Linux Desktop for Remote SSH | 0.0.1 | A Linux desktop on your Remote SSH host, shown in a VS Code tab. |
+| 2026-12-23 20:49:13 | [AbubakkarKhan.snapsize](https://marketplace.visualstudio.com/items?itemName=AbubakkarKhan.snapsize) | SnapSize | 1.0.16 | Inline import sizes, unused/duplicate dependency detection, memory warnings, an… |
+| 2026-12-23 20:58:32 | [bariskekecoglu.zebra-tools](https://marketplace.visualstudio.com/items?itemName=bariskekecoglu.zebra-tools) | ZEBRA Tools | 1.2.3 | Run ZEBRA, explain zebra.in values on hover and plot ZEBRA.OUT results. No Pyth… |
+| 2026-12-23 21:02:44 | [eaafixpack.compliance-guard](https://marketplace.visualstudio.com/items?itemName=eaafixpack.compliance-guard) | Pre-Deploy WCAG, GDPR & EU AI Act Guard | 1.0.0 | Offline pre-deploy compliance linter for HTML, JSX, TSX, Vue, Liquid, and Twig:… |
+| 2026-12-23 21:07:57 | [sengqt.codexandria](https://marketplace.visualstudio.com/items?itemName=sengqt.codexandria) | Codexandria: Offline Coding Guides | 0.0.2 | Your own library of Alexandria for code. Search beginner build guides and your… |
+| 2026-12-23 21:08:29 | [Ollyxar.vscode-php](https://marketplace.visualstudio.com/items?itemName=Ollyxar.vscode-php) | Ollyxar PHP | 1.0.0 | PHP language support that follows the PHP version of your project, local or in… |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T20:16:36.6Z,hacitural.serpent-charmer,hacitural,Serpent Charmer – Serpent 2 Language Support,1.0.0,"Write, check and run Serpent 2 inputs, with help in English and Turkish. Unofficial, not affiliated with VTT."
+2026-12-23T20:26:49.787Z,spedlabs.headful,spedlabs,Headful: Linux Desktop for Remote SSH,0.0.1,"A Linux desktop on your Remote SSH host, shown in a VS Code tab."
+2026-12-23T20:49:13.993Z,AbubakkarKhan.snapsize,AbubakkarKhan,SnapSize,1.0.16,"Inline import sizes, unused/duplicate dependency detection, memory warnings, and optimization insights for VS Code."
+2026-12-23T20:58:32.363Z,bariskekecoglu.zebra-tools,bariskekecoglu,ZEBRA Tools,1.2.3,"Run ZEBRA, explain zebra.in values on hover and plot ZEBRA.OUT results. No Python required."
+2026-12-23T21:02:44.007Z,eaafixpack.compliance-guard,eaafixpack,"Pre-Deploy WCAG, GDPR & EU AI Act Guard",1.0.0,"Offline pre-deploy compliance linter for HTML, JSX, TSX, Vue, Liquid, and Twig: WCAG 2.2 AA / EAA, GDPR font/tracker leaks, Consent Mode v2, and EU AI Act Art. 50 with Quick-Fixes and Client Agency Reports."
+2026-12-23T21:07:57.32Z,sengqt.codexandria,sengqt,Codexandria: Offline Coding Guides,0.0.2,"Your own library of Alexandria for code. Search beginner build guides and your own docs, no internet needed."
+2026-12-23T21:08:29.447Z,Ollyxar.vscode-php,Ollyxar,Ollyxar PHP,1.0.0,"PHP language support that follows the PHP version of your project, local or in Docker"
