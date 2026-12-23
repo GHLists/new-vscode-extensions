@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T01:35:35.003Z,Krytoz.krytoz-vscode,Krytoz,Krytoz,0.1.0,Talk through code with a voice-first companion that understands your workspace.
+2026-12-23T01:37:27.653Z,PRIME-TECH.agent-shield-mcp,PRIME-TECH,Agent Shield MCP,0.2.0,Security control plane for AI agent workflows. Scans risky skills/plugins and sanitizes untrusted context against prompt injection and data exfiltration.
+2026-12-23T01:42:36.023Z,jaehoseol.canon-typing,jaehoseol,Canon Typing,0.1.2,"Every keystroke plays the next beat of Pachelbel's Canon in D — notes and chords, synthesized piano, with optional auto-tempo."
+2026-12-23T01:53:41.057Z,BrandonHimpfen.vscode-mdsc,BrandonHimpfen,mdsclang (.mds),0.1.0,"Syntax highlighting, language configuration, and snippets for .mds (mdsclang) files."
+2026-12-23T01:55:01.467Z,qulang.qulang,qulang,QuLang,0.1.0,Syntax highlighting for QuLang policy files (.qu)
+2026-12-23T01:56:50.523Z,Navff.codextabs,Navff,CodexTabs,0.1.0,"Run several parallel OpenAI Codex CLI sessions as tabs in the editor area, with a session manager and one-click resume."
+2026-12-23T01:58:10.587Z,premmannava.sayshape-markdown,premmannava,SayShape for Markdown,0.2.1,"Charts, calculators, checklists and boards that work inside your Markdown preview, written by you or your AI."
