@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T00:19:10.117Z,bloodier.bloodier,bloodier,Bloodier: Blood Formatter & Language Support,0.2.0,"Code formatter, syntax highlighting, compiler errors and run/test commands for the Blood language. Community project, not official."
+2026-12-23T00:28:30.74Z,visualdocdir.visualdocdir,visualdocdir,VisualDocDir,26.1.1,"Edit DocDir documents visually: speaking names for links, backlinks, structure operations, templates and DocDir checks."
+2026-12-23T00:28:46.42Z,Ornadoc.ornadoc,Ornadoc,Ornadoc,0.1.0,"Ornadoc documents (.orna): syntax highlighting, suggestions as you type, live preview, errors as you type, export to HTML and PDF. Also .ornarc shared settings."
+2026-12-23T00:30:55.36Z,codercastle.jira-commit-button,codercastle,JiraSync Commit,0.3.32,Generate a ranked Jira commit message with your chosen VS Code AI model or local Ollama.
+2026-12-23T00:50:27.963Z,sahilchess.tab-nicknames,sahilchess,Tab Nicknames,0.1.0,Give editor tabs nicknames without renaming the file.
+2026-12-23T01:04:03.213Z,rmartinsfer.clp,rmartinsfer,CLP,0.1.1,The clp command in the Cursor terminal: claude with -p implied. Developed by Rai Martins · github.com/rmartinsfer
+2026-12-23T01:06:37.397Z,neon-devtools.pcap-offline-studio,neon-devtools,"PCAP & PCAPNG Viewer, Packet Inspector & Sanitizer — Offline TCP/DNS/HTTP",1.0.0,"100% offline, zero-upload PCAP & PCAPNG (.pcap / .pcapng / .cap) packet capture viewer for VS Code & Cursor. Instant Ethernet/IPv4/IPv6/TCP/UDP/DNS/HTTP/TLS SNI dissector & hex dump, plus Pro 1-Click IP & Secret Anonymizer (.sanitized.pcap), TCP Stream Follower, Incident Audit & PCAP Diff."
+2026-12-23T01:09:51.55Z,AIDK.aidk-studio,AIDK,AIDK Studio,0.0.2,"Spec-driven delivery with AI coding agents: runs, gates and review inside the IDE."
+2026-12-23T01:13:06.737Z,transience.transience-theme,transience,Transience,0.0.1,Dark theme for VS Code.

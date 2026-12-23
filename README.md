@@ -12,20 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 00:22 UTC
+## Latest list — 2026-12-23 01:21 UTC
 
-New extensions published between 2026-12-22 22:22 UTC and 2026-12-23 00:22 UTC.
+New extensions published between 2026-12-22 23:21 UTC and 2026-12-23 01:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T00-22-16-585225Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T01-21-46-176389Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-22 23:35:08 | [anac-borba.espiral-linguagem](https://marketplace.visualstudio.com/items?itemName=anac-borba.espiral-linguagem) | Espiral | 1.1.0 | Suporte à linguagem Espiral: cores, erros enquanto você digita, autocompletar,… |
-| 2026-12-22 23:37:48 | [pride7.expctl](https://marketplace.visualstudio.com/items?itemName=pride7.expctl) | expctl | 0.2.0 | Hand experiments to somebody else: check and push the requests, and read the re… |
-| 2026-12-22 23:41:19 | [imustakim.obsidian-atom](https://marketplace.visualstudio.com/items?itemName=imustakim.obsidian-atom) | Obsidian Atom | 1.5.2 | A refined pitch-black VS Code theme (with a Soft daytime charcoal-black variant… |
-| 2026-12-22 23:43:38 | [mikegtn.geobasic](https://marketplace.visualstudio.com/items?itemName=mikegtn.geobasic) | GeoBasic | 0.32.0 | Language support and debugger for GeoBasic |
-| 2026-12-22 23:45:51 | [lemonhost.lemonhost-vscode](https://marketplace.visualstudio.com/items?itemName=lemonhost.lemonhost-vscode) | LemonHost Server Editor | 1.0.1 | Open and edit LemonHost panel server files directly in VS Code. |
-| 2026-12-23 00:01:24 | [Tacticyl.tacticyl-vscode](https://marketplace.visualstudio.com/items?itemName=Tacticyl.tacticyl-vscode) | Tacticyl for VS Code | 0.1.0 | Link your open folders to your business in Tacticyl and see what needs attentio… |
+| 2026-12-23 00:19:10 | [bloodier.bloodier](https://marketplace.visualstudio.com/items?itemName=bloodier.bloodier) | Bloodier: Blood Formatter & Language Su… | 0.2.0 | Code formatter, syntax highlighting, compiler errors and run/test commands for… |
+| 2026-12-23 00:28:30 | [visualdocdir.visualdocdir](https://marketplace.visualstudio.com/items?itemName=visualdocdir.visualdocdir) | VisualDocDir | 26.1.1 | Edit DocDir documents visually: speaking names for links, backlinks, structure… |
+| 2026-12-23 00:28:46 | [Ornadoc.ornadoc](https://marketplace.visualstudio.com/items?itemName=Ornadoc.ornadoc) | Ornadoc | 0.1.0 | Ornadoc documents (.orna): syntax highlighting, suggestions as you type, live p… |
+| 2026-12-23 00:30:55 | [codercastle.jira-commit-button](https://marketplace.visualstudio.com/items?itemName=codercastle.jira-commit-button) | JiraSync Commit | 0.3.32 | Generate a ranked Jira commit message with your chosen VS Code AI model or loca… |
+| 2026-12-23 00:50:27 | [sahilchess.tab-nicknames](https://marketplace.visualstudio.com/items?itemName=sahilchess.tab-nicknames) | Tab Nicknames | 0.1.0 | Give editor tabs nicknames without renaming the file. |
+| 2026-12-23 01:04:03 | [rmartinsfer.clp](https://marketplace.visualstudio.com/items?itemName=rmartinsfer.clp) | CLP | 0.1.1 | The clp command in the Cursor terminal: claude with -p implied. Developed by Ra… |
+| 2026-12-23 01:06:37 | [neon-devtools.pcap-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.pcap-offline-studio) | PCAP & PCAPNG Viewer, Packet Inspector… | 1.0.0 | 100% offline, zero-upload PCAP & PCAPNG (.pcap / .pcapng / .cap) packet capture… |
+| 2026-12-23 01:09:51 | [AIDK.aidk-studio](https://marketplace.visualstudio.com/items?itemName=AIDK.aidk-studio) | AIDK Studio | 0.0.2 | Spec-driven delivery with AI coding agents: runs, gates and review inside the I… |
+| 2026-12-23 01:13:06 | [transience.transience-theme](https://marketplace.visualstudio.com/items?itemName=transience.transience-theme) | Transience | 0.0.1 | Dark theme for VS Code. |
 
 ## Data source
 
