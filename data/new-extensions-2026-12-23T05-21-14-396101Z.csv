@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T04:14:52.167Z,Juan-MZ.folder-icon-picker,Juan-MZ,Folder Icon Picker,1.1.0,"Right-click any folder and pick its icon from a visual grid. Use the icons of every icon theme you have installed (Material Icon Theme, vscode-icons, Symbols and more) without changing your theme."
+2026-12-23T04:23:31.563Z,RanBi.we-pilot,RanBi,WePilot,0.1.0,Manage local Copilot conversations from a paired WeChat direct chat.
+2026-12-23T04:27:47.553Z,ThanhNM16.cobol-reader,ThanhNM16,COBOL Reader,0.5.1,"Đọc COBOL dễ hơn: tô màu theo cột, nhảy giữa chương trình / COPY / CALL / JCL, kiểm tra lỗi, layout record. Hỗ trợ Shift-JIS, tên tiếng Nhật, Fujitsu COBOL, Hitachi COBOL2002 và Pro*COBOL."
+2026-12-23T04:29:19.433Z,boluoshu.shelltool-vscode,boluoshu,Shelltool MCP: SSH & 数据库,1.1.0,通过 MCP 向 agent 提供 SSH 命令、SFTP 文件传输，以及 MySQL / PostgreSQL / Kingbase / Oracle / SQLite 数据库访问。
+2026-12-23T04:32:48.983Z,mhquan.varlingo,mhquan,VarLingo,0.3.5,"Dịch tên biến, hàm, cột dữ liệu (snake_case, camelCase, dot-path) sang ngôn ngữ khác qua Google Translate"
+2026-12-23T04:54:48.603Z,flowquilt.flowquilt,flowquilt,Flowquilt: Code Flowcharts & AI Change Review,0.5.0,"See what code does and what your AI just changed, as flowcharts and class maps in plain words. Runs on your computer, no AI service. 14 languages, including Python, TypeScript, Java, Go, C# and Dart."
+2026-12-23T04:57:30.233Z,abc8946.text-creation-input-stack,abc8946,文本创作输入栈,0.1.0,在 VS Code 中辅助中文写作的输入栈：拼音锚点与别名替换、高谬检查、可拖放气泡。
+2026-12-23T04:58:11.24Z,SureshSubramanian.agni,SureshSubramanian,Agni,0.1.0,"Agni language support: colours, errors as you type, proofs beside promises, and run, test and verify buttons."
