@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T07:17:43.95Z,AwaisShabbir.socracode-vscode,AwaisShabbir,SocraCode,0.2.0,"Learn to fix your own bugs in Python, Java and C++: step-by-step hints that ask before they tell. No AI service."
+2026-12-23T07:23:30.897Z,VeyraColors.veyra-colors-lang,VeyraColors,Veyra Colors Lang,1.0.3,Veyra syntax highlighting and dedicated color theme
+2026-12-23T07:26:04.03Z,OldTechnologies.sifony,OldTechnologies,Sifony,0.1.2,"One memory for all your AI agents — free, local, zero-token workspace activity capture."
+2026-12-23T07:33:54.337Z,hitagl.majian-reader,hitagl,码间阅读,0.1.0,在 VS Code 资源管理器中阅读本地 TXT 小说，支持跨章滚动、章节目录、自动续读和中文编码切换。
+2026-12-23T07:44:37.097Z,auranom.scrumira,auranom,AURANOM Scrumira,1.1.0,"Control over AI-written code: an AI Scrum team in VS Code builds, independent reviewers check, a gate says what is ready."
+2026-12-23T07:49:50.737Z,nassifpro.berliner-unicorn,nassifpro,Berliner Unicorn,0.1.0,Dusty pastel glaze on Berlin concrete. A dark (Nacht) and a light (Puderzucker) theme with one sharp jam-red accent.
+2026-12-23T07:52:33.447Z,leonardo-albert.codeanimator,leonardo-albert,CodeAnimator,0.1.0,"See your Python code run: animates the real execution step by step (call tree, data structures, live input). Anima la ejecución real de tu código Python."
+2026-12-23T07:55:07.057Z,Widgetloom.widgetloom,Widgetloom,Widgetloom,0.1.0,"Visual editor for existing Flutter apps: select a widget in the running app, change it, and get a minimal, undoable source edit."
+2026-12-23T07:56:21.03Z,priyanshu1129.meanwhile-dev,priyanshu1129,Meanwhile Dev,0.1.0,"Put the phone down while your AI codes: quick DSA questions, questions about your own codebase and a daily puzzle, shown while Claude Code, Cursor or GitHub Copilot is working."
+2026-12-23T07:59:38.923Z,jonathannaylor.thesis-word-count,jonathannaylor,Thesis Word Count,1.0.0,"Counts dissertation words section by section in Markdown and LaTeX, leaving out citations, references, code, tables and captions."
