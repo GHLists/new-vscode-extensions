@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-23T21:22:57.703Z,KlingeSean.flowstate-indigo,KlingeSean,FlowState Indigo,1.0.0,"A deep, near-black dark theme with indigo accents and clearly separated colors for types, properties and parameters."
+2026-12-23T21:43:57.273Z,its99studios.gate-gatepp-vscode,its99studios,GATE/GATE++,1.0.1,GATE/GATE++ language support for VSCode
+2026-12-23T21:58:06.573Z,JinfaOvKla.jinfa-ai,JinfaOvKla,Jinfa AI,3.0.0,"Jinfa AI — professional AI coding agent for VS Code: FAST/SMART/DEEP execution profiles, parallel file edits, fast task completion with background validation, persistent task continuation, per-project sessions, prompt queue, MCP tools, Full control local agent with dangerous-command approval and JIN"
+2026-12-23T22:02:10.003Z,ion-v5.ion-v5,ion-v5,Ion for VEX V5,0.2.0,"Build, upload, debug and simulate VEX V5 programs on the Ion kernel"
