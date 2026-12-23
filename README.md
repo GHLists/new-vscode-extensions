@@ -12,27 +12,31 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 19:21 UTC
+## Latest list — 2026-12-23 20:21 UTC
 
-New extensions published between 2026-12-23 17:21 UTC and 2026-12-23 19:21 UTC.
+New extensions published between 2026-12-23 18:21 UTC and 2026-12-23 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T19-21-02-582789Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T20-21-35-968975Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 18:17:07 | [v0idcraft.noteanchor](https://marketplace.visualstudio.com/items?itemName=v0idcraft.noteanchor) | NoteAnchor | 0.1.0 | Attach persistent hierarchical sticky notes and AI-powered code explanations to… |
-| 2026-12-23 18:17:17 | [omnitool.plantuml-viewer](https://marketplace.visualstudio.com/items?itemName=omnitool.plantuml-viewer) | PlantUML Renderer | 1.0.0 | Render PlantUML diagrams in VS Code Markdown preview. |
-| 2026-12-23 18:17:24 | [omnitool.review-track](https://marketplace.visualstudio.com/items?itemName=omnitool.review-track) | Review Track | 1.0.0 | Track reviewed files in the workspace |
-| 2026-12-23 18:17:31 | [omnitool.omnitool-extension-pack](https://marketplace.visualstudio.com/items?itemName=omnitool.omnitool-extension-pack) | OmniTool Extension Pack | 1.0.0 | Install all OmniTool extensions for Visual Studio Code. |
-| 2026-12-23 18:17:49 | [YD359Team.jasssharp](https://marketplace.visualstudio.com/items?itemName=YD359Team.jasssharp) | JASS# | 0.2.0 | Подсветка и сборка JASS# (.w3js) в Lua |
-| 2026-12-23 18:25:55 | [baf-lang.baf-lang](https://marketplace.visualstudio.com/items?itemName=baf-lang.baf-lang) | Baf Language | 0.1.0 | Syntax highlighting, snippets, hover, completion, automatic imports, definition… |
-| 2026-12-23 18:32:21 | [iqson.iqson-coder](https://marketplace.visualstudio.com/items?itemName=iqson.iqson-coder) | IQ Son Coder | 1.0.8 | Paste your IQ Son coding key and give it a task. A simple AI coding agent for V… |
-| 2026-12-23 18:51:19 | [cifview.cifview](https://marketplace.visualstudio.com/items?itemName=cifview.cifview) | CIFView | 0.4.0 | Ultra-fast zero-dependency 3D viewer for crystals, molecules, proteins and MD t… |
-| 2026-12-23 19:06:09 | [Parallight.openlabs-alms](https://marketplace.visualstudio.com/items?itemName=Parallight.openlabs-alms) | OpenLabs ALMS | 0.2.5 | OpenLabs AI Learning Management System:选课程和小节让 AI 老师在 VSCode 里现场讲、现场写代码(字幕、配音、暂… |
-| 2026-12-23 19:07:33 | [turbo-notify.whatsapp](https://marketplace.visualstudio.com/items?itemName=turbo-notify.whatsapp) | WhatsApp by Turbo Notify | 1.5.15 | Send and read WhatsApp messages from your own number in VS Code agent chat: ans… |
-| 2026-12-23 19:08:45 | [soloworker.mcp-scope](https://marketplace.visualstudio.com/items?itemName=soloworker.mcp-scope) | MCP Scope — MCP Inspector & Token Profi… | 1.0.0 | 100% local MCP server inspector, per-tool context-window token profiler, intera… |
-| 2026-12-23 19:10:54 | [react-pdf-levelup.react-pdf-levelup](https://marketplace.visualstudio.com/items?itemName=react-pdf-levelup.react-pdf-levelup) | React PDF Levelup | 0.1.2 | Vista previa en vivo de plantillas react-pdf-levelup dentro de VS Code, usando… |
-| 2026-12-23 19:11:06 | [zecro.templateline](https://marketplace.visualstudio.com/items?itemName=zecro.templateline) | Templateline | 0.1.0 | Free trial: 10 explanations, then Pro ($9.99 one-time license key). Click any n… |
+| 2026-12-23 19:20:26 | [quantbit.quantbit-lang](https://marketplace.visualstudio.com/items?itemName=quantbit.quantbit-lang) | QuantBit (QB) Language & Debugger | 2.0.0 | Official QuantBit (.qb) IDE Suite — Native Time-Travel Debugger (DAP), Zero-Dep… |
+| 2026-12-23 19:20:51 | [miguelacaceresr.positive-presence](https://marketplace.visualstudio.com/items?itemName=miguelacaceresr.positive-presence) | Positive Presence | 0.1.0 | Discord Rich Presence that never goes blank: language, project and session time… |
+| 2026-12-23 19:21:14 | [honestarchitector.aine-iris](https://marketplace.visualstudio.com/items?itemName=honestarchitector.aine-iris) | Iris (All In Eye) | 0.1.0 | Iris (by All In Eye) — architectural X-ray & structural context for VS Code and… |
+| 2026-12-23 19:21:32 | [honestarchitector.iris-csharp](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-csharp) | Iris: C# | 0.1.0 | Adds native C# analysis to Iris (All In Eye): Architecture View (6 patterns), T… |
+| 2026-12-23 19:21:50 | [honestarchitector.iris-go](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-go) | Iris: Go | 0.1.0 | Adds native Go analysis to Iris (All In Eye): Architecture View (6 patterns), T… |
+| 2026-12-23 19:22:03 | [honestarchitector.iris-java](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-java) | Iris: Java | 0.1.0 | Adds native Java analysis to Iris (All In Eye): Architecture View (6 patterns),… |
+| 2026-12-23 19:23:54 | [honestarchitector.iris-kotlin](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-kotlin) | Iris: Kotlin | 0.1.0 | Adds native Kotlin analysis to Iris (All In Eye): Architecture View (6 patterns… |
+| 2026-12-23 19:24:09 | [digitalsolutions-it.stabia-agent](https://marketplace.visualstudio.com/items?itemName=digitalsolutions-it.stabia-agent) | Stabia Agent | 0.1.2 | The Stabia coding agent in VS Code: chat, approvals and the selection, over `st… |
+| 2026-12-23 19:24:17 | [honestarchitector.iris-python](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-python) | Iris: Python | 0.1.0 | Adds native Python analysis to Iris (All In Eye): Architecture View (6 patterns… |
+| 2026-12-23 19:24:27 | [honestarchitector.iris-ruby](https://marketplace.visualstudio.com/items?itemName=honestarchitector.iris-ruby) | Iris: Ruby | 0.1.0 | Adds native Ruby analysis to Iris (All In Eye): Architecture View (6 patterns),… |
+| 2026-12-23 19:33:36 | [saeedmosavyzadeh.laravel-split-browser](https://marketplace.visualstudio.com/items?itemName=saeedmosavyzadeh.laravel-split-browser) | Laravel Split Browser | 1.0.0 | Open your Laravel app in VS Code's integrated browser, side by side with your c… |
+| 2026-12-23 19:50:06 | [quotarium.quotarium](https://marketplace.visualstudio.com/items?itemName=quotarium.quotarium) | Quotarium: usage limits for Claude Code | 1.1.0 | See your Claude plan limits, when they'll run out, tokens by project and renewa… |
+| 2026-12-23 19:51:04 | [techmcwiki.authoring](https://marketplace.visualstudio.com/items?itemName=techmcwiki.authoring) | GTMC Authoring Tools | 0.1.0 | Preview GTMC Markdown, inspect Litematica schematics and edit microtiming inter… |
+| 2026-12-23 19:52:25 | [onlyutkarsh.nexttrain](https://marketplace.visualstudio.com/items?itemName=onlyutkarsh.nexttrain) | Next Train: Live Rail Departures | 1.0.0 | Live departures for Great Britain, Caltrain and BART in the VS Code status bar… |
+| 2026-12-23 19:53:24 | [visualgate.automcode](https://marketplace.visualstudio.com/items?itemName=visualgate.automcode) | AutomCode | 0.6.0 | A coding agent for VS Code that runs against your own LLM server. Any chat mode… |
+| 2026-12-23 20:02:04 | [Mikail.codetreeviewer](https://marketplace.visualstudio.com/items?itemName=Mikail.codetreeviewer) | CodeTreeViewer | 1.0.0 | See where C# code goes: an interactive call tree from controller, minimal API o… |
+| 2026-12-23 20:07:42 | [Janvier.indent-rainbow-plus](https://marketplace.visualstudio.com/items?itemName=Janvier.indent-rainbow-plus) | Indent Rainbow Plus | 1.0.0 | Colorful indentation guides that continue cleanly across empty and word-wrapped… |
 
 ## Data source
 
