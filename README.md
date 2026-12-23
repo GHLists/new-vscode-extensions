@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 02:19 UTC
+## Latest list — 2026-12-23 03:21 UTC
 
-New extensions published between 2026-12-23 00:19 UTC and 2026-12-23 02:19 UTC.
+New extensions published between 2026-12-23 01:21 UTC and 2026-12-23 03:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-23T02-19-46-957539Z.csv)
+[Full CSV](data/new-extensions-2026-12-23T03-21-35-81868Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-23 01:35:35 | [Krytoz.krytoz-vscode](https://marketplace.visualstudio.com/items?itemName=Krytoz.krytoz-vscode) | Krytoz | 0.1.0 | Talk through code with a voice-first companion that understands your workspace. |
-| 2026-12-23 01:37:27 | [PRIME-TECH.agent-shield-mcp](https://marketplace.visualstudio.com/items?itemName=PRIME-TECH.agent-shield-mcp) | Agent Shield MCP | 0.2.0 | Security control plane for AI agent workflows. Scans risky skills/plugins and s… |
-| 2026-12-23 01:42:36 | [jaehoseol.canon-typing](https://marketplace.visualstudio.com/items?itemName=jaehoseol.canon-typing) | Canon Typing | 0.1.2 | Every keystroke plays the next beat of Pachelbel's Canon in D — notes and chord… |
-| 2026-12-23 01:53:41 | [BrandonHimpfen.vscode-mdsc](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-mdsc) | mdsclang (.mds) | 0.1.0 | Syntax highlighting, language configuration, and snippets for .mds (mdsclang) f… |
-| 2026-12-23 01:55:01 | [qulang.qulang](https://marketplace.visualstudio.com/items?itemName=qulang.qulang) | QuLang | 0.1.0 | Syntax highlighting for QuLang policy files (.qu) |
-| 2026-12-23 01:56:50 | [Navff.codextabs](https://marketplace.visualstudio.com/items?itemName=Navff.codextabs) | CodexTabs | 0.1.0 | Run several parallel OpenAI Codex CLI sessions as tabs in the editor area, with… |
-| 2026-12-23 01:58:10 | [premmannava.sayshape-markdown](https://marketplace.visualstudio.com/items?itemName=premmannava.sayshape-markdown) | SayShape for Markdown | 0.2.1 | Charts, calculators, checklists and boards that work inside your Markdown previ… |
+| 2026-12-23 02:20:57 | [omnitool.copy-file-with-path](https://marketplace.visualstudio.com/items?itemName=omnitool.copy-file-with-path) | Copy With Path | 1.0.0 | Copy file with paths effortlessly |
+| 2026-12-23 02:38:21 | [coreforge10.coreforge-cf10-db](https://marketplace.visualstudio.com/items?itemName=coreforge10.coreforge-cf10-db) | CF-10 DB-Stream | 1.0.0 | Compile data locally for Cloudflare D1, R2 and PostgreSQL with guided CF-10 DB-… |
+| 2026-12-23 02:46:28 | [jaypatel1227.blood-syntax](https://marketplace.visualstudio.com/items?itemName=jaypatel1227.blood-syntax) | Blood – Syntax Highlighting | 0.1.0 | Syntax highlighting and editing rules for the Blood programming language. |
+| 2026-12-23 02:47:53 | [Abdulla-Aldosari.mindstream-notes](https://marketplace.visualstudio.com/items?itemName=Abdulla-Aldosari.mindstream-notes) | MindStream - Notes | 1.1.0 | Capture notes and ideas as they happen, organize them your way, link a note to… |
+| 2026-12-23 02:54:25 | [naikmarketing.gasweb-full-gas](https://marketplace.visualstudio.com/items?itemName=naikmarketing.gasweb-full-gas) | GASweb FULL GAS | 1.3.1 | Bonus member gaswebappbuilder.com: bikin web app Google Apps Script + Google Sh… |
+| 2026-12-23 03:09:02 | [ulidesign.ulidesign](https://marketplace.visualstudio.com/items?itemName=ulidesign.ulidesign) | ulidesign | 0.4.0 | Visual design canvas inside VS Code. Design app and website screens by hand or… |
+| 2026-12-23 03:15:45 | [ZacharyBenjaminGohYuLiang.word-reader](https://marketplace.visualstudio.com/items?itemName=ZacharyBenjaminGohYuLiang.word-reader) | Word Reader | 0.1.0 | View and edit Word documents (.docx, .docm) in VS Code. Keeps styles, headers,… |
 
 ## Data source
 
