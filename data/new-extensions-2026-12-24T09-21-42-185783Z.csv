@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T08:20:11.817Z,AIZ2201.codex-switchboard,AIZ2201,Codex Switchboard,0.7.0,"Switch Codex accounts for one window or across VS Code, compare usage limits and resume local threads on Windows x64."
+2026-12-24T08:25:55.95Z,AlgoshredTechnologies.healthybowl,AlgoshredTechnologies,Healthy Bowl,0.2.2,"Farm operating system for Healthy Bowl — manage farms, fields, tasks, and alerts from VS Code."
+2026-12-24T08:53:00.11Z,mjkweon17.ai-session-dock,mjkweon17,AI Session Dock,1.12.2,"Track local Codex and Claude Code sessions in one VS Code sidebar. Spot unread replies and pending questions, then reopen chats in editor tabs."
+2026-12-24T08:53:42.54Z,singhji-tech.mendra,singhji-tech,Mendra,0.4.2,"Colours, mistakes as you type, autocomplete, formatting and a file icon for the Mendra language"
+2026-12-24T08:54:03.37Z,Hannibal0416.antiphon,Hannibal0416,Antiphon,0.0.1,"Beta. Talk to your coding agents: Claude, Copilot, Codex and Antigravity, by voice or by text, alone or as a team."
+2026-12-24T08:59:52.44Z,uday0508.playwright-automator,uday0508,Playwright Automator,0.2.0,"Crawl any web page (React, Next.js, Angular, Vue, Svelte and more), detect its framework, auto-generate Playwright tests and Page Objects, produce complete page reports, and run passive + OWASP ZAP security scans."
+2026-12-24T09:02:53.53Z,MarcelloPagano.retrobitty,MarcelloPagano,Retrobitty,1.0.0,"The complete retro home computer theme collection for VS Code: 18 authentic themes across 8-bit, 16-bit, and 32-bit eras with a unified quick switcher."
+2026-12-24T09:08:44.147Z,15xda.hi-fi-deck,15xda,Hi-Fi Deck,0.8.2,"A retro car-stereo remote control for Spotify: playback, playlists and Liked Songs in your editor."
+2026-12-24T09:13:27.19Z,Securespace.securespace,Securespace,"SecureSpace: secrets, packages and AI agents",0.1.0,"Finds exposed secrets, risky AI-assistant and MCP settings, vulnerable dependencies and unsafe configuration as you save. Stops secrets before a push, checks package installs and guards what GitHub Copilot does. Scans stay on your machine; no account needed."
