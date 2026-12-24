@@ -12,25 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 03:18 UTC
+## Latest list — 2026-12-24 04:19 UTC
 
-New extensions published between 2026-12-24 01:18 UTC and 2026-12-24 03:18 UTC.
+New extensions published between 2026-12-24 02:19 UTC and 2026-12-24 04:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T03-18-57-061802Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T04-19-00-819274Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 02:17:12 | [Vamirio.xcode-islands-theme](https://marketplace.visualstudio.com/items?itemName=Vamirio.xcode-islands-theme) | Xcode Islands Theme | 0.1.0 | Xcode Default (Dark) code colors on layered, IntelliJ Islands-style backgrounds. |
-| 2026-12-24 02:24:27 | [ntnhan0605.rustium-ssh](https://marketplace.visualstudio.com/items?itemName=ntnhan0605.rustium-ssh) | Rustium SSH | 0.6.0 | Remote Explorer for SSH without a remote server: remote folders are mounted loc… |
-| 2026-12-24 02:37:49 | [hidayathamir.vscode-intellij-diff](https://marketplace.visualstudio.com/items?itemName=hidayathamir.vscode-intellij-diff) | IntelliJ-Like Diff | 0.11.15 | Side-by-side diff with synchronized scroll and connector lines, like IntelliJ I… |
-| 2026-12-24 02:38:18 | [LayerDynamics.part-scope](https://marketplace.visualstudio.com/items?itemName=LayerDynamics.part-scope) | PartScope | 0.4.0 | Offline CAD & 3D geometry viewer powered by a native Rust kernel and headless w… |
-| 2026-12-24 02:41:36 | [aiclub-center.aiclub-price-helper](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) | AI CLUB — AI Subscription & API Price C… | 1.0.0 | Live official App Store subscription prices across 163 countries and per-1M-tok… |
-| 2026-12-24 02:45:05 | [devproxy.http-devkit](https://marketplace.visualstudio.com/items?itemName=devproxy.http-devkit) | HTTP DevKit – Android HTTP Interceptor | 1.0.3 | HTTP DevKit: intercept, inspect and modify HTTP(S) traffic from Android devices… |
-| 2026-12-24 03:00:31 | [rubatoyd.margin-memo](https://marketplace.visualstudio.com/items?itemName=rubatoyd.margin-memo) | Margin Memo: Markdown and Marp review | 1.0.0 | Write memos in the margin of Markdown documents and Marp slides, edit in the pr… |
-| 2026-12-24 03:00:38 | [georgeconlan.daponte](https://marketplace.visualstudio.com/items?itemName=georgeconlan.daponte) | Da Ponte: Robotics, CAD & Electronics | 0.8.0 | A language for robotics and engineering: CAD, electronics, analysis, simulation… |
-| 2026-12-24 03:02:16 | [SarthakPatil.agnes-operatorlab](https://marketplace.visualstudio.com/items?itemName=SarthakPatil.agnes-operatorlab) | AGNES OperatorLab | 1.1.1 | Analyze, generate, verify, and compare optimized Sparse GEMM kernels directly f… |
-| 2026-12-24 03:05:20 | [loskyertt.loskyertt-monokai-theme](https://marketplace.visualstudio.com/items?itemName=loskyertt.loskyertt-monokai-theme) | Monokai Sky Theme | 0.0.1 | A customized Monokai-inspired dark theme. |
-| 2026-12-24 03:13:43 | [gwondori.ai-agent-for-airgap-env](https://marketplace.visualstudio.com/items?itemName=gwondori.ai-agent-for-airgap-env) | AI Agent for Airgap Env | 0.1.10 | Runs the official Claude Code and Codex extensions on an air-gapped remote host… |
+| 2026-12-24 03:29:38 | [WeeCodeOfficial.weecode](https://marketplace.visualstudio.com/items?itemName=WeeCodeOfficial.weecode) | Weecode | 0.1.16 | An AI coding agent for VS Code: chat, Tab completion, inline edits you review,… |
+| 2026-12-24 03:32:18 | [yonaprojects.yona-issue-tracker](https://marketplace.visualstudio.com/items?itemName=yonaprojects.yona-issue-tracker) | Yona Issue Tracker for VS Code | 0.2.0 | Yona issue tracker and code review integration for VS Code |
+| 2026-12-24 03:38:56 | [cj2026.source-insight-relation](https://marketplace.visualstudio.com/items?itemName=cj2026.source-insight-relation) | Source Insight Relation | 2.0.0 | Follow definitions, declarations, callers and references in C, C++, CLA, Python… |
+| 2026-12-24 03:40:30 | [AnandKumarKeshavan.first-pl](https://marketplace.visualstudio.com/items?itemName=AnandKumarKeshavan.first-pl) | First Language Server | 0.2.0 | Language support for the First programming language (syntax highlighting, diagn… |
+| 2026-12-24 03:42:20 | [ink19.remote-workspace-organizer](https://marketplace.visualstudio.com/items?itemName=ink19.remote-workspace-organizer) | Remote Workspace Organizer | 0.2.1 | Organize Remote SSH, WSL, Dev Containers, Tunnels, and Codespaces folders with… |
+| 2026-12-24 03:44:52 | [mu-777.click-to-open-externally](https://marketplace.visualstudio.com/items?itemName=mu-777.click-to-open-externally) | Click to Open Externally | 0.1.0 | Click a file in the Explorer to open it in your favorite desktop app: Excel, Po… |
+| 2026-12-24 03:48:08 | [karthik558.swiftdark](https://marketplace.visualstudio.com/items?itemName=karthik558.swiftdark) | SwiftDark | 1.2.1 | Five Xcode-inspired color themes, adaptive file icons and a choice of outline o… |
+| 2026-12-24 04:00:05 | [Lycorxy.pvm-preview](https://marketplace.visualstudio.com/items?itemName=Lycorxy.pvm-preview) | pvm-preview — pvm 配置加密与密钥工具 | 0.0.1 | pvm 配套工具：YAML/dotenv/JSON 配置管理器（编辑·预览·对比，基于 jsonrify + yamlrify）、enc:v1: 密文识别与查… |
+| 2026-12-24 04:07:20 | [toilda.quickdevkit-toolbox](https://marketplace.visualstudio.com/items?itemName=toilda.quickdevkit-toolbox) | QuickDevKit — Web, API & SEO Dev Toolbox | 0.1.0 | Offline developer utilities in VS Code: JSON/TS formatter, JWT decoder, Base64/… |
+| 2026-12-24 04:13:38 | [Darpz.pocket-skirmish](https://marketplace.visualstudio.com/items?itemName=Darpz.pocket-skirmish) | Pocket Skirmish | 0.3.0 | Watch miniature pixel-art squads battle in your VS Code Explorer. Choose 2v2 to… |
 
 ## Data source
 

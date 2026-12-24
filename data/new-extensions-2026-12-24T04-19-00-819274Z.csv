@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T03:29:38.923Z,WeeCodeOfficial.weecode,WeeCodeOfficial,Weecode,0.1.16,"An AI coding agent for VS Code: chat, Tab completion, inline edits you review, and MCP tools. Sign in with Google."
+2026-12-24T03:32:18.14Z,yonaprojects.yona-issue-tracker,yonaprojects,Yona Issue Tracker for VS Code,0.2.0,Yona issue tracker and code review integration for VS Code
+2026-12-24T03:38:56.087Z,cj2026.source-insight-relation,cj2026,Source Insight Relation,2.0.0,"Follow definitions, declarations, callers and references in C, C++, CLA, Python and Java. 光标跟随的符号关系面板。"
+2026-12-24T03:40:30.87Z,AnandKumarKeshavan.first-pl,AnandKumarKeshavan,First Language Server,0.2.0,"Language support for the First programming language (syntax highlighting, diagnostics, hover, completion, go-to-definition)"
+2026-12-24T03:42:20.763Z,ink19.remote-workspace-organizer,ink19,Remote Workspace Organizer,0.2.1,"Organize Remote SSH, WSL, Dev Containers, Tunnels, and Codespaces folders with smart auto-grouping, pinning, aliases, fuzzy quick-open, and batch history cleanup for VS Code & Cursor."
+2026-12-24T03:44:52.767Z,mu-777.click-to-open-externally,mu-777,Click to Open Externally,0.1.0,"Click a file in the Explorer to open it in your favorite desktop app: Excel, PowerPoint, and more. Pick an app for each file type. Works with SSH, WSL, and Dev Containers."
+2026-12-24T03:48:08.447Z,karthik558.swiftdark,karthik558,SwiftDark,1.2.1,"Five Xcode-inspired color themes, adaptive file icons and a choice of outline or filled product icons."
+2026-12-24T04:00:05.92Z,Lycorxy.pvm-preview,Lycorxy,pvm-preview — pvm 配置加密与密钥工具,0.0.1,pvm 配套工具：YAML/dotenv/JSON 配置管理器（编辑·预览·对比，基于 jsonrify + yamlrify）、enc:v1: 密文识别与查看解密、一键/局部加解密、解密后对比、pvm 全局密钥管理（与 pvm secret 的 enc:v1: 格式完全兼容）
+2026-12-24T04:07:20.157Z,toilda.quickdevkit-toolbox,toilda,"QuickDevKit — Web, API & SEO Dev Toolbox",0.1.0,"Offline developer utilities in VS Code: JSON/TS formatter, JWT decoder, Base64/URL encoder, Regex tester, HTTP status cheat sheet, and SEO meta checker."
+2026-12-24T04:13:38.11Z,Darpz.pocket-skirmish,Darpz,Pocket Skirmish,0.3.0,"Watch miniature pixel-art squads battle in your VS Code Explorer. Choose 2v2 to 6v6, change the speed, or pause anytime."
