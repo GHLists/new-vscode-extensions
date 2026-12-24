@@ -12,22 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 22:20 UTC
+## Latest list — 2026-12-24 23:21 UTC
 
-New extensions published between 2026-12-24 20:20 UTC and 2026-12-24 22:20 UTC.
+New extensions published between 2026-12-24 21:21 UTC and 2026-12-24 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T22-20-16-200968Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T23-21-39-974929Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 21:18:41 | [MFirasatHussain.bonaparte](https://marketplace.visualstudio.com/items?itemName=MFirasatHussain.bonaparte) | Bonaparte | 0.1.12 | A coding agent in your sidebar, powered by a local Ollama model. |
-| 2026-12-24 21:19:31 | [imzala.imzala-musavir](https://marketplace.visualstudio.com/items?itemName=imzala.imzala-musavir) | imzala: Mali Müşavir & Vergi — GİB Özel… | 1.0.0 | GÜNLÜK GÜNCELLENİR, HEP TAZE. SMMM, YMM ve denetçiler için 18.437+ GİB özelgesi… |
-| 2026-12-24 21:19:38 | [cluesurf.fate-code](https://marketplace.visualstudio.com/items?itemName=cluesurf.fate-code) | Fate Language | 0.4.0 | Syntax highlighting and the language server for Fate (.fate) files |
-| 2026-12-24 21:22:23 | [aikaapps.localpulse-http](https://marketplace.visualstudio.com/items?itemName=aikaapps.localpulse-http) | LocalPulse — Git HTTP Workbench | 1.0.1 | Paid license required. Edit and run .http and .rest requests, import collection… |
-| 2026-12-24 21:32:39 | [vscodeclassic.classic-ui](https://marketplace.visualstudio.com/items?itemName=vscodeclassic.classic-ui) | Classic UI: bring back the old look | 0.2.0 | Brings back the classic, square, compact look of VS Code, even after the built-… |
-| 2026-12-24 21:46:05 | [curreg.audit-fast](https://marketplace.visualstudio.com/items?itemName=curreg.audit-fast) | Audit Fast | 0.1.0 | Run read-only, offline workspace consistency and exposure checks in VS Code and… |
-| 2026-12-24 21:53:54 | [devstorm.tkwind](https://marketplace.visualstudio.com/items?itemName=devstorm.tkwind) | tkwind | 0.1.1 | Autocomplete, hover docs and typo warnings for tkwind class strings in Python. |
-| 2026-12-24 22:11:15 | [mehmetcc.blood-lang](https://marketplace.visualstudio.com/items?itemName=mehmetcc.blood-lang) | Blood Language | 0.1.1 | Syntax highlighting and LSP support for the Blood programming language |
+| 2026-12-24 22:30:42 | [MarcioRosner.refactoria-theme](https://marketplace.visualstudio.com/items?itemName=MarcioRosner.refactoria-theme) | Refactória: O Reino Eterno | 0.3.0 | Tema escuro, ícones opcionais e Crônicas do Reino para o Visual Studio Code. |
+| 2026-12-24 22:31:09 | [Benchachourb.codecontext-vscode](https://marketplace.visualstudio.com/items?itemName=Benchachourb.codecontext-vscode) | CodeContext: Why & Impact | 0.3.1 | See why code is the way it is (Git history of a function) and what breaks if yo… |
+| 2026-12-24 22:38:32 | [prism0101.prism-pr](https://marketplace.visualstudio.com/items?itemName=prism0101.prism-pr) | PRism · Understand a pull request | 0.3.0 | Follow a request through a pull request, in the AI tool you already use. Trace… |
+| 2026-12-24 22:48:52 | [wondership.wondership](https://marketplace.visualstudio.com/items?itemName=wondership.wondership) | Wondership | 0.1.3 | Remote read/write access to a workspace on another Windows machine through an e… |
+| 2026-12-24 23:04:41 | [ware2ware.edi-viewer](https://marketplace.visualstudio.com/items?itemName=ware2ware.edi-viewer) | EDI Viewer & Validator: X12, EDIFACT, E… | 1.0.0 | Read EDI files in plain words. Explains every segment and field, checks envelop… |
+| 2026-12-24 23:11:38 | [huntertran.quick-open-html](https://marketplace.visualstudio.com/items?itemName=huntertran.quick-open-html) | Quick Open HTML | 0.1.0 | Opens HTML files in VS Code's integrated browser, also in WSL and other remote… |
+| 2026-12-24 23:12:39 | [EstevamSouza.alloy-language](https://marketplace.visualstudio.com/items?itemName=EstevamSouza.alloy-language) | Alloy Language | 1.2.1 | Suporte completo à linguagem Alloy (.al): cores, autocompletar, 177 snippets, e… |
 
 ## Data source
 
