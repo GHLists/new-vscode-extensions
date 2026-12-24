@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T09:20:23.61Z,twiceproof.twiceproof,twiceproof,Twiceproof: race condition & double-charge finder,0.1.1,"Finds code that can happen twice (race conditions, lost updates, double charges, duplicate rows) and proves it against your local server."
+2026-12-24T09:26:02.843Z,pandycat.x1e-devenv,pandycat,X1E Development,0.0.8,Build and debug SHARP X1 programs with X1E.
+2026-12-24T09:36:41.887Z,talkingape.localdata-viewer,talkingape,"Parquet, SQLite, Avro & HAR Viewer",0.1.0,"Browse local data, filter and sort rows, inspect schemas, run read-only SQL and export CSV offline. Also opens JSON Lines and NDJSON."
+2026-12-24T09:54:15.18Z,SaharshPatil.abap-perspective,SaharshPatil,ABAP Perspective,1.0.0,"Feels like ABAP in Eclipse, inside VS Code. Project Explorer, F8 data preview, filters and system compare. Unofficial."
+2026-12-24T09:54:17.66Z,meaoox.snippet-vault-manager,meaoox,Snippet Vault Manager — 代码片段管理器,1.0.0,"Snippet Vault Manager — organize, enable/disable, and edit code snippets with a checkbox tree, language icons, and a structured editor."
+2026-12-24T09:56:46.24Z,utf8-coding.teamtype-utf8coding-fork,utf8-coding,Teamtype (utf8-coding Fork),0.1.0,An independent fork of the Teamtype extension maintained by utf8-coding. Edit local files together with per-file edit queues and retries. Requires the Teamtype CLI.
+2026-12-24T09:58:05.243Z,wizards-of-lua.wizards-of-lua,wizards-of-lua,Wizards of Lua Debugger,1.0.0,"Cast, watch and debug Wizards of Lua spells while they run in Minecraft."
+2026-12-24T10:11:33.347Z,open-anhnv.vs-qgis-ext,open-anhnv,QGIS for VS Code,0.1.0,"Open, create and edit QGIS projects (.qgz, .qgs) inside VS Code, powered by the QGIS installed on your computer."
+2026-12-24T10:15:14.107Z,lumiying.lumiying-studio,lumiying,LumiYing — The Agentic Creative Studio,1.0.0,Configure LumiYing Remote MCP and generate AI images or videos via LumiYing REST API v1 directly inside VS Code and Cursor.
