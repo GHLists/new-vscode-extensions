@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T18:27:15.35Z,DeadCrewEnterprises.omp-code,DeadCrewEnterprises,OMP Code,0.1.2,"Oh My Pi sidebar: usage limits, session history, one-click resume, and terminal restore across VS Code restarts."
+2026-12-24T18:44:05.36Z,lnewskyl.claude-usage-limits,lnewskyl,Claude Usage Limits,0.1.2,"Claude Code subscription limits in the status bar: the 5-hour limit, time to reset and the weekly limit, as text, bars or a pie. Asks the Claude Code CLI (claude /usage): no login, no tokens, no setup."
+2026-12-24T18:44:43.173Z,mehulgawde.repotour,mehulgawde,RepoTour,0.0.64,"Record and play back guided walkthroughs of your codebase in VS Code. Tour steps support markdown and embedded YouTube videos, and playback runs in a panel next to your code."
+2026-12-24T19:06:21.917Z,AshutoshSwamy.themesforcc,AshutoshSwamy,Themes for CC,0.1.0,Unofficial themes and custom CSS for the Claude Code panel. Not affiliated with Anthropic.

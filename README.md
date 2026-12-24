@@ -12,17 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 18:19 UTC
+## Latest list — 2026-12-24 19:19 UTC
 
-New extensions published between 2026-12-24 16:19 UTC and 2026-12-24 18:19 UTC.
+New extensions published between 2026-12-24 17:19 UTC and 2026-12-24 19:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T18-19-30-710949Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T19-19-05-464312Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 17:19:45 | [unional.vscode-ail](https://marketplace.visualstudio.com/items?itemName=unional.vscode-ail) | Agent Instruction Language (AIL) | 0.1.0 | Syntax highlighter for the Agent Instruction Language (AIL) in Markdown files. |
-| 2026-12-24 17:53:43 | [subhojeet.sitemedic-vscode](https://marketplace.visualstudio.com/items?itemName=subhojeet.sitemedic-vscode) | SiteMedic | 0.1.0 | Catches what breaks while you develop, explains it, and fixes it after you appr… |
-| 2026-12-24 17:57:29 | [IISc-BNEW.neuphi-devenv](https://marketplace.visualstudio.com/items?itemName=IISc-BNEW.neuphi-devenv) | NeuPhi Developer environment | 0.1.0 | Develop, validate, build, and flash Core 1 applications for EEG32 BCI boards. |
+| 2026-12-24 18:27:15 | [DeadCrewEnterprises.omp-code](https://marketplace.visualstudio.com/items?itemName=DeadCrewEnterprises.omp-code) | OMP Code | 0.1.2 | Oh My Pi sidebar: usage limits, session history, one-click resume, and terminal… |
+| 2026-12-24 18:44:05 | [lnewskyl.claude-usage-limits](https://marketplace.visualstudio.com/items?itemName=lnewskyl.claude-usage-limits) | Claude Usage Limits | 0.1.2 | Claude Code subscription limits in the status bar: the 5-hour limit, time to re… |
+| 2026-12-24 18:44:43 | [mehulgawde.repotour](https://marketplace.visualstudio.com/items?itemName=mehulgawde.repotour) | RepoTour | 0.0.64 | Record and play back guided walkthroughs of your codebase in VS Code. Tour step… |
+| 2026-12-24 19:06:21 | [AshutoshSwamy.themesforcc](https://marketplace.visualstudio.com/items?itemName=AshutoshSwamy.themesforcc) | Themes for CC | 0.1.0 | Unofficial themes and custom CSS for the Claude Code panel. Not affiliated with… |
 
 ## Data source
 
