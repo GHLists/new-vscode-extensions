@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T10:17:03.113Z,gayali.markdown-voice,gayali,Markdown Voice,1.0.2,Read Markdown files and selections aloud from the VS Code sidebar using local AI voices or browser speech.
+2026-12-24T10:18:40.757Z,PayelancerSoftwares.payelancer-pdl,PayelancerSoftwares,PDL - Payelancer Definition Language,3.0.1,"Syntax highlighting, live LSP diagnostics, autocomplete, hover docs, outline symbols, bytecode VM & .pdlpkg packaging for PDL v3.0."
+2026-12-24T10:20:31.207Z,Se7enEyes.cybermind-code,Se7enEyes,CyberMind Code,0.1.1,"CyberMind's AI coding agent inside VS Code: chat about your project, let it edit files with a diff you approve, run commands and fix errors."
+2026-12-24T10:22:40.88Z,devhub-team.devhub-team,devhub-team,DevHub Team,0.0.1,"Your AI development team in VS Code: describe what you want, approve the plan, follow every task live, then review and merge the result. Works with Claude Code and opencode."
+2026-12-24T10:25:09.65Z,fudic.fudic-vscode,fudic,Fudic,0.1.0,VS Code client for .fud files — starts the Fudic language server and paints the first frame.
+2026-12-24T10:32:53.42Z,tli-1983.iis-web-deploy-vscode,tli-1983,IIS Web Deploy for VS Code,0.4.2,"Deploy .NET/ASP.NET apps to IIS via Web Deploy (msdeploy): profile management, credentials, certificates, connection-string (production DB) editing, whatIf preview and publish monitoring."
+2026-12-24T10:35:44.987Z,plusml.npu-monitor,plusml,NPU Host Monitor,0.1.0,"Monitor Ascend NPU, CPU, memory, network and disks of the host VS Code runs on — status bar + a lightweight panel. Pure TypeScript, reads /proc and /sys, parses npu-smi."
+2026-12-24T10:41:31.673Z,banktp.easy-remote-files,banktp,Easy Remote Files,0.12.6,"Upload and download files over SFTP: set up a server once, map project folders to it, and transfer from the context menu or on save."
+2026-12-24T10:54:13.353Z,foenixx-labs.viewport-mobile-preview,foenixx-labs,Viewport,1.0.0,Preview localhost dev servers and static HTML files inside realistic mobile and tablet device frames in VS Code and Antigravity.
+2026-12-24T11:03:19.993Z,ca-app-pub-3940256099942544.instantdev-test-vscode,ca-app-pub-3940256099942544,InstantDev,0.1.0,Governed AI engineering assistant for VS Code powered by InstantDev.

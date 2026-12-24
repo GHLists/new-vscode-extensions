@@ -12,23 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 10:21 UTC
+## Latest list — 2026-12-24 11:20 UTC
 
-New extensions published between 2026-12-24 08:21 UTC and 2026-12-24 10:21 UTC.
+New extensions published between 2026-12-24 09:20 UTC and 2026-12-24 11:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T10-21-00-062458Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T11-20-30-800865Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 09:20:23 | [twiceproof.twiceproof](https://marketplace.visualstudio.com/items?itemName=twiceproof.twiceproof) | Twiceproof: race condition & double-cha… | 0.1.1 | Finds code that can happen twice (race conditions, lost updates, double charges… |
-| 2026-12-24 09:26:02 | [pandycat.x1e-devenv](https://marketplace.visualstudio.com/items?itemName=pandycat.x1e-devenv) | X1E Development | 0.0.8 | Build and debug SHARP X1 programs with X1E. |
-| 2026-12-24 09:36:41 | [talkingape.localdata-viewer](https://marketplace.visualstudio.com/items?itemName=talkingape.localdata-viewer) | Parquet, SQLite, Avro & HAR Viewer | 0.1.0 | Browse local data, filter and sort rows, inspect schemas, run read-only SQL and… |
-| 2026-12-24 09:54:15 | [SaharshPatil.abap-perspective](https://marketplace.visualstudio.com/items?itemName=SaharshPatil.abap-perspective) | ABAP Perspective | 1.0.0 | Feels like ABAP in Eclipse, inside VS Code. Project Explorer, F8 data preview,… |
-| 2026-12-24 09:54:17 | [meaoox.snippet-vault-manager](https://marketplace.visualstudio.com/items?itemName=meaoox.snippet-vault-manager) | Snippet Vault Manager — 代码片段管理器 | 1.0.0 | Snippet Vault Manager — organize, enable/disable, and edit code snippets with a… |
-| 2026-12-24 09:56:46 | [utf8-coding.teamtype-utf8coding-fork](https://marketplace.visualstudio.com/items?itemName=utf8-coding.teamtype-utf8coding-fork) | Teamtype (utf8-coding Fork) | 0.1.0 | An independent fork of the Teamtype extension maintained by utf8-coding. Edit l… |
-| 2026-12-24 09:58:05 | [wizards-of-lua.wizards-of-lua](https://marketplace.visualstudio.com/items?itemName=wizards-of-lua.wizards-of-lua) | Wizards of Lua Debugger | 1.0.0 | Cast, watch and debug Wizards of Lua spells while they run in Minecraft. |
-| 2026-12-24 10:11:33 | [open-anhnv.vs-qgis-ext](https://marketplace.visualstudio.com/items?itemName=open-anhnv.vs-qgis-ext) | QGIS for VS Code | 0.1.0 | Open, create and edit QGIS projects (.qgz, .qgs) inside VS Code, powered by the… |
-| 2026-12-24 10:15:14 | [lumiying.lumiying-studio](https://marketplace.visualstudio.com/items?itemName=lumiying.lumiying-studio) | LumiYing — The Agentic Creative Studio | 1.0.0 | Configure LumiYing Remote MCP and generate AI images or videos via LumiYing RES… |
+| 2026-12-24 10:17:03 | [gayali.markdown-voice](https://marketplace.visualstudio.com/items?itemName=gayali.markdown-voice) | Markdown Voice | 1.0.2 | Read Markdown files and selections aloud from the VS Code sidebar using local A… |
+| 2026-12-24 10:18:40 | [PayelancerSoftwares.payelancer-pdl](https://marketplace.visualstudio.com/items?itemName=PayelancerSoftwares.payelancer-pdl) | PDL - Payelancer Definition Language | 3.0.1 | Syntax highlighting, live LSP diagnostics, autocomplete, hover docs, outline sy… |
+| 2026-12-24 10:20:31 | [Se7enEyes.cybermind-code](https://marketplace.visualstudio.com/items?itemName=Se7enEyes.cybermind-code) | CyberMind Code | 0.1.1 | CyberMind's AI coding agent inside VS Code: chat about your project, let it edi… |
+| 2026-12-24 10:22:40 | [devhub-team.devhub-team](https://marketplace.visualstudio.com/items?itemName=devhub-team.devhub-team) | DevHub Team | 0.0.1 | Your AI development team in VS Code: describe what you want, approve the plan,… |
+| 2026-12-24 10:25:09 | [fudic.fudic-vscode](https://marketplace.visualstudio.com/items?itemName=fudic.fudic-vscode) | Fudic | 0.1.0 | VS Code client for .fud files — starts the Fudic language server and paints the… |
+| 2026-12-24 10:32:53 | [tli-1983.iis-web-deploy-vscode](https://marketplace.visualstudio.com/items?itemName=tli-1983.iis-web-deploy-vscode) | IIS Web Deploy for VS Code | 0.4.2 | Deploy .NET/ASP.NET apps to IIS via Web Deploy (msdeploy): profile management,… |
+| 2026-12-24 10:35:44 | [plusml.npu-monitor](https://marketplace.visualstudio.com/items?itemName=plusml.npu-monitor) | NPU Host Monitor | 0.1.0 | Monitor Ascend NPU, CPU, memory, network and disks of the host VS Code runs on… |
+| 2026-12-24 10:41:31 | [banktp.easy-remote-files](https://marketplace.visualstudio.com/items?itemName=banktp.easy-remote-files) | Easy Remote Files | 0.12.6 | Upload and download files over SFTP: set up a server once, map project folders… |
+| 2026-12-24 10:54:13 | [foenixx-labs.viewport-mobile-preview](https://marketplace.visualstudio.com/items?itemName=foenixx-labs.viewport-mobile-preview) | Viewport | 1.0.0 | Preview localhost dev servers and static HTML files inside realistic mobile and… |
+| 2026-12-24 11:03:19 | [ca-app-pub-3940256099942544.instantdev-test-vscode](https://marketplace.visualstudio.com/items?itemName=ca-app-pub-3940256099942544.instantdev-test-vscode) | InstantDev | 0.1.0 | Governed AI engineering assistant for VS Code powered by InstantDev. |
 
 ## Data source
 
