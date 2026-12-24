@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T00:16:33.15Z,moisetapia.tmac-vscode-plugin,moisetapia,TMAC — Threat Modeling as Code,0.2.0,"Inline STRIDE security threat analysis for Terraform, CloudFormation, Kubernetes, Azure Bicep, and Docker Compose using the TMAC CLI."
+2026-12-24T00:17:53.52Z,synapse-sn.synapse-snc,synapse-sn,Synapse Lang (snc),4.6.0,"Synapse Lang (.sn) 공식 언어 지원 — 0-Dep LSP 3.0(진단·호버·정의·크로스파일 참조/리네임·인레이 힌트·코드 액션), 라이브 브레이크포인트 DAP 디버거, 구문 강조 및 원클릭 Micro-TCB 검증"
+2026-12-24T00:38:37.15Z,ohtoson.envlens-pro,ohtoson,"EnvLens — .env Sync, Drift Guard & Schema Validator",1.0.0,"Real-time .env and .env.example sync diagnostics, code usage scanning for process.env / import.meta.env / Deno.env, and one-click .env.example generation. Free core; optional Pro adds a multi-environment matrix view, .env.schema validation, masked reports and CI workflow generation."
+2026-12-24T01:08:15.183Z,RiftAssistant.rift-assistant,RiftAssistant,Rift Assistant,0.2.6,"Chat with Claude Code beside your editor, in the same live session as the Rift phone app. Needs Rift Desktop."
