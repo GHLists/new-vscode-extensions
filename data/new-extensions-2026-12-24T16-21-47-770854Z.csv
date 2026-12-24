@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T15:31:44.27Z,codemarker0.gitflow-history-graph,codemarker0,Git Flow — History & Diff,0.1.2,"Browse Git graphs, search history, review diffs and manage local commits offline."
+2026-12-24T15:32:02.037Z,ferrisoft.devman-vscode,ferrisoft,Devman,0.0.1,"An early version by Ferrisoft. It has one command, which says where Devman stands and opens the website of Ferrisoft."
+2026-12-24T15:45:22.847Z,RattleFoundation.rattle,RattleFoundation,Rattle and AnTT,0.2.0,"Rattle and AnTT in VS Code: highlighting, open proof goals and counterexamples at their lines, and the AnTT language server."
+2026-12-24T15:51:40.977Z,hchase-zhang.human-review-marker,hchase-zhang,Human Review Marker,0.1.0,"Human review for AI-generated code — mark the lines you've actually read, and keep review progress honest when code changes."
