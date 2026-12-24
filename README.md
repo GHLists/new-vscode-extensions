@@ -12,24 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 04:19 UTC
+## Latest list — 2026-12-24 05:20 UTC
 
-New extensions published between 2026-12-24 02:19 UTC and 2026-12-24 04:19 UTC.
+New extensions published between 2026-12-24 03:20 UTC and 2026-12-24 05:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T04-19-00-819274Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T05-20-17-595745Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 03:29:38 | [WeeCodeOfficial.weecode](https://marketplace.visualstudio.com/items?itemName=WeeCodeOfficial.weecode) | Weecode | 0.1.16 | An AI coding agent for VS Code: chat, Tab completion, inline edits you review,… |
-| 2026-12-24 03:32:18 | [yonaprojects.yona-issue-tracker](https://marketplace.visualstudio.com/items?itemName=yonaprojects.yona-issue-tracker) | Yona Issue Tracker for VS Code | 0.2.0 | Yona issue tracker and code review integration for VS Code |
-| 2026-12-24 03:38:56 | [cj2026.source-insight-relation](https://marketplace.visualstudio.com/items?itemName=cj2026.source-insight-relation) | Source Insight Relation | 2.0.0 | Follow definitions, declarations, callers and references in C, C++, CLA, Python… |
-| 2026-12-24 03:40:30 | [AnandKumarKeshavan.first-pl](https://marketplace.visualstudio.com/items?itemName=AnandKumarKeshavan.first-pl) | First Language Server | 0.2.0 | Language support for the First programming language (syntax highlighting, diagn… |
-| 2026-12-24 03:42:20 | [ink19.remote-workspace-organizer](https://marketplace.visualstudio.com/items?itemName=ink19.remote-workspace-organizer) | Remote Workspace Organizer | 0.2.1 | Organize Remote SSH, WSL, Dev Containers, Tunnels, and Codespaces folders with… |
-| 2026-12-24 03:44:52 | [mu-777.click-to-open-externally](https://marketplace.visualstudio.com/items?itemName=mu-777.click-to-open-externally) | Click to Open Externally | 0.1.0 | Click a file in the Explorer to open it in your favorite desktop app: Excel, Po… |
-| 2026-12-24 03:48:08 | [karthik558.swiftdark](https://marketplace.visualstudio.com/items?itemName=karthik558.swiftdark) | SwiftDark | 1.2.1 | Five Xcode-inspired color themes, adaptive file icons and a choice of outline o… |
-| 2026-12-24 04:00:05 | [Lycorxy.pvm-preview](https://marketplace.visualstudio.com/items?itemName=Lycorxy.pvm-preview) | pvm-preview — pvm 配置加密与密钥工具 | 0.0.1 | pvm 配套工具：YAML/dotenv/JSON 配置管理器（编辑·预览·对比，基于 jsonrify + yamlrify）、enc:v1: 密文识别与查… |
-| 2026-12-24 04:07:20 | [toilda.quickdevkit-toolbox](https://marketplace.visualstudio.com/items?itemName=toilda.quickdevkit-toolbox) | QuickDevKit — Web, API & SEO Dev Toolbox | 0.1.0 | Offline developer utilities in VS Code: JSON/TS formatter, JWT decoder, Base64/… |
-| 2026-12-24 04:13:38 | [Darpz.pocket-skirmish](https://marketplace.visualstudio.com/items?itemName=Darpz.pocket-skirmish) | Pocket Skirmish | 0.3.0 | Watch miniature pixel-art squads battle in your VS Code Explorer. Choose 2v2 to… |
+| 2026-12-24 04:24:33 | [Abdullah-Basharat.python-project-analyzer](https://marketplace.visualstudio.com/items?itemName=Abdullah-Basharat.python-project-analyzer) | Python & JavaScript Project Analyzer | 1.1.0 | Scans a whole Python and JavaScript project: dependency graph (also to files of… |
+| 2026-12-24 04:27:36 | [qianxunslimg.antigravity-accounts-switcher](https://marketplace.visualstudio.com/items?itemName=qianxunslimg.antigravity-accounts-switcher) | Antigravity Accounts Switcher | 0.1.0 | Open-source Antigravity multi-account quota monitor, seamless switcher & wakeup… |
+| 2026-12-24 04:35:56 | [viper-tools.git-status-tree](https://marketplace.visualstudio.com/items?itemName=viper-tools.git-status-tree) | Git Status Tree | 2.0.0 | Colorful Git status icons in a dedicated file explorer, with file management, s… |
+| 2026-12-24 04:38:42 | [DeliciousGoatmeal.file-flipper](https://marketplace.visualstudio.com/items?itemName=DeliciousGoatmeal.file-flipper) | File Flipper | 0.1.0 | Flip through files with Up / Down in the Explorer. Each file opens as you reach… |
+| 2026-12-24 04:47:33 | [Timbler.timbler-code](https://marketplace.visualstudio.com/items?itemName=Timbler.timbler-code) | Timbler Code | 1.0.0 | An AI coding agent for VS Code. Plan changes, edit files, run tests, and review… |
+| 2026-12-24 04:57:10 | [diff-boss.diff-boss](https://marketplace.visualstudio.com/items?itemName=diff-boss.diff-boss) | diff-boss: Review AI Changes as Commits | 0.3.0 | Review Claude Code's changes and commit them in clean steps: your agent plans c… |
+| 2026-12-24 04:57:22 | [YuanhaoLiu.kiro-code-login](https://marketplace.visualstudio.com/items?itemName=YuanhaoLiu.kiro-code-login) | Kiro Code Login | 0.1.3 | 用八位设备码登录 Kiro for VS Code。支持 Google、GitHub 和跨设备授权。非官方扩展。 |
+| 2026-12-24 05:03:57 | [AnirudhPadmanabh.yt-downloader](https://marketplace.visualstudio.com/items?itemName=AnirudhPadmanabh.yt-downloader) | Quick YT Downloader | 0.1.0 | Download YouTube videos and audio using yt-dlp inside VS Code. |
+| 2026-12-24 05:06:36 | [DesignAmbience.files-changed](https://marketplace.visualstudio.com/items?itemName=DesignAmbience.files-changed) | Files Changed | 0.3.0 | Show the files changed between two branches the way a GitHub pull request shows… |
 
 ## Data source
 

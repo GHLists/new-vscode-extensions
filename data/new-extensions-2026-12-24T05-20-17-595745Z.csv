@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T04:24:33.607Z,Abdullah-Basharat.python-project-analyzer,Abdullah-Basharat,Python & JavaScript Project Analyzer,1.1.0,"Scans a whole Python and JavaScript project: dependency graph (also to files of other languages), dead code, scored strengths and weaknesses with reasons, and the impact of the suggested changes."
+2026-12-24T04:27:36.07Z,qianxunslimg.antigravity-accounts-switcher,qianxunslimg,Antigravity Accounts Switcher,0.1.0,"Open-source Antigravity multi-account quota monitor, seamless switcher & wakeup scheduler. | 开源 Antigravity 多账号配额监控、无缝切号与定时唤醒。"
+2026-12-24T04:35:56.627Z,viper-tools.git-status-tree,viper-tools,Git Status Tree,2.0.0,"Colorful Git status icons in a dedicated file explorer, with file management, search, multi-selection, Git actions and optional native Explorer badges."
+2026-12-24T04:38:42.567Z,DeliciousGoatmeal.file-flipper,DeliciousGoatmeal,File Flipper,0.1.0,"Flip through files with Up / Down in the Explorer. Each file opens as you reach it. Filter by type to see only photos, code and more."
+2026-12-24T04:47:33.533Z,Timbler.timbler-code,Timbler,Timbler Code,1.0.0,"An AI coding agent for VS Code. Plan changes, edit files, run tests, and review diffs and approvals in your editor."
+2026-12-24T04:57:10.257Z,diff-boss.diff-boss,diff-boss,diff-boss: Review AI Changes as Commits,0.3.0,"Review Claude Code's changes and commit them in clean steps: your agent plans conventional commits, you read, discard and commit in one click."
+2026-12-24T04:57:22.793Z,YuanhaoLiu.kiro-code-login,YuanhaoLiu,Kiro Code Login,0.1.3,用八位设备码登录 Kiro for VS Code。支持 Google、GitHub 和跨设备授权。非官方扩展。
+2026-12-24T05:03:57.29Z,AnirudhPadmanabh.yt-downloader,AnirudhPadmanabh,Quick YT Downloader,0.1.0,Download YouTube videos and audio using yt-dlp inside VS Code.
+2026-12-24T05:06:36.587Z,DesignAmbience.files-changed,DesignAmbience,Files Changed,0.3.0,Show the files changed between two branches the way a GitHub pull request shows Files changed.
