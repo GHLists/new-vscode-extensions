@@ -12,29 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 06:21 UTC
+## Latest list — 2026-12-24 07:19 UTC
 
-New extensions published between 2026-12-24 04:21 UTC and 2026-12-24 06:21 UTC.
+New extensions published between 2026-12-24 05:19 UTC and 2026-12-24 07:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T06-21-08-143945Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T07-19-04-000632Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 05:23:35 | [ShunsukeF.xray-docs-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.xray-docs-pack) | X-RAY Docs Pack for Markdown and Diagra… | 0.1.0 | Install AI-agent diagnostics for Markdown, DOCX, MDX, Mermaid, draw.io, and SVG… |
-| 2026-12-24 05:23:46 | [ShunsukeF.xray-web-api-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.xray-web-api-pack) | X-RAY Web and API Testing Pack | 0.1.0 | Install AI-agent tools for OpenAPI, Zod, Playwright, UI inspection, and determi… |
-| 2026-12-24 05:25:38 | [ffrody.md-fileviewer-ext](https://marketplace.visualstudio.com/items?itemName=ffrody.md-fileviewer-ext) | MD FileViewer Ext | 1.0.0 | Browse a folder's Markdown files as a tree and read them in a preview with 10 t… |
-| 2026-12-24 05:25:58 | [ShunsukeF.xray-dotnet-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.xray-dotnet-pack) | X-RAY .NET Pack for C# and Blazor | 0.1.0 | Install AI-agent scanners for C#, ASP.NET Core, EF Core, and Blazor projects in… |
-| 2026-12-24 05:26:05 | [ShunsukeF.xray-ci-resilience-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.xray-ci-resilience-pack) | X-RAY CI and Resilience Pack | 0.1.0 | Install AI-agent tools for GitHub Actions, deterministic mock data, and local f… |
-| 2026-12-24 05:26:38 | [ShunsukeF.xray-office-pack](https://marketplace.visualstudio.com/items?itemName=ShunsukeF.xray-office-pack) | X-RAY Office Pack for AI Artifact Valid… | 0.1.0 | Install AI-agent scanners for PowerPoint, Excel, Word, PDF, and OCR files in on… |
-| 2026-12-24 05:27:36 | [ActGen.actgen](https://marketplace.visualstudio.com/items?itemName=ActGen.actgen) | ActGen | 0.2.1 |  |
-| 2026-12-24 05:28:22 | [majj.ma-md-toc](https://marketplace.visualstudio.com/items?itemName=majj.ma-md-toc) | ma-md-toc | 0.1.0 | 悬浮目录菜单：在 VS Code 内置 Markdown 预览右上角显示可筛选、可跳转的 TOC 导航。 |
-| 2026-12-24 05:44:51 | [ide-kit.ide-kit-slim-haml](https://marketplace.visualstudio.com/items?itemName=ide-kit.ide-kit-slim-haml) | IDE Kit: Slim, Haml & js.erb | 0.2.3 | Ruby highlighting inside Haml and .js.erb, template locals coloring, a view out… |
-| 2026-12-24 05:46:23 | [ide-kit.ide-kit-rails-icons](https://marketplace.visualstudio.com/items?itemName=ide-kit.ide-kit-rails-icons) | IDE Kit: Rails File Icons | 0.2.4 | A file icon theme based on Atom Material Icons that gives specs, migrations, co… |
-| 2026-12-24 05:47:55 | [ide-kit.ide-kit-rails-i18n](https://marketplace.visualstudio.com/items?itemName=ide-kit.ide-kit-rails-i18n) | IDE Kit: Rails I18n | 0.2.9 | Hover, go to definition, and create or edit translations for Rails i18n keys fr… |
-| 2026-12-24 05:49:31 | [ide-kit.ide-kit-rails-navigation](https://marketplace.visualstudio.com/items?itemName=ide-kit.ide-kit-rails-navigation) | IDE Kit: Rails Navigation | 0.2.9 | Rails-aware Cmd+click, Find Usages limited to the right model, Choose Declarati… |
-| 2026-12-24 06:07:08 | [BrapAI.brapai](https://marketplace.visualstudio.com/items?itemName=BrapAI.brapai) | BrapAI Project Inspector | 0.2.1 | Inspect the package name, Python requirement and optional dependency groups of… |
-| 2026-12-24 06:12:00 | [NiButCrazy.node-task-runner](https://marketplace.visualstudio.com/items?itemName=NiButCrazy.node-task-runner) | Node Task Runner | 1.0.0 | Start, stop, restart and debug npm tasks from the editor title bar, with live t… |
-| 2026-12-24 06:14:10 | [Spork.spork-mcp](https://marketplace.visualstudio.com/items?itemName=Spork.spork-mcp) | Spork — Web & Media MCP Tools | 1.0.0 | Register Spork's hosted OAuth 2.1 remote MCP server (screenshots, HTML to PDF,… |
+| 2026-12-24 06:18:45 | [noname.noname-paste-diff](https://marketplace.visualstudio.com/items?itemName=noname.noname-paste-diff) | noname-paste-diff | 0.1.0 | Paste diff viewer: highlights the lines a paste added, changed or deleted, and… |
+| 2026-12-24 06:31:11 | [cummins-china-software-team.cmi-plugin-notifier](https://marketplace.visualstudio.com/items?itemName=cummins-china-software-team.cmi-plugin-notifier) | Copilot Plugin Update Notifier | 0.1.3 | 你安装的 Copilot 插件在市场里有新版本时弹出提醒，由你决定更新、跳过或以后再说 |
+| 2026-12-24 06:32:58 | [wossoft.monorun](https://marketplace.visualstudio.com/items?itemName=wossoft.monorun) | MonoRun | 0.1.0 | Zero-config local service manager and debug panel for multi-service workspaces… |
+| 2026-12-24 06:38:16 | [XapBaChai.hueleaf](https://marketplace.visualstudio.com/items?itemName=XapBaChai.hueleaf) | Hueleaf – Theme Color Editor | 1.0.0 | Make your own color theme: pick a color for any part of VS Code, see it in a li… |
+| 2026-12-24 06:38:27 | [minip8.interview-plus-plus-vscode](https://marketplace.visualstudio.com/items?itemName=minip8.interview-plus-plus-vscode) | interview++ | 0.1.0 | Practise coding interviews in your own editor: tests run on your machine, and a… |
+| 2026-12-24 06:38:55 | [mehdiabbasidev.codetypeplayer](https://marketplace.visualstudio.com/items?itemName=mehdiabbasidev.codetypeplayer) | CodeTypePlayer | 0.3.0 | Prepare. Play. Teach. Turn prepared code into step-by-step typing demos in VS C… |
+| 2026-12-24 06:40:53 | [jasperrosales.freeway-opencode](https://marketplace.visualstudio.com/items?itemName=jasperrosales.freeway-opencode) | Freeway: Free AI Models for OpenCode | 0.1.3 | One button that gives OpenCode a pool of free AI models: sets up the open-sourc… |
+| 2026-12-24 06:56:20 | [ingaleniranjan365.prodproxy](https://marketplace.visualstudio.com/items?itemName=ingaleniranjan365.prodproxy) | prodproxy | 0.1.0 | Observability is all your AI agent needs: gives coding agents production's obse… |
+| 2026-12-24 07:05:46 | [wire-ui.wire-ui](https://marketplace.visualstudio.com/items?itemName=wire-ui.wire-ui) | Wire UI | 0.1.0 | Editor intelligence for Wire UI — autocomplete, hover docs, snippets, and lints… |
 
 ## Data source
 
