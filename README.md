@@ -12,21 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 12:20 UTC
+## Latest list — 2026-12-24 13:21 UTC
 
-New extensions published between 2026-12-24 10:20 UTC and 2026-12-24 12:20 UTC.
+New extensions published between 2026-12-24 11:21 UTC and 2026-12-24 13:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T12-20-46-099826Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T13-21-02-346337Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 11:18:06 | [misabjj.opinionated-go-formatter](https://marketplace.visualstudio.com/items?itemName=misabjj.opinionated-go-formatter) | Opinionated Go Formatter | 0.5.4 | Format Go with 80-column wrapping, spaced error checks, indented switch cases,… |
-| 2026-12-24 11:23:29 | [kgns.bot-prs](https://marketplace.visualstudio.com/items?itemName=kgns.bot-prs) | Bot PRs | 0.1.4 | Shows open Dependabot, Renovate and other bot pull requests in the Source Contr… |
-| 2026-12-24 11:33:22 | [RajeshKanade.codex-chat-window](https://marketplace.visualstudio.com/items?itemName=RajeshKanade.codex-chat-window) | Chat Window for Codex | 0.3.3 | A full-size chat tab and session manager for the Codex CLI. Unofficial: not mad… |
-| 2026-12-24 11:47:24 | [AnandShah.devtube](https://marketplace.visualstudio.com/items?itemName=AnandShah.devtube) | DevTube - YouTube for VS Code | 0.1.0 | Search and watch YouTube videos inside VS Code. Native in-editor player (yt-dlp… |
-| 2026-12-24 11:56:06 | [Fancryer.marr-av](https://marketplace.visualstudio.com/items?itemName=Fancryer.marr-av) | Mårran Av | 0.1.0 | Syntax highlighting for the Av profiles used by Mårran: configuration .av files… |
-| 2026-12-24 12:01:30 | [ReadyToKnow.latex-adapter-for-chinese-typing](https://marketplace.visualstudio.com/items?itemName=ReadyToKnow.latex-adapter-for-chinese-typing) | LaTeX 中文输入适配 | 0.1.0 | 在中文输入法下输入 LaTeX：将顿号转换为反斜杠，提供命令补全，并补全美元符号定界符与成对的中文括号。 |
-| 2026-12-24 12:10:55 | [karolis-mauragas.dev-container-host-control](https://marketplace.visualstudio.com/items?itemName=karolis-mauragas.dev-container-host-control) | Dev Container Host Control | 0.3.1 | Exposes host-side dev container controls, including Git worktree workspace sele… |
+| 2026-12-24 12:21:14 | [nirkai.arb-review](https://marketplace.visualstudio.com/items?itemName=nirkai.arb-review) | ARB Review | 0.16.0 | Catch outdated Flutter translations in ARB files. Check Git changes, placeholde… |
+| 2026-12-24 12:21:39 | [apache-tsfile.tsfile-viewer](https://marketplace.visualstudio.com/items?itemName=apache-tsfile.tsfile-viewer) | Apache TsFile Viewer | 0.2.0 | Open Apache TsFile files in VS Code, inspect schemas, plot time series, and exp… |
+| 2026-12-24 12:24:04 | [AnandShah.deskry](https://marketplace.visualstudio.com/items?itemName=AnandShah.deskry) | Deskry | 0.1.0 | Production-grade tooling for Tauri (and Electron) desktop apps — IPC explorer,… |
+| 2026-12-24 12:27:59 | [SohailIqbalme.codescope-project-analyzer](https://marketplace.visualstudio.com/items?itemName=SohailIqbalme.codescope-project-analyzer) | CodeScope Project Analyzer | 0.1.0 | Whole-project static analyzer combining compiler-style cross-file rules (Python… |
+| 2026-12-24 12:42:44 | [worldnote.worldnote-theme](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-theme) | WorldNote Theme | 2.0.2 | A calm, low-contrast dark theme designed for eye comfort. 10 variants with dist… |
+| 2026-12-24 12:45:00 | [vibewarden.vibewarden](https://marketplace.visualstudio.com/items?itemName=vibewarden.vibewarden) | VibeWarden: security for apps built wit… | 0.6.0 | Finds leaked keys, open Supabase tables, Firebase rules and vulnerable packages… |
+| 2026-12-24 12:46:17 | [karolis-mauragas.dev-container-workspace-control](https://marketplace.visualstudio.com/items?itemName=karolis-mauragas.dev-container-workspace-control) | Dev Container Workspace Control | 0.2.3 | Coordinates MCP autostart, integrated browser tab tracking, and full-stack debu… |
+| 2026-12-24 12:50:12 | [worldnote.worldnote-launch](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-launch) | WorldNote Launch | 1.0.0 | One-click dev server for any project. Auto-detects React, Vue, Next.js, Node.js… |
+| 2026-12-24 12:51:45 | [worldnote.worldnote-commit](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-commit) | WorldNote Commit | 0.1.2 | Proactively prevents accidental commits of sensitive files by intelligently man… |
+| 2026-12-24 12:52:21 | [NichSchlagen.pendel](https://marketplace.visualstudio.com/items?itemName=NichSchlagen.pendel) | Pendel – SFTP Sync | 0.7.0 | SFTP upload, download, and sync for VS Code – configured via .vscode/sftp.json… |
+| 2026-12-24 12:52:41 | [huzaifa-dev.outboundlens](https://marketplace.visualstudio.com/items?itemName=huzaifa-dev.outboundlens) | OutboundLens | 0.1.0 | Shows which external dependencies each deployable .NET application in a reposit… |
+| 2026-12-24 12:55:06 | [xmikedigital.hash-generator-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.hash-generator-tools) | Hash Generator — MD5, SHA-256, HMAC Off… | 1.0.0 | Generate MD5, SHA-1, SHA-256, SHA-512, CRC32 and HMAC-SHA-256 hashes of the sel… |
+| 2026-12-24 12:55:21 | [azizhehe01.pixelorama-pxo-viewer](https://marketplace.visualstudio.com/items?itemName=azizhehe01.pixelorama-pxo-viewer) | Pixelorama PXO Viewer | 0.1.0 | Preview Pixelorama (.pxo) pixel art and animations directly inside VS Code and… |
+| 2026-12-24 12:55:24 | [worldnote.worldnote-tunnel](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-tunnel) | WorldNote Tunnel | 2.0.0 | Expose your localhost to the internet instantly — powered by Cloudflare Tunnel.… |
+| 2026-12-24 12:59:30 | [karolis-mauragas.dev-container-control-pack](https://marketplace.visualstudio.com/items?itemName=karolis-mauragas.dev-container-control-pack) | Dev Container Control Pack | 0.1.0 | Extension pack that installs Dev Container Host Control and Dev Container Works… |
+| 2026-12-24 13:02:32 | [ArshSaiyad.accounts-captain](https://marketplace.visualstudio.com/items?itemName=ArshSaiyad.accounts-captain) | Claude Captain | 1.0.1 | Unofficial. All your Claude Code accounts side by side: switch in one click, se… |
 
 ## Data source
 
