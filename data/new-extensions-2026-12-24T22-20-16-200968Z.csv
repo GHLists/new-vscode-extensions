@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T21:18:41.26Z,MFirasatHussain.bonaparte,MFirasatHussain,Bonaparte,0.1.12,"A coding agent in your sidebar, powered by a local Ollama model."
+2026-12-24T21:19:31.017Z,imzala.imzala-musavir,imzala,"imzala: Mali Müşavir & Vergi — GİB Özelge, Vergi İçtihadı ve Denetim (MCP)",1.0.0,"GÜNLÜK GÜNCELLENİR, HEP TAZE. SMMM, YMM ve denetçiler için 18.437+ GİB özelgesi, Danıştay vergi içtihadı, VUK/KDVK/GVK/KVK, KDV tevkifat, adat ve vergi takvimi."
+2026-12-24T21:19:38.99Z,cluesurf.fate-code,cluesurf,Fate Language,0.4.0,Syntax highlighting and the language server for Fate (.fate) files
+2026-12-24T21:22:23.563Z,aikaapps.localpulse-http,aikaapps,LocalPulse — Git HTTP Workbench,1.0.1,"Paid license required. Edit and run .http and .rest requests, import collections and compare JSON responses. Buy once on the LocalPulse website and activate offline."
+2026-12-24T21:32:39.583Z,vscodeclassic.classic-ui,vscodeclassic,Classic UI: bring back the old look,0.2.0,"Brings back the classic, square, compact look of VS Code, even after the built-in option is gone."
+2026-12-24T21:46:05.123Z,curreg.audit-fast,curreg,Audit Fast,0.1.0,"Run read-only, offline workspace consistency and exposure checks in VS Code and Copilot Chat."
+2026-12-24T21:53:54.127Z,devstorm.tkwind,devstorm,tkwind,0.1.1,"Autocomplete, hover docs and typo warnings for tkwind class strings in Python."
+2026-12-24T22:11:15.143Z,mehmetcc.blood-lang,mehmetcc,Blood Language,0.1.1,Syntax highlighting and LSP support for the Blood programming language
