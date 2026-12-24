@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T02:17:12.307Z,Vamirio.xcode-islands-theme,Vamirio,Xcode Islands Theme,0.1.0,"Xcode Default (Dark) code colors on layered, IntelliJ Islands-style backgrounds."
+2026-12-24T02:24:27.083Z,ntnhan0605.rustium-ssh,ntnhan0605,Rustium SSH,0.6.0,"Remote Explorer for SSH without a remote server: remote folders are mounted locally with sshfs (FUSE-T) and open as normal folders, each a named, color-coded environment with its own terminals. Uses your system OpenSSH and ~/.ssh/config."
+2026-12-24T02:37:49.91Z,hidayathamir.vscode-intellij-diff,hidayathamir,IntelliJ-Like Diff,0.11.15,"Side-by-side diff with synchronized scroll and connector lines, like IntelliJ IDEA."
+2026-12-24T02:38:18.693Z,LayerDynamics.part-scope,LayerDynamics,PartScope,0.4.0,Offline CAD & 3D geometry viewer powered by a native Rust kernel and headless wgpu renderer.
+2026-12-24T02:41:36.437Z,aiclub-center.aiclub-price-helper,aiclub-center,AI CLUB — AI Subscription & API Price Comparison,1.0.0,"Live official App Store subscription prices across 163 countries and per-1M-token API cost comparison for ChatGPT, Claude, Gemini, Grok & Perplexity."
+2026-12-24T02:45:05.617Z,devproxy.http-devkit,devproxy,HTTP DevKit – Android HTTP Interceptor,1.0.3,"HTTP DevKit: intercept, inspect and modify HTTP(S) traffic from Android devices via ADB, inside VS Code / Cursor."
+2026-12-24T03:00:31.76Z,rubatoyd.margin-memo,rubatoyd,Margin Memo: Markdown and Marp review,1.0.0,"Write memos in the margin of Markdown documents and Marp slides, edit in the preview, and accept or decline changes an AI agent makes to your files."
+2026-12-24T03:00:38.723Z,georgeconlan.daponte,georgeconlan,"Da Ponte: Robotics, CAD & Electronics",0.8.0,"A language for robotics and engineering: CAD, electronics, analysis, simulation, manufacturing and firmware in one unit-checked source. Live checking, hover, completion and debugging, with Da Ponte built in."
+2026-12-24T03:02:16.557Z,SarthakPatil.agnes-operatorlab,SarthakPatil,AGNES OperatorLab,1.1.1,"Analyze, generate, verify, and compare optimized Sparse GEMM kernels directly from VS Code using the AGNES OperatorLab backend."
+2026-12-24T03:05:20.763Z,loskyertt.loskyertt-monokai-theme,loskyertt,Monokai Sky Theme,0.0.1,A customized Monokai-inspired dark theme.
+2026-12-24T03:13:43.533Z,gwondori.ai-agent-for-airgap-env,gwondori,AI Agent for Airgap Env,0.1.10,Runs the official Claude Code and Codex extensions on an air-gapped remote host and relays their internet access through your local machine.
