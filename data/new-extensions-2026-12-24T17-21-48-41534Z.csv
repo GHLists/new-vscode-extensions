@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T16:29:14.503Z,PoldermanIT.hledger-helper,PoldermanIT,hledger Helper,0.7.2,"Autocomplete, validation, formatting, bank statement import and live report previews for hledger journals"
+2026-12-24T16:29:40.363Z,SpecialDesigns.contract-designer-annotations,SpecialDesigns,Contract Designer Annotations,1.0.0,Configurable annotation assistance for JSON Schema.
+2026-12-24T16:30:17.85Z,slashtype.slashtype,slashtype,Slashtype: Text Expander & Snippets,1.0.1,"Expand /keyword snippets inline in VS Code, Cursor and Windsurf, from the same library as your Mac, Windows PC, Slack, email and browser."
+2026-12-24T16:32:33.71Z,apmlabs.ghostkey,apmlabs,GhostKey: Hide API Keys While Screen Sharing,0.3.1,"Masks API keys, tokens and .env secrets in your open editor while you screen share, stream or record. Display only, files are not modified. Requires the GhostKey desktop app (14-day trial, then $15 one-time Pro)."
+2026-12-24T16:37:56.33Z,kingscode.kingscode-cli,kingscode,KingsCode CLI,0.1.0,"KingsCode CLI — AI coding assistant & terminal CLI for VS Code. Chat with Gemini, OpenAI, Anthropic Claude, Ollama, or local CLI tools with direct workspace file search."
+2026-12-24T16:44:56.447Z,AngularRouteFinder.angular-route-finder,AngularRouteFinder,Angular Route Finder,0.1.0,Localiza el componente Angular asociado a una URL o ruta de la aplicación.
+2026-12-24T16:46:33.63Z,Playhead.playhead,Playhead,Playhead: see why your code crashed,0.2.0,"Rewind the bug. When your JavaScript, TypeScript, Next.js or Python app crashes, see what went wrong, on which line, in plain words."
+2026-12-24T16:50:49.32Z,forestnoon.skill-workflow-editor,forestnoon,Skill Workflow Editor,0.2.1,"Build SKILL.md files with a form, and view and export them as workflow diagrams"
+2026-12-24T16:57:21.79Z,SanishDalvi.parquet-csv-viewer,SanishDalvi,Parquet & CSV Viewer,0.2.0,"Fast Excel-style spreadsheet viewer for CSV, TSV, and binary Parquet files with sorting, filtering, column statistics, row-group metadata, and CSV export."
+2026-12-24T16:57:52.26Z,unistack-team.unistack-language-support,unistack-team,UniStack Language,0.1.0,UniStack arabic programming language.
+2026-12-24T17:05:10.463Z,nimenta727.orca-sidebar,nimenta727,Orca Sidebar (unofficial),0.7.0,"Unofficial: run Orca, the workspace for running coding agents side by side, in a VS Code panel, and see their code changes live. Orca is downloaded from its official releases."
