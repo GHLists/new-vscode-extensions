@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T17:19:45.57Z,unional.vscode-ail,unional,Agent Instruction Language (AIL),0.1.0,Syntax highlighter for the Agent Instruction Language (AIL) in Markdown files.
+2026-12-24T17:53:43.7Z,subhojeet.sitemedic-vscode,subhojeet,SiteMedic,0.1.0,"Catches what breaks while you develop, explains it, and fixes it after you approve the diff."
+2026-12-24T17:57:29.077Z,IISc-BNEW.neuphi-devenv,IISc-BNEW,NeuPhi Developer environment,0.1.0,"Develop, validate, build, and flash Core 1 applications for EEG32 BCI boards."
