@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T05:23:35.19Z,ShunsukeF.xray-docs-pack,ShunsukeF,X-RAY Docs Pack for Markdown and Diagrams,0.1.0,"Install AI-agent diagnostics for Markdown, DOCX, MDX, Mermaid, draw.io, and SVG documentation in one VS Code extension pack."
+2026-12-24T05:23:46.793Z,ShunsukeF.xray-web-api-pack,ShunsukeF,X-RAY Web and API Testing Pack,0.1.0,"Install AI-agent tools for OpenAPI, Zod, Playwright, UI inspection, and deterministic mock data in one VS Code extension pack."
+2026-12-24T05:25:38.077Z,ffrody.md-fileviewer-ext,ffrody,MD FileViewer Ext,1.0.0,"Browse a folder's Markdown files as a tree and read them in a preview with 10 themes, an outline and Mermaid diagrams."
+2026-12-24T05:25:58.81Z,ShunsukeF.xray-dotnet-pack,ShunsukeF,X-RAY .NET Pack for C# and Blazor,0.1.0,"Install AI-agent scanners for C#, ASP.NET Core, EF Core, and Blazor projects in one VS Code extension pack."
+2026-12-24T05:26:05.453Z,ShunsukeF.xray-ci-resilience-pack,ShunsukeF,X-RAY CI and Resilience Pack,0.1.0,"Install AI-agent tools for GitHub Actions, deterministic mock data, and local fault injection in one VS Code extension pack."
+2026-12-24T05:26:38.557Z,ShunsukeF.xray-office-pack,ShunsukeF,X-RAY Office Pack for AI Artifact Validation,0.1.0,"Install AI-agent scanners for PowerPoint, Excel, Word, PDF, and OCR files in one VS Code extension pack."
+2026-12-24T05:27:36.42Z,ActGen.actgen,ActGen,ActGen,0.2.1,
+2026-12-24T05:28:22.613Z,majj.ma-md-toc,majj,ma-md-toc,0.1.0,悬浮目录菜单：在 VS Code 内置 Markdown 预览右上角显示可筛选、可跳转的 TOC 导航。
+2026-12-24T05:44:51.333Z,ide-kit.ide-kit-slim-haml,ide-kit,"IDE Kit: Slim, Haml & js.erb",0.2.3,"Ruby highlighting inside Haml and .js.erb, template locals coloring, a view outline for Slim and Haml, and haml-lint diagnostics."
+2026-12-24T05:46:23.447Z,ide-kit.ide-kit-rails-icons,ide-kit,IDE Kit: Rails File Icons,0.2.4,"A file icon theme based on Atom Material Icons that gives specs, migrations, controllers, jobs, mailers and other Rails files their own icons by path."
+2026-12-24T05:47:55.4Z,ide-kit.ide-kit-rails-i18n,ide-kit,IDE Kit: Rails I18n,0.2.9,"Hover, go to definition, and create or edit translations for Rails i18n keys from the editor."
+2026-12-24T05:49:31.22Z,ide-kit.ide-kit-rails-navigation,ide-kit,IDE Kit: Rails Navigation,0.2.9,"Rails-aware Cmd+click, Find Usages limited to the right model, Choose Declaration, Go to Related and Go to Test."
+2026-12-24T06:07:08.087Z,BrapAI.brapai,BrapAI,BrapAI Project Inspector,0.2.1,"Inspect the package name, Python requirement and optional dependency groups of one selected Python project through a local BrapAI MCP gateway."
+2026-12-24T06:12:00.823Z,NiButCrazy.node-task-runner,NiButCrazy,Node Task Runner,1.0.0,"Start, stop, restart and debug npm tasks from the editor title bar, with live task state."
+2026-12-24T06:14:10.797Z,Spork.spork-mcp,Spork,Spork — Web & Media MCP Tools,1.0.0,"Register Spork's hosted OAuth 2.1 remote MCP server (screenshots, HTML to PDF, URL to Markdown/JSON, background removal, image transforms, Whisper audio, FLUX.2) in VS Code with one install."
