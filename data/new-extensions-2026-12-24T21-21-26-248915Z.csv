@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T20:19:56.53Z,sumoward.world-clock,sumoward,World Clock — Bangalore · Dublin · New York · Toronto,1.0.0,"Configurable world clock in the VS Code status bar. Defaults Bangalore, Dublin, New York and Toronto; add/remove/reorder any IANA zone, custom labels, 12/24-hour, seconds, Financial Times colours."
+2026-12-24T20:20:07.723Z,malik-moro.hello-world-demo,malik-moro,hello-world-demo,0.0.1,Moro_ex
+2026-12-24T20:36:41.71Z,ludas.ludas,ludas,LUDAS,0.15.2,"LUDAS language support for data engineering, systems and APIs."
+2026-12-24T20:49:03.41Z,qainsights.feather-wand-jmeter,qainsights,Feather Wand: JMeter AI Agent,0.1.1,"AI agent for Apache JMeter in VS Code. Build, debug, correlate, record, and smoke test JMX test plans with Claude, OpenAI, Gemini, DeepSeek, and more."
+2026-12-24T20:59:26.933Z,josephdaniel7.inkfill,josephdaniel7,Inkfill: Local and Cloud AI Autocomplete,0.1.0,"AI code completion: local first, with Ollama, and the cloud only if you choose it."
+2026-12-24T21:01:58.4Z,DevartSoftware.dbforge-code,DevartSoftware,"dbForge Code: Database Client for SQL Server, PostgreSQL, MySQL, MariaDB, Oracle & cloud services",0.0.74,"dbForge Code is a free multi-database extension for VS Code and Cursor to manage connections and explore schemas across SQL Server, MySQL, MariaDB, Oracle, PostgreSQL, and a wide range of cloud services."
+2026-12-24T21:03:19.51Z,warden.warden-scratchpad,warden,Warden Scratchpad,1.0.0,"A dedicated, JetBrains-inspired space for local filesystem-backed scratch files in Visual Studio Code."
