@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T19:17:11.427Z,087203007474.al-auto-using,087203007474,AL Auto Using,0.2.0,"Add every missing 'using' to your AL files in one go: active file, folder, project or workspace."
+2026-12-24T19:17:38.71Z,mtarik34b.hint-or-suggest,mtarik34b,Hint or Suggest,1.0.1,"Shows parameter hints inside a call, suggestions elsewhere"
+2026-12-24T19:22:14.967Z,vibeskoding.familiar-paste,vibeskoding,Familiar Paste,0.1.0,"One paste key for the integrated terminal on Linux, macOS and Windows: pastes text, or sends the program's image-paste key when the clipboard holds an image. Works with Claude Code. Unofficial, no telemetry."
+2026-12-24T19:49:09.603Z,cataliiin.racoon,cataliiin,Racoon: Review AI Code Changes,0.1.0,"Review changed code block by block, then send your AI agent one precise message."
+2026-12-24T19:52:59.317Z,fouzanshakil.aicockpit,fouzanshakil,AICockpit,0.1.0,"See and manage every AI-agent file for Claude Code, Cursor, Copilot, Codex, Gemini, Windsurf and more: CLAUDE.md, AGENTS.md, rules, skills, agents, MCP servers and Claude plugins, with one shared library."
+2026-12-24T19:58:58.177Z,MerkleCode.merklecode,MerkleCode,MerkleCLI for VS Code (Beta),0.0.1,"AI agents that code, test and review inside VS Code. Chat, agent teams, bots, MCP tools and your choice of model."
+2026-12-24T20:03:05.237Z,ide-kit.ide-kit-workbench-look,ide-kit,IDE Kit: Workbench Look,0.2.16,"Optional workbench patch for a JetBrains-like layout: panel actions row, popups next to the cursor, test row highlight, blame colors, hidden breadcrumbs. Every tweak has its own setting. It modifies the installed files of the editor: read the license note before enabling it."
+2026-12-24T20:07:03.897Z,mtarik34b.odin-dark-theme,mtarik34b,Odin Dark Theme,1.0.0,Dark theme for the Odin programming language

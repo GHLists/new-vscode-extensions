@@ -12,18 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 19:19 UTC
+## Latest list — 2026-12-24 20:21 UTC
 
-New extensions published between 2026-12-24 17:19 UTC and 2026-12-24 19:19 UTC.
+New extensions published between 2026-12-24 18:21 UTC and 2026-12-24 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T19-19-05-464312Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T20-21-17-029055Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 18:27:15 | [DeadCrewEnterprises.omp-code](https://marketplace.visualstudio.com/items?itemName=DeadCrewEnterprises.omp-code) | OMP Code | 0.1.2 | Oh My Pi sidebar: usage limits, session history, one-click resume, and terminal… |
-| 2026-12-24 18:44:05 | [lnewskyl.claude-usage-limits](https://marketplace.visualstudio.com/items?itemName=lnewskyl.claude-usage-limits) | Claude Usage Limits | 0.1.2 | Claude Code subscription limits in the status bar: the 5-hour limit, time to re… |
-| 2026-12-24 18:44:43 | [mehulgawde.repotour](https://marketplace.visualstudio.com/items?itemName=mehulgawde.repotour) | RepoTour | 0.0.64 | Record and play back guided walkthroughs of your codebase in VS Code. Tour step… |
-| 2026-12-24 19:06:21 | [AshutoshSwamy.themesforcc](https://marketplace.visualstudio.com/items?itemName=AshutoshSwamy.themesforcc) | Themes for CC | 0.1.0 | Unofficial themes and custom CSS for the Claude Code panel. Not affiliated with… |
+| 2026-12-24 19:17:11 | [087203007474.al-auto-using](https://marketplace.visualstudio.com/items?itemName=087203007474.al-auto-using) | AL Auto Using | 0.2.0 | Add every missing 'using' to your AL files in one go: active file, folder, proj… |
+| 2026-12-24 19:17:38 | [mtarik34b.hint-or-suggest](https://marketplace.visualstudio.com/items?itemName=mtarik34b.hint-or-suggest) | Hint or Suggest | 1.0.1 | Shows parameter hints inside a call, suggestions elsewhere |
+| 2026-12-24 19:22:14 | [vibeskoding.familiar-paste](https://marketplace.visualstudio.com/items?itemName=vibeskoding.familiar-paste) | Familiar Paste | 0.1.0 | One paste key for the integrated terminal on Linux, macOS and Windows: pastes t… |
+| 2026-12-24 19:49:09 | [cataliiin.racoon](https://marketplace.visualstudio.com/items?itemName=cataliiin.racoon) | Racoon: Review AI Code Changes | 0.1.0 | Review changed code block by block, then send your AI agent one precise message. |
+| 2026-12-24 19:52:59 | [fouzanshakil.aicockpit](https://marketplace.visualstudio.com/items?itemName=fouzanshakil.aicockpit) | AICockpit | 0.1.0 | See and manage every AI-agent file for Claude Code, Cursor, Copilot, Codex, Gem… |
+| 2026-12-24 19:58:58 | [MerkleCode.merklecode](https://marketplace.visualstudio.com/items?itemName=MerkleCode.merklecode) | MerkleCLI for VS Code (Beta) | 0.0.1 | AI agents that code, test and review inside VS Code. Chat, agent teams, bots, M… |
+| 2026-12-24 20:03:05 | [ide-kit.ide-kit-workbench-look](https://marketplace.visualstudio.com/items?itemName=ide-kit.ide-kit-workbench-look) | IDE Kit: Workbench Look | 0.2.16 | Optional workbench patch for a JetBrains-like layout: panel actions row, popups… |
+| 2026-12-24 20:07:03 | [mtarik34b.odin-dark-theme](https://marketplace.visualstudio.com/items?itemName=mtarik34b.odin-dark-theme) | Odin Dark Theme | 1.0.0 | Dark theme for the Odin programming language |
 
 ## Data source
 
