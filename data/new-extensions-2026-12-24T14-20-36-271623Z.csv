@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T13:33:09.933Z,alstonliow.solved-marks,alstonliow,Solved Marks,0.1.3,"Mark solved problems with a check in the Explorer, and see how many you have solved in each folder."
+2026-12-24T13:36:57.29Z,ChristopherRivera.stack-runner,ChristopherRivera,StackRunner,1.3.1,"Visual multi-folder project runner for VS Code & Antigravity. Browse subfolders, auto-detect stacks (Laravel, React, Vite, Django, FastAPI, Node, Go, Rust) and run install, dev, build, test & start commands from stack-runner.json."
+2026-12-24T13:41:14.913Z,Testo.testo-vscode,Testo,Testo PHP,0.1.0,Run Testo PHP tests from the VS Code Test Explorer.
+2026-12-24T13:49:15.09Z,maxyi-yyz.maxyi-compiler,maxyi-yyz,大易编译器 · Max Yi 1.0,1.0.0,大易语言（.yyz）的语法高亮、编译运行与四元式查看。
+2026-12-24T13:49:57.233Z,DivyTandon18.atlas-local-map,DivyTandon18,Atlas · Codebase Intelligence,0.3.0,"Local architecture maps, impact analysis, route traces and Git comparisons for JavaScript and TypeScript."
+2026-12-24T13:52:54.167Z,01Nightmare.redstar-theme,01Nightmare,RedStar Themes,1.0.1,Two constructivist-inspired Visual Studio Code theme families: Red Star and Marx.
+2026-12-24T13:54:21.45Z,PointySalt.codeforces-practice-workbench,PointySalt,CF Problem Practice,1.3.8,Solve codeforces problems from vscode
+2026-12-24T13:57:18.93Z,LyraPrime98.lyra-theme,LyraPrime98,Lyra Theme,1.0.0,"A clean, high-contrast dark theme family featuring 4 variants: Deep, Midnight, Charcoal, and Forest."
+2026-12-24T14:14:04.533Z,JubairTolon.easy-git-switcher,JubairTolon,Easy Git Switcher,1.6.4,"Choose which GitHub account each project uses: commit name, commit email and push login."
