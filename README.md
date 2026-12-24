@@ -12,18 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 01:20 UTC
+## Latest list — 2026-12-24 02:19 UTC
 
-New extensions published between 2026-12-23 23:20 UTC and 2026-12-24 01:20 UTC.
+New extensions published between 2026-12-24 00:19 UTC and 2026-12-24 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-24T01-20-09-652845Z.csv)
+[Full CSV](data/new-extensions-2026-12-24T02-19-33-865873Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-24 00:16:33 | [moisetapia.tmac-vscode-plugin](https://marketplace.visualstudio.com/items?itemName=moisetapia.tmac-vscode-plugin) | TMAC — Threat Modeling as Code | 0.2.0 | Inline STRIDE security threat analysis for Terraform, CloudFormation, Kubernete… |
-| 2026-12-24 00:17:53 | [synapse-sn.synapse-snc](https://marketplace.visualstudio.com/items?itemName=synapse-sn.synapse-snc) | Synapse Lang (snc) | 4.6.0 | Synapse Lang (.sn) 공식 언어 지원 — 0-Dep LSP 3.0(진단·호버·정의·크로스파일 참조/리네임·인레이 힌트·코드 액션)… |
-| 2026-12-24 00:38:37 | [ohtoson.envlens-pro](https://marketplace.visualstudio.com/items?itemName=ohtoson.envlens-pro) | EnvLens — .env Sync, Drift Guard & Sche… | 1.0.0 | Real-time .env and .env.example sync diagnostics, code usage scanning for proce… |
-| 2026-12-24 01:08:15 | [RiftAssistant.rift-assistant](https://marketplace.visualstudio.com/items?itemName=RiftAssistant.rift-assistant) | Rift Assistant | 0.2.6 | Chat with Claude Code beside your editor, in the same live session as the Rift… |
+| 2026-12-24 01:18:48 | [aries-shaw.one-click-auto-formatter](https://marketplace.visualstudio.com/items?itemName=aries-shaw.one-click-auto-formatter) | One-Click Auto Formatter | 0.0.1 | Format and automatically save all open documents using each document's default… |
+| 2026-12-24 01:20:47 | [loskyertt.monokai-sky](https://marketplace.visualstudio.com/items?itemName=loskyertt.monokai-sky) | Monokai Sky | 0.0.5 | A customized Monokai-inspired dark theme. |
+| 2026-12-24 01:21:11 | [veecode.veecode](https://marketplace.visualstudio.com/items?itemName=veecode.veecode) | VeeCode — Vulnerability Finder | 1.0.0 | Find security vulnerabilities line by line: SQL injection, XSS, command injecti… |
+| 2026-12-24 01:55:52 | [MiaRoter.Shdgugd7316](https://marketplace.visualstudio.com/items?itemName=MiaRoter.Shdgugd7316) | Essence For Dev 97 Edition | 0.2.3 | Make quick game assets in your sidebar: low-poly 3D models, sound effects, musi… |
+| 2026-12-24 01:59:17 | [JackyJoh.text2sql](https://marketplace.visualstudio.com/items?itemName=JackyJoh.text2sql) | text2sql | 1.0.0 | Ask your database questions, autocomplete SQL, and explain it, with a local mod… |
 
 ## Data source
 
