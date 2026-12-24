@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T11:18:06.45Z,misabjj.opinionated-go-formatter,misabjj,Opinionated Go Formatter,0.5.4,"Format Go with 80-column wrapping, spaced error checks, indented switch cases, and project exclusions in ogfmt.json."
+2026-12-24T11:23:29.89Z,kgns.bot-prs,kgns,Bot PRs,0.1.4,"Shows open Dependabot, Renovate and other bot pull requests in the Source Control view."
+2026-12-24T11:33:22.46Z,RajeshKanade.codex-chat-window,RajeshKanade,Chat Window for Codex,0.3.3,A full-size chat tab and session manager for the Codex CLI. Unofficial: not made by or connected with OpenAI.
+2026-12-24T11:47:24.4Z,AnandShah.devtube,AnandShah,DevTube - YouTube for VS Code,0.1.0,"Search and watch YouTube videos inside VS Code. Native in-editor player (yt-dlp), history, bookmarks, and optional API search."
+2026-12-24T11:56:06.51Z,Fancryer.marr-av,Fancryer,Mårran Av,0.1.0,"Syntax highlighting for the Av profiles used by Mårran: configuration .av files, strict .ilyn interfaces, morko.lock and the marr.bamse index."
+2026-12-24T12:01:30.11Z,ReadyToKnow.latex-adapter-for-chinese-typing,ReadyToKnow,LaTeX 中文输入适配,0.1.0,在中文输入法下输入 LaTeX：将顿号转换为反斜杠，提供命令补全，并补全美元符号定界符与成对的中文括号。
+2026-12-24T12:10:55.09Z,karolis-mauragas.dev-container-host-control,karolis-mauragas,Dev Container Host Control,0.3.1,"Exposes host-side dev container controls, including Git worktree workspace selection plus Android emulator and device management commands."
