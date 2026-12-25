@@ -12,17 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 20:19 UTC
+## Latest list — 2026-12-25 21:20 UTC
 
-New extensions published between 2026-12-25 18:19 UTC and 2026-12-25 20:19 UTC.
+New extensions published between 2026-12-25 19:20 UTC and 2026-12-25 21:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T20-19-36-182267Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T21-20-47-627119Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 19:19:47 | [lrwx00t.markdown-hover-toc](https://marketplace.visualstudio.com/items?itemName=lrwx00t.markdown-hover-toc) | Markdown Hover TOC | 0.3.0 | Hover table of contents and heading jump list for VS Code's built-in markdown p… |
-| 2026-12-25 19:33:34 | [rbc33.kunai](https://marketplace.visualstudio.com/items?itemName=rbc33.kunai) | Kunai — inline console.log | 0.1.1 | Free and open source: console.log values, runtime errors and network requests n… |
-| 2026-12-25 19:57:25 | [Krshs90.rattle-guard](https://marketplace.visualstudio.com/items?itemName=Krshs90.rattle-guard) | Rattle Guard | 0.8.0 | Shows what your Rattle contracts let through, as you type |
+| 2026-12-25 20:22:27 | [rafahgm.sftp-file-sync](https://marketplace.visualstudio.com/items?itemName=rafahgm.sftp-file-sync) | SFTP File Sync | 0.4.0 | Upload, download and compare project files with remote servers over SFTP, with… |
+| 2026-12-25 20:25:30 | [stormier.dsfr-ai-toolkit](https://marketplace.visualstudio.com/items?itemName=stormier.dsfr-ai-toolkit) | DSFR & VueDsfr – Boîte à outils IA | 0.2.0 | Instructions, agents et skills pour développer avec le Système de Design de l’É… |
+| 2026-12-25 20:36:56 | [APERTURESyndicate.syndrom](https://marketplace.visualstudio.com/items?itemName=APERTURESyndicate.syndrom) | Syndrom | 1.1.0 | The Syndrom programming language: highlighting, errors as you type, completion,… |
+| 2026-12-25 21:01:08 | [Lucas-Lt.lt-plus-lang](https://marketplace.visualstudio.com/items?itemName=Lucas-Lt.lt-plus-lang) | Lt+ (Lenguaje de Programacion en Espano… | 1.3.0 | Soporte oficial, resaltado de sintaxis y autocompletado para el lenguaje Lt+ v1… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T20:22:27.293Z,rafahgm.sftp-file-sync,rafahgm,SFTP File Sync,0.4.0,"Upload, download and compare project files with remote servers over SFTP, with conflict detection."
+2026-12-25T20:25:30.14Z,stormier.dsfr-ai-toolkit,stormier,DSFR & VueDsfr – Boîte à outils IA,0.2.0,"Instructions, agents et skills pour développer avec le Système de Design de l’État (DSFR) et VueDsfr dans le chat de VS Code"
+2026-12-25T20:36:56.38Z,APERTURESyndicate.syndrom,APERTURESyndicate,Syndrom,1.1.0,"The Syndrom programming language: highlighting, errors as you type, completion, navigation, renaming and formatting for .synd files. By APERTURESyndicate."
+2026-12-25T21:01:08.893Z,Lucas-Lt.lt-plus-lang,Lucas-Lt,Lt+ (Lenguaje de Programacion en Espanol),1.3.0,"Soporte oficial, resaltado de sintaxis y autocompletado para el lenguaje Lt+ v1.3.0"
