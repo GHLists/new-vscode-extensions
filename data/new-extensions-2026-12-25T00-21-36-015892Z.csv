@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-24T23:31:29.54Z,missioncache.missioncache,missioncache,MissionCache,0.2.0,"Project status for MissionCache - active project and task progress in the status bar, plus a sidebar of tasks, next steps and blockers. Companion to the MissionCache CLI install."
+2026-12-24T23:43:03.117Z,EdwinShen.yaml-quilt,EdwinShen,yaml_quilt,0.1.0,Syntax highlighting for yaml_quilt declarations in YAML files that start with a '# yaml_quilt' header.
