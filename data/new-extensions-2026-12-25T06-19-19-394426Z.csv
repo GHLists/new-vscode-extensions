@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T05:18:53.62Z,Trafiio.erdy,Trafiio,Erdy,0.3.1,Draw the database diagram of a YAML file next to the editor
+2026-12-25T05:19:49.25Z,kinsliy.kinsliy-devtools,kinsliy,"Kinsliy DevTools – JSON, Base64, UUID, JWT & More",0.1.0,"Offline developer tools inside VS Code: format/minify JSON, Base64 & URL encode, UUID & password generator, Unix timestamp, JWT decoder, case converter, slug generator, color converter. No network, no telemetry."
+2026-12-25T05:27:05.327Z,LxanderCorvus.corvus-db,LxanderCorvus,Corvus DB: SQL and NoSQL Database Client,1.0.0,"MySQL, PostgreSQL, SQL Server, Oracle, SQLite, MongoDB, Redis, Elasticsearch, Snowflake and many more databases, with queues, files and servers in the same list, and still growing. Results open in the bottom panel."
+2026-12-25T06:11:32.597Z,yash-sharmaji.owis,yash-sharmaji,Owis — Open Source Radar,0.1.0,"Track public GitHub issues and PRs, detect opportunity signals, and find up to three evidence-based contribution recommendations."

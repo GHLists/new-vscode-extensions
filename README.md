@@ -12,22 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 05:21 UTC
+## Latest list — 2026-12-25 06:19 UTC
 
-New extensions published between 2026-12-25 03:21 UTC and 2026-12-25 05:21 UTC.
+New extensions published between 2026-12-25 04:19 UTC and 2026-12-25 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T05-21-12-339015Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T06-19-19-394426Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 04:24:46 | [WingXly.vscode-cpp-autoenv2](https://marketplace.visualstudio.com/items?itemName=WingXly.vscode-cpp-autoenv2) | C/C++ AutoEnv | 2.1.1 | Linux C/C++ 工程配置、clangd 与 IntelliSense 切换、调试和软件包管理 |
-| 2026-12-25 04:28:12 | [MasterGordon.schaukasten-vscode](https://marketplace.visualstudio.com/items?itemName=MasterGordon.schaukasten-vscode) | Schaukasten | 0.1.0 | See a React component when you hover its name. |
-| 2026-12-25 04:35:28 | [Sumit-Kamble.tt-formatter](https://marketplace.visualstudio.com/items?itemName=Sumit-Kamble.tt-formatter) | TT Formatter | 0.2.4 | Format Anything. Effortlessly. A professional VS Code extension with comprehens… |
-| 2026-12-25 04:45:07 | [karos-ros2.karos-ros2](https://marketplace.visualstudio.com/items?itemName=karos-ros2.karos-ros2) | Karos for ROS 2 | 0.1.1 | Create ROS 2 nodes, services, actions and launch files, run them with one click… |
-| 2026-12-25 04:49:18 | [hamawari.leetcode-local-debug](https://marketplace.visualstudio.com/items?itemName=hamawari.leetcode-local-debug) | leetcode刷题 | 0.7.1 | 在题单中浏览、收藏和标记 LeetCode 题目（自动隐藏会员题），在右侧测试用例栏一键运行样例，并按 F5 本地调试 Python / C++ / Java… |
-| 2026-12-25 04:59:59 | [dimanrus.android-toolbox](https://marketplace.visualstudio.com/items?itemName=dimanrus.android-toolbox) | Android Toolbox | 1.0.0 | Manage Android SDK, ADB devices, virtual devices (AVD) and stream device screen… |
-| 2026-12-25 05:02:18 | [Vishnudharan.glowup](https://marketplace.visualstudio.com/items?itemName=Vishnudharan.glowup) | Glowup: Before/After UI Shots | 1.0.1 | Capture your localhost page before and after a change, joined into one image fo… |
-| 2026-12-25 05:04:10 | [thisari-hettiarachchi.commit-roast](https://marketplace.visualstudio.com/items?itemName=thisari-hettiarachchi.commit-roast) | Commit Roast | 0.1.1 | Writes commit messages from your staged files, roasts the bad ones, warns about… |
+| 2026-12-25 05:18:53 | [Trafiio.erdy](https://marketplace.visualstudio.com/items?itemName=Trafiio.erdy) | Erdy | 0.3.1 | Draw the database diagram of a YAML file next to the editor |
+| 2026-12-25 05:19:49 | [kinsliy.kinsliy-devtools](https://marketplace.visualstudio.com/items?itemName=kinsliy.kinsliy-devtools) | Kinsliy DevTools – JSON, Base64, UUID,… | 0.1.0 | Offline developer tools inside VS Code: format/minify JSON, Base64 & URL encode… |
+| 2026-12-25 05:27:05 | [LxanderCorvus.corvus-db](https://marketplace.visualstudio.com/items?itemName=LxanderCorvus.corvus-db) | Corvus DB: SQL and NoSQL Database Client | 1.0.0 | MySQL, PostgreSQL, SQL Server, Oracle, SQLite, MongoDB, Redis, Elasticsearch, S… |
+| 2026-12-25 06:11:32 | [yash-sharmaji.owis](https://marketplace.visualstudio.com/items?itemName=yash-sharmaji.owis) | Owis — Open Source Radar | 0.1.0 | Track public GitHub issues and PRs, detect opportunity signals, and find up to… |
 
 ## Data source
 
