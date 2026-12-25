@@ -12,22 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 09:20 UTC
+## Latest list — 2026-12-25 10:19 UTC
 
-New extensions published between 2026-12-25 07:20 UTC and 2026-12-25 09:20 UTC.
+New extensions published between 2026-12-25 08:19 UTC and 2026-12-25 10:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T09-20-56-961049Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T10-19-58-614813Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 08:26:18 | [pornput-s.mddeck](https://marketplace.visualstudio.com/items?itemName=pornput-s.mddeck) | MDDeck — Rich Docs, Math & Mermaid Stud… | 0.2.0 | High-craft Markdown preview for VS Code with offline Mermaid diagrams (Lightbox… |
-| 2026-12-25 08:39:02 | [farid-mkhtri.free-llm-model-provider](https://marketplace.visualstudio.com/items?itemName=farid-mkhtri.free-llm-model-provider) | Free LLM Model Provider | 0.2.23 | Free AI models for GitHub Copilot Chat and VS Code autocomplete, with automatic… |
-| 2026-12-25 08:39:35 | [gigamori.run-sql-grid](https://marketplace.visualstudio.com/items?itemName=gigamori.run-sql-grid) | Run SQL Grid | 0.1.0 | Execute SQL from editor and display results in a sortable grid |
-| 2026-12-25 08:40:01 | [libert-liberta.open-code-on-vscode](https://marketplace.visualstudio.com/items?itemName=libert-liberta.open-code-on-vscode) | Open Code On VSCode | 0.1.0 | Open the local OpenCode V2 web app in the VS Code sidebar. Unofficial Windows i… |
-| 2026-12-25 08:59:00 | [SeanCao.clion-git](https://marketplace.visualstudio.com/items?itemName=SeanCao.clion-git) | CLion Git Manager | 0.1.0 | JetBrains CLion-style Git Commit & Management panel for VS Code: checkbox-drive… |
-| 2026-12-25 08:59:48 | [Mammut.tinyml-ide](https://marketplace.visualstudio.com/items?itemName=Mammut.tinyml-ide) | TinyML IDE for ESP32 / Arduino | 0.3.11 | Tiny Machine Learning IDE: scaffold ESP32 (Arduino, PlatformIO, ESP-IDF) and Mi… |
-| 2026-12-25 09:07:25 | [serralan.custom-workspace-manager](https://marketplace.visualstudio.com/items?itemName=serralan.custom-workspace-manager) | Custom Workspace Manager | 1.0.0 | Crea y gestiona workspaces personalizados de VS Code con directorios duplicados… |
-| 2026-12-25 09:12:31 | [agentic-console.vnc-studio](https://marketplace.visualstudio.com/items?itemName=agentic-console.vnc-studio) | VNC Studio | 1.0.0 | Remote desktops inside VS Code: one-click VNC over SSH, jump hosts, full screen… |
+| 2026-12-25 09:21:00 | [vibeeasy.vibeeasy-remote](https://marketplace.visualstudio.com/items?itemName=vibeeasy.vibeeasy-remote) | VibeEasy Remote - Vibe Code Từ Xa | 1.0.0 | Điều khiển VS Code, Claude Code, Codex, Copilot và các AI Code từ điện thoại Fl… |
+| 2026-12-25 09:23:38 | [arcticc.arcticc-language](https://marketplace.visualstudio.com/items?itemName=arcticc.arcticc-language) | ArcticC | 1.2.0 | English and Slovenian syntax highlighting, completion and diagnostics with auto… |
+| 2026-12-25 09:28:13 | [hammoudaahmedmustapha-dev.escouade](https://marketplace.visualstudio.com/items?itemName=hammoudaahmedmustapha-dev.escouade) | Escouade | 0.3.0 | A side panel for tasks (list + kanban), a chat with Claude to manage them (loca… |
+| 2026-12-25 09:33:46 | [zhengze.mathglide](https://marketplace.visualstudio.com/items?itemName=zhengze.mathglide) | MathGlide | 1.3.29 | 为 Markdown、Quarto 和 LaTeX 提供公式补全、组合上下标、嵌套跳位与自动排版。 |
+| 2026-12-25 09:36:32 | [guanhua-data.datadesk-local](https://marketplace.visualstudio.com/items?itemName=guanhua-data.datadesk-local) | DataDesk Local — Zero-Ad SQLite, Huge J… | 1.0.0 | 100% local, zero ads, zero forced login. Instantly view & edit SQLite databases… |
+| 2026-12-25 09:36:59 | [mexplorer75.freshlock](https://marketplace.visualstudio.com/items?itemName=mexplorer75.freshlock) | Freshlock – Stale Dependency Check | 0.1.0 | Know when your installed packages no longer match the lockfile, before you wast… |
+| 2026-12-25 09:39:41 | [HooshinuCode.hooshinu-code](https://marketplace.visualstudio.com/items?itemName=HooshinuCode.hooshinu-code) | Hooshinu Code | 0.4.2 | A coding agent for VS Code with your Hooshinu account: Claude, GPT, Gemini, Dee… |
+| 2026-12-25 09:53:08 | [NoahPhan.code-monitoring](https://marketplace.visualstudio.com/items?itemName=NoahPhan.code-monitoring) | Code Monitoring | 0.1.0 | Thống kê số dòng và tốc độ phát triển của từng file từ git history |
+| 2026-12-25 10:01:47 | [itsdapi.opencode-go-bridge](https://marketplace.visualstudio.com/items?itemName=itsdapi.opencode-go-bridge) | Go Bridge for OpenCode | 0.1.0 | Connect remote Copilot Custom Endpoint models to OpenCode Go from one VS Code e… |
+| 2026-12-25 10:07:19 | [AlexKeil777.doldoc](https://marketplace.visualstudio.com/items?itemName=AlexKeil777.doldoc) | DolDoc for TempleOS | 1.0.0 | Write TempleOS documents and see them exactly as TempleOS shows them, with spri… |
 
 ## Data source
 

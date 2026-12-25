@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T09:21:00.1Z,vibeeasy.vibeeasy-remote,vibeeasy,VibeEasy Remote - Vibe Code Từ Xa,1.0.0,"Điều khiển VS Code, Claude Code, Codex, Copilot và các AI Code từ điện thoại Flutter qua Wi-Fi LAN hoặc 4G Relay realtime"
+2026-12-25T09:23:38.063Z,arcticc.arcticc-language,arcticc,ArcticC,1.2.0,"English and Slovenian syntax highlighting, completion and diagnostics with automatic installation of the latest stable ArcticC CLI."
+2026-12-25T09:28:13.677Z,hammoudaahmedmustapha-dev.escouade,hammoudaahmedmustapha-dev,Escouade,0.3.0,"A side panel for tasks (list + kanban), a chat with Claude to manage them (local Claude CLI or API key), Claude Code conversations, agents in git worktrees, and a change history — backed by plain .md files."
+2026-12-25T09:33:46.517Z,zhengze.mathglide,zhengze,MathGlide,1.3.29,为 Markdown、Quarto 和 LaTeX 提供公式补全、组合上下标、嵌套跳位与自动排版。
+2026-12-25T09:36:32.277Z,guanhua-data.datadesk-local,guanhua-data,"DataDesk Local — Zero-Ad SQLite, Huge JSON & CSV Studio",1.0.0,"100% local, zero ads, zero forced login. Instantly view & edit SQLite databases with safe auto-backup transactions, stream 100MB+ JSON/JSONL/CSV files without freezing VS Code, query files with SQL, run structured Diffs, and export native Excel (.xlsx)."
+2026-12-25T09:36:59.303Z,mexplorer75.freshlock,mexplorer75,Freshlock – Stale Dependency Check,0.1.0,"Know when your installed packages no longer match the lockfile, before you waste time debugging it. npm, pnpm, Yarn, Bun, uv, Poetry and pip."
+2026-12-25T09:39:41.51Z,HooshinuCode.hooshinu-code,HooshinuCode,Hooshinu Code,0.4.2,"A coding agent for VS Code with your Hooshinu account: Claude, GPT, Gemini, DeepSeek and Grok models that read, edit and run code in your workspace with your approval."
+2026-12-25T09:53:08.977Z,NoahPhan.code-monitoring,NoahPhan,Code Monitoring,0.1.0,Thống kê số dòng và tốc độ phát triển của từng file từ git history
+2026-12-25T10:01:47.79Z,itsdapi.opencode-go-bridge,itsdapi,Go Bridge for OpenCode,0.1.0,Connect remote Copilot Custom Endpoint models to OpenCode Go from one VS Code extension.
+2026-12-25T10:07:19.62Z,AlexKeil777.doldoc,AlexKeil777,DolDoc for TempleOS,1.0.0,"Write TempleOS documents and see them exactly as TempleOS shows them, with sprites, 3D models and songs."
