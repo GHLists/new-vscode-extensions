@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T18:18:47.323Z,bencoden.code-tasks,bencoden,Code Tasks,0.1.1,"Find TODO, FIXME, and BUG comments across your workspace, browse them in a tree, and highlight them in the editor."
+2026-12-25T18:19:29.29Z,dvsmir.session-files,dvsmir,Session Files,0.5.2,Sessions as files for Claude Code — a .session file is a durable handle to a background session. Not affiliated with Anthropic.
+2026-12-25T18:22:49.603Z,Dhamo.codebuddy-public-library-dhamo,Dhamo,CodeBuddy Public Code Library by Dhamo,1.0.0,A public community code library inside Visual Studio Code.
+2026-12-25T18:24:58.573Z,GaddiparthiMadanBabu.openworkspace-tunnel,GaddiparthiMadanBabu,OpenWorkspace,0.1.0,"Start and stop the OpenWorkspace MCP server with a Cloudflare custom domain or a Quick Tunnel, and open the tool-call dashboard."
+2026-12-25T18:27:36.47Z,saadz.harness-keeper,saadz,Harness Keeper,0.4.0,"Runs your project's own checks on what Claude Code changed, and shows what broke, which agent did it, and what nothing checked. Reports only, never blocks."
+2026-12-25T18:36:40.97Z,v-kwadraat.brikstep,v-kwadraat,Brikstep,0.1.1,Game design document editor and AI asset pipelines for game development.
+2026-12-25T18:38:25.317Z,BINGWU2003.kettu-vscode,BINGWU2003,Kettu for VS Code,0.1.0,Chat with your local Kettu Desktop agents in the VS Code sidebar or editor. Pair once across both views. Independent community extension.
+2026-12-25T18:54:25.23Z,testora.testora-ide,testora,TESTORA,0.1.0,TESTORA - Agent IA d'assurance qualité logicielle (VS Code / VSCodium)
+2026-12-25T19:04:18.123Z,dudumiranda.blood-lang-vscode,dudumiranda,Blood Lang (LSP & Tools),0.3.1,"Community VS Code support for Blood: syntax highlighting, blood lsp client, CodeLens test runner, tasks, snippets, and official drop icons."
