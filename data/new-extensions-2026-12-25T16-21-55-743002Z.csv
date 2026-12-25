@@ -1,0 +1,3 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T15:27:42.303Z,Omogiscript.omogiscript-langserver,Omogiscript,OmogiScript Language Server,0.0.1,"OmogiScript language support: highlighting, diagnostics, completion, hover, signature help, references, rename, workspace symbols, semantic tokens, run lenses, outline and path links"
+2026-12-25T15:49:22.5Z,INF04Przybornik.inf04-przybornik,INF04Przybornik,INF.04 Przybornik,0.1.0,"Polish-language Python, SQL, and React templates for practicing INF.04 exam tasks."
