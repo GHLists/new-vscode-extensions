@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T21:52:05.877Z,AristiunBV.aribot-by-aristiun,AristiunBV,Aribot by Aristiun: Threat Modeling,3.0.0,"Build threat models from code, scan code and cloud accounts, trace threats to code, find AI in use, preview security gates and open fixes. Requires an Aribot account."
+2026-12-25T21:58:13.033Z,digita1web.colmena,digita1web,Colmena,0.9.1,"Agente de programación con IA para DeepSeek, en tu editor"
+2026-12-25T22:09:15.857Z,tensorlang.tensorlang-support,tensorlang,TensorLang & TCSS Language Support,0.1.0,"Language support for TensorLang (.tns) and TensorCSS (.tcss): symbol indexing, @mem.struct byte-offset hover, Outline view, Go-to-Definition, F2 Rename, IntelliSense, match/case, enum, and embedded <tnsx> markup."
+2026-12-25T22:11:18.6Z,relatch.relatch,relatch,Relatch — test every endpoint from your API docs,0.1.0,Give Relatch your OpenAPI docs and a sign-in. It tests every endpoint and stays signed in. A REST and WebSocket client for VS Code.
+2026-12-25T22:11:23.777Z,mkloubert.vscode-aitoolbelt,mkloubert,AI ToolBelt,1.0.0,"AI ToolBelt for Visual Studio Code: create safe Docker coding environments for AI agents like Claude Code, opencode and pi."
