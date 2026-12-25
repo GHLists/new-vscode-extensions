@@ -12,22 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 12:20 UTC
+## Latest list — 2026-12-25 13:19 UTC
 
-New extensions published between 2026-12-25 10:20 UTC and 2026-12-25 12:20 UTC.
+New extensions published between 2026-12-25 11:19 UTC and 2026-12-25 13:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T12-20-34-943681Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T13-19-24-565702Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 11:10:46 | [reactivemd.reactive-md-vscode](https://marketplace.visualstudio.com/items?itemName=reactivemd.reactive-md-vscode) | ReactiveMD | 0.1.0 | Edit, preview, diagnose, and export interactive ReactiveMD (.reactive.md) docum… |
-| 2026-12-25 11:23:45 | [yash-sharmaji.owis-radar](https://marketplace.visualstudio.com/items?itemName=yash-sharmaji.owis-radar) | Owis — Open Source Contribution Radar | 0.4.1 | An editor-native contribution dashboard for public GitHub projects, issue disco… |
-| 2026-12-25 11:33:15 | [SoheilFouladvandi.gafelson-theme](https://marketplace.visualstudio.com/items?itemName=SoheilFouladvandi.gafelson-theme) | Gafelson Theme | 1.0.0 | An evolving theme pack for VS Code: dark roots, vivid variants — ported from Ga… |
-| 2026-12-25 11:34:03 | [gzx-miller.gitease](https://marketplace.visualstudio.com/items?itemName=gzx-miller.gitease) | GitEase | 0.51.4 | An easy-to-learn Git panel in the sidebar: branches, commits, changes, stashes,… |
-| 2026-12-25 11:36:51 | [f0reth.shfex-vscode](https://marketplace.visualstudio.com/items?itemName=f0reth.shfex-vscode) | shfex | 0.1.0 | Linter and formatter for shell scripts |
-| 2026-12-25 11:52:28 | [xmikedigital.cron-expression-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.cron-expression-tools) | Cron Expression Builder — Explain & Nex… | 1.0.0 | Explain cron expressions in plain English, show the next run times and insert p… |
-| 2026-12-25 12:02:31 | [memento13.local-markdown-studio-vscode](https://marketplace.visualstudio.com/items?itemName=memento13.local-markdown-studio-vscode) | Local Markdown Studio | 1.0.0 | 100% offline GFM, Mermaid v12 & PlantUML Markdown viewer for VS Code with colla… |
-| 2026-12-25 12:12:33 | [thetubelight.darrow](https://marketplace.visualstudio.com/items?itemName=thetubelight.darrow) | Darrow | 0.1.0 | Record a Node.js run and investigate what happened: calls, branches, async work… |
+| 2026-12-25 12:23:20 | [khiemnguyen812.al-add-usings](https://marketplace.visualstudio.com/items?itemName=khiemnguyen812.al-add-usings) | AL Add Usings | 0.2.0 | Add every missing 'using' to your AL files in one go: active file, folder, proj… |
+| 2026-12-25 12:32:05 | [SalavatR.visual-editor-for-defold](https://marketplace.visualstudio.com/items?itemName=SalavatR.visual-editor-for-defold) | Visual Editor for Defold | 0.30.0 | Visual scene, GUI and resource editors for the Defold game engine, inside VS Co… |
+| 2026-12-25 12:37:40 | [imario.imario-mcp](https://marketplace.visualstudio.com/items?itemName=imario.imario-mcp) | iMario — Synthetic Audiences MCP | 1.2.0 | Human-simulation infrastructure for every decision. Connect VS Code Copilot & A… |
+| 2026-12-25 12:54:00 | [efv-infodata.sbdict](https://marketplace.visualstudio.com/items?itemName=efv-infodata.sbdict) | SB Dictionnaires | 0.4.0 | Infodata : consulter et modifier les dictionnaires UniVerse / SB+ d'un compte m… |
+| 2026-12-25 13:08:04 | [abdullah-ahmed.codeshot-studio-abdullah](https://marketplace.visualstudio.com/items?itemName=abdullah-ahmed.codeshot-studio-abdullah) | CodeShot Studio | 1.3.0 | Turn selected code and its terminal output into a polished PNG, with private pa… |
+| 2026-12-25 13:15:11 | [airngin.airngin-studio](https://marketplace.visualstudio.com/items?itemName=airngin.airngin-studio) | AirNgin Studio | 0.28.1 | Simulate IoT projects, generate firmware, flash boards and monitor MQTT with Ai… |
 
 ## Data source
 

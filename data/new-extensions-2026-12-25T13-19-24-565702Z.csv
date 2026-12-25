@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T12:23:20.82Z,khiemnguyen812.al-add-usings,khiemnguyen812,AL Add Usings,0.2.0,"Add every missing 'using' to your AL files in one go: active file, folder, project or workspace."
+2026-12-25T12:32:05.473Z,SalavatR.visual-editor-for-defold,SalavatR,Visual Editor for Defold,0.30.0,"Visual scene, GUI and resource editors for the Defold game engine, inside VS Code."
+2026-12-25T12:37:40.557Z,imario.imario-mcp,imario,iMario — Synthetic Audiences MCP,1.2.0,"Human-simulation infrastructure for every decision. Connect VS Code Copilot & AI agents to iMario calibrated synthetic audiences (5.5B people in 61 markets, 94-96% human parity) via MCP."
+2026-12-25T12:54:00.463Z,efv-infodata.sbdict,efv-infodata,SB Dictionnaires,0.4.0,Infodata : consulter et modifier les dictionnaires UniVerse / SB+ d'un compte masterdev
+2026-12-25T13:08:04.75Z,abdullah-ahmed.codeshot-studio-abdullah,abdullah-ahmed,CodeShot Studio,1.3.0,"Turn selected code and its terminal output into a polished PNG, with private paths hidden."
+2026-12-25T13:15:11.807Z,airngin.airngin-studio,airngin,AirNgin Studio,0.28.1,"Simulate IoT projects, generate firmware, flash boards and monitor MQTT with AirNgin Studio for ESP32, ESP8266 and STM32."
