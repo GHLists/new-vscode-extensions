@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T10:13:14.09Z,reasonr.reasonr,reasonr,ReasonR,0.1.8,"The ReasonR business logic language: highlighting (the Markdown preview too), diagnostics, formatting, hover, completion, symbol search, the test explorer and the debugger"
+2026-12-25T10:39:47.7Z,GitKite.gitkite,GitKite,GitKite · Git Workbench,0.6.1,"Organize changes into changelists, commit or roll back individual lines, undo or revert commits, switch branches with Smart Checkout, compare revisions, rebase interactively and resolve conflicts with a three-way merge."
+2026-12-25T10:55:53.617Z,qtrader.reverse-log-viewer,qtrader,Reverse Log Viewer,1.0.0,"Read logs newest first in VS Code with live updates, ANSI terminal colors, and pretty printing for JSON and JSON Lines."
+2026-12-25T11:01:36.807Z,pookietech.base-pookietech,pookietech,Base by PookieTech,1.0.0,"Browse isolated PostgreSQL tables, run quick queries, and insert base-pookietech SDK snippets right inside VS Code."
