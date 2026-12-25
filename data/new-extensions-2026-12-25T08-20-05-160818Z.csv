@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T07:23:02.063Z,songxiao.minimax-tokenplan-usage,songxiao,MiniMax Usage Monitor (5h / Weekly),0.1.4,"Monitor MiniMax 5h / weekly usage percentages (with countdown) in the status bar, with configurable refresh interval (minutes)."
+2026-12-25T07:58:44.52Z,whentojump.covmap-tools,whentojump,Covmap Tools,0.0.31,Inspect Clang coverage mappings for C files.
+2026-12-25T07:59:43.537Z,MLMonitor.mlmonitor,MLMonitor,MLMonitor — Model & Compute Inspector,0.3.0,"Inspect Hugging Face, GGUF, ONNX, PyTorch, Keras, TensorFlow, TFLite and Core ML. Profile ONNX on CPU, CUDA and ROCm."
+2026-12-25T08:01:42.497Z,Vercel.vercel-for-vscode,Vercel,Vercel,0.1.0,Vercel integration for VS Code
+2026-12-25T08:03:10.293Z,LingCompute.photon-cn,LingCompute,Photon CN,0.6.2,在 VS Code 和 Cursor 中预览 Tidy3D 仿真、查看结果和报告，并为 Codex、Cursor 和 GitHub Copilot CLI 配置灵算光子助手。
+2026-12-25T08:07:31.543Z,hitenx.acis-i2cs-configurator,hitenx,HitenxACIS,0.3.12,HitenxACIS：ACIS / TX3604 电机芯片 ME 寄存器配置与下发工具（I2CS over CH341A；EEPROM 读取暂缓；支持配置 JSON、中英文注释、可选值表格和十进制/十六进制显示切换）

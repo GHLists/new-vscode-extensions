@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 07:19 UTC
+## Latest list — 2026-12-25 08:20 UTC
 
-New extensions published between 2026-12-25 05:19 UTC and 2026-12-25 07:19 UTC.
+New extensions published between 2026-12-25 06:20 UTC and 2026-12-25 08:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T07-19-53-801196Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T08-20-05-160818Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 06:22:12 | [momonaka.novel-reader-sidebar](https://marketplace.visualstudio.com/items?itemName=momonaka.novel-reader-sidebar) | Novel Reader Sidebar | 1.0.6 | 在 VS Code 侧边栏阅读本地 EPUB 小说，支持主题适配、阅读进度、书签、搜索与老板键。 |
-| 2026-12-25 06:48:20 | [rusty-office.rusty-office](https://marketplace.visualstudio.com/items?itemName=rusty-office.rusty-office) | Rusty Office | 0.1.0 | Edit Word, Excel, PowerPoint, PDF, Hangul, mind map, diagram and whiteboard fil… |
-| 2026-12-25 06:49:15 | [cole-godfrey.whatis](https://marketplace.visualstudio.com/items?itemName=cole-godfrey.whatis) | whatis: magic numbers, cron and error c… | 0.15.0 | hover over a magic number, unix time, cron schedule, error code, regex or token… |
-| 2026-12-25 06:58:21 | [zby.mixtorch-blueprint](https://marketplace.visualstudio.com/items?itemName=zby.mixtorch-blueprint) | MixTorch — PyTorch Visual Blueprint | 0.3.2 | Design, validate, train and export PyTorch models with a drag-and-drop node blu… |
-| 2026-12-25 06:59:46 | [yunkul-lee.junction-for-git](https://marketplace.visualstudio.com/items?itemName=yunkul-lee.junction-for-git) | Junction for Git | 0.4.1 | Branch sidebar for Git: browse, switch and manage branches and pull requests. |
-| 2026-12-25 07:03:38 | [MuhammedHogr.flutter-app-generator](https://marketplace.visualstudio.com/items?itemName=MuhammedHogr.flutter-app-generator) | Flutter Project Architect | 1.1.1 | Bilgisayardaki Flutter sürümüne uygun, seçilen state yönetimi, mimari, routing… |
-| 2026-12-25 07:06:12 | [datadock-labs.ai-agent-safety-rail](https://marketplace.visualstudio.com/items?itemName=datadock-labs.ai-agent-safety-rail) | AI-Agent Safety Rail & Policy Workbench | 1.0.0 | Local zero-dependency policy gate & stdio MCP server for VS Code, Cursor, Winds… |
-| 2026-12-25 07:07:39 | [imqi1.ui-style-preset](https://marketplace.visualstudio.com/items?itemName=imqi1.ui-style-preset) | UI Style Preset（侧边栏风格预设） | 0.1.0 | 仿 Custom UI Style 的本地 UI 风格预设扩展：用一条设置项切换侧边栏风格（VSCode 原生 / 仿 JetBrains IDE 竖向风格）… |
-| 2026-12-25 07:15:08 | [shawn-tools.log-tag-matcher](https://marketplace.visualstudio.com/items?itemName=shawn-tools.log-tag-matcher) | 日志 Tag 匹配工具 | 1.0.0 | 自定义日志 tag 速查：快捷键唤起规则列表，一键填充全局搜索框或执行关联命令，规则完全在设置中维护 |
+| 2026-12-25 07:23:02 | [songxiao.minimax-tokenplan-usage](https://marketplace.visualstudio.com/items?itemName=songxiao.minimax-tokenplan-usage) | MiniMax Usage Monitor (5h / Weekly) | 0.1.4 | Monitor MiniMax 5h / weekly usage percentages (with countdown) in the status ba… |
+| 2026-12-25 07:58:44 | [whentojump.covmap-tools](https://marketplace.visualstudio.com/items?itemName=whentojump.covmap-tools) | Covmap Tools | 0.0.31 | Inspect Clang coverage mappings for C files. |
+| 2026-12-25 07:59:43 | [MLMonitor.mlmonitor](https://marketplace.visualstudio.com/items?itemName=MLMonitor.mlmonitor) | MLMonitor — Model & Compute Inspector | 0.3.0 | Inspect Hugging Face, GGUF, ONNX, PyTorch, Keras, TensorFlow, TFLite and Core M… |
+| 2026-12-25 08:01:42 | [Vercel.vercel-for-vscode](https://marketplace.visualstudio.com/items?itemName=Vercel.vercel-for-vscode) | Vercel | 0.1.0 | Vercel integration for VS Code |
+| 2026-12-25 08:03:10 | [LingCompute.photon-cn](https://marketplace.visualstudio.com/items?itemName=LingCompute.photon-cn) | Photon CN | 0.6.2 | 在 VS Code 和 Cursor 中预览 Tidy3D 仿真、查看结果和报告，并为 Codex、Cursor 和 GitHub Copilot CLI 配… |
+| 2026-12-25 08:07:31 | [hitenx.acis-i2cs-configurator](https://marketplace.visualstudio.com/items?itemName=hitenx.acis-i2cs-configurator) | HitenxACIS | 0.3.12 | HitenxACIS：ACIS / TX3604 电机芯片 ME 寄存器配置与下发工具（I2CS over CH341A；EEPROM 读取暂缓；支持配置 J… |
 
 ## Data source
 
