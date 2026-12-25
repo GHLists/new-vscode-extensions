@@ -12,23 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 04:21 UTC
+## Latest list — 2026-12-25 05:21 UTC
 
-New extensions published between 2026-12-25 02:21 UTC and 2026-12-25 04:21 UTC.
+New extensions published between 2026-12-25 03:21 UTC and 2026-12-25 05:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T04-21-46-003107Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T05-21-12-339015Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 03:20:48 | [maxstudio.event-log-peek](https://marketplace.visualstudio.com/items?itemName=maxstudio.event-log-peek) | Event Log Peek: EVTX Viewer for Windows… | 0.9.0 | Open .evtx files as a table on Windows, macOS and Linux. Search, sort, count ev… |
-| 2026-12-25 03:21:01 | [maxstudio.graphwalk](https://marketplace.visualstudio.com/items?itemName=maxstudio.graphwalk) | Graphwalk: Graphviz DOT Preview for Lar… | 0.1.0 | Graphviz preview for .dot and .gv files, large graphs included. Search nodes, t… |
-| 2026-12-25 03:21:09 | [maxstudio.pickle-peek](https://marketplace.visualstudio.com/items?itemName=maxstudio.pickle-peek) | Pickle Peek: PKL, Joblib, NPY and PyTor… | 0.9.0 | Open Python pickle files as tables without Python: pandas DataFrames, NumPy arr… |
-| 2026-12-25 03:21:15 | [maxstudio.stat-peek](https://marketplace.visualstudio.com/items?itemName=maxstudio.stat-peek) | Stat Peek: SPSS, Stata, SAS, R and MATL… | 0.9.0 | Open .sav, .dta, .sas7bdat, .xpt, .rds, .RData and .mat files as tables, with v… |
-| 2026-12-25 03:26:46 | [HongKongProgrammingSociety.sharepoint-explorer](https://marketplace.visualstudio.com/items?itemName=HongKongProgrammingSociety.sharepoint-explorer) | SharePoint Explorer | 0.1.1 | Browse SharePoint Online sites, subsites, lists, document libraries, and files… |
-| 2026-12-25 03:27:35 | [orcaview.orcaview](https://marketplace.visualstudio.com/items?itemName=orcaview.orcaview) | OrcaView | 0.1.0 | ORCA input assistance and output analysis for VS Code |
-| 2026-12-25 03:45:29 | [caoxu.clion-islands-dark-theme](https://marketplace.visualstudio.com/items?itemName=caoxu.clion-islands-dark-theme) | CLion Native Themes (Islands Dark & Lig… | 1.1.0 | Faithful VS Code port of JetBrains CLion native Islands Dark, Dark, and Light t… |
-| 2026-12-25 04:09:43 | [linshirui.ed-svn-commit-message-ai](https://marketplace.visualstudio.com/items?itemName=linshirui.ed-svn-commit-message-ai) | ED SVN Commit Message AI | 0.0.8 | Generate SVN commit messages with Copilot from the SCM input box. |
-| 2026-12-25 04:11:30 | [muhammad-hashim.markdown-preview-reader](https://marketplace.visualstudio.com/items?itemName=muhammad-hashim.markdown-preview-reader) | Markdown Preview Enhanced: Reader & Hig… | 0.1.0 | Interactive VS Code Markdown Preview with cumulative list stepping, permanent y… |
+| 2026-12-25 04:24:46 | [WingXly.vscode-cpp-autoenv2](https://marketplace.visualstudio.com/items?itemName=WingXly.vscode-cpp-autoenv2) | C/C++ AutoEnv | 2.1.1 | Linux C/C++ 工程配置、clangd 与 IntelliSense 切换、调试和软件包管理 |
+| 2026-12-25 04:28:12 | [MasterGordon.schaukasten-vscode](https://marketplace.visualstudio.com/items?itemName=MasterGordon.schaukasten-vscode) | Schaukasten | 0.1.0 | See a React component when you hover its name. |
+| 2026-12-25 04:35:28 | [Sumit-Kamble.tt-formatter](https://marketplace.visualstudio.com/items?itemName=Sumit-Kamble.tt-formatter) | TT Formatter | 0.2.4 | Format Anything. Effortlessly. A professional VS Code extension with comprehens… |
+| 2026-12-25 04:45:07 | [karos-ros2.karos-ros2](https://marketplace.visualstudio.com/items?itemName=karos-ros2.karos-ros2) | Karos for ROS 2 | 0.1.1 | Create ROS 2 nodes, services, actions and launch files, run them with one click… |
+| 2026-12-25 04:49:18 | [hamawari.leetcode-local-debug](https://marketplace.visualstudio.com/items?itemName=hamawari.leetcode-local-debug) | leetcode刷题 | 0.7.1 | 在题单中浏览、收藏和标记 LeetCode 题目（自动隐藏会员题），在右侧测试用例栏一键运行样例，并按 F5 本地调试 Python / C++ / Java… |
+| 2026-12-25 04:59:59 | [dimanrus.android-toolbox](https://marketplace.visualstudio.com/items?itemName=dimanrus.android-toolbox) | Android Toolbox | 1.0.0 | Manage Android SDK, ADB devices, virtual devices (AVD) and stream device screen… |
+| 2026-12-25 05:02:18 | [Vishnudharan.glowup](https://marketplace.visualstudio.com/items?itemName=Vishnudharan.glowup) | Glowup: Before/After UI Shots | 1.0.1 | Capture your localhost page before and after a change, joined into one image fo… |
+| 2026-12-25 05:04:10 | [thisari-hettiarachchi.commit-roast](https://marketplace.visualstudio.com/items?itemName=thisari-hettiarachchi.commit-roast) | Commit Roast | 0.1.1 | Writes commit messages from your staged files, roasts the bad ones, warns about… |
 
 ## Data source
 

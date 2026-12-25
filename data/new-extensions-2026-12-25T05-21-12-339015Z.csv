@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T04:24:46.427Z,WingXly.vscode-cpp-autoenv2,WingXly,C/C++ AutoEnv,2.1.1,Linux C/C++ 工程配置、clangd 与 IntelliSense 切换、调试和软件包管理
+2026-12-25T04:28:12.613Z,MasterGordon.schaukasten-vscode,MasterGordon,Schaukasten,0.1.0,See a React component when you hover its name.
+2026-12-25T04:35:28.473Z,Sumit-Kamble.tt-formatter,Sumit-Kamble,TT Formatter,0.2.4,Format Anything. Effortlessly. A professional VS Code extension with comprehensive formatting capabilities for multiple file types.
+2026-12-25T04:45:07.697Z,karos-ros2.karos-ros2,karos-ros2,Karos for ROS 2,0.1.1,"Create ROS 2 nodes, services, actions and launch files, run them with one click, and see code coverage in green and red. Python and C++."
+2026-12-25T04:49:18.183Z,hamawari.leetcode-local-debug,hamawari,leetcode刷题,0.7.1,在题单中浏览、收藏和标记 LeetCode 题目（自动隐藏会员题），在右侧测试用例栏一键运行样例，并按 F5 本地调试 Python / C++ / Java 题解。非官方扩展。
+2026-12-25T04:59:59.153Z,dimanrus.android-toolbox,dimanrus,Android Toolbox,1.0.0,"Manage Android SDK, ADB devices, virtual devices (AVD) and stream device screens right from VS Code."
+2026-12-25T05:02:18.62Z,Vishnudharan.glowup,Vishnudharan,Glowup: Before/After UI Shots,1.0.1,"Capture your localhost page before and after a change, joined into one image for pull requests and posts."
+2026-12-25T05:04:10.753Z,thisari-hettiarachchi.commit-roast,thisari-hettiarachchi,Commit Roast,0.1.1,"Writes commit messages from your staged files, roasts the bad ones, warns about secrets and suggests how to split a commit. Offline, no API key."
