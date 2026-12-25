@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T00:32:56.41Z,furkankayam.mcp-request,furkankayam,MCP Request,0.1.0,"Connect to any MCP server, run its tools by hand and inspect every message."
+2026-12-25T00:39:09.24Z,r-spring.entomatica,r-spring,Entomatica,0.27.0,"A board for the standalone Entomatica command, in eight layouts with themes. Queue tasks and run each one where you can see it."
+2026-12-25T00:51:11Z,Antebur.tokenusage,Antebur,Project Token Usage,0.7.0,Makes token consumption visible at a glance in Visual Studio Code.
+2026-12-25T00:53:22.183Z,r-spring.gcp-account-switcher,r-spring,GCP Account Switcher,0.6.0,"Switch Google Cloud accounts, projects and application credentials (ADC) from the status bar without signing in again. Check, repair, sign out of and remove accounts in one place."
+2026-12-25T00:59:45.707Z,hasircioglu.xl-vscode,hasircioglu,Xlang (xlc + xl-lsp),2.0.4,"Syntax highlighting, IntelliSense with package-aware module resolution, snippets, xlc diagnostics, formatting and run/build/test/package commands for the xlang programming language"
+2026-12-25T01:13:27.327Z,cyberstudio.voltline-cyberpunk-themes,cyberstudio,Voltline — Cyberpunk Theme,1.0.0,"A dark cyberpunk theme with electric cyan keywords, acid yellow function calls and HUD red accents that follow your cursor."
