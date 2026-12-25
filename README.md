@@ -12,18 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 11:21 UTC
+## Latest list — 2026-12-25 12:20 UTC
 
-New extensions published between 2026-12-25 09:21 UTC and 2026-12-25 11:21 UTC.
+New extensions published between 2026-12-25 10:20 UTC and 2026-12-25 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T11-21-41-030423Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T12-20-34-943681Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 10:13:14 | [reasonr.reasonr](https://marketplace.visualstudio.com/items?itemName=reasonr.reasonr) | ReasonR | 0.1.8 | The ReasonR business logic language: highlighting (the Markdown preview too), d… |
-| 2026-12-25 10:39:47 | [GitKite.gitkite](https://marketplace.visualstudio.com/items?itemName=GitKite.gitkite) | GitKite · Git Workbench | 0.6.1 | Organize changes into changelists, commit or roll back individual lines, undo o… |
-| 2026-12-25 10:55:53 | [qtrader.reverse-log-viewer](https://marketplace.visualstudio.com/items?itemName=qtrader.reverse-log-viewer) | Reverse Log Viewer | 1.0.0 | Read logs newest first in VS Code with live updates, ANSI terminal colors, and… |
-| 2026-12-25 11:01:36 | [pookietech.base-pookietech](https://marketplace.visualstudio.com/items?itemName=pookietech.base-pookietech) | Base by PookieTech | 1.0.0 | Browse isolated PostgreSQL tables, run quick queries, and insert base-pookietec… |
+| 2026-12-25 11:10:46 | [reactivemd.reactive-md-vscode](https://marketplace.visualstudio.com/items?itemName=reactivemd.reactive-md-vscode) | ReactiveMD | 0.1.0 | Edit, preview, diagnose, and export interactive ReactiveMD (.reactive.md) docum… |
+| 2026-12-25 11:23:45 | [yash-sharmaji.owis-radar](https://marketplace.visualstudio.com/items?itemName=yash-sharmaji.owis-radar) | Owis — Open Source Contribution Radar | 0.4.1 | An editor-native contribution dashboard for public GitHub projects, issue disco… |
+| 2026-12-25 11:33:15 | [SoheilFouladvandi.gafelson-theme](https://marketplace.visualstudio.com/items?itemName=SoheilFouladvandi.gafelson-theme) | Gafelson Theme | 1.0.0 | An evolving theme pack for VS Code: dark roots, vivid variants — ported from Ga… |
+| 2026-12-25 11:34:03 | [gzx-miller.gitease](https://marketplace.visualstudio.com/items?itemName=gzx-miller.gitease) | GitEase | 0.51.4 | An easy-to-learn Git panel in the sidebar: branches, commits, changes, stashes,… |
+| 2026-12-25 11:36:51 | [f0reth.shfex-vscode](https://marketplace.visualstudio.com/items?itemName=f0reth.shfex-vscode) | shfex | 0.1.0 | Linter and formatter for shell scripts |
+| 2026-12-25 11:52:28 | [xmikedigital.cron-expression-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.cron-expression-tools) | Cron Expression Builder — Explain & Nex… | 1.0.0 | Explain cron expressions in plain English, show the next run times and insert p… |
+| 2026-12-25 12:02:31 | [memento13.local-markdown-studio-vscode](https://marketplace.visualstudio.com/items?itemName=memento13.local-markdown-studio-vscode) | Local Markdown Studio | 1.0.0 | 100% offline GFM, Mermaid v12 & PlantUML Markdown viewer for VS Code with colla… |
+| 2026-12-25 12:12:33 | [thetubelight.darrow](https://marketplace.visualstudio.com/items?itemName=thetubelight.darrow) | Darrow | 0.1.0 | Record a Node.js run and investigate what happened: calls, branches, async work… |
 
 ## Data source
 

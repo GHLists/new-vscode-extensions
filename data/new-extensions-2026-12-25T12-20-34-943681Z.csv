@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T11:10:46.373Z,reactivemd.reactive-md-vscode,reactivemd,ReactiveMD,0.1.0,"Edit, preview, diagnose, and export interactive ReactiveMD (.reactive.md) documents offline in VS Code."
+2026-12-25T11:23:45.383Z,yash-sharmaji.owis-radar,yash-sharmaji,Owis — Open Source Contribution Radar,0.4.1,"An editor-native contribution dashboard for public GitHub projects, issue discovery, PR signals and personalized recommendations."
+2026-12-25T11:33:15.357Z,SoheilFouladvandi.gafelson-theme,SoheilFouladvandi,Gafelson Theme,1.0.0,"An evolving theme pack for VS Code: dark roots, vivid variants — ported from Gafelson Zed Theme."
+2026-12-25T11:34:03.45Z,gzx-miller.gitease,gzx-miller,GitEase,0.51.4,"An easy-to-learn Git panel in the sidebar: branches, commits, changes, stashes, merge requests and a transparent command log."
+2026-12-25T11:36:51.963Z,f0reth.shfex-vscode,f0reth,shfex,0.1.0,Linter and formatter for shell scripts
+2026-12-25T11:52:28.41Z,xmikedigital.cron-expression-tools,xmikedigital,Cron Expression Builder — Explain & Next Runs,1.0.0,"Explain cron expressions in plain English, show the next run times and insert presets, fully offline. No tracking."
+2026-12-25T12:02:31.88Z,memento13.local-markdown-studio-vscode,memento13,Local Markdown Studio,1.0.0,"100% offline GFM, Mermaid v12 & PlantUML Markdown viewer for VS Code with collapsible sections, TOC sidebar, CLI/AI CLI heading drag, zoom/pan lightboxes, and fullscreen presentation mode."
+2026-12-25T12:12:33.873Z,thetubelight.darrow,thetubelight,Darrow,0.1.0,"Record a Node.js run and investigate what happened: calls, branches, async work, database and HTTP operations, and where errors started. Local-first."
