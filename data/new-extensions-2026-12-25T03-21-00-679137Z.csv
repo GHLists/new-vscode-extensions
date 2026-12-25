@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T02:20:35.167Z,MahyarTaherpour.session-widget-for-claude-code,MahyarTaherpour,Session Widget for Claude Code,0.2.1,"Side bar panel with all your Claude Code sessions and the calculations they run, including detached ones. Unofficial."
+2026-12-25T02:23:10.76Z,JEANSZJEANSZ.claude-reviewer,JEANSZJEANSZ,Claude Reviewer,1.0.1,"Review, keep or undo every change that Claude Code makes: one change, one file or everything at once. With History to go back to before any recent prompt. Independent project, not made by Anthropic."
+2026-12-25T02:31:25.407Z,fontpairhub.fontpairhub-font-dropins,fontpairhub,FontPairHub — Free Font Alternatives & Zero-CLS Snippets,1.0.0,"Find 100% free open-source alternatives to paid fonts (Tiempos, Helvetica, Proxima Nova, Gotham) and insert Next.js, Tailwind & Zero-CLS CSS font snippets."
+2026-12-25T02:38:05.607Z,trmizy.codemap-ai-context,trmizy,CodeMap: Code Graph & AI Context,0.1.3,"A map of your codebase: functions, API routes and DB tables in one graph. Search in English or Vietnamese, see the blast radius of a change, extract exact context for AI, and review what an AI agent just changed. Runs fully offline."
+2026-12-25T02:43:55.987Z,aigeeklaogao.inkflow-pdf,aigeeklaogao,墨流 · Markdown Mermaid PDF,1.0.0,一键将 Markdown 和 Mermaid 图表导出为 PDF。离线绘图，支持中文、矢量流程图、表格分页与页码。
+2026-12-25T02:45:45.973Z,PiteLink.aichat,PiteLink,AI Chat Studio,0.1.2,在 VS Code 里与 Anthropic Messages / OpenAI 兼容接口对话：侧边栏管理会话，编辑器大面板聊天，流式输出与 Markdown 渲染。
+2026-12-25T02:46:49.463Z,SharifulIslam.safepatch,SharifulIslam,SafePatch,1.2.0,"Catch leaked secrets, weakened tests, risky code and bad dependencies in any project, whether you or an AI agent wrote the code. No Git needed. Runs on your computer."
+2026-12-25T03:10:01.953Z,vkuyxu.logpill,vkuyxu,Log Pill,1.0.0,一键插入console.log，并支持批量注释/删除/恢复
