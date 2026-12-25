@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T14:28:33.763Z,HongKongProgrammingSociety.vscode-vcd,HongKongProgrammingSociety,Quantr VCD Table Viewer,1.0.0,"Fast tabular VCD (Value Change Dump) viewer for VS Code — one row per tick, grouped signal headers, radix formatting, rising-edge filtering, and full-file search."
+2026-12-25T14:35:27.097Z,arkestra.arkestra,arkestra,"Arkestra: rooms for Claude, Codex and other agents",0.10.0,"Let Claude Code, Codex and other AI agents work together in one thread: parallel coding rooms, code audits, brief checks, SSH machines with uploads, GitHub boards."
+2026-12-25T14:40:28.237Z,ayurak.aribot-security,ayurak,Aribot Security: Threat Modeling,3.0.0,"Build threat models from code, scan code and cloud accounts, trace threats to code, find AI in use, preview security gates and open fixes. Requires an Aribot account."
+2026-12-25T14:50:10.167Z,crismonstudio.promptpack-ai-context,crismonstudio,PromptPack — Copy Code & Folders as Clean AI Prompts,1.0.0,"1-click bundle selected files or folders into a clean ASCII tree + Markdown prompt with token count for ChatGPT, Claude & Gemini. 100% local."
+2026-12-25T15:11:41.74Z,IbrahimJarallah.column-flow,IbrahimJarallah,Column Flow,0.1.0,Read one file as continuous columns across split editors.
+2026-12-25T15:11:51.067Z,hirakawa-lab.tc-wnfd,hirakawa-lab,TC_WNFD: Floating Wind & Mooring Analysis,0.29.0,浮体式洋上風車と係留索の周波数領域連成解析を，構成図・3D・結果グラフで操作する / Frequency-domain coupled analysis of floating wind turbines and mooring lines
