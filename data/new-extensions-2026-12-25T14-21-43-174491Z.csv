@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T13:18:49.877Z,meetadmiral.admiral-ads,meetadmiral,Admiral: ask about your Google Ads and Meta ads,0.1.0,"Connects your assistant to Admiral, so it can read one ad account and answer what it cost and what was wasted."
+2026-12-25T13:23:38.06Z,KOFK.homelab-dashboard,KOFK,Homelab Dashboard,0.1.6,Extension to better monitor and manage your home server setup.
+2026-12-25T13:26:30.293Z,trustbolt.trustbolt,trustbolt,TrustBolt for VS Code,0.0.1,TrustBolt is an agentic coding connector for VS Code (Early Access). Configure your workspace endpoint and connect to TrustBolt cloud services.
+2026-12-25T13:30:30.367Z,yiwenshi.war3-helper,yiwenshi,War3 KKWE Helper,0.1.0,"KKWE 地图解包/打包/启动测试, 内置中文 JASS Lua 提示库"
+2026-12-25T13:40:31.747Z,JonaMohar.skok,JonaMohar,Skok,0.0.3,Bližnjice za oklepaje in hitro premikanje kazalca
+2026-12-25T13:47:04.02Z,pawaretdev.tintlog,pawaretdev,TintLog,0.3.0,Make raw terminal output readable. A read-only preview that renders ANSI colors and text styles in log files.
+2026-12-25T13:47:13.34Z,EmrahOkic.config-swap,EmrahOkic,Config Swap,1.0.0,"Swap config files without leaving VS Code. Keep your dev, test and production configs in one folder, switch from the status bar, and edit or create JSON, XML and INI configs in a simple form."
+2026-12-25T13:50:59.017Z,gerdoo.gerdoo,gerdoo,Gerdoo Cloud,0.1.1,"Deploy, monitor, diagnose, and manage Gerdoo PaaS apps and services directly from VS Code."
+2026-12-25T13:54:34.937Z,GangaS05.ganga-zoho-ai-coding-assistant,GangaS05,My Chatbot,0.0.1,AI chatbot with LanceDB RAG memory and recent chats
+2026-12-25T13:59:44.543Z,haouore.pm04-autoservice,haouore,ПМ.04 • Автосервис,1.0.1,"MySQL, Docker, ASP.NET Core 9 и Avalonia. Шпаргалка и вставка примеров."
+2026-12-25T14:00:13.14Z,adam-bouafia.azure-explorer,adam-bouafia,Azure Explorer: Map and Cost,0.2.0,"See your Terraform, Bicep or ARM code for Azure as a map, with what it costs per month at Microsoft's own prices."
+2026-12-25T14:04:47.437Z,AlgoshredTechnologies.intelwatchtower-code-extension,AlgoshredTechnologies,IntelWatchtower,0.2.1,"IntelWatchtower security and intelligence in your editor: collection sources, tracked entities, missions, alerts, cases and reports from your workspace."
+2026-12-25T14:07:05.827Z,nexus-technologiescorp.feron,nexus-technologiescorp,Feron,0.4.0,"Le langage Feron : couleurs, erreurs, complétion, navigation, renommage, mise en page et débogueur."
+2026-12-25T14:13:25.753Z,spark-language.spark-language-support,spark-language,SPARK Language Support,0.2.0,Language support for the SPARK programming language.
+2026-12-25T14:13:38.2Z,Gineticus.gineticus-graphite-theme,Gineticus,Gineticus Graphite Theme,0.0.9,"A graphite theme for VS Code with the ice-blue accents, gold highlights and dark panels of PoeCrafter and PoeRedux."
+2026-12-25T14:14:53.837Z,tintcode.tintcode,tintcode,TintCode Theme Studio,0.8.4,"Design a color theme inside VS Code: color real code, apply it to the whole window with one click, and undo it just as easily."
