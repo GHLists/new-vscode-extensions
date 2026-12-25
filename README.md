@@ -12,20 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 01:20 UTC
+## Latest list — 2026-12-25 02:22 UTC
 
-New extensions published between 2026-12-24 23:20 UTC and 2026-12-25 01:20 UTC.
+New extensions published between 2026-12-25 00:22 UTC and 2026-12-25 02:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T01-20-03-582742Z.csv)
+[Full CSV](data/new-extensions-2026-12-25T02-22-10-907764Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 00:32:56 | [furkankayam.mcp-request](https://marketplace.visualstudio.com/items?itemName=furkankayam.mcp-request) | MCP Request | 0.1.0 | Connect to any MCP server, run its tools by hand and inspect every message. |
-| 2026-12-25 00:39:09 | [r-spring.entomatica](https://marketplace.visualstudio.com/items?itemName=r-spring.entomatica) | Entomatica | 0.27.0 | A board for the standalone Entomatica command, in eight layouts with themes. Qu… |
-| 2026-12-25 00:51:11 | [Antebur.tokenusage](https://marketplace.visualstudio.com/items?itemName=Antebur.tokenusage) | Project Token Usage | 0.7.0 | Makes token consumption visible at a glance in Visual Studio Code. |
-| 2026-12-25 00:53:22 | [r-spring.gcp-account-switcher](https://marketplace.visualstudio.com/items?itemName=r-spring.gcp-account-switcher) | GCP Account Switcher | 0.6.0 | Switch Google Cloud accounts, projects and application credentials (ADC) from t… |
-| 2026-12-25 00:59:45 | [hasircioglu.xl-vscode](https://marketplace.visualstudio.com/items?itemName=hasircioglu.xl-vscode) | Xlang (xlc + xl-lsp) | 2.0.4 | Syntax highlighting, IntelliSense with package-aware module resolution, snippet… |
-| 2026-12-25 01:13:27 | [cyberstudio.voltline-cyberpunk-themes](https://marketplace.visualstudio.com/items?itemName=cyberstudio.voltline-cyberpunk-themes) | Voltline — Cyberpunk Theme | 1.0.0 | A dark cyberpunk theme with electric cyan keywords, acid yellow function calls… |
+| 2026-12-25 01:27:30 | [deuklab.deukoffice-offline](https://marketplace.visualstudio.com/items?itemName=deuklab.deukoffice-offline) | DeukOffice \| 득오피스 | 0.4.21 | VS Code에서 아래아한글(HWP·HWPX) 본문과 표까지 직접 편집하세요. 득오피스 하나로 워드(DOCX), 엑셀(XLSX·CSV·TSV)… |
+| 2026-12-25 01:49:42 | [inkmap.lecturetrace-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.lecturetrace-vscode) | Video to Notes & Lecture Notes · Lectur… | 0.1.1 | Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bil… |
 
 ## Data source
 
