@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T06:22:12.627Z,momonaka.novel-reader-sidebar,momonaka,Novel Reader Sidebar,1.0.6,在 VS Code 侧边栏阅读本地 EPUB 小说，支持主题适配、阅读进度、书签、搜索与老板键。
+2026-12-25T06:48:20.667Z,rusty-office.rusty-office,rusty-office,Rusty Office,0.1.0,"Edit Word, Excel, PowerPoint, PDF, Hangul, mind map, diagram and whiteboard files."
+2026-12-25T06:49:15.723Z,cole-godfrey.whatis,cole-godfrey,"whatis: magic numbers, cron and error codes",0.15.0,"hover over a magic number, unix time, cron schedule, error code, regex or token and see what it means. warns when a comment says something else than the number next to it."
+2026-12-25T06:58:21.167Z,zby.mixtorch-blueprint,zby,MixTorch — PyTorch Visual Blueprint,0.3.2,"Design, validate, train and export PyTorch models with a drag-and-drop node blueprint inside VS Code."
+2026-12-25T06:59:46.293Z,yunkul-lee.junction-for-git,yunkul-lee,Junction for Git,0.4.1,"Branch sidebar for Git: browse, switch and manage branches and pull requests."
+2026-12-25T07:03:38.76Z,MuhammedHogr.flutter-app-generator,MuhammedHogr,Flutter Project Architect,1.1.1,"Bilgisayardaki Flutter sürümüne uygun, seçilen state yönetimi, mimari, routing ve paketlerle yeni bir Flutter uygulaması oluşturur."
+2026-12-25T07:06:12.667Z,datadock-labs.ai-agent-safety-rail,datadock-labs,AI-Agent Safety Rail & Policy Workbench,1.0.0,"Local zero-dependency policy gate & stdio MCP server for VS Code, Cursor, Windsurf, and Antigravity. Guards secrets, SQL, IaC, EU CRA/SBOM, and destructive AI-agent commands with zero egress."
+2026-12-25T07:07:39.137Z,imqi1.ui-style-preset,imqi1,UI Style Preset（侧边栏风格预设）,0.1.0,仿 Custom UI Style 的本地 UI 风格预设扩展：用一条设置项切换侧边栏风格（VSCode 原生 / 仿 JetBrains IDE 竖向风格），内置本地编写的全部自定义 CSS。
+2026-12-25T07:15:08.407Z,shawn-tools.log-tag-matcher,shawn-tools,日志 Tag 匹配工具,1.0.0,自定义日志 tag 速查：快捷键唤起规则列表，一键填充全局搜索框或执行关联命令，规则完全在设置中维护
