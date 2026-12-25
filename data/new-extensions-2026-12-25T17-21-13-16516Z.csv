@@ -1,0 +1,18 @@
+created_at,extension,publisher,title,version,description
+2026-12-25T16:15:36.757Z,markdownviewerorg.markdownviewer-reader,markdownviewerorg,Markdown Viewer — Minimal Reader,0.6.1,Read Markdown with a live preview and a distraction-free reading mode.
+2026-12-25T16:18:35.197Z,North2Tree.dataset-vision-curator,North2Tree,Dataset Vision Curator,0.1.2,"Fast Remote-SSH-friendly dataset image browser with virtualized grid, mark/copy/move workflows, paired cleanup, label translation, and real-time brightness/contrast controls."
+2026-12-25T16:18:51.577Z,weeehaoooz.zen-gardens,weeehaoooz,Zen Gardens,0.1.0,"A calm, interactive koi pond docked in your IDE panel or editor tab."
+2026-12-25T16:29:05.937Z,T4VN.vibecode-studio,T4VN,"Vibecode AI - Coding, Teach, Debug & Deploy (T4VN)",1.0.0,"Zero-Backend BYOK AI Coding, Teaching, Debugging & Cloudflare Deployments inside VS Code."
+2026-12-25T16:32:23.723Z,DASTA-GmbH.edifact-compare,DASTA-GmbH,DASTA EDIFACT Compare,0.1.1,"Compare EDIFACT ORDERS and ORDRSP locally. Spot missing lines and changes to quantities, units or delivery dates. Limited D.96A profile."
+2026-12-25T16:32:35.113Z,salfetka.salfetka-theme,salfetka,Salfetka Theme,0.1.0,Темы Salfetka Light и Salfetka Dark: розовая бумага и синяя краска.
+2026-12-25T16:38:47.733Z,iTraxAcademy.itrax,iTraxAcademy,iTrax,1.0.0,"iTrax inside your editor: your team's tasks, your 30-day plan, today's questions and the weekly mission."
+2026-12-25T16:40:17.177Z,dougabako.dougabako-inspect,dougabako,Dougabako Inspect,0.1.1,"Check SRT and WebVTT cue timing in the editor, offline."
+2026-12-25T16:40:58.927Z,compiled.tsui,compiled,TSUI,0.2.0,TypeScript with user interface elements.
+2026-12-25T16:41:17.077Z,Tersy.tersy,Tersy,Tersy,0.2.0,"Run and debug Tersy with automatic compiler setup, IntelliSense, snippets and syntax highlighting."
+2026-12-25T16:48:01.303Z,alphacodx.alpha-codx,alphacodx,ALPHA CODX,1.0.0,"Chat with ALPHA CODX about your code, edit a selection, and build or change whole projects, inside VS Code."
+2026-12-25T16:49:42.16Z,anilbdev.kurukkan-notes,anilbdev,Kurukkan Notes,0.8.0,"Notes for developers: text, markdown and Excalidraw diagrams together in one .kkn file."
+2026-12-25T16:49:43.53Z,ahmed-abdelhamed.ai-crawl-seo-linter,ahmed-abdelhamed,AI Crawl & Bilingual SEO Linter,1.0.0,"Offline linter for llms.txt, robots.txt AI crawler access, Arabic RTL and hreflang, JSON-LD and technical SEO, with quick fixes and a workspace audit."
+2026-12-25T16:50:52.797Z,aqcool.ling-vscode,aqcool,Ling for VS Code,2.11.2,Ask an agent to edit a selection or compare solutions from several models. Review changes in VS Code. Requires OpenCode.
+2026-12-25T16:52:08.677Z,lazydazy.acid-orchid,lazydazy,Acid Orchid,1.0.1,"A dark plum theme with pink syntax highlights, lavender text and lime green accents for VS Code and its integrated terminal."
+2026-12-25T16:58:04.817Z,visualcraft-lab.facial-geometry-calc,visualcraft-lab,Facial Geometry Calculator,0.1.0,"Compute 2D facial landmark geometry metrics (canthal tilt, facial thirds balance, golden ratio delta, bilateral symmetry) directly from the VS Code Command Palette."
+2026-12-25T17:09:01.203Z,suraes.suraes,suraes,suraes,0.6.7,"suraes language support: syntax highlighting, diagnostics, hover, go to definition, and formatting through the suraes language server, and a chat with a local model."
