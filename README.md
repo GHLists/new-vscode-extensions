@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 04:19 UTC
+## Latest list — 2026-12-26 05:19 UTC
 
-New extensions published between 2026-12-26 02:19 UTC and 2026-12-26 04:19 UTC.
+New extensions published between 2026-12-26 03:19 UTC and 2026-12-26 05:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T04-19-03-958435Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T05-19-44-493434Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 03:02:52 | [fredrir.shucked](https://marketplace.visualstudio.com/items?itemName=fredrir.shucked) | Shucked — Shell Linter & Formatter | 0.0.11 | Blazing-fast shell linting, formatting, context-aware completion, and navigatio… |
-| 2026-12-26 03:19:14 | [hntdat0805.periline-theme](https://marketplace.visualstudio.com/items?itemName=hntdat0805.periline-theme) | Periline Theme | 1.0.0 | Periwinkle twilight-indigo dark theme, vibrant Shades of Purple syntax palette,… |
-| 2026-12-26 03:19:52 | [alderkiln.alderkiln-ignore-vault](https://marketplace.visualstudio.com/items?itemName=alderkiln.alderkiln-ignore-vault) | AlderKiln Ignore Vault — AI Ignore & Ex… | 1.0.0 | Sync .cursorignore, .claudeignore, .aiexclude & .windsurfignore in one click, c… |
-| 2026-12-26 03:36:40 | [aurax-tools.ai-package-gate](https://marketplace.visualstudio.com/items?itemName=aurax-tools.ai-package-gate) | AI Package Gate — Hallucinated Package… | 0.1.0 | Stop AI coding agents from installing hallucinated, typosquatted, brand-new, or… |
-| 2026-12-26 03:41:59 | [alderkiln.alderkiln-scope-vault](https://marketplace.visualstudio.com/items?itemName=alderkiln.alderkiln-scope-vault) | AlderKiln Scope Vault — AI Agent Permis… | 1.0.0 | Audit and harden AI agent permission, sandbox, and auto-approve configs across… |
-| 2026-12-26 03:51:43 | [ChameeraDeSilva.ifixai-audits-community](https://marketplace.visualstudio.com/items?itemName=ChameeraDeSilva.ifixai-audits-community) | iFixAI Audits (Community) | 0.2.1 | Inspect iFixAI JSON scorecards and run a local mock audit from Explorer. |
-| 2026-12-26 03:57:40 | [euphmat.parallax-markdown](https://marketplace.visualstudio.com/items?itemName=euphmat.parallax-markdown) | Parallax Markdown | 0.1.0 | Rich Markdown right in the editor: tables that look like tables, code blocks, h… |
+| 2026-12-26 04:21:44 | [kuyh.claude-codex-usage-bar](https://marketplace.visualstudio.com/items?itemName=kuyh.claude-codex-usage-bar) | Claude + Codex Usage Bar | 0.2.1 | Shows Claude Code and Codex usage limits together in the status bar. No token a… |
+| 2026-12-26 04:37:19 | [engineer-dojo.engineer-dojo](https://marketplace.visualstudio.com/items?itemName=engineer-dojo.engineer-dojo) | エンジニア道場 — コーディング面接・LinuC 対策 | 1.0.0 | コーディング面接・コーディングテスト対策の 177 問を VS Code で解いて、その場で採点。解説と解答、LinuC レベル1 の一問一答つき。 |
+| 2026-12-26 05:01:44 | [classicmate.adaptorch-mcp](https://marketplace.visualstudio.com/items?itemName=classicmate.adaptorch-mcp) | AdaptOrch MCP | 0.1.0 | Hosted review records and run evidence for AI coding agent changes. Free MCP ac… |
+| 2026-12-26 05:05:04 | [vulkill.crawler-vulkill](https://marketplace.visualstudio.com/items?itemName=vulkill.crawler-vulkill) | Crawler VulKill – Clean Web Pages, Docu… | 1.0.0 | Read pages and documents as clean Markdown, audit your site for search and AI a… |
+| 2026-12-26 05:12:19 | [shironek0o.leetcode-shironek0o](https://marketplace.visualstudio.com/items?itemName=shironek0o.leetcode-shironek0o) | Leetcode by shironek0o | 2.4.0 | Solve LeetCode problems in VS Code with editable test cases, editorials, commun… |
+| 2026-12-26 05:15:02 | [prataykarali.timebox-status-bar](https://marketplace.visualstudio.com/items?itemName=prataykarali.timebox-status-bar) | Timebox — AI Sprint Timer & Pacing | 0.1.0 | Live status-bar countdown timer, 4-phase pacing alerts, and real-time ~/.timebo… |
+| 2026-12-26 05:15:03 | [andreas-prouza.i-debugger](https://marketplace.visualstudio.com/items?itemName=andreas-prouza.i-debugger) | i-debugger: Debugger for IBM i | 0.2.0 | Debug batch and interactive jobs on IBM i over your SSH connection, without the… |
 
 ## Data source
 

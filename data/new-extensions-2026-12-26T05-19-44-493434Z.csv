@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T04:21:44.68Z,kuyh.claude-codex-usage-bar,kuyh,Claude + Codex Usage Bar,0.2.1,"Shows Claude Code and Codex usage limits together in the status bar. No token access, no dependencies."
+2026-12-26T04:37:19.67Z,engineer-dojo.engineer-dojo,engineer-dojo,エンジニア道場 — コーディング面接・LinuC 対策,1.0.0,コーディング面接・コーディングテスト対策の 177 問を VS Code で解いて、その場で採点。解説と解答、LinuC レベル1 の一問一答つき。
+2026-12-26T05:01:44.743Z,classicmate.adaptorch-mcp,classicmate,AdaptOrch MCP,0.1.0,Hosted review records and run evidence for AI coding agent changes. Free MCP access with an AdaptOrch API key.
+2026-12-26T05:05:04.4Z,vulkill.crawler-vulkill,vulkill,"Crawler VulKill – Clean Web Pages, Documents & Site Audits for Your Editor's AI Chat (MCP)",1.0.0,"Read pages and documents as clean Markdown, audit your site for search and AI answers, and get structured data in your editor's AI chat. Crawler VulKill connects over MCP with one click. You sign in through your browser, so there is no API key to copy, and you can remove access at any time."
+2026-12-26T05:12:19.777Z,shironek0o.leetcode-shironek0o,shironek0o,Leetcode by shironek0o,2.4.0,"Solve LeetCode problems in VS Code with editable test cases, editorials, community solutions and submission history."
+2026-12-26T05:15:02.54Z,prataykarali.timebox-status-bar,prataykarali,Timebox — AI Sprint Timer & Pacing,0.1.0,"Live status-bar countdown timer, 4-phase pacing alerts, and real-time ~/.timebox/state.json sync for VS Code & Cursor."
+2026-12-26T05:15:03.27Z,andreas-prouza.i-debugger,andreas-prouza,i-debugger: Debugger for IBM i,0.2.0,"Debug batch and interactive jobs on IBM i over your SSH connection, without the IBM i Debug Service"
