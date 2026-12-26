@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T13:19:56.653Z,ChrisAV02.relevo-agentes,ChrisAV02,Relevo: varios agentes de IA en un chat,1.0.0,"Codex, Copilot, Antigravity, Claude, OpenRouter, Ollama y otros en un solo chat. Cuando uno se queda sin cuota, el siguiente continúa la tarea donde quedó."
+2026-12-26T13:27:22.82Z,ivanbbaev.copilot-meter,ivanbbaev,Copilot Meter,0.5.1,"See what GitHub Copilot CLI costs you in dollars, next to the Copilot icon, with budget alerts, opt-in hard stops and a full usage breakdown. Not affiliated with GitHub or Microsoft."
+2026-12-26T13:33:43.753Z,LyraPrime98.side-eye,LyraPrime98,Side Eye,1.0.0,Plays a sound and shows a funny message when a terminal command fails.
+2026-12-26T13:34:47.587Z,AkashdeepPatra.icm-agent-memory,AkashdeepPatra,ICM Agent Memory,0.1.0,Repo-native memory and a local code graph for every coding agent. Human-side view for the icm CLI.
+2026-12-26T13:39:24.277Z,ondrya.mdexplorer,ondrya,Repo Viewer,0.1.0,"Read-only repository viewer: rendered Markdown, working navigation, Mermaid and PlantUML diagrams in one VS Code tab."
+2026-12-26T13:51:42.427Z,devilobfuscator.devil-obfuscator-vscode,devilobfuscator,Devil Obfuscator,0.1.0,Obfuscate Lua scripts and FiveM resource folders via the Devil Obfuscator API directly from VS Code.
+2026-12-26T13:51:57.65Z,AshishSingh27.code-agent,AshishSingh27,Code-Agent,0.0.1,Code-Agent help you understand code logic with edge case scenarios.
+2026-12-26T13:55:33.427Z,Z-Top-01.bilingual-latex-studio,Z-Top-01,Bilingual LaTeX Studio 双语科研写作,0.2.1,"Editable bilingual LaTeX. Mock offline. With endpoint consent, opening/saving or manual actions send needed prose/context, glossary/style and auth key to your chosen model; prose is not anonymized. Recipient, location, retention and fees depend on provider; no publisher collection/telemetry. Local m"
+2026-12-26T14:07:43.257Z,gladcut.gladcut-director-palettes,gladcut,GladCut Film Director Color Palettes,1.0.0,"Insert 200 film director 6-color HEX, CSS custom properties, or Tailwind palettes directly into your editor — powered by GladCut's free public API."
