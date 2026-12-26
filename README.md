@@ -12,21 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 21:19 UTC
+## Latest list — 2026-12-26 22:22 UTC
 
-New extensions published between 2026-12-26 19:19 UTC and 2026-12-26 21:19 UTC.
+New extensions published between 2026-12-26 20:22 UTC and 2026-12-26 22:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T21-19-27-283483Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T22-22-59-103435Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 20:30:42 | [syntherat.tiny-foremen](https://marketplace.visualstudio.com/items?itemName=syntherat.tiny-foremen) | Tiny Foremen | 0.3.0 | Your project as a city: watch your Claude Code agents build it, beside your cod… |
-| 2026-12-26 20:36:12 | [keplertech.naja-schematic](https://marketplace.visualstudio.com/items?itemName=keplertech.naja-schematic) | Naja Schematic | 0.0.1 | Browse Verilog, SystemVerilog and VHDL designs as interactive schematics |
-| 2026-12-26 20:42:41 | [rul991.rulmarkup](https://marketplace.visualstudio.com/items?itemName=rul991.rulmarkup) | Rul MarkUp | 1.0.0 | Language support for Rul MarkUp (.rmu): syntax highlighting, snippets, formatti… |
-| 2026-12-26 21:05:46 | [flyinghippo.mcp-token-cost-schema-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.mcp-token-cost-schema-linter) | MCP Token Cost & Schema Linter | 1.0.6 | Free MCP token counter & JSON schema linter catching 5k-25k token bloat, missin… |
-| 2026-12-26 21:05:47 | [flyinghippo.pci-dss-4-script-sri-auditor](https://marketplace.visualstudio.com/items?itemName=flyinghippo.pci-dss-4-script-sri-auditor) | PCI DSS v4.0.1 Script & SRI Guard (6.4.… | 1.0.3 | Local zero-upload scanner for PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: catches missin… |
-| 2026-12-26 21:05:49 | [flyinghippo.wcag22-eaa-gpc-compliance-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.wcag22-eaa-gpc-compliance-linter) | WCAG 2.2, EAA & GPC Privacy Linter | 1.0.3 | Zero-upload linter for WCAG 2.2 AA, EU EAA overlay risks, and US Sec-GPC opt-ou… |
-| 2026-12-26 21:14:37 | [yudaikobayashi.numbered-tabs-side-bar](https://marketplace.visualstudio.com/items?itemName=yudaikobayashi.numbered-tabs-side-bar) | Numbered Tabs Side Bar | 0.1.0 | Numbered list of open tabs in the side bar |
+| 2026-12-26 21:58:36 | [inaku-Gyan.profile-combination](https://marketplace.visualstudio.com/items?itemName=inaku-Gyan.profile-combination) | Profile Combination | 0.0.1 | A desktop VS Code extension for profile merging and inheritance, currently offe… |
+| 2026-12-26 22:09:52 | [ChocoCircuit.chococircuit](https://marketplace.visualstudio.com/items?itemName=ChocoCircuit.chococircuit) | ChocoCircuit | 0.17.0 | Simulator for the ESP32, ESP32-S3, C3, C6, STM32 (Blue Pill) and Arduino Uno, w… |
 
 ## Data source
 
