@@ -12,24 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 10:21 UTC
+## Latest list — 2026-12-26 11:19 UTC
 
-New extensions published between 2026-12-26 08:21 UTC and 2026-12-26 10:21 UTC.
+New extensions published between 2026-12-26 09:19 UTC and 2026-12-26 11:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T10-21-01-944251Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T11-19-23-067246Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 09:23:15 | [Elixpo.crumb-agent](https://marketplace.visualstudio.com/items?itemName=Elixpo.crumb-agent) | Crumb Agent | 2.6.1 | Chat with Crumb's coding agent in the VS Code sidebar. Runs the crumb CLI you a… |
-| 2026-12-26 09:35:30 | [InExSu.vscode-drakon](https://marketplace.visualstudio.com/items?itemName=InExSu.vscode-drakon) | DRAKON Preview | 0.1.1 | Локальный просмотр схем ДРАКОН / DrakonHub |
-| 2026-12-26 09:40:59 | [suprsonic.suprsonic-mcp](https://marketplace.visualstudio.com/items?itemName=suprsonic.suprsonic-mcp) | Suprsonic: MCP Server & AI Agent Tools | 1.0.0 | Connect Suprsonic's hosted MCP server (28 AI agent tools) in VS Code, Cursor &… |
-| 2026-12-26 09:46:20 | [LaRoft.avon-lang](https://marketplace.visualstudio.com/items?itemName=LaRoft.avon-lang) | AVON — Compiler, Runner & LSP (by LaRof… | 1.1.2 | Official AVON (.av) language support: one-click Run & Build, file icon logo, li… |
-| 2026-12-26 09:51:10 | [dautuan88.fem-workbench](https://marketplace.visualstudio.com/items?itemName=dautuan88.fem-workbench) | FEM Workbench | 0.1.0 | Multi-solver FEM Workbench & 3D VTK/VTU/VTP/MED/RMED/XDMF Viewer for Code_Aster… |
-| 2026-12-26 09:57:04 | [PulkitGangwar.next-route-explorer](https://marketplace.visualstudio.com/items?itemName=PulkitGangwar.next-route-explorer) | Route Explorer for Next.js | 0.1.0 | See every page, layout, route handler, middleware and server action in your App… |
-| 2026-12-26 09:57:22 | [PulkitGangwar.regex-plain-english](https://marketplace.visualstudio.com/items?itemName=PulkitGangwar.regex-plain-english) | Regex in Plain English | 0.1.0 | Hover over a regex to see a sample match and a plain-English breakdown of every… |
-| 2026-12-26 09:57:35 | [PulkitGangwar.localhost-port-manager](https://marketplace.visualstudio.com/items?itemName=PulkitGangwar.localhost-port-manager) | Localhost Port Manager | 0.1.0 | See what is running on every localhost port from the status bar. Open it in the… |
-| 2026-12-26 09:57:51 | [PulkitGangwar.import-heatmap](https://marketplace.visualstudio.com/items?itemName=PulkitGangwar.import-heatmap) | Import Heatmap | 0.1.0 | Colors files in the Explorer by how many other files import them, so you can se… |
-| 2026-12-26 09:58:03 | [PulkitGangwar.hover-decoder](https://marketplace.visualstudio.com/items?itemName=PulkitGangwar.hover-decoder) | Hover Decoder | 0.1.0 | Hover over a Unix timestamp, cron expression, JWT or base64 string to see what… |
+| 2026-12-26 10:15:13 | [magic-lang.magic-language](https://marketplace.visualstudio.com/items?itemName=magic-lang.magic-language) | Magic Lang | 0.5.0 | Syntax highlighting, LSP, and DAP debugging for the Magic programming language |
+| 2026-12-26 10:20:43 | [MaftuhIchsan.shipbrick-vscode](https://marketplace.visualstudio.com/items?itemName=MaftuhIchsan.shipbrick-vscode) | SHIPBRICK — Flutter Device Lab & Emulat… | 1.0.0 | Connect Flutter projects to the SHIPBRICK Android Emulator directly inside VS C… |
+| 2026-12-26 10:26:54 | [NikitaBerezhnyj.basil-lang](https://marketplace.visualstudio.com/items?itemName=NikitaBerezhnyj.basil-lang) | Basil | 1.0.0 | Highlighting, snippets, errors, go to definition and formatting for the Basil p… |
+| 2026-12-26 10:37:58 | [tylix.common-sense](https://marketplace.visualstudio.com/items?itemName=tylix.common-sense) | Common Sense | 0.1.0 | Colours, mistakes while typing, formatting and tests for the Common Sense langu… |
+| 2026-12-26 11:06:34 | [Sandscale.sandscale](https://marketplace.visualstudio.com/items?itemName=Sandscale.sandscale) | Sandscale | 0.4.0 | Sandboxes, workspaces, workstations and build hosts from Sandscale in your edit… |
 
 ## Data source
 

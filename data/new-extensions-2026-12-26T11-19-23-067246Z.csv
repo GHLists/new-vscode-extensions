@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T10:15:13.457Z,magic-lang.magic-language,magic-lang,Magic Lang,0.5.0,"Syntax highlighting, LSP, and DAP debugging for the Magic programming language"
+2026-12-26T10:20:43.653Z,MaftuhIchsan.shipbrick-vscode,MaftuhIchsan,SHIPBRICK — Flutter Device Lab & Emulator,1.0.0,"Connect Flutter projects to the SHIPBRICK Android Emulator directly inside VS Code (live server health check, auto-connect ADB, Hot Reload, and side-by-side emulator screen without switching to a browser)."
+2026-12-26T10:26:54.197Z,NikitaBerezhnyj.basil-lang,NikitaBerezhnyj,Basil,1.0.0,"Highlighting, snippets, errors, go to definition and formatting for the Basil programming language (.basil), a small language with Ukrainian words"
+2026-12-26T10:37:58.257Z,tylix.common-sense,tylix,Common Sense,0.1.0,"Colours, mistakes while typing, formatting and tests for the Common Sense language"
+2026-12-26T11:06:34.48Z,Sandscale.sandscale,Sandscale,Sandscale,0.4.0,"Sandboxes, workspaces, workstations and build hosts from Sandscale in your editor: run a file, a task or tests in a cloud box, open a terminal, and let your editor's AI offload work through the Sandscale MCP server."
