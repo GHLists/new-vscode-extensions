@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T10:48:40.917Z,SherlockNolan.resources,SherlockNolan,Resources,0.15.1,Files and Git over SSH with on-demand Windows and Linux monitoring on local and remote hosts
+2026-12-26T11:12:17.587Z,pavlyshyn.vaultdraw,pavlyshyn,Vaultdraw,0.1.0,Edit Obsidian Excalidraw drawings and connect them to Typed Graph
+2026-12-26T11:21:48.86Z,vibesembly.vibeagent,vibesembly,VibeAgent,0.1.0,"Editor-native AI coding agent for VS Code — a front end for OpenCode (ACP) with chat, tool activity, diffs, permissions, sessions, agents, models, and git-backed undo."
+2026-12-26T11:28:41.53Z,onratlgn.tackroom-environments,onratlgn,TackRoom Environments,0.1.0,"Give coding agents a place of their own. Describe what your project needs once, then start it in Docker or Podman, work inside and bring the work back as Git branches."
+2026-12-26T11:40:17.713Z,flatkey-ai.flatkey,flatkey-ai,"Flatkey: DeepSeek, Kimi, GLM and Qwen for Chat",0.2.0,"Use DeepSeek, Kimi, GLM, Qwen and MiniMax models in VS Code's chat and agent mode with one Flatkey API key. No Copilot plan needed."
+2026-12-26T11:42:39.57Z,unnc-aim.vscode-rbm,unnc-aim,vscode-rbm,0.1.1,"RBM Config files and ROS Boot Manager services, in VS Code and over Remote-SSH"
+2026-12-26T11:49:00.71Z,nader7x.markdown-carousel,nader7x,Markdown Carousel,0.1.1,Render Antigravity-style fenced carousel Markdown blocks inside VS Code's built-in Markdown preview with zero interference.
+2026-12-26T11:55:57.477Z,codemarker0.git-stave,codemarker0,Git Stave,0.1.7,"Browse Git graphs, search history, review diffs and manage local commits offline."
+2026-12-26T12:02:16.06Z,medl.medl,medl,medl,0.1.0,"Language support for medl (.medl): goto definition, references, hover, equation preview, document symbols, completion, diagnostics, and rename."
