@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T20:30:42.197Z,syntherat.tiny-foremen,syntherat,Tiny Foremen,0.3.0,"Your project as a city: watch your Claude Code agents build it, beside your code."
+2026-12-26T20:36:12.367Z,keplertech.naja-schematic,keplertech,Naja Schematic,0.0.1,"Browse Verilog, SystemVerilog and VHDL designs as interactive schematics"
+2026-12-26T20:42:41.037Z,rul991.rulmarkup,rul991,Rul MarkUp,1.0.0,"Language support for Rul MarkUp (.rmu): syntax highlighting, snippets, formatting, diagnostics, completion, hover and go-to-definition."
+2026-12-26T21:05:46.063Z,flyinghippo.mcp-token-cost-schema-linter,flyinghippo,MCP Token Cost & Schema Linter,1.0.6,"Free MCP token counter & JSON schema linter catching 5k-25k token bloat, missing param descriptions, hardcoded secrets & unsafe npx -y configs."
+2026-12-26T21:05:47.903Z,flyinghippo.pci-dss-4-script-sri-auditor,flyinghippo,PCI DSS v4.0.1 Script & SRI Guard (6.4.3),1.0.3,"Local zero-upload scanner for PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: catches missing SRI integrity, unsafe CSP & dynamic scripts, and exports QSA CSV/SARIF."
+2026-12-26T21:05:49.623Z,flyinghippo.wcag22-eaa-gpc-compliance-linter,flyinghippo,"WCAG 2.2, EAA & GPC Privacy Linter",1.0.3,"Zero-upload linter for WCAG 2.2 AA, EU EAA overlay risks, and US Sec-GPC opt-out compliance across HTML, JSX, TSX, Vue, Astro, and CSS."
+2026-12-26T21:14:37.163Z,yudaikobayashi.numbered-tabs-side-bar,yudaikobayashi,Numbered Tabs Side Bar,0.1.0,Numbered list of open tabs in the side bar

@@ -12,22 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 20:19 UTC
+## Latest list — 2026-12-26 21:19 UTC
 
-New extensions published between 2026-12-26 18:19 UTC and 2026-12-26 20:19 UTC.
+New extensions published between 2026-12-26 19:19 UTC and 2026-12-26 21:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T20-19-46-609559Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T21-19-27-283483Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 19:23:28 | [Morvek.syncord](https://marketplace.visualstudio.com/items?itemName=Morvek.syncord) | Syncord | 0.5.0 | Live shared editing, team presence and coordination with AI coding agents (Clau… |
-| 2026-12-26 19:30:22 | [Jahan.freebuff-ui](https://marketplace.visualstudio.com/items?itemName=Jahan.freebuff-ui) | freebuff_ui | 0.1.2 | freebuff_ui: an AI coding chat UI for VS Code. It has the same settings and wor… |
-| 2026-12-26 19:38:46 | [jlanguell.agent-diff-viewer](https://marketplace.visualstudio.com/items?itemName=jlanguell.agent-diff-viewer) | Agent Diff Viewer | 0.2.0 | Shows everything a coding agent changed since you last reviewed, as one diff |
-| 2026-12-26 19:40:32 | [SUBGoettingen.textgrid-vscode](https://marketplace.visualstudio.com/items?itemName=SUBGoettingen.textgrid-vscode) | TextGrid Tools | 0.4.0 | Browse TextGrid projects and objects, open and save repository objects, edit me… |
-| 2026-12-26 19:44:04 | [TestThisPuppy.testthispuppy](https://marketplace.visualstudio.com/items?itemName=TestThisPuppy.testthispuppy) | TestThisPuppy | 0.1.0 | Run the local deterministic TestThisPuppy suite and review its evidence in VS C… |
-| 2026-12-26 19:50:37 | [Shanmukh-Chakravarthula.c-terminal-nb](https://marketplace.visualstudio.com/items?itemName=Shanmukh-Chakravarthula.c-terminal-nb) | C Terminal Notebook | 0.1.0 | Interactive C notebook format (*.cnb) that compiles and runs each cell in a rea… |
-| 2026-12-26 20:02:46 | [ugronith-ai.ugronith-developer-mode](https://marketplace.visualstudio.com/items?itemName=ugronith-ai.ugronith-developer-mode) | Ugronith AI Developer Mode | 0.1.6 | Use Ugronith AI Developer Mode with the workspace currently open in VS Code. |
-| 2026-12-26 20:13:03 | [iljstase.fmi-fmpy-launcher](https://marketplace.visualstudio.com/items?itemName=iljstase.fmi-fmpy-launcher) | FMI FMPy Launcher | 0.1.1 | Unofficial launcher for FMPy: double-click an FMU to open it in the FMPy GUI, r… |
+| 2026-12-26 20:30:42 | [syntherat.tiny-foremen](https://marketplace.visualstudio.com/items?itemName=syntherat.tiny-foremen) | Tiny Foremen | 0.3.0 | Your project as a city: watch your Claude Code agents build it, beside your cod… |
+| 2026-12-26 20:36:12 | [keplertech.naja-schematic](https://marketplace.visualstudio.com/items?itemName=keplertech.naja-schematic) | Naja Schematic | 0.0.1 | Browse Verilog, SystemVerilog and VHDL designs as interactive schematics |
+| 2026-12-26 20:42:41 | [rul991.rulmarkup](https://marketplace.visualstudio.com/items?itemName=rul991.rulmarkup) | Rul MarkUp | 1.0.0 | Language support for Rul MarkUp (.rmu): syntax highlighting, snippets, formatti… |
+| 2026-12-26 21:05:46 | [flyinghippo.mcp-token-cost-schema-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.mcp-token-cost-schema-linter) | MCP Token Cost & Schema Linter | 1.0.6 | Free MCP token counter & JSON schema linter catching 5k-25k token bloat, missin… |
+| 2026-12-26 21:05:47 | [flyinghippo.pci-dss-4-script-sri-auditor](https://marketplace.visualstudio.com/items?itemName=flyinghippo.pci-dss-4-script-sri-auditor) | PCI DSS v4.0.1 Script & SRI Guard (6.4.… | 1.0.3 | Local zero-upload scanner for PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: catches missin… |
+| 2026-12-26 21:05:49 | [flyinghippo.wcag22-eaa-gpc-compliance-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.wcag22-eaa-gpc-compliance-linter) | WCAG 2.2, EAA & GPC Privacy Linter | 1.0.3 | Zero-upload linter for WCAG 2.2 AA, EU EAA overlay risks, and US Sec-GPC opt-ou… |
+| 2026-12-26 21:14:37 | [yudaikobayashi.numbered-tabs-side-bar](https://marketplace.visualstudio.com/items?itemName=yudaikobayashi.numbered-tabs-side-bar) | Numbered Tabs Side Bar | 0.1.0 | Numbered list of open tabs in the side bar |
 
 ## Data source
 
