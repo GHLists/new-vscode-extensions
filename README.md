@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 03:19 UTC
+## Latest list — 2026-12-26 04:19 UTC
 
-New extensions published between 2026-12-26 01:19 UTC and 2026-12-26 03:19 UTC.
+New extensions published between 2026-12-26 02:19 UTC and 2026-12-26 04:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T03-19-05-620142Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T04-19-03-958435Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 02:13:47 | [GVASTETHECREATOR.env-roll-call](https://marketplace.visualstudio.com/items?itemName=GVASTETHECREATOR.env-roll-call) | Env Roll Call: Check Your .env Files | 0.1.3 | Validate dotenv files, compare env families, and add safe example placeholders. |
-| 2026-12-26 02:20:15 | [f4r0f4.trix-lang](https://marketplace.visualstudio.com/items?itemName=f4r0f4.trix-lang) | Trix Language | 1.7.0 | Language Server (LSP) with hover, go-to-definition, completion, formatting, syn… |
-| 2026-12-26 02:29:41 | [honhsi.honhsi-green](https://marketplace.visualstudio.com/items?itemName=honhsi.honhsi-green) | EyeCare Green | 1.0.2 | EyeCare Green 护眼绿：以 #C7EDCC 豆沙绿为底的低亮度护眼主题，针对 Vue / JavaScript / TypeScript / Ru… |
-| 2026-12-26 02:36:18 | [youssefbsher-dev.canver-ahmed-ezzat](https://marketplace.visualstudio.com/items?itemName=youssefbsher-dev.canver-ahmed-ezzat) | Canver Ahmed Ezzat | 0.0.1 | Language support for Canver Ahmed Ezzat, including Arabic keywords and .main fi… |
-| 2026-12-26 02:38:17 | [ZhangPH.matrix-debug-viewer](https://marketplace.visualstudio.com/items?itemName=ZhangPH.matrix-debug-viewer) | Matrix Visualizer | 0.1.2 | Visualize NumPy ndarrays, PyTorch tensors, and SciPy sparse matrices as interac… |
-| 2026-12-26 02:42:30 | [crisp-studio.crisp-json-schema](https://marketplace.visualstudio.com/items?itemName=crisp-studio.crisp-json-schema) | Crisp JSON → TypeScript & Zod | 1.0.0 | Turn any JSON into clean TypeScript interfaces, a Zod schema, and JSON Schema (… |
-| 2026-12-26 02:42:40 | [dbconvert.dbconvert-sql-server-viewer](https://marketplace.visualstudio.com/items?itemName=dbconvert.dbconvert-sql-server-viewer) | SQL Server Viewer — DBConvert | 1.6.0 | Open SQL Server .mdf and .bak files without SQL Server: tables, rows, ER diagra… |
-| 2026-12-26 02:42:52 | [dbconvert.dbconvert-duckdb-viewer](https://marketplace.visualstudio.com/items?itemName=dbconvert.dbconvert-duckdb-viewer) | DuckDB Viewer — DBConvert | 1.6.0 | Open a .duckdb file in the editor: tables, views, ER diagram and read-only SQL,… |
-| 2026-12-26 02:43:05 | [dbconvert.dbconvert-avro-viewer](https://marketplace.visualstudio.com/items?itemName=dbconvert.dbconvert-avro-viewer) | Avro Viewer — DBConvert | 1.6.0 | Open an .avro file in the editor as a table: the columns its own schema declare… |
+| 2026-12-26 03:02:52 | [fredrir.shucked](https://marketplace.visualstudio.com/items?itemName=fredrir.shucked) | Shucked — Shell Linter & Formatter | 0.0.11 | Blazing-fast shell linting, formatting, context-aware completion, and navigatio… |
+| 2026-12-26 03:19:14 | [hntdat0805.periline-theme](https://marketplace.visualstudio.com/items?itemName=hntdat0805.periline-theme) | Periline Theme | 1.0.0 | Periwinkle twilight-indigo dark theme, vibrant Shades of Purple syntax palette,… |
+| 2026-12-26 03:19:52 | [alderkiln.alderkiln-ignore-vault](https://marketplace.visualstudio.com/items?itemName=alderkiln.alderkiln-ignore-vault) | AlderKiln Ignore Vault — AI Ignore & Ex… | 1.0.0 | Sync .cursorignore, .claudeignore, .aiexclude & .windsurfignore in one click, c… |
+| 2026-12-26 03:36:40 | [aurax-tools.ai-package-gate](https://marketplace.visualstudio.com/items?itemName=aurax-tools.ai-package-gate) | AI Package Gate — Hallucinated Package… | 0.1.0 | Stop AI coding agents from installing hallucinated, typosquatted, brand-new, or… |
+| 2026-12-26 03:41:59 | [alderkiln.alderkiln-scope-vault](https://marketplace.visualstudio.com/items?itemName=alderkiln.alderkiln-scope-vault) | AlderKiln Scope Vault — AI Agent Permis… | 1.0.0 | Audit and harden AI agent permission, sandbox, and auto-approve configs across… |
+| 2026-12-26 03:51:43 | [ChameeraDeSilva.ifixai-audits-community](https://marketplace.visualstudio.com/items?itemName=ChameeraDeSilva.ifixai-audits-community) | iFixAI Audits (Community) | 0.2.1 | Inspect iFixAI JSON scorecards and run a local mock audit from Explorer. |
+| 2026-12-26 03:57:40 | [euphmat.parallax-markdown](https://marketplace.visualstudio.com/items?itemName=euphmat.parallax-markdown) | Parallax Markdown | 0.1.0 | Rich Markdown right in the editor: tables that look like tables, code blocks, h… |
 
 ## Data source
 
