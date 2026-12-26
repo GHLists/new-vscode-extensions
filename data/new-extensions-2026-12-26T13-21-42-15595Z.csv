@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T12:14:59.317Z,Cosmicfi.mochi-lang-tool,Cosmicfi,Mochi Language,0.1.0,Language tooling for Mochi .luml and .luss files.
+2026-12-26T12:46:54.727Z,riyanshoverflow.run-chime,riyanshoverflow,Huss Huss Huss,0.3.3,Hear a bundled Huss Huss sound when a VS Code build or run/debug session starts.
+2026-12-26T12:54:36.3Z,tabulane.dataconvert,tabulane,DataConvert - JSON CSV YAML Converter,1.0.0,"Convert and preview JSON, CSV, TSV and YAML locally in VS Code. Pro unlocks file export and unlimited records."
+2026-12-26T12:56:44.497Z,xmikedigital.lorem-ipsum-tools,xmikedigital,Lorem Ipsum Generator — Placeholder Text,1.0.0,"Insert lorem ipsum paragraphs, sentences or exact word counts at the cursor, fully offline. No tracking."
+2026-12-26T13:09:14.387Z,AkimeAki.install-local-extensions-in-remote,AkimeAki,Install Local Extensions in Remote,1.0.0,This extension automatically installs locally installed extensions in remotes such as WSL when you connect to them.
+2026-12-26T13:10:43.297Z,YuktixLabs.agents-llms-webmcp-generator,YuktixLabs,"AGENTS.md, llms.txt & WebMCP Generator",1.0.0,"Generate, sync & validate AGENTS.md, CLAUDE.md, Copilot, Cursor rules, llms.txt, llms-full.txt & WebMCP HTML/JSX form tools locally in VS Code. Zero telemetry, no subscription."

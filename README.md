@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 12:19 UTC
+## Latest list — 2026-12-26 13:21 UTC
 
-New extensions published between 2026-12-26 10:19 UTC and 2026-12-26 12:19 UTC.
+New extensions published between 2026-12-26 11:21 UTC and 2026-12-26 13:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T12-19-34-114659Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T13-21-42-15595Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 10:48:40 | [SherlockNolan.resources](https://marketplace.visualstudio.com/items?itemName=SherlockNolan.resources) | Resources | 0.15.1 | Files and Git over SSH with on-demand Windows and Linux monitoring on local and… |
-| 2026-12-26 11:12:17 | [pavlyshyn.vaultdraw](https://marketplace.visualstudio.com/items?itemName=pavlyshyn.vaultdraw) | Vaultdraw | 0.1.0 | Edit Obsidian Excalidraw drawings and connect them to Typed Graph |
-| 2026-12-26 11:21:48 | [vibesembly.vibeagent](https://marketplace.visualstudio.com/items?itemName=vibesembly.vibeagent) | VibeAgent | 0.1.0 | Editor-native AI coding agent for VS Code — a front end for OpenCode (ACP) with… |
-| 2026-12-26 11:28:41 | [onratlgn.tackroom-environments](https://marketplace.visualstudio.com/items?itemName=onratlgn.tackroom-environments) | TackRoom Environments | 0.1.0 | Give coding agents a place of their own. Describe what your project needs once,… |
-| 2026-12-26 11:40:17 | [flatkey-ai.flatkey](https://marketplace.visualstudio.com/items?itemName=flatkey-ai.flatkey) | Flatkey: DeepSeek, Kimi, GLM and Qwen f… | 0.2.0 | Use DeepSeek, Kimi, GLM, Qwen and MiniMax models in VS Code's chat and agent mo… |
-| 2026-12-26 11:42:39 | [unnc-aim.vscode-rbm](https://marketplace.visualstudio.com/items?itemName=unnc-aim.vscode-rbm) | vscode-rbm | 0.1.1 | RBM Config files and ROS Boot Manager services, in VS Code and over Remote-SSH |
-| 2026-12-26 11:49:00 | [nader7x.markdown-carousel](https://marketplace.visualstudio.com/items?itemName=nader7x.markdown-carousel) | Markdown Carousel | 0.1.1 | Render Antigravity-style fenced carousel Markdown blocks inside VS Code's built… |
-| 2026-12-26 11:55:57 | [codemarker0.git-stave](https://marketplace.visualstudio.com/items?itemName=codemarker0.git-stave) | Git Stave | 0.1.7 | Browse Git graphs, search history, review diffs and manage local commits offlin… |
-| 2026-12-26 12:02:16 | [medl.medl](https://marketplace.visualstudio.com/items?itemName=medl.medl) | medl | 0.1.0 | Language support for medl (.medl): goto definition, references, hover, equation… |
+| 2026-12-26 12:14:59 | [Cosmicfi.mochi-lang-tool](https://marketplace.visualstudio.com/items?itemName=Cosmicfi.mochi-lang-tool) | Mochi Language | 0.1.0 | Language tooling for Mochi .luml and .luss files. |
+| 2026-12-26 12:46:54 | [riyanshoverflow.run-chime](https://marketplace.visualstudio.com/items?itemName=riyanshoverflow.run-chime) | Huss Huss Huss | 0.3.3 | Hear a bundled Huss Huss sound when a VS Code build or run/debug session starts. |
+| 2026-12-26 12:54:36 | [tabulane.dataconvert](https://marketplace.visualstudio.com/items?itemName=tabulane.dataconvert) | DataConvert - JSON CSV YAML Converter | 1.0.0 | Convert and preview JSON, CSV, TSV and YAML locally in VS Code. Pro unlocks fil… |
+| 2026-12-26 12:56:44 | [xmikedigital.lorem-ipsum-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.lorem-ipsum-tools) | Lorem Ipsum Generator — Placeholder Text | 1.0.0 | Insert lorem ipsum paragraphs, sentences or exact word counts at the cursor, fu… |
+| 2026-12-26 13:09:14 | [AkimeAki.install-local-extensions-in-remote](https://marketplace.visualstudio.com/items?itemName=AkimeAki.install-local-extensions-in-remote) | Install Local Extensions in Remote | 1.0.0 | This extension automatically installs locally installed extensions in remotes s… |
+| 2026-12-26 13:10:43 | [YuktixLabs.agents-llms-webmcp-generator](https://marketplace.visualstudio.com/items?itemName=YuktixLabs.agents-llms-webmcp-generator) | AGENTS.md, llms.txt & WebMCP Generator | 1.0.0 | Generate, sync & validate AGENTS.md, CLAUDE.md, Copilot, Cursor rules, llms.txt… |
 
 ## Data source
 
