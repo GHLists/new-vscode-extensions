@@ -12,23 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 14:20 UTC
+## Latest list — 2026-12-26 15:21 UTC
 
-New extensions published between 2026-12-26 12:20 UTC and 2026-12-26 14:20 UTC.
+New extensions published between 2026-12-26 13:21 UTC and 2026-12-26 15:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T14-20-29-483591Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T15-21-22-629006Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 13:19:56 | [ChrisAV02.relevo-agentes](https://marketplace.visualstudio.com/items?itemName=ChrisAV02.relevo-agentes) | Relevo: varios agentes de IA en un chat | 1.0.0 | Codex, Copilot, Antigravity, Claude, OpenRouter, Ollama y otros en un solo chat… |
-| 2026-12-26 13:27:22 | [ivanbbaev.copilot-meter](https://marketplace.visualstudio.com/items?itemName=ivanbbaev.copilot-meter) | Copilot Meter | 0.5.1 | See what GitHub Copilot CLI costs you in dollars, next to the Copilot icon, wit… |
-| 2026-12-26 13:33:43 | [LyraPrime98.side-eye](https://marketplace.visualstudio.com/items?itemName=LyraPrime98.side-eye) | Side Eye | 1.0.0 | Plays a sound and shows a funny message when a terminal command fails. |
-| 2026-12-26 13:34:47 | [AkashdeepPatra.icm-agent-memory](https://marketplace.visualstudio.com/items?itemName=AkashdeepPatra.icm-agent-memory) | ICM Agent Memory | 0.1.0 | Repo-native memory and a local code graph for every coding agent. Human-side vi… |
-| 2026-12-26 13:39:24 | [ondrya.mdexplorer](https://marketplace.visualstudio.com/items?itemName=ondrya.mdexplorer) | Repo Viewer | 0.1.0 | Read-only repository viewer: rendered Markdown, working navigation, Mermaid and… |
-| 2026-12-26 13:51:42 | [devilobfuscator.devil-obfuscator-vscode](https://marketplace.visualstudio.com/items?itemName=devilobfuscator.devil-obfuscator-vscode) | Devil Obfuscator | 0.1.0 | Obfuscate Lua scripts and FiveM resource folders via the Devil Obfuscator API d… |
-| 2026-12-26 13:51:57 | [AshishSingh27.code-agent](https://marketplace.visualstudio.com/items?itemName=AshishSingh27.code-agent) | Code-Agent | 0.0.1 | Code-Agent help you understand code logic with edge case scenarios. |
-| 2026-12-26 13:55:33 | [Z-Top-01.bilingual-latex-studio](https://marketplace.visualstudio.com/items?itemName=Z-Top-01.bilingual-latex-studio) | Bilingual LaTeX Studio 双语科研写作 | 0.2.1 | Editable bilingual LaTeX. Mock offline. With endpoint consent, opening/saving o… |
-| 2026-12-26 14:07:43 | [gladcut.gladcut-director-palettes](https://marketplace.visualstudio.com/items?itemName=gladcut.gladcut-director-palettes) | GladCut Film Director Color Palettes | 1.0.0 | Insert 200 film director 6-color HEX, CSS custom properties, or Tailwind palett… |
+| 2026-12-26 14:16:17 | [tobilg.vscode-blood](https://marketplace.visualstudio.com/items?itemName=tobilg.vscode-blood) | Blood for VS Code | 0.1.2 | Blood language support: highlighting, errors as you type, hover, go to definiti… |
+| 2026-12-26 14:22:09 | [VirgoInternetServicesLtd.virgo-ai-memory-manager](https://marketplace.visualstudio.com/items?itemName=VirgoInternetServicesLtd.virgo-ai-memory-manager) | Virgo AI Memory Manager | 0.7.1 | Local-first, multilingual persistent memory for coding agents, delivered to Cla… |
+| 2026-12-26 14:29:11 | [golyze.golyze](https://marketplace.visualstudio.com/items?itemName=golyze.golyze) | golyze | 0.0.2 | golyze, a Go linter for AI coding agents |
+| 2026-12-26 14:30:54 | [archdeck.archdeck-vscode](https://marketplace.visualstudio.com/items?itemName=archdeck.archdeck-vscode) | Archdeck: architecture diagrams as code | 0.1.1 | Shows .dg diagrams beside their code, and draws dg blocks in the Markdown previ… |
+| 2026-12-26 14:33:57 | [nosasaki.rawgrid](https://marketplace.visualstudio.com/items?itemName=nosasaki.rawgrid) | RawGrid — CSV Editor | 0.1.0 | CSV・TSV・ログを表で開き、編集していない値を変えずに保存するエディター / Open, investigate and edit CSV, TSV an… |
+| 2026-12-26 14:35:08 | [nosasaki.richmark](https://marketplace.visualstudio.com/items?itemName=nosasaki.richmark) | RichMark – Visual Markdown Editor | 0.1.0 | Markdown editor with WYSIWYG editing, Excel-like tables, image annotation and M… |
+| 2026-12-26 14:43:18 | [NikkoAKstd.neo-vscode](https://marketplace.visualstudio.com/items?itemName=NikkoAKstd.neo-vscode) | Neo Agent | 1.16.1 | Neo in VS Code: a chat panel, native diffs, and every change under your approval |
+| 2026-12-26 14:47:47 | [royalmancloud.royalman-codefix](https://marketplace.visualstudio.com/items?itemName=royalmancloud.royalman-codefix) | Royalman CodeFix | 0.1.0 | Fix code errors with AI: select the broken code, see the fix side by side, appl… |
+| 2026-12-26 14:54:38 | [glidelang.glidelang](https://marketplace.visualstudio.com/items?itemName=glidelang.glidelang) | Glidelang | 0.1.0 | Colors for Glide, the language for making apps in plain English. |
+| 2026-12-26 14:56:18 | [fonable.write-on-pdf](https://marketplace.visualstudio.com/items?itemName=fonable.write-on-pdf) | Write on PDF — Edit, Annotate & Sign PD… | 0.1.9 | Edit existing PDF text, fill forms, highlight, draw, comment, move/erase object… |
 
 ## Data source
 

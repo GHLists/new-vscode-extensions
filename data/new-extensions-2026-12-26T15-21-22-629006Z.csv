@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T14:16:17.793Z,tobilg.vscode-blood,tobilg,Blood for VS Code,0.1.2,"Blood language support: highlighting, errors as you type, hover, go to definition, outline and a file icon"
+2026-12-26T14:22:09.847Z,VirgoInternetServicesLtd.virgo-ai-memory-manager,VirgoInternetServicesLtd,Virgo AI Memory Manager,0.7.1,"Local-first, multilingual persistent memory for coding agents, delivered to Claude Code through MCP and hooks"
+2026-12-26T14:29:11.553Z,golyze.golyze,golyze,golyze,0.0.2,"golyze, a Go linter for AI coding agents"
+2026-12-26T14:30:54.35Z,archdeck.archdeck-vscode,archdeck,Archdeck: architecture diagrams as code,0.1.1,"Shows .dg diagrams beside their code, and draws dg blocks in the Markdown preview"
+2026-12-26T14:33:57.253Z,nosasaki.rawgrid,nosasaki,RawGrid — CSV Editor,0.1.0,"CSV・TSV・ログを表で開き、編集していない値を変えずに保存するエディター / Open, investigate and edit CSV, TSV and logs without changing untouched values"
+2026-12-26T14:35:08.087Z,nosasaki.richmark,nosasaki,RichMark – Visual Markdown Editor,0.1.0,"Markdown editor with WYSIWYG editing, Excel-like tables, image annotation and Mermaid"
+2026-12-26T14:43:18.147Z,NikkoAKstd.neo-vscode,NikkoAKstd,Neo Agent,1.16.1,"Neo in VS Code: a chat panel, native diffs, and every change under your approval"
+2026-12-26T14:47:47.783Z,royalmancloud.royalman-codefix,royalmancloud,Royalman CodeFix,0.1.0,"Fix code errors with AI: select the broken code, see the fix side by side, apply or reject it. Teach me explains why."
+2026-12-26T14:54:38.693Z,glidelang.glidelang,glidelang,Glidelang,0.1.0,"Colors for Glide, the language for making apps in plain English."
+2026-12-26T14:56:18.997Z,fonable.write-on-pdf,fonable,"Write on PDF — Edit, Annotate & Sign PDFs",0.1.9,"Edit existing PDF text, fill forms, highlight, draw, comment, move/erase objects, sign and OCR scanned PDFs directly inside VS Code and Cursor — 100% locally."
