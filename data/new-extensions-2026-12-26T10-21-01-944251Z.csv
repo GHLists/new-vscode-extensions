@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T09:23:15.387Z,Elixpo.crumb-agent,Elixpo,Crumb Agent,2.6.1,"Chat with Crumb's coding agent in the VS Code sidebar. Runs the crumb CLI you already have installed, with Crumb's own permissions, tools and sessions."
+2026-12-26T09:35:30.87Z,InExSu.vscode-drakon,InExSu,DRAKON Preview,0.1.1,Локальный просмотр схем ДРАКОН / DrakonHub
+2026-12-26T09:40:59.997Z,suprsonic.suprsonic-mcp,suprsonic,Suprsonic: MCP Server & AI Agent Tools,1.0.0,"Connect Suprsonic's hosted MCP server (28 AI agent tools) in VS Code, Cursor & Windsurf with 1-click sign-in, plus inline web scrape, video transcript, Google SERP, company enrichment & email verification."
+2026-12-26T09:46:20.39Z,LaRoft.avon-lang,LaRoft,"AVON — Compiler, Runner & LSP (by LaRoft)",1.1.2,"Official AVON (.av) language support: one-click Run & Build, file icon logo, live av lsp diagnostics/hover/go-to-def/completion, syntax highlighting, and snippets."
+2026-12-26T09:51:10.843Z,dautuan88.fem-workbench,dautuan88,FEM Workbench,0.1.0,Multi-solver FEM Workbench & 3D VTK/VTU/VTP/MED/RMED/XDMF Viewer for Code_Aster and FEniCSx powered by vtk.js and Python.
+2026-12-26T09:57:04.413Z,PulkitGangwar.next-route-explorer,PulkitGangwar,Route Explorer for Next.js,0.1.0,"See every page, layout, route handler, middleware and server action in your App Router project. Jump to any of them, and send test requests to your API routes."
+2026-12-26T09:57:22.663Z,PulkitGangwar.regex-plain-english,PulkitGangwar,Regex in Plain English,0.1.0,Hover over a regex to see a sample match and a plain-English breakdown of every part.
+2026-12-26T09:57:35.767Z,PulkitGangwar.localhost-port-manager,PulkitGangwar,Localhost Port Manager,0.1.0,See what is running on every localhost port from the status bar. Open it in the browser or kill it in one click.
+2026-12-26T09:57:51.177Z,PulkitGangwar.import-heatmap,PulkitGangwar,Import Heatmap,0.1.0,"Colors files in the Explorer by how many other files import them, so you can see at a glance which files are risky to touch."
+2026-12-26T09:58:03.027Z,PulkitGangwar.hover-decoder,PulkitGangwar,Hover Decoder,0.1.0,"Hover over a Unix timestamp, cron expression, JWT or base64 string to see what it means. Everything is decoded locally."
