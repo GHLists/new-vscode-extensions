@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T00:18:30.45Z,aheil.eip-plantuml-snippets,aheil,EIP PlantUML Snippets,1.1.0,Snippets for drawing Enterprise Integration Patterns with PlantUML
+2026-12-26T00:20:53.91Z,sumoward.egg-timer-vscode,sumoward,"egg, exactly.",1.0.0,"A little egg timer for a better breakfast, right in VS Code."
+2026-12-26T00:40:32.443Z,r-spring.system-open,r-spring,System Open,1.0.0,"Opens PDFs, video, audio and Office files in the operating system's default program instead of a VS Code tab, however they were opened."
+2026-12-26T00:56:36.503Z,gigamori.pi-studio,gigamori,Pi Studio,0.1.0,Rich VS Code integration for Pi coding agent
+2026-12-26T00:57:22.907Z,danielxxomg.bak-vscode,danielxxomg,bak — AI Agent Config Flight Recorder,0.1.0,"Local-first snapshot, masked diff, and two-phase atomic undo for AI coding agent configs via the bak CLI."
+2026-12-26T01:05:22.783Z,joaduo.typescript-type-space-highlight,joaduo,TypeScript Type Space Highlight,0.0.1,"Subtle background highlighting for TypeScript type-space regions (types, interfaces, annotations) so compile-time-only code is visually distinct from executable JavaScript."
+2026-12-26T01:13:49.41Z,DeerLuuu.jadeer-language,DeerLuuu,Jadeer Language,0.11.0,"Jadeer language support: syntax highlighting, snippets, container std.bytes/std.text/std.num APIs, and an embedded minimal LSP server (diagnostics, completion, hover, definition, document symbols, folding) with a lightweight local fallback toolkit and formatting"
