@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T16:33:01.77Z,tokenguard-dev.tokenguard-ide,tokenguard-dev,"TokenGuard IDE — AI Budget, Prompt-Secret Firewall & SOC 2 Provenance",1.0.1,"Local AI token budget & cache-hit tracker, zero-egress prompt-secret/PII firewall loopback proxy, and SOC 2 / ISO 42001 AI-commit provenance for VS Code, Cursor, Windsurf, VSCodium, and Antigravity."
+2026-12-26T16:33:44.1Z,Zoren.cn2en,Zoren,CN2EN Auto Translation,0.1.0,选中文本自动翻译，兼容本地或任意 API 兼容的翻译接口
+2026-12-26T16:35:34.167Z,SravanNerella.mewl,SravanNerella,Mewl,0.20.0,"Mewl language support, connector-aware editing, and YAML formatting."
+2026-12-26T16:41:07.957Z,Xarx.syncstream-collab,Xarx,SyncStream Collab,1.0.0,"Edit a whole project together in VS Code, in real time: live cursors, your own undo, and changes from the terminal are synced too."
+2026-12-26T16:52:34.943Z,taufiq-dev.httpd-config-tools,taufiq-dev,httpd Config Tools,0.1.0,"Checker, formatter and editor support for Apache httpd configuration files"
+2026-12-26T17:06:53.543Z,Moovendhan-the-cybertechmind.tfpreview,Moovendhan-the-cybertechmind,TF Preview: Terraform Plan Diagrams,0.1.0,"See what a Terraform or OpenTofu plan will create, change and destroy, as an architecture diagram."
+2026-12-26T17:12:35.58Z,leaveWhite9088.harness-bus,leaveWhite9088,Harness Bus,0.2.15,"Ultra-thin local companion for Harness Bus (hbus): dispatch 14 native AI coding CLIs (Claude Code, Codex, DeepSeek, Kimi, MiniMax, Antigravity, OpenCode, Pi, and more) for parallel review, isolated coding, and research verification."
