@@ -12,16 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 22:22 UTC
+## Latest list — 2026-12-26 23:21 UTC
 
-New extensions published between 2026-12-26 20:22 UTC and 2026-12-26 22:22 UTC.
+New extensions published between 2026-12-26 21:21 UTC and 2026-12-26 23:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T22-22-59-103435Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T23-21-39-632488Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 21:58:36 | [inaku-Gyan.profile-combination](https://marketplace.visualstudio.com/items?itemName=inaku-Gyan.profile-combination) | Profile Combination | 0.0.1 | A desktop VS Code extension for profile merging and inheritance, currently offe… |
-| 2026-12-26 22:09:52 | [ChocoCircuit.chococircuit](https://marketplace.visualstudio.com/items?itemName=ChocoCircuit.chococircuit) | ChocoCircuit | 0.17.0 | Simulator for the ESP32, ESP32-S3, C3, C6, STM32 (Blue Pill) and Arduino Uno, w… |
+| 2026-12-26 22:22:52 | [MiguelFSTeixeira.typoad](https://marketplace.visualstudio.com/items?itemName=MiguelFSTeixeira.typoad) | Typoad, the VS Code toad | 1.3.0 | A toad that lives in your sidebar, eats every letter you type and grows with it… |
+| 2026-12-26 22:25:59 | [lucadani7.turbo-moisil](https://marketplace.visualstudio.com/items?itemName=lucadani7.turbo-moisil) | Turbo Moisil | 0.3.0 | Colors, errors, completion and a Run button for Turbo Moisil, a language with c… |
+| 2026-12-26 22:28:47 | [caonUlisses.freemarker-friend](https://marketplace.visualstudio.com/items?itemName=caonUlisses.freemarker-friend) | FreeMarkerFriend | 0.1.0 | FreeMarker para Spring Boot: destaque de sintaxe (tags e colchetes), Emmet, aut… |
+| 2026-12-26 22:30:26 | [SteveRichter.sr-ibmi-rpg](https://marketplace.visualstudio.com/items?itemName=SteveRichter.sr-ibmi-rpg) | SR IBMI RPG | 1.0.1 | steve ibm i rpg language server |
+| 2026-12-26 22:30:47 | [ralsr.lina-vscode](https://marketplace.visualstudio.com/items?itemName=ralsr.lina-vscode) | Lina for VS Code | 0.2.0 | Lina transformation language: syntax highlighting, diagnostics, completion, hov… |
+| 2026-12-26 22:37:17 | [aladd04.decompr](https://marketplace.visualstudio.com/items?itemName=aladd04.decompr) | DecomPR | 1.0.0 | Review GitHub and Azure DevOps pull requests or local Git changes in VS Code. S… |
 
 ## Data source
 
