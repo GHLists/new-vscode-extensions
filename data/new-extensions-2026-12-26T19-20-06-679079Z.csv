@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T18:25:09.967Z,Tangrampage.chat-dataset-checks,Tangrampage,Parquet Edit: dataset checks,0.2.1,"Find and fix problems in LLM chat datasets and embeddings (Parquet, JSONL): roles, empty messages, tool calls, keys, personal data. Works on remote servers."
+2026-12-26T18:33:15.277Z,hirakawa-lab.wavebottle,hirakawa-lab,WaveBottle,0.30.3,浮体式洋上風車と係留索の連成解析．TWC-FD（周波数領域）・TWC-TD（時間領域）
+2026-12-26T18:41:38.013Z,lppedd.omp-chat-provider,lppedd,OMP Chat Provider,0.7.0,Use oh-my-pi (OMP) models in VS Code chat through your own OMP auth gateway.
+2026-12-26T18:52:34.43Z,lexkurion.lexkurion-ai-guard,lexkurion,LexKurion AI Guard,0.1.0,Zero-dependency live prompt/secret leak diagnostics and MCP token-tax audits for VS Code & Cursor.
+2026-12-26T18:54:08.77Z,andrew-qiqi.codex-voice-client,andrew-qiqi,Codex Voice for Remote SSH,0.6.1,通过 VS Code 浮窗与 Remote SSH 上已有的 Codex 对话实时通话，支持字幕、静音和续通。非官方扩展。
+2026-12-26T18:57:51.947Z,AlgoshredTechnologies.labsofscience-code-extension,AlgoshredTechnologies,LabsOfScience,0.1.0,"The LabsOfScience science & discovery platform in your editor — research projects, experiments, reproducible runs, the electronic lab notebook, versioned protocols & datasets, analysis pipelines, and lab inventory / instrument scheduling."
+2026-12-26T18:58:11.817Z,AlgoshredTechnologies.comradecircle-code-extension,AlgoshredTechnologies,Comradecircle,0.1.0,"The Comradecircle community platform in your editor — circles, channels, posts, events, polls, and member profiles."
+2026-12-26T18:58:27.897Z,AlgoshredTechnologies.adaptercloud-code-extension,AlgoshredTechnologies,AdapterCloud,0.1.0,"The AdapterCloud digital-infrastructure continuum in your editor — adapters, connections, resources, governance policies, and policy violations across cloud, on-prem, edge, and SaaS."
+2026-12-26T19:03:01.617Z,Kernivio.kernivio-extension,Kernivio,Kernivio,0.1.0,"Chat with local models, get inline code suggestions, search your workspace and review edits before applying them."
+2026-12-26T19:08:20.647Z,SarvariHarshitha.relay-ai-handoff,SarvariHarshitha,Relay — AI Context Bridge,0.4.0,"Watch usage, track reset timers and hand off work between Claude Code, Codex and Cline before a limit."
