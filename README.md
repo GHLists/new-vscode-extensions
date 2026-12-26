@@ -12,24 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 19:20 UTC
+## Latest list — 2026-12-26 20:19 UTC
 
-New extensions published between 2026-12-26 17:20 UTC and 2026-12-26 19:20 UTC.
+New extensions published between 2026-12-26 18:19 UTC and 2026-12-26 20:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T19-20-06-679079Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T20-19-46-609559Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 18:25:09 | [Tangrampage.chat-dataset-checks](https://marketplace.visualstudio.com/items?itemName=Tangrampage.chat-dataset-checks) | Parquet Edit: dataset checks | 0.2.1 | Find and fix problems in LLM chat datasets and embeddings (Parquet, JSONL): rol… |
-| 2026-12-26 18:33:15 | [hirakawa-lab.wavebottle](https://marketplace.visualstudio.com/items?itemName=hirakawa-lab.wavebottle) | WaveBottle | 0.30.3 | 浮体式洋上風車と係留索の連成解析．TWC-FD（周波数領域）・TWC-TD（時間領域） |
-| 2026-12-26 18:41:38 | [lppedd.omp-chat-provider](https://marketplace.visualstudio.com/items?itemName=lppedd.omp-chat-provider) | OMP Chat Provider | 0.7.0 | Use oh-my-pi (OMP) models in VS Code chat through your own OMP auth gateway. |
-| 2026-12-26 18:52:34 | [lexkurion.lexkurion-ai-guard](https://marketplace.visualstudio.com/items?itemName=lexkurion.lexkurion-ai-guard) | LexKurion AI Guard | 0.1.0 | Zero-dependency live prompt/secret leak diagnostics and MCP token-tax audits fo… |
-| 2026-12-26 18:54:08 | [andrew-qiqi.codex-voice-client](https://marketplace.visualstudio.com/items?itemName=andrew-qiqi.codex-voice-client) | Codex Voice for Remote SSH | 0.6.1 | 通过 VS Code 浮窗与 Remote SSH 上已有的 Codex 对话实时通话，支持字幕、静音和续通。非官方扩展。 |
-| 2026-12-26 18:57:51 | [AlgoshredTechnologies.labsofscience-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.labsofscience-code-extension) | LabsOfScience | 0.1.0 | The LabsOfScience science & discovery platform in your editor — research projec… |
-| 2026-12-26 18:58:11 | [AlgoshredTechnologies.comradecircle-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.comradecircle-code-extension) | Comradecircle | 0.1.0 | The Comradecircle community platform in your editor — circles, channels, posts,… |
-| 2026-12-26 18:58:27 | [AlgoshredTechnologies.adaptercloud-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.adaptercloud-code-extension) | AdapterCloud | 0.1.0 | The AdapterCloud digital-infrastructure continuum in your editor — adapters, co… |
-| 2026-12-26 19:03:01 | [Kernivio.kernivio-extension](https://marketplace.visualstudio.com/items?itemName=Kernivio.kernivio-extension) | Kernivio | 0.1.0 | Chat with local models, get inline code suggestions, search your workspace and… |
-| 2026-12-26 19:08:20 | [SarvariHarshitha.relay-ai-handoff](https://marketplace.visualstudio.com/items?itemName=SarvariHarshitha.relay-ai-handoff) | Relay — AI Context Bridge | 0.4.0 | Watch usage, track reset timers and hand off work between Claude Code, Codex an… |
+| 2026-12-26 19:23:28 | [Morvek.syncord](https://marketplace.visualstudio.com/items?itemName=Morvek.syncord) | Syncord | 0.5.0 | Live shared editing, team presence and coordination with AI coding agents (Clau… |
+| 2026-12-26 19:30:22 | [Jahan.freebuff-ui](https://marketplace.visualstudio.com/items?itemName=Jahan.freebuff-ui) | freebuff_ui | 0.1.2 | freebuff_ui: an AI coding chat UI for VS Code. It has the same settings and wor… |
+| 2026-12-26 19:38:46 | [jlanguell.agent-diff-viewer](https://marketplace.visualstudio.com/items?itemName=jlanguell.agent-diff-viewer) | Agent Diff Viewer | 0.2.0 | Shows everything a coding agent changed since you last reviewed, as one diff |
+| 2026-12-26 19:40:32 | [SUBGoettingen.textgrid-vscode](https://marketplace.visualstudio.com/items?itemName=SUBGoettingen.textgrid-vscode) | TextGrid Tools | 0.4.0 | Browse TextGrid projects and objects, open and save repository objects, edit me… |
+| 2026-12-26 19:44:04 | [TestThisPuppy.testthispuppy](https://marketplace.visualstudio.com/items?itemName=TestThisPuppy.testthispuppy) | TestThisPuppy | 0.1.0 | Run the local deterministic TestThisPuppy suite and review its evidence in VS C… |
+| 2026-12-26 19:50:37 | [Shanmukh-Chakravarthula.c-terminal-nb](https://marketplace.visualstudio.com/items?itemName=Shanmukh-Chakravarthula.c-terminal-nb) | C Terminal Notebook | 0.1.0 | Interactive C notebook format (*.cnb) that compiles and runs each cell in a rea… |
+| 2026-12-26 20:02:46 | [ugronith-ai.ugronith-developer-mode](https://marketplace.visualstudio.com/items?itemName=ugronith-ai.ugronith-developer-mode) | Ugronith AI Developer Mode | 0.1.6 | Use Ugronith AI Developer Mode with the workspace currently open in VS Code. |
+| 2026-12-26 20:13:03 | [iljstase.fmi-fmpy-launcher](https://marketplace.visualstudio.com/items?itemName=iljstase.fmi-fmpy-launcher) | FMI FMPy Launcher | 0.1.1 | Unofficial launcher for FMPy: double-click an FMU to open it in the FMPy GUI, r… |
 
 ## Data source
 

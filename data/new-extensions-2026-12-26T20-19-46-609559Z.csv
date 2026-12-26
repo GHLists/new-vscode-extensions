@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T19:23:28.617Z,Morvek.syncord,Morvek,Syncord,0.5.0,"Live shared editing, team presence and coordination with AI coding agents (Claude Code, Codex) for Syncord projects. Works in VS Code, Cursor and other Open VSX editors."
+2026-12-26T19:30:22.233Z,Jahan.freebuff-ui,Jahan,freebuff_ui,0.1.2,"freebuff_ui: an AI coding chat UI for VS Code. It has the same settings and workflow as the Claude Code extension, with its own look, prompts and tools."
+2026-12-26T19:38:46.967Z,jlanguell.agent-diff-viewer,jlanguell,Agent Diff Viewer,0.2.0,"Shows everything a coding agent changed since you last reviewed, as one diff"
+2026-12-26T19:40:32.817Z,SUBGoettingen.textgrid-vscode,SUBGoettingen,TextGrid Tools,0.4.0,"Browse TextGrid projects and objects, open and save repository objects, edit metadata."
+2026-12-26T19:44:04.723Z,TestThisPuppy.testthispuppy,TestThisPuppy,TestThisPuppy,0.1.0,Run the local deterministic TestThisPuppy suite and review its evidence in VS Code.
+2026-12-26T19:50:37.413Z,Shanmukh-Chakravarthula.c-terminal-nb,Shanmukh-Chakravarthula,C Terminal Notebook,0.1.0,Interactive C notebook format (*.cnb) that compiles and runs each cell in a real VS Code terminal and persists transcripts inside the notebook.
+2026-12-26T20:02:46.66Z,ugronith-ai.ugronith-developer-mode,ugronith-ai,Ugronith AI Developer Mode,0.1.6,Use Ugronith AI Developer Mode with the workspace currently open in VS Code.
+2026-12-26T20:13:03.577Z,iljstase.fmi-fmpy-launcher,iljstase,FMI FMPy Launcher,0.1.1,"Unofficial launcher for FMPy: double-click an FMU to open it in the FMPy GUI, right-click to open the FMPy web app in the browser. Uses the Python (venv or global) that has FMPy."
