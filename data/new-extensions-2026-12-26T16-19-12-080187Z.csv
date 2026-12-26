@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T15:21:32.557Z,Moovendhan-the-cybertechmind.md2arch,Moovendhan-the-cybertechmind,md2arch: Architecture Diagrams,0.1.0,"Architecture diagrams as text in your Markdown files: drawn while you type, presented step by step, and shown with live traffic."
+2026-12-26T15:22:46.973Z,Moovendhan-the-cybertechmind.md2magic,Moovendhan-the-cybertechmind,"Md2Magic: Documents, Slides and Diagrams",0.1.0,"Installs md2docs, md2slides and md2arch: Word and PDF documents, slides, and architecture diagrams from your Markdown files."
+2026-12-26T15:41:56.873Z,clonewith.osu-wiki-helper,clonewith,osu! wiki Helper,0.1.0,"osu! wiki status at a glance, just in VS Code."
+2026-12-26T15:43:20.26Z,ldgr.ldgr,ldgr,ldgr: Decision Graph,1.0.0,"Your coding agents record the decisions behind the code; you see them as a graph: what was chosen, what was rejected, and who decided."
+2026-12-26T15:49:00.377Z,aleezazahra.vsbunny,aleezazahra,vsbunny,0.0.3,
+2026-12-26T15:56:34.693Z,KrabsWong.yooooo-tokyo-night,KrabsWong,Yooooo Tokyo Night,0.1.2,"Tokyo Night Storm (dark) & Light (Daylight) themes with full multi-language semantic highlighting for Rust, Kotlin, TypeScript, Go, Python, and more."
+2026-12-26T15:58:45.513Z,dylen.dylen-t2,dylen,Dylen T2 — MD & JSON Explorer,1.2.0,"Sleek, offline-first Markdown Explorer (YAML tables, KaTeX, Mermaid) and JSON Explorer (interactive tree, auto-repair) with VS Code theme sync and 7 Dylen Orbit palettes."
+2026-12-26T15:59:10.413Z,tracepeek-dev.tracepeek-inline,tracepeek-dev,TracePeek Inline — Local Runtime Logs & Values,0.1.0,"100% local-first inline runtime console.log values, execution timings, and fetch() overlays right beside your JS/TS code. Zero cloud, zero telemetry."
+2026-12-26T16:13:13.96Z,nnoskov.dsh-panel-vscode,nnoskov,DSH for VS Code (dev),2.0.0,"Open DeepSeek Harness in a VS Code sidebar or tab, or use DSH models through Copilot Chat. 2.0 adds active VS Code editor context and English-first documentation and settings UI, while keeping the Copilot bridge, remote mode and authentication improvements from 1.1.x."

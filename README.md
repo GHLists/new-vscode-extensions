@@ -12,24 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 15:21 UTC
+## Latest list — 2026-12-26 16:19 UTC
 
-New extensions published between 2026-12-26 13:21 UTC and 2026-12-26 15:21 UTC.
+New extensions published between 2026-12-26 14:19 UTC and 2026-12-26 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T15-21-22-629006Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T16-19-12-080187Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 14:16:17 | [tobilg.vscode-blood](https://marketplace.visualstudio.com/items?itemName=tobilg.vscode-blood) | Blood for VS Code | 0.1.2 | Blood language support: highlighting, errors as you type, hover, go to definiti… |
-| 2026-12-26 14:22:09 | [VirgoInternetServicesLtd.virgo-ai-memory-manager](https://marketplace.visualstudio.com/items?itemName=VirgoInternetServicesLtd.virgo-ai-memory-manager) | Virgo AI Memory Manager | 0.7.1 | Local-first, multilingual persistent memory for coding agents, delivered to Cla… |
-| 2026-12-26 14:29:11 | [golyze.golyze](https://marketplace.visualstudio.com/items?itemName=golyze.golyze) | golyze | 0.0.2 | golyze, a Go linter for AI coding agents |
-| 2026-12-26 14:30:54 | [archdeck.archdeck-vscode](https://marketplace.visualstudio.com/items?itemName=archdeck.archdeck-vscode) | Archdeck: architecture diagrams as code | 0.1.1 | Shows .dg diagrams beside their code, and draws dg blocks in the Markdown previ… |
-| 2026-12-26 14:33:57 | [nosasaki.rawgrid](https://marketplace.visualstudio.com/items?itemName=nosasaki.rawgrid) | RawGrid — CSV Editor | 0.1.0 | CSV・TSV・ログを表で開き、編集していない値を変えずに保存するエディター / Open, investigate and edit CSV, TSV an… |
-| 2026-12-26 14:35:08 | [nosasaki.richmark](https://marketplace.visualstudio.com/items?itemName=nosasaki.richmark) | RichMark – Visual Markdown Editor | 0.1.0 | Markdown editor with WYSIWYG editing, Excel-like tables, image annotation and M… |
-| 2026-12-26 14:43:18 | [NikkoAKstd.neo-vscode](https://marketplace.visualstudio.com/items?itemName=NikkoAKstd.neo-vscode) | Neo Agent | 1.16.1 | Neo in VS Code: a chat panel, native diffs, and every change under your approval |
-| 2026-12-26 14:47:47 | [royalmancloud.royalman-codefix](https://marketplace.visualstudio.com/items?itemName=royalmancloud.royalman-codefix) | Royalman CodeFix | 0.1.0 | Fix code errors with AI: select the broken code, see the fix side by side, appl… |
-| 2026-12-26 14:54:38 | [glidelang.glidelang](https://marketplace.visualstudio.com/items?itemName=glidelang.glidelang) | Glidelang | 0.1.0 | Colors for Glide, the language for making apps in plain English. |
-| 2026-12-26 14:56:18 | [fonable.write-on-pdf](https://marketplace.visualstudio.com/items?itemName=fonable.write-on-pdf) | Write on PDF — Edit, Annotate & Sign PD… | 0.1.9 | Edit existing PDF text, fill forms, highlight, draw, comment, move/erase object… |
+| 2026-12-26 15:21:32 | [Moovendhan-the-cybertechmind.md2arch](https://marketplace.visualstudio.com/items?itemName=Moovendhan-the-cybertechmind.md2arch) | md2arch: Architecture Diagrams | 0.1.0 | Architecture diagrams as text in your Markdown files: drawn while you type, pre… |
+| 2026-12-26 15:22:46 | [Moovendhan-the-cybertechmind.md2magic](https://marketplace.visualstudio.com/items?itemName=Moovendhan-the-cybertechmind.md2magic) | Md2Magic: Documents, Slides and Diagrams | 0.1.0 | Installs md2docs, md2slides and md2arch: Word and PDF documents, slides, and ar… |
+| 2026-12-26 15:41:56 | [clonewith.osu-wiki-helper](https://marketplace.visualstudio.com/items?itemName=clonewith.osu-wiki-helper) | osu! wiki Helper | 0.1.0 | osu! wiki status at a glance, just in VS Code. |
+| 2026-12-26 15:43:20 | [ldgr.ldgr](https://marketplace.visualstudio.com/items?itemName=ldgr.ldgr) | ldgr: Decision Graph | 1.0.0 | Your coding agents record the decisions behind the code; you see them as a grap… |
+| 2026-12-26 15:49:00 | [aleezazahra.vsbunny](https://marketplace.visualstudio.com/items?itemName=aleezazahra.vsbunny) | vsbunny | 0.0.3 |  |
+| 2026-12-26 15:56:34 | [KrabsWong.yooooo-tokyo-night](https://marketplace.visualstudio.com/items?itemName=KrabsWong.yooooo-tokyo-night) | Yooooo Tokyo Night | 0.1.2 | Tokyo Night Storm (dark) & Light (Daylight) themes with full multi-language sem… |
+| 2026-12-26 15:58:45 | [dylen.dylen-t2](https://marketplace.visualstudio.com/items?itemName=dylen.dylen-t2) | Dylen T2 — MD & JSON Explorer | 1.2.0 | Sleek, offline-first Markdown Explorer (YAML tables, KaTeX, Mermaid) and JSON E… |
+| 2026-12-26 15:59:10 | [tracepeek-dev.tracepeek-inline](https://marketplace.visualstudio.com/items?itemName=tracepeek-dev.tracepeek-inline) | TracePeek Inline — Local Runtime Logs &… | 0.1.0 | 100% local-first inline runtime console.log values, execution timings, and fetc… |
+| 2026-12-26 16:13:13 | [nnoskov.dsh-panel-vscode](https://marketplace.visualstudio.com/items?itemName=nnoskov.dsh-panel-vscode) | DSH for VS Code (dev) | 2.0.0 | Open DeepSeek Harness in a VS Code sidebar or tab, or use DSH models through Co… |
 
 ## Data source
 
