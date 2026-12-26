@@ -12,21 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 02:19 UTC
+## Latest list — 2026-12-26 03:19 UTC
 
-New extensions published between 2026-12-26 00:19 UTC and 2026-12-26 02:19 UTC.
+New extensions published between 2026-12-26 01:19 UTC and 2026-12-26 03:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T02-19-32-855915Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T03-19-05-620142Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 01:26:58 | [starpeak.retro-emulator](https://marketplace.visualstudio.com/items?itemName=starpeak.retro-emulator) | Retro Emulator | 0.0.2 | Commodore computers (C64, C128, VIC-20, C16, Plus/4, PET, Amiga) in an editor t… |
-| 2026-12-26 01:30:57 | [dirac808.readex](https://marketplace.visualstudio.com/items?itemName=dirac808.readex) | Readex | 2.0.1 | Readex is a VS Code extension for reading and editing research papers with PDF… |
-| 2026-12-26 01:36:14 | [DamianoP.ssh-host-folders](https://marketplace.visualstudio.com/items?itemName=DamianoP.ssh-host-folders) | SSH Host Folders | 0.1.0 | Group SSH config hosts into collapsible folders in the VS Code sidebar using #F… |
-| 2026-12-26 01:45:39 | [fouzanshakil.prconvoy](https://marketplace.visualstudio.com/items?itemName=fouzanshakil.prconvoy) | PRConvoy | 0.5.0 | One pull request queue for all your accounts. Open, review and merge across rep… |
-| 2026-12-26 01:59:57 | [idobata-ai.idobata-ai](https://marketplace.visualstudio.com/items?itemName=idobata-ai.idobata-ai) | Idobata-AI | 0.1.89 | Local AI chats in VS Code with no telemetry (in development). |
-| 2026-12-26 02:14:03 | [biolab.biolab-run](https://marketplace.visualstudio.com/items?itemName=biolab.biolab-run) | BioLab.run | 0.1.0 | Watch BioLab.run pipeline runs, browse a project's samples and result files, an… |
-| 2026-12-26 02:15:38 | [GVASTETHECREATOR.diff-this](https://marketplace.visualstudio.com/items?itemName=GVASTETHECREATOR.diff-this) | Diff This: Compare Selections, Files &… | 0.1.3 | Compare a selection, file, or clipboard in the native diff editor. |
+| 2026-12-26 02:13:47 | [GVASTETHECREATOR.env-roll-call](https://marketplace.visualstudio.com/items?itemName=GVASTETHECREATOR.env-roll-call) | Env Roll Call: Check Your .env Files | 0.1.3 | Validate dotenv files, compare env families, and add safe example placeholders. |
+| 2026-12-26 02:20:15 | [f4r0f4.trix-lang](https://marketplace.visualstudio.com/items?itemName=f4r0f4.trix-lang) | Trix Language | 1.7.0 | Language Server (LSP) with hover, go-to-definition, completion, formatting, syn… |
+| 2026-12-26 02:29:41 | [honhsi.honhsi-green](https://marketplace.visualstudio.com/items?itemName=honhsi.honhsi-green) | EyeCare Green | 1.0.2 | EyeCare Green 护眼绿：以 #C7EDCC 豆沙绿为底的低亮度护眼主题，针对 Vue / JavaScript / TypeScript / Ru… |
+| 2026-12-26 02:36:18 | [youssefbsher-dev.canver-ahmed-ezzat](https://marketplace.visualstudio.com/items?itemName=youssefbsher-dev.canver-ahmed-ezzat) | Canver Ahmed Ezzat | 0.0.1 | Language support for Canver Ahmed Ezzat, including Arabic keywords and .main fi… |
+| 2026-12-26 02:38:17 | [ZhangPH.matrix-debug-viewer](https://marketplace.visualstudio.com/items?itemName=ZhangPH.matrix-debug-viewer) | Matrix Visualizer | 0.1.2 | Visualize NumPy ndarrays, PyTorch tensors, and SciPy sparse matrices as interac… |
+| 2026-12-26 02:42:30 | [crisp-studio.crisp-json-schema](https://marketplace.visualstudio.com/items?itemName=crisp-studio.crisp-json-schema) | Crisp JSON → TypeScript & Zod | 1.0.0 | Turn any JSON into clean TypeScript interfaces, a Zod schema, and JSON Schema (… |
+| 2026-12-26 02:42:40 | [dbconvert.dbconvert-sql-server-viewer](https://marketplace.visualstudio.com/items?itemName=dbconvert.dbconvert-sql-server-viewer) | SQL Server Viewer — DBConvert | 1.6.0 | Open SQL Server .mdf and .bak files without SQL Server: tables, rows, ER diagra… |
+| 2026-12-26 02:42:52 | [dbconvert.dbconvert-duckdb-viewer](https://marketplace.visualstudio.com/items?itemName=dbconvert.dbconvert-duckdb-viewer) | DuckDB Viewer — DBConvert | 1.6.0 | Open a .duckdb file in the editor: tables, views, ER diagram and read-only SQL,… |
+| 2026-12-26 02:43:05 | [dbconvert.dbconvert-avro-viewer](https://marketplace.visualstudio.com/items?itemName=dbconvert.dbconvert-avro-viewer) | Avro Viewer — DBConvert | 1.6.0 | Open an .avro file in the editor as a table: the columns its own schema declare… |
 
 ## Data source
 
