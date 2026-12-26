@@ -12,16 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:19 UTC
+## Latest list — 2026-12-26 00:21 UTC
 
-New extensions published between 2026-12-25 21:19 UTC and 2026-12-25 23:19 UTC.
+New extensions published between 2026-12-25 22:21 UTC and 2026-12-26 00:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-25T23-19-43-760836Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T00-21-18-425046Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-25 22:49:33 | [NikitaBerezhnyj.udav-lang](https://marketplace.visualstudio.com/items?itemName=NikitaBerezhnyj.udav-lang) | Udav | 1.1.0 | Highlighting, snippets, errors, go to definition and formatting for the Udav pr… |
-| 2026-12-25 22:52:47 | [NikitaBerezhnyj.nickel-lang](https://marketplace.visualstudio.com/items?itemName=NikitaBerezhnyj.nickel-lang) | Nickel | 1.1.0 | Highlighting, snippets, errors, hover, go to definition and formatting for the… |
+| 2026-12-25 23:29:32 | [mindusforge.mindus-forge](https://marketplace.visualstudio.com/items?itemName=mindusforge.mindus-forge) | Mindus Forge | 2.0.0 | Agent développeur IA : chat, modification de projet avec prévisualisation, assi… |
+| 2026-12-25 23:41:02 | [GVASTETHECREATOR.open-md-preview](https://marketplace.visualstudio.com/items?itemName=GVASTETHECREATOR.open-md-preview) | open.md Preview | 0.1.3 | Open a polished native Markdown preview beside the editor. |
+| 2026-12-25 23:45:09 | [x71c9.tymaat](https://marketplace.visualstudio.com/items?itemName=x71c9.tymaat) | tymaat | 0.1.0 | Colors, go to definition of [[...]], hover, references and the errors of the .t… |
 
 ## Data source
 
