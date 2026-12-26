@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T06:03:58.61Z,himanvic.ext-diet,himanvic,ExtDiet — Extension Bloat & Usage Profiler,0.1.0,"Local-first VS Code extension profiler: disk bloat, startup triggers, real usage tracking, Markdown/JSON reports, and dependency-safe cleanup. Zero telemetry, zero Webviews, zero runtime deps."
+2026-12-26T06:15:18.687Z,marc2016.noosphere,marc2016,Noosphere,0.2.1,"Git commit graph, word search over the complete history, and branch comparison."
+2026-12-26T06:15:23.793Z,uniqueoss.ctp,uniqueoss,CTP,0.1.0,Pack or mask local context before copying it into AI tools.
+2026-12-26T06:15:26.393Z,crisp-studio.crisp-supabase-sql,crisp-studio,Crisp Supabase SQL,1.0.0,"Local SQL & RLS validator and seed mock data generator for Supabase migrations. Catches missing RLS, unsafe SECURITY DEFINER functions and unbounded UPDATE/DELETE, then turns CREATE TABLE into INSERT seeds, JSON, TypeScript and Zod. Offline, no telemetry."
