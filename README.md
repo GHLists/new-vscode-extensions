@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 17:19 UTC
+## Latest list — 2026-12-26 18:20 UTC
 
-New extensions published between 2026-12-26 15:19 UTC and 2026-12-26 17:19 UTC.
+New extensions published between 2026-12-26 16:20 UTC and 2026-12-26 18:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T17-19-21-624964Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T18-20-50-706028Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 16:33:01 | [tokenguard-dev.tokenguard-ide](https://marketplace.visualstudio.com/items?itemName=tokenguard-dev.tokenguard-ide) | TokenGuard IDE — AI Budget, Prompt-Secr… | 1.0.1 | Local AI token budget & cache-hit tracker, zero-egress prompt-secret/PII firewa… |
-| 2026-12-26 16:33:44 | [Zoren.cn2en](https://marketplace.visualstudio.com/items?itemName=Zoren.cn2en) | CN2EN Auto Translation | 0.1.0 | 选中文本自动翻译，兼容本地或任意 API 兼容的翻译接口 |
-| 2026-12-26 16:35:34 | [SravanNerella.mewl](https://marketplace.visualstudio.com/items?itemName=SravanNerella.mewl) | Mewl | 0.20.0 | Mewl language support, connector-aware editing, and YAML formatting. |
-| 2026-12-26 16:41:07 | [Xarx.syncstream-collab](https://marketplace.visualstudio.com/items?itemName=Xarx.syncstream-collab) | SyncStream Collab | 1.0.0 | Edit a whole project together in VS Code, in real time: live cursors, your own… |
-| 2026-12-26 16:52:34 | [taufiq-dev.httpd-config-tools](https://marketplace.visualstudio.com/items?itemName=taufiq-dev.httpd-config-tools) | httpd Config Tools | 0.1.0 | Checker, formatter and editor support for Apache httpd configuration files |
-| 2026-12-26 17:06:53 | [Moovendhan-the-cybertechmind.tfpreview](https://marketplace.visualstudio.com/items?itemName=Moovendhan-the-cybertechmind.tfpreview) | TF Preview: Terraform Plan Diagrams | 0.1.0 | See what a Terraform or OpenTofu plan will create, change and destroy, as an ar… |
-| 2026-12-26 17:12:35 | [leaveWhite9088.harness-bus](https://marketplace.visualstudio.com/items?itemName=leaveWhite9088.harness-bus) | Harness Bus | 0.2.15 | Ultra-thin local companion for Harness Bus (hbus): dispatch 14 native AI coding… |
+| 2026-12-26 17:25:49 | [ohtoson.hooklens](https://marketplace.visualstudio.com/items?itemName=ohtoson.hooklens) | HookLens — Local Webhook Receiver & Sig… | 1.0.0 | Receive webhooks locally and inspect every request: method, path, query, header… |
+| 2026-12-26 17:40:46 | [lenik.tmd-language](https://marketplace.visualstudio.com/items?itemName=lenik.tmd-language) | TMD (Todo Markdown) | 1.3.0 | Syntax highlighting, folding, completion, snippets, and linting for Todo Markdo… |
+| 2026-12-26 18:04:34 | [SumanBasnet4.visualmerge](https://marketplace.visualstudio.com/items?itemName=SumanBasnet4.visualmerge) | VisualMerge | 0.4.0 | Preview React Git conflicts visually and compose a merge in the editor. |
+| 2026-12-26 18:12:43 | [nili-lang.nili](https://marketplace.visualstudio.com/items?itemName=nili-lang.nili) | Nili | 0.1.0 | Nili in VS Code: colors, errors while you type, types on hover, go to definitio… |
+| 2026-12-26 18:14:20 | [AlgoshredTechnologies.proserviceworld-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.proserviceworld-code-extension) | ProServiceWorld | 2026.1226.2 | The ProServiceWorld professional-services practice in your editor — clients, en… |
 
 ## Data source
 
