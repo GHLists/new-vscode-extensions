@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T06:20:04.277Z,bhagaskuro.env-manager-desktop,bhagaskuro,Environment Manager Desktop,0.1.1,"Saves the .env files of projects you open in the free Environment Manager app on your Mac, and offers to restore them after a clone. No cloud, no account."
+2026-12-26T06:36:07.02Z,bekservice.pricelens,bekservice,PriceLens Currency Converter,1.0.0,"Hover over a price in a CSV, JSON, Markdown or text file and see it in up to five currencies. Free, no account."
+2026-12-26T06:39:34.297Z,lin-lang.lin,lin-lang,Lin,0.21.3,"Language support for the Lin programming language: syntax highlighting, diagnostics, hover, go to definition, references, rename, completion, and formatting via the built-in lin LSP."
+2026-12-26T06:50:57.663Z,maroonedai.iridescent-isle,maroonedai,Iridescent Isle,0.1.1,Violet accents over near-black Midnight or warm Bone. The marooned.ai palette for VS Code.
+2026-12-26T06:52:44.967Z,jay3332.mosaic-ui,jay3332,Mosaic UI,0.1.0,"Mosaic, a language for user interfaces: colors, snippets, checking while you type, and a live preview"
+2026-12-26T06:55:45.893Z,hakura040.timing-prove,hakura040,Timing-prove,0.11.0,Edit and formally verify timing charts and power sequences (.tpp) offline.
+2026-12-26T06:56:19.327Z,crisp-studio.crisp-session-diff,crisp-studio,Crisp Session Diff,1.0.0,"Local session history, search and diff viewer for Claude Code and Codex. Browse ~/.claude/projects and ~/.codex/sessions, search prompts, responses, edited files and errors, and open every file change in VS Code's native diff viewer. Offline, no telemetry."
+2026-12-26T07:07:58.673Z,Qiuzg.chalk-charcoal,Qiuzg,Chalk & Charcoal,1.0.0,"Flat, paper-clean light (Chalk Light) and near-black dark (Charcoal Dark) themes for VS Code, with adaptive original line icons (Chalk Icons)."

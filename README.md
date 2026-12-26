@@ -12,18 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 06:21 UTC
+## Latest list — 2026-12-26 07:20 UTC
 
-New extensions published between 2026-12-26 04:21 UTC and 2026-12-26 06:21 UTC.
+New extensions published between 2026-12-26 05:20 UTC and 2026-12-26 07:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T06-21-51-384638Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T07-20-08-749723Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 06:03:58 | [himanvic.ext-diet](https://marketplace.visualstudio.com/items?itemName=himanvic.ext-diet) | ExtDiet — Extension Bloat & Usage Profi… | 0.1.0 | Local-first VS Code extension profiler: disk bloat, startup triggers, real usag… |
-| 2026-12-26 06:15:18 | [marc2016.noosphere](https://marketplace.visualstudio.com/items?itemName=marc2016.noosphere) | Noosphere | 0.2.1 | Git commit graph, word search over the complete history, and branch comparison. |
-| 2026-12-26 06:15:23 | [uniqueoss.ctp](https://marketplace.visualstudio.com/items?itemName=uniqueoss.ctp) | CTP | 0.1.0 | Pack or mask local context before copying it into AI tools. |
-| 2026-12-26 06:15:26 | [crisp-studio.crisp-supabase-sql](https://marketplace.visualstudio.com/items?itemName=crisp-studio.crisp-supabase-sql) | Crisp Supabase SQL | 1.0.0 | Local SQL & RLS validator and seed mock data generator for Supabase migrations.… |
+| 2026-12-26 06:20:04 | [bhagaskuro.env-manager-desktop](https://marketplace.visualstudio.com/items?itemName=bhagaskuro.env-manager-desktop) | Environment Manager Desktop | 0.1.1 | Saves the .env files of projects you open in the free Environment Manager app o… |
+| 2026-12-26 06:36:07 | [bekservice.pricelens](https://marketplace.visualstudio.com/items?itemName=bekservice.pricelens) | PriceLens Currency Converter | 1.0.0 | Hover over a price in a CSV, JSON, Markdown or text file and see it in up to fi… |
+| 2026-12-26 06:39:34 | [lin-lang.lin](https://marketplace.visualstudio.com/items?itemName=lin-lang.lin) | Lin | 0.21.3 | Language support for the Lin programming language: syntax highlighting, diagnos… |
+| 2026-12-26 06:50:57 | [maroonedai.iridescent-isle](https://marketplace.visualstudio.com/items?itemName=maroonedai.iridescent-isle) | Iridescent Isle | 0.1.1 | Violet accents over near-black Midnight or warm Bone. The marooned.ai palette f… |
+| 2026-12-26 06:52:44 | [jay3332.mosaic-ui](https://marketplace.visualstudio.com/items?itemName=jay3332.mosaic-ui) | Mosaic UI | 0.1.0 | Mosaic, a language for user interfaces: colors, snippets, checking while you ty… |
+| 2026-12-26 06:55:45 | [hakura040.timing-prove](https://marketplace.visualstudio.com/items?itemName=hakura040.timing-prove) | Timing-prove | 0.11.0 | Edit and formally verify timing charts and power sequences (.tpp) offline. |
+| 2026-12-26 06:56:19 | [crisp-studio.crisp-session-diff](https://marketplace.visualstudio.com/items?itemName=crisp-studio.crisp-session-diff) | Crisp Session Diff | 1.0.0 | Local session history, search and diff viewer for Claude Code and Codex. Browse… |
+| 2026-12-26 07:07:58 | [Qiuzg.chalk-charcoal](https://marketplace.visualstudio.com/items?itemName=Qiuzg.chalk-charcoal) | Chalk & Charcoal | 1.0.0 | Flat, paper-clean light (Chalk Light) and near-black dark (Charcoal Dark) theme… |
 
 ## Data source
 
