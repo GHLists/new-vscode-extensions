@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T01:26:58.063Z,starpeak.retro-emulator,starpeak,Retro Emulator,0.0.2,"Commodore computers (C64, C128, VIC-20, C16, Plus/4, PET, Amiga) in an editor tab, with debugger and MCP server"
+2026-12-26T01:30:57.473Z,dirac808.readex,dirac808,Readex,2.0.1,"Readex is a VS Code extension for reading and editing research papers with PDF viewing, Codex context actions, MinerU extraction, and AI translation."
+2026-12-26T01:36:14.513Z,DamianoP.ssh-host-folders,DamianoP,SSH Host Folders,0.1.0,Group SSH config hosts into collapsible folders in the VS Code sidebar using #FOLDER / #ENDFOLDER comments while keeping Remote-SSH workspace history.
+2026-12-26T01:45:39.683Z,fouzanshakil.prconvoy,fouzanshakil,PRConvoy,0.5.0,"One pull request queue for all your accounts. Open, review and merge across repos on GitHub, GitLab, Bitbucket and more, each under the right account."
+2026-12-26T01:59:57.66Z,idobata-ai.idobata-ai,idobata-ai,Idobata-AI,0.1.89,Local AI chats in VS Code with no telemetry (in development).
+2026-12-26T02:14:03.473Z,biolab.biolab-run,biolab,BioLab.run,0.1.0,"Watch BioLab.run pipeline runs, browse a project's samples and result files, and give Copilot the BioLab.run MCP server."
+2026-12-26T02:15:38.613Z,GVASTETHECREATOR.diff-this,GVASTETHECREATOR,"Diff This: Compare Selections, Files & Clipboard",0.1.3,"Compare a selection, file, or clipboard in the native diff editor."

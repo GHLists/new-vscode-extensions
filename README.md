@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 01:19 UTC
+## Latest list — 2026-12-26 02:19 UTC
 
-New extensions published between 2026-12-25 23:19 UTC and 2026-12-26 01:19 UTC.
+New extensions published between 2026-12-26 00:19 UTC and 2026-12-26 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-26T01-19-07-718494Z.csv)
+[Full CSV](data/new-extensions-2026-12-26T02-19-32-855915Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-26 00:18:30 | [aheil.eip-plantuml-snippets](https://marketplace.visualstudio.com/items?itemName=aheil.eip-plantuml-snippets) | EIP PlantUML Snippets | 1.1.0 | Snippets for drawing Enterprise Integration Patterns with PlantUML |
-| 2026-12-26 00:20:53 | [sumoward.egg-timer-vscode](https://marketplace.visualstudio.com/items?itemName=sumoward.egg-timer-vscode) | egg, exactly. | 1.0.0 | A little egg timer for a better breakfast, right in VS Code. |
-| 2026-12-26 00:40:32 | [r-spring.system-open](https://marketplace.visualstudio.com/items?itemName=r-spring.system-open) | System Open | 1.0.0 | Opens PDFs, video, audio and Office files in the operating system's default pro… |
-| 2026-12-26 00:56:36 | [gigamori.pi-studio](https://marketplace.visualstudio.com/items?itemName=gigamori.pi-studio) | Pi Studio | 0.1.0 | Rich VS Code integration for Pi coding agent |
-| 2026-12-26 00:57:22 | [danielxxomg.bak-vscode](https://marketplace.visualstudio.com/items?itemName=danielxxomg.bak-vscode) | bak — AI Agent Config Flight Recorder | 0.1.0 | Local-first snapshot, masked diff, and two-phase atomic undo for AI coding agen… |
-| 2026-12-26 01:05:22 | [joaduo.typescript-type-space-highlight](https://marketplace.visualstudio.com/items?itemName=joaduo.typescript-type-space-highlight) | TypeScript Type Space Highlight | 0.0.1 | Subtle background highlighting for TypeScript type-space regions (types, interf… |
-| 2026-12-26 01:13:49 | [DeerLuuu.jadeer-language](https://marketplace.visualstudio.com/items?itemName=DeerLuuu.jadeer-language) | Jadeer Language | 0.11.0 | Jadeer language support: syntax highlighting, snippets, container std.bytes/std… |
+| 2026-12-26 01:26:58 | [starpeak.retro-emulator](https://marketplace.visualstudio.com/items?itemName=starpeak.retro-emulator) | Retro Emulator | 0.0.2 | Commodore computers (C64, C128, VIC-20, C16, Plus/4, PET, Amiga) in an editor t… |
+| 2026-12-26 01:30:57 | [dirac808.readex](https://marketplace.visualstudio.com/items?itemName=dirac808.readex) | Readex | 2.0.1 | Readex is a VS Code extension for reading and editing research papers with PDF… |
+| 2026-12-26 01:36:14 | [DamianoP.ssh-host-folders](https://marketplace.visualstudio.com/items?itemName=DamianoP.ssh-host-folders) | SSH Host Folders | 0.1.0 | Group SSH config hosts into collapsible folders in the VS Code sidebar using #F… |
+| 2026-12-26 01:45:39 | [fouzanshakil.prconvoy](https://marketplace.visualstudio.com/items?itemName=fouzanshakil.prconvoy) | PRConvoy | 0.5.0 | One pull request queue for all your accounts. Open, review and merge across rep… |
+| 2026-12-26 01:59:57 | [idobata-ai.idobata-ai](https://marketplace.visualstudio.com/items?itemName=idobata-ai.idobata-ai) | Idobata-AI | 0.1.89 | Local AI chats in VS Code with no telemetry (in development). |
+| 2026-12-26 02:14:03 | [biolab.biolab-run](https://marketplace.visualstudio.com/items?itemName=biolab.biolab-run) | BioLab.run | 0.1.0 | Watch BioLab.run pipeline runs, browse a project's samples and result files, an… |
+| 2026-12-26 02:15:38 | [GVASTETHECREATOR.diff-this](https://marketplace.visualstudio.com/items?itemName=GVASTETHECREATOR.diff-this) | Diff This: Compare Selections, Files &… | 0.1.3 | Compare a selection, file, or clipboard in the native diff editor. |
 
 ## Data source
 
