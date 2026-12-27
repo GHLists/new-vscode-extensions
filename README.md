@@ -12,23 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 14:19 UTC
+## Latest list — 2026-12-27 15:19 UTC
 
-New extensions published between 2026-12-27 12:19 UTC and 2026-12-27 14:19 UTC.
+New extensions published between 2026-12-27 13:19 UTC and 2026-12-27 15:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T14-19-45-935487Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T15-19-12-79559Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 13:10:43 | [machineblocks.machineblocks-vscode](https://marketplace.visualstudio.com/items?itemName=machineblocks.machineblocks-vscode) | MachineBlocks | 0.4.2 | MachineBlocks add-on for BlockML: compiles Blocks and previews them in 3D with… |
-| 2026-12-27 13:20:07 | [udkone.udkone-ifc-quantities](https://marketplace.visualstudio.com/items?itemName=udkone.udkone-ifc-quantities) | UDKone IFC Quantities & Revisions | 1.0.0 | Extract local IFC2x3 and IFC4 quantities, export reports, and compare building… |
-| 2026-12-27 13:20:16 | [udkone.tracefold](https://marketplace.visualstudio.com/items?itemName=udkone.tracefold) | Tracefold — Log Viewer, JSON Logs & Mer… | 1.0.0 | Offline log viewer for JSON, logfmt and plain-text logs, with error grouping, m… |
-| 2026-12-27 13:20:54 | [Urquelle.sss-lsp](https://marketplace.visualstudio.com/items?itemName=Urquelle.sss-lsp) | SSS Language Support (LSP) | 0.5.0 | Sprachunterstützung, Syntaxhervorhebung, Language-Server (sss --lsp) und Inspek… |
-| 2026-12-27 13:31:03 | [Shubham-malale.ai-config-doctor-mcp](https://marketplace.visualstudio.com/items?itemName=Shubham-malale.ai-config-doctor-mcp) | AI Config Doctor for MCP | 0.1.0 | Check the active MCP JSON profile for configuration mistakes offline. No server… |
-| 2026-12-27 13:39:31 | [samehelhawary.golara](https://marketplace.visualstudio.com/items?itemName=samehelhawary.golara) | Golara | 0.1.0 | Katana templates and tools for Golara, the Go web framework modelled on Laravel. |
-| 2026-12-27 13:55:06 | [mgerhold.backseat-language](https://marketplace.visualstudio.com/items?itemName=mgerhold.backseat-language) | Backseat Language | 0.1.0 | Backseat language support through the Backseat language server |
-| 2026-12-27 14:03:40 | [raohj.news-hot-aggregator](https://marketplace.visualstudio.com/items?itemName=raohj.news-hot-aggregator) | 热榜聚合 News Hot List | 1.1.0 | 在 VS Code 侧边栏与看板中聚合多平台热榜与自定义 RSS 订阅，并在编辑器内直接阅读原文。 |
-| 2026-12-27 14:04:20 | [suhaib-ahmad-salmani.diagram-preview-for-mermaid](https://marketplace.visualstudio.com/items?itemName=suhaib-ahmad-salmani.diagram-preview-for-mermaid) | Diagram Preview for Mermaid | 1.0.1 | Preview Mermaid diagrams beside their text. Works offline. |
+| 2026-12-27 14:16:40 | [BahramJoharshamshiri.rattlerack](https://marketplace.visualstudio.com/items?itemName=BahramJoharshamshiri.rattlerack) | RattleRack | 0.217.7358 | Errors and unproved goals of Rattle projects on their lines, a panel of the goa… |
+| 2026-12-27 14:17:24 | [Aryu.hatena-blog-preview](https://marketplace.visualstudio.com/items?itemName=Aryu.hatena-blog-preview) | Hatena Blog Preview | 0.1.1 | はてな記法をリアルタイムにプレビュー。LaTeX数式、スクロール同期、記事一覧・全文検索に対応。 |
+| 2026-12-27 14:31:52 | [studiolabs-bid.datapeek](https://marketplace.visualstudio.com/items?itemName=studiolabs-bid.datapeek) | DataPeek — Parquet, CSV, Excel & JSONL… | 1.0.0 | Local-first high-speed viewer, SQL query console, column profiler & format conv… |
+| 2026-12-27 15:01:20 | [ziad-amr.fikr-huruf-tansiq](https://marketplace.visualstudio.com/items?itemName=ziad-amr.fikr-huruf-tansiq) | لغات عربية: فِكر · هُروف · تنسيق (Fikr… | 1.0.0 | تلوين وإكمال وأخطاء على السطر وتشغيل، للغات البرمجة العربية التلاتة: فِكر (Java… |
+| 2026-12-27 15:04:12 | [KimmingLau.vscode-k-git](https://marketplace.visualstudio.com/items?itemName=KimmingLau.vscode-k-git) | K-Git | 0.2.1 | A small Git extension: commit panel with partial commits, log graph, branches,… |
 
 ## Data source
 

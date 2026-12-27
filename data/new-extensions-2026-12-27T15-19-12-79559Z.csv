@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T14:16:40.12Z,BahramJoharshamshiri.rattlerack,BahramJoharshamshiri,RattleRack,0.217.7358,"Errors and unproved goals of Rattle projects on their lines, a panel of the goals at the cursor, and colors for Rattle, AnTT and rack.toml"
+2026-12-27T14:17:24.377Z,Aryu.hatena-blog-preview,Aryu,Hatena Blog Preview,0.1.1,はてな記法をリアルタイムにプレビュー。LaTeX数式、スクロール同期、記事一覧・全文検索に対応。
+2026-12-27T14:31:52.9Z,studiolabs-bid.datapeek,studiolabs-bid,"DataPeek — Parquet, CSV, Excel & JSONL SQL Studio",1.0.0,"Local-first high-speed viewer, SQL query console, column profiler & format converter for Parquet, Excel (.xlsx), CSV, TSV & JSONL files."
+2026-12-27T15:01:20.297Z,ziad-amr.fikr-huruf-tansiq,ziad-amr,لغات عربية: فِكر · هُروف · تنسيق (Fikr · Huruf · Tansiq),1.0.0,تلوين وإكمال وأخطاء على السطر وتشغيل، للغات البرمجة العربية التلاتة: فِكر (JavaScript بكلمات عربية)، هُروف (HTML)، تنسيق (CSS).
+2026-12-27T15:04:12.357Z,KimmingLau.vscode-k-git,KimmingLau,K-Git,0.2.1,"A small Git extension: commit panel with partial commits, log graph, branches, 3-pane merge editor, interactive rebase and file history"
