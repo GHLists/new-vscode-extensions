@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T07:27:29.977Z,flightcoders.salesforce-studio,flightcoders,Salesforce Studio,1.0.0,"Open any Salesforce org in VS Code in one click with the session you already have, no login or connected app. Browse and edit LWC, Aura, Apex, triggers and Visualforce; Ctrl+S saves to the org. Free Veyra AI that knows your whole org."
+2026-12-27T07:30:06.707Z,snapapp.snapapp-markup,snapapp,SnapApp Markup — Screenshot Annotate & Safe Redact,1.0.0,"Annotate, add numbered steps, crop, and destructively Safe Redact screenshots inside VS Code before committing to docs or pasting into AI chats. 100% offline."
+2026-12-27T07:40:34.653Z,ferrocup.ferrocup,ferrocup,Ferrocup,0.0.0,"Placeholder for Ferrocup, a toolchain for Java written in Rust. It does nothing yet"
+2026-12-27T08:01:28.137Z,khoand7.vscode-json-reference,khoand7,JSON Reference,0.1.0,"Show inline human-readable meanings, hover details, and autocomplete for enum values in JSON, JSONC, and YAML files using user-defined enum dictionaries and path rules."
+2026-12-27T08:10:08.56Z,tabulane.mdtable,tabulane,MdTable - Markdown Table Editor & Converter,1.0.0,"Format, sort and convert Markdown tables locally in VS Code. Pro unlocks sorting, file export and batch formatting."

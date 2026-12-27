@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 07:19 UTC
+## Latest list — 2026-12-27 08:19 UTC
 
-New extensions published between 2026-12-27 05:19 UTC and 2026-12-27 07:19 UTC.
+New extensions published between 2026-12-27 06:19 UTC and 2026-12-27 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T07-19-25-978373Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T08-19-49-471557Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 06:25:32 | [shokirovsh01.zyron-language](https://marketplace.visualstudio.com/items?itemName=shokirovsh01.zyron-language) | ZYRON — подсказки для .zy | 0.2.2 | Подсветка ZYRON, автодополнение и справка на русском языке. |
-| 2026-12-27 06:28:53 | [VoChiCuong-23520210.mcp-data-gateway](https://marketplace.visualstudio.com/items?itemName=VoChiCuong-23520210.mcp-data-gateway) | MCP Data Gateway | 0.1.0 | Kết nối GitHub Copilot (agent mode) với MCP Data Gateway: agent truy vấn dữ liệ… |
-| 2026-12-27 06:35:59 | [yizhiaiwan.oi-manager](https://marketplace.visualstudio.com/items?itemName=yizhiaiwan.oi-manager) | OI 刷题记录 | 0.1.1 | 记录 OI 做题进度，整理洛谷题单并导出练习报告。 |
-| 2026-12-27 06:46:11 | [sakshidb.bugbuddy-rage-room](https://marketplace.visualstudio.com/items?itemName=sakshidb.bugbuddy-rage-room) | BugBuddy: Rage Room | 0.2.0 | A mischievous, sarcastic 3D jelly ragdoll game living inside VS Code. |
-| 2026-12-27 06:54:44 | [nmoualek.dovy](https://marketplace.visualstudio.com/items?itemName=nmoualek.dovy) | Dovy | 0.5.3 | Dovy language support: highlighting, the dovy language server, debugging throug… |
-| 2026-12-27 07:00:37 | [synkronyx.synkronyx-astro-builder](https://marketplace.visualstudio.com/items?itemName=synkronyx.synkronyx-astro-builder) | Synkronyx Astro Builder | 0.2.1 | Visual editing for Astro projects in VS Code, with source files as the single s… |
-| 2026-12-27 07:08:23 | [InExSu.drakon-2-railway](https://marketplace.visualstudio.com/items?itemName=InExSu.drakon-2-railway) | DRAKON Railway | 0.1.2 | Offline interactive railway map of DrakonHub DSL and native diagrams |
+| 2026-12-27 07:27:29 | [flightcoders.salesforce-studio](https://marketplace.visualstudio.com/items?itemName=flightcoders.salesforce-studio) | Salesforce Studio | 1.0.0 | Open any Salesforce org in VS Code in one click with the session you already ha… |
+| 2026-12-27 07:30:06 | [snapapp.snapapp-markup](https://marketplace.visualstudio.com/items?itemName=snapapp.snapapp-markup) | SnapApp Markup — Screenshot Annotate &… | 1.0.0 | Annotate, add numbered steps, crop, and destructively Safe Redact screenshots i… |
+| 2026-12-27 07:40:34 | [ferrocup.ferrocup](https://marketplace.visualstudio.com/items?itemName=ferrocup.ferrocup) | Ferrocup | 0.0.0 | Placeholder for Ferrocup, a toolchain for Java written in Rust. It does nothing… |
+| 2026-12-27 08:01:28 | [khoand7.vscode-json-reference](https://marketplace.visualstudio.com/items?itemName=khoand7.vscode-json-reference) | JSON Reference | 0.1.0 | Show inline human-readable meanings, hover details, and autocomplete for enum v… |
+| 2026-12-27 08:10:08 | [tabulane.mdtable](https://marketplace.visualstudio.com/items?itemName=tabulane.mdtable) | MdTable - Markdown Table Editor & Conve… | 1.0.0 | Format, sort and convert Markdown tables locally in VS Code. Pro unlocks sortin… |
 
 ## Data source
 
