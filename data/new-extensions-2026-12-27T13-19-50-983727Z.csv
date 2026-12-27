@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T12:17:54.823Z,xmikedigital.text-case-tools,xmikedigital,"Text Case Converter — camelCase, snake_case & More",1.0.0,"Convert selected text between camelCase, PascalCase, snake_case, kebab-case, Title, Sentence and more, fully offline."
+2026-12-27T12:22:18.733Z,Hsk0120.send2maya,Hsk0120,Send2Maya,1.0.0,Run Python in Autodesk Maya from VS Code or GitHub Copilot on Windows. See output and errors in both editors.
+2026-12-27T12:23:10.56Z,tison.vscode-ezt,tison,EaZy Templating (EZT & EZMD),0.1.0,TextMate grammars and Visual Studio Code syntax highlighting for EZT (.ezt) and ASF Pelican EZMD (.ezmd) templates
+2026-12-27T12:35:09.073Z,kolay-lang.kolay,kolay-lang,Kolay,0.10.0,"Highlighting, live errors, completion, formatting and running for the Kolay programming language"
+2026-12-27T12:37:09.513Z,raohj.open-source-radar,raohj,开源热榜 · GitHub / Gitee,0.2.1,在 VS Code 中浏览 GitHub 与 Gitee 上 Star 最多、上升最快的开源项目
+2026-12-27T12:40:05.183Z,puneetsaini-me.cursor-local-ai-assistant,puneetsaini-me,Local AI Assistant (Sqry + Ollama),0.2.1,Local-first AI coding assistant for Cursor: Sqry code intelligence + Ollama (Qwen3 4B) with optional cloud providers.
+2026-12-27T12:45:56.51Z,lucasdvillegas.sqlite-vscode-viewer,lucasdvillegas,SQLite Studio - Local Database Editor,0.1.0,"Abre, edita y guarda tus bases SQLite dentro de VS Code. Gratis, local y open source."
+2026-12-27T12:56:04.39Z,conquerstyles.conquerstyles,conquerstyles,ConquerStyles,0.1.0,"One consistent style across everything your AI makes: finished website sections, kits and templates, restyled to your colours and fonts. Free account to start."
+2026-12-27T13:00:47.87Z,caetanofacco.azul-profundo,caetanofacco,Azul Profundo,1.0.0,Tema escuro e minimalista em azul profundo.
