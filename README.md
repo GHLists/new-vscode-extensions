@@ -12,19 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 15:19 UTC
+## Latest list — 2026-12-27 16:20 UTC
 
-New extensions published between 2026-12-27 13:19 UTC and 2026-12-27 15:19 UTC.
+New extensions published between 2026-12-27 14:20 UTC and 2026-12-27 16:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T15-19-12-79559Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T16-20-56-06724Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 14:16:40 | [BahramJoharshamshiri.rattlerack](https://marketplace.visualstudio.com/items?itemName=BahramJoharshamshiri.rattlerack) | RattleRack | 0.217.7358 | Errors and unproved goals of Rattle projects on their lines, a panel of the goa… |
-| 2026-12-27 14:17:24 | [Aryu.hatena-blog-preview](https://marketplace.visualstudio.com/items?itemName=Aryu.hatena-blog-preview) | Hatena Blog Preview | 0.1.1 | はてな記法をリアルタイムにプレビュー。LaTeX数式、スクロール同期、記事一覧・全文検索に対応。 |
-| 2026-12-27 14:31:52 | [studiolabs-bid.datapeek](https://marketplace.visualstudio.com/items?itemName=studiolabs-bid.datapeek) | DataPeek — Parquet, CSV, Excel & JSONL… | 1.0.0 | Local-first high-speed viewer, SQL query console, column profiler & format conv… |
-| 2026-12-27 15:01:20 | [ziad-amr.fikr-huruf-tansiq](https://marketplace.visualstudio.com/items?itemName=ziad-amr.fikr-huruf-tansiq) | لغات عربية: فِكر · هُروف · تنسيق (Fikr… | 1.0.0 | تلوين وإكمال وأخطاء على السطر وتشغيل، للغات البرمجة العربية التلاتة: فِكر (Java… |
-| 2026-12-27 15:04:12 | [KimmingLau.vscode-k-git](https://marketplace.visualstudio.com/items?itemName=KimmingLau.vscode-k-git) | K-Git | 0.2.1 | A small Git extension: commit panel with partial commits, log graph, branches,… |
+| 2026-12-27 15:24:45 | [enderisticw.python-lazy-format](https://marketplace.visualstudio.com/items?itemName=enderisticw.python-lazy-format) | Lazy Python Formatter | 1.0.0 | Press Enter in VS Code to tidy up spacing on the Python line you just finished. |
+| 2026-12-27 15:28:15 | [AnkurPrajapati.tiltboard](https://marketplace.visualstudio.com/items?itemName=AnkurPrajapati.tiltboard) | Tiltboard | 1.0.0 | Draw backend and cloud systems as 2D or 3D diagrams in VS Code, then run traffi… |
+| 2026-12-27 15:57:51 | [TilakPadole.salesforce-orgpilot](https://marketplace.visualstudio.com/items?itemName=TilakPadole.salesforce-orgpilot) | Salesforce OrgPilot | 1.0.0 | Compare, back up, deploy and roll back Salesforce metadata from VS Code. |
 
 ## Data source
 

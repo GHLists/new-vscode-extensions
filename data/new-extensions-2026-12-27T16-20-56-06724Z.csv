@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T15:24:45.327Z,enderisticw.python-lazy-format,enderisticw,Lazy Python Formatter,1.0.0,Press Enter in VS Code to tidy up spacing on the Python line you just finished.
+2026-12-27T15:28:15.73Z,AnkurPrajapati.tiltboard,AnkurPrajapati,Tiltboard,1.0.0,"Draw backend and cloud systems as 2D or 3D diagrams in VS Code, then run traffic through them and step through the flows."
+2026-12-27T15:57:51.717Z,TilakPadole.salesforce-orgpilot,TilakPadole,Salesforce OrgPilot,1.0.0,"Compare, back up, deploy and roll back Salesforce metadata from VS Code."
