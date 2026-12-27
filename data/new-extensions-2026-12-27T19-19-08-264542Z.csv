@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T18:15:00.413Z,veyll-lang.veyll,veyll-lang,Veyll,1.0.4,"Official Veyll language support, Veyll Trace temporal debugger, and Loom package manager integration for Visual Studio Code."
+2026-12-27T18:18:18.463Z,visualcraft-lab.script-pacing-lint,visualcraft-lab,Script Pacing Lint,0.1.0,"Offline spoken narration duration estimator, storyboard shot pacing auditor, and SRT/VTT subtitle line-wrapping linter from the VS Code Command Palette."
+2026-12-27T18:21:45.737Z,tolbert-innovation-hub.grandpa-ai-ritual-coding,tolbert-innovation-hub,Grandpa AI Ritual Coding,0.1.0,"Make or change a website or app by chatting with Grandpa, and see it on the same screen. Click the page to edit its words, colours and pictures, and add videos and documents. From Liberia."
+2026-12-27T18:33:55.057Z,fibber.workbench-color-customizations,fibber,"Workbench Color Editor: Title Bar, Status Bar & Window Colors",0.3.3,"Change the colors of VS Code's title bar, side bar, tabs, status bar and the rest of its window in a panel: search, sliders and a description for each of about a thousand colors."
+2026-12-27T18:45:45.78Z,niksphere.niksphere,niksphere,Niksphere,1.0.1,"Develop, debug and publish Niksphere business applications in YAML and Pascal."
+2026-12-27T18:53:55.327Z,raicerk.oas-local-preview,raicerk,OAS Local Preview,0.1.0,"Vista previa local de OpenAPI (OAS) y Swagger UI para YAML y JSON, con actualización en vivo y validación."
+2026-12-27T18:59:55.37Z,evoal.evoal-workbench,evoal,EvoAl Workbench,0.9.57,"Runs EvoAl from VS Code: searches, evaluations, trainings of surrogates and data generation, with their output. Needs EvoAl Languages and EvoAl 2027.4.0 or later."

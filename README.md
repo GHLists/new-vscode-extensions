@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 18:21 UTC
+## Latest list — 2026-12-27 19:19 UTC
 
-New extensions published between 2026-12-27 16:21 UTC and 2026-12-27 18:21 UTC.
+New extensions published between 2026-12-27 17:19 UTC and 2026-12-27 19:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T18-21-58-63306Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T19-19-08-264542Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 17:20:47 | [InExSu.vscode-drakon-railway-petri-model-checker](https://marketplace.visualstudio.com/items?itemName=InExSu.vscode-drakon-railway-petri-model-checker) | DRAKON Railway, Petri & Model Checker | 0.9.1 | Offline DRAKON / DrakonHub preview: diagram, railway, finite model checking and… |
-| 2026-12-27 17:24:12 | [shuka-planet.encoding-rescue](https://marketplace.visualstudio.com/items?itemName=shuka-planet.encoding-rescue) | Encoding Rescue: GBK / Big5 / Shift-JIS… | 0.1.0 | Detect legacy encodings (GBK, GB18030, Big5, Shift-JIS, EUC-KR, Windows-1252),… |
-| 2026-12-27 17:26:14 | [nekomata-engine.nekomata](https://marketplace.visualstudio.com/items?itemName=nekomata-engine.nekomata) | Nekomata | 0.1.0 | Script errors, commands and completion snippets for games made with the Nekomat… |
-| 2026-12-27 17:43:29 | [smart1line.excel-csv-file-viewer](https://marketplace.visualstudio.com/items?itemName=smart1line.excel-csv-file-viewer) | Viewer for Excel and CSV Files | 1.0.0 | Open .xlsx, .xls, .ods, .csv and .tsv files as tables: switch sheets, sort, fil… |
-| 2026-12-27 17:45:53 | [Shahzaib30.glass-anthracite](https://marketplace.visualstudio.com/items?itemName=Shahzaib30.glass-anthracite) | Glass Anthracite | 0.5.0 | A calm anthracite dark theme with a soft blue accent. |
-| 2026-12-27 17:59:06 | [x-withu.lang-withu](https://marketplace.visualstudio.com/items?itemName=x-withu.lang-withu) | Lang WithU | 0.4.1 | 在 VS Code 里逐段写中文 LaTeX，按 Ctrl+S 翻译改动，预览整篇英文论文。 |
-| 2026-12-27 18:04:33 | [sqlcj.sqlcj](https://marketplace.visualstudio.com/items?itemName=sqlcj.sqlcj) | sqlcj | 0.1.0 | See SQL errors while you type, and jump between a PostgreSQL query and its gene… |
-| 2026-12-27 18:14:00 | [dsadost-dev.dsa-dost](https://marketplace.visualstudio.com/items?itemName=dsadost-dev.dsa-dost) | DSA Dost | 0.2.2 | Write a DSA problem as a comment and press Enter. The code appears in grey, and… |
-| 2026-12-27 18:16:36 | [EntglDb.blite](https://marketplace.visualstudio.com/items?itemName=EntglDb.blite) | BLite | 0.1.0 | Browse, query and edit BLite databases: a fast document grid, simple filters, J… |
+| 2026-12-27 18:15:00 | [veyll-lang.veyll](https://marketplace.visualstudio.com/items?itemName=veyll-lang.veyll) | Veyll | 1.0.4 | Official Veyll language support, Veyll Trace temporal debugger, and Loom packag… |
+| 2026-12-27 18:18:18 | [visualcraft-lab.script-pacing-lint](https://marketplace.visualstudio.com/items?itemName=visualcraft-lab.script-pacing-lint) | Script Pacing Lint | 0.1.0 | Offline spoken narration duration estimator, storyboard shot pacing auditor, an… |
+| 2026-12-27 18:21:45 | [tolbert-innovation-hub.grandpa-ai-ritual-coding](https://marketplace.visualstudio.com/items?itemName=tolbert-innovation-hub.grandpa-ai-ritual-coding) | Grandpa AI Ritual Coding | 0.1.0 | Make or change a website or app by chatting with Grandpa, and see it on the sam… |
+| 2026-12-27 18:33:55 | [fibber.workbench-color-customizations](https://marketplace.visualstudio.com/items?itemName=fibber.workbench-color-customizations) | Workbench Color Editor: Title Bar, Stat… | 0.3.3 | Change the colors of VS Code's title bar, side bar, tabs, status bar and the re… |
+| 2026-12-27 18:45:45 | [niksphere.niksphere](https://marketplace.visualstudio.com/items?itemName=niksphere.niksphere) | Niksphere | 1.0.1 | Develop, debug and publish Niksphere business applications in YAML and Pascal. |
+| 2026-12-27 18:53:55 | [raicerk.oas-local-preview](https://marketplace.visualstudio.com/items?itemName=raicerk.oas-local-preview) | OAS Local Preview | 0.1.0 | Vista previa local de OpenAPI (OAS) y Swagger UI para YAML y JSON, con actualiz… |
+| 2026-12-27 18:59:55 | [evoal.evoal-workbench](https://marketplace.visualstudio.com/items?itemName=evoal.evoal-workbench) | EvoAl Workbench | 0.9.57 | Runs EvoAl from VS Code: searches, evaluations, trainings of surrogates and dat… |
 
 ## Data source
 
