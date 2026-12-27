@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T21:27:39.37Z,LuniZunie.mediawiki-intellisense,LuniZunie,MediaWiki IntelliSense,1.0.0,IntelliSense for MediaWiki user scripts
+2026-12-27T21:45:10.18Z,Knowvah.plantuml-vscode,Knowvah,PlantUML Preview & Syntax,0.1.0,"PlantUML syntax highlighting, live preview, and Markdown-preview rendering — no Java, no plantuml.jar, no server."
+2026-12-27T21:47:23.707Z,maksydab.lemur-syntax,maksydab,Lemur Syntax,0.1.0,"Syntax highlighting and autocomplete for Lemur, with python-like, c-like, and lua-like dialects."
+2026-12-27T21:47:57.01Z,zecro.importhop,zecro,Importhop,0.1.0,"Free trial: 5 full explanations of failing Python imports, then Pro ($9.99 one-time license key). After that the verdict and first failing step stay free. Explains Python imports step by step and compares runtime with the editor (Pyright / Pylance)."
+2026-12-27T21:52:43.737Z,zecro.headerloom,zecro,Headerloom,0.1.0,"Free trial: 10 applied sync runs, then Pro ($9.99 one-time). Sync a whole C++ header to its source, update changed signatures while preserving function bodies, and batch sync folders with Pro. Created with AI assistance."
+2026-12-27T21:56:08.76Z,orls0xF.blood-theme,orls0xF,Blood Theme,0.1.0,Unofficial color theme based on blood-lang.org. Not affiliated with the Blood project.
