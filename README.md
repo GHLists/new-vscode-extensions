@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 03:20 UTC
+## Latest list — 2026-12-27 04:20 UTC
 
-New extensions published between 2026-12-27 01:20 UTC and 2026-12-27 03:20 UTC.
+New extensions published between 2026-12-27 02:20 UTC and 2026-12-27 04:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T03-20-53-268153Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T04-20-30-998641Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 02:33:03 | [m0m0.m0m0-34-multi-search](https://marketplace.visualstudio.com/items?itemName=m0m0.m0m0-34-multi-search) | m0m0-34-multi-search | 0.1.1 | Two side bar searches: highlight several words at once, and list lines that mat… |
-| 2026-12-27 02:37:20 | [aztechaz357.plantuml-canvas](https://marketplace.visualstudio.com/items?itemName=aztechaz357.plantuml-canvas) | PlantUML Canvas | 0.16.0 | PlantUML のクラス図・シーケンス図・アクティビティ図・状態遷移図・コンポーネント図を、コードと図の両方から編集します |
-| 2026-12-27 02:40:45 | [9xSFTP.9xsftp](https://marketplace.visualstudio.com/items?itemName=9xSFTP.9xsftp) | 9xSFTP | 0.1.1 | Browse and edit remote SFTP files directly in Visual Studio Code. |
-| 2026-12-27 02:45:24 | [MiguelFSTeixeira.chocomenta-theme](https://marketplace.visualstudio.com/items?itemName=MiguelFSTeixeira.chocomenta-theme) | ChocoMenta Theme | 1.0.0 | A cozy dark theme with chocolate, mint and cream. |
-| 2026-12-27 02:48:58 | [commitpress.readme-art](https://marketplace.visualstudio.com/items?itemName=commitpress.readme-art) | README.art | 0.1.1 | Edit, validate, preview and compile ART developer identity documents. |
-| 2026-12-27 03:06:55 | [VanguadGarage.aegis](https://marketplace.visualstudio.com/items?itemName=VanguadGarage.aegis) | AEGIS Refactoring Intelligence | 0.1.0 | Developer intelligence for predicting Java and Spring Boot code change impact b… |
-| 2026-12-27 03:07:32 | [Shmellyorc.blit](https://marketplace.visualstudio.com/items?itemName=Shmellyorc.blit) | Blit | 0.3.0 | Language, formatting, and debugging support for Blit. |
+| 2026-12-27 03:17:03 | [charmingpark.dracula-second](https://marketplace.visualstudio.com/items?itemName=charmingpark.dracula-second) | Dracula Second | 0.0.4 | A pastel-inspired Dracula color theme with rainbow indentation guides |
+| 2026-12-27 03:26:32 | [leanexplain.leanexplain](https://marketplace.visualstudio.com/items?itemName=leanexplain.leanexplain) | LeanExplain | 0.3.0 | Explains Lean 4 theorems, proof steps and maths notation in plain language, wit… |
+| 2026-12-27 03:29:41 | [wingfold.wingfold-vscode](https://marketplace.visualstudio.com/items?itemName=wingfold.wingfold-vscode) | Wingfold | 0.1.2 | .wf components: highlighting, and from the Wingfold language server: errors, ho… |
+| 2026-12-27 03:31:35 | [crownplum.crownmap](https://marketplace.visualstudio.com/items?itemName=crownplum.crownmap) | CrownMap for Salesforce | 0.9.0 | See how your Salesforce project works, then deploy, test and package it without… |
+| 2026-12-27 03:50:43 | [AlgoShack.algoqa-agents](https://marketplace.visualstudio.com/items?itemName=AlgoShack.algoqa-agents) | algoQA Agents | 2.1.7 | Write, fix and run automated tests with two AI assistants: Koda for test code,… |
+| 2026-12-27 04:00:29 | [YetAnotherDeveloper.chat-handoff](https://marketplace.visualstudio.com/items?itemName=YetAnotherDeveloper.chat-handoff) | Chat Handoff | 1.0.0 | Write a short handoff from a Claude Code chat in one click, so your next chat c… |
+| 2026-12-27 04:06:08 | [Upstrel.draw-ui](https://marketplace.visualstudio.com/items?itemName=Upstrel.draw-ui) | Draw UI | 0.21.0 | Design UI in VS Code, by hand or with your own AI. Designs are files in your pr… |
 
 ## Data source
 

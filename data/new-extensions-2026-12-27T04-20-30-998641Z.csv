@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T03:17:03.2Z,charmingpark.dracula-second,charmingpark,Dracula Second,0.0.4,A pastel-inspired Dracula color theme with rainbow indentation guides
+2026-12-27T03:26:32.41Z,leanexplain.leanexplain,leanexplain,LeanExplain,0.3.0,"Explains Lean 4 theorems, proof steps and maths notation in plain language, with a visual breakdown. Works offline."
+2026-12-27T03:29:41.507Z,wingfold.wingfold-vscode,wingfold,Wingfold,0.1.2,".wf components: highlighting, and from the Wingfold language server: errors, hover, completion, go to definition, find references, rename, and CSS in <style>."
+2026-12-27T03:31:35.257Z,crownplum.crownmap,crownplum,CrownMap for Salesforce,0.9.0,"See how your Salesforce project works, then deploy, test and package it without leaving VS Code."
+2026-12-27T03:50:43.977Z,AlgoShack.algoqa-agents,AlgoShack,algoQA Agents,2.1.7,"Write, fix and run automated tests with two AI assistants: Koda for test code, Scout for browser tests."
+2026-12-27T04:00:29.657Z,YetAnotherDeveloper.chat-handoff,YetAnotherDeveloper,Chat Handoff,1.0.0,"Write a short handoff from a Claude Code chat in one click, so your next chat can pick up where you left off."
+2026-12-27T04:06:08.523Z,Upstrel.draw-ui,Upstrel,Draw UI,0.21.0,"Design UI in VS Code, by hand or with your own AI. Designs are files in your project that sync with your account."
