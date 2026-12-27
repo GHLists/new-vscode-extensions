@@ -12,21 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 02:21 UTC
+## Latest list — 2026-12-27 03:20 UTC
 
-New extensions published between 2026-12-27 00:21 UTC and 2026-12-27 02:21 UTC.
+New extensions published between 2026-12-27 01:20 UTC and 2026-12-27 03:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T02-21-03-917513Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T03-20-53-268153Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 01:49:36 | [failsafe-security.failsafe-harness](https://marketplace.visualstudio.com/items?itemName=failsafe-security.failsafe-harness) | FailSafe Harness | 1.7.1 | FailSafe Harness — model-agnostic AI software engineering & multi-domain securi… |
-| 2026-12-27 02:04:44 | [Aymensy.french-algorithmique](https://marketplace.visualstudio.com/items?itemName=Aymensy.french-algorithmique) | Algorithmique (Pseudocode Français) | 1.0.0 | Support complet pour le pseudocode académique français (.algo) : coloration syn… |
-| 2026-12-27 02:08:31 | [researchersajid.sydra-themes](https://marketplace.visualstudio.com/items?itemName=researchersajid.sydra-themes) | Sydra Themes | 1.0.1 | 36 beautiful Sydra themes — 24 dark, 12 light, with an easy live-preview switch… |
-| 2026-12-27 02:12:42 | [revclamp.certclave-x509-inspector](https://marketplace.visualstudio.com/items?itemName=revclamp.certclave-x509-inspector) | RevClamp CertClave - Offline X.509, CSR… | 1.0.0 | 100% offline, zero-egress X.509 PEM/DER/CSR and public JKS certificate inspecto… |
-| 2026-12-27 02:12:51 | [revclamp.cordonkey-secret-pii-scanner](https://marketplace.visualstudio.com/items?itemName=revclamp.cordonkey-secret-pii-scanner) | RevClamp CordonKey - Offline Secret, .e… | 1.0.0 | 100% offline, zero-egress, zero-echo secret, private key, HAR archive, and PII… |
-| 2026-12-27 02:13:01 | [revclamp.releaseledger-release-attestation](https://marketplace.visualstudio.com/items?itemName=revclamp.releaseledger-release-attestation) | RevClamp ReleaseLedger - Offline Releas… | 1.0.0 | 100% offline, zero-egress release attestation auditor verifying artifact SHA-25… |
-| 2026-12-27 02:13:11 | [revclamp.spectrace-rtm-inspector](https://marketplace.visualstudio.com/items?itemName=revclamp.spectrace-rtm-inspector) | RevClamp SpecTrace - Offline Requiremen… | 1.0.0 | 100% offline, zero-egress Requirements Traceability Matrix (RTM), @req link dia… |
+| 2026-12-27 02:33:03 | [m0m0.m0m0-34-multi-search](https://marketplace.visualstudio.com/items?itemName=m0m0.m0m0-34-multi-search) | m0m0-34-multi-search | 0.1.1 | Two side bar searches: highlight several words at once, and list lines that mat… |
+| 2026-12-27 02:37:20 | [aztechaz357.plantuml-canvas](https://marketplace.visualstudio.com/items?itemName=aztechaz357.plantuml-canvas) | PlantUML Canvas | 0.16.0 | PlantUML のクラス図・シーケンス図・アクティビティ図・状態遷移図・コンポーネント図を、コードと図の両方から編集します |
+| 2026-12-27 02:40:45 | [9xSFTP.9xsftp](https://marketplace.visualstudio.com/items?itemName=9xSFTP.9xsftp) | 9xSFTP | 0.1.1 | Browse and edit remote SFTP files directly in Visual Studio Code. |
+| 2026-12-27 02:45:24 | [MiguelFSTeixeira.chocomenta-theme](https://marketplace.visualstudio.com/items?itemName=MiguelFSTeixeira.chocomenta-theme) | ChocoMenta Theme | 1.0.0 | A cozy dark theme with chocolate, mint and cream. |
+| 2026-12-27 02:48:58 | [commitpress.readme-art](https://marketplace.visualstudio.com/items?itemName=commitpress.readme-art) | README.art | 0.1.1 | Edit, validate, preview and compile ART developer identity documents. |
+| 2026-12-27 03:06:55 | [VanguadGarage.aegis](https://marketplace.visualstudio.com/items?itemName=VanguadGarage.aegis) | AEGIS Refactoring Intelligence | 0.1.0 | Developer intelligence for predicting Java and Spring Boot code change impact b… |
+| 2026-12-27 03:07:32 | [Shmellyorc.blit](https://marketplace.visualstudio.com/items?itemName=Shmellyorc.blit) | Blit | 0.3.0 | Language, formatting, and debugging support for Blit. |
 
 ## Data source
 
