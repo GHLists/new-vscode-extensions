@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T11:09:18.81Z,momopanda123.pomp-vscode-windows,momopanda123,POMP (VSCode-Win),0.8.0,"POMP chat, code editing and change review for Windows x64."
+2026-12-27T11:15:26.057Z,Inethic.helixdeck,Inethic,Helixdeck: live 3D view for Claude Code,1.2.0,"See what Claude Code is doing, live: every command, file and message in a full-screen 3D world you can explore and replay. Free, by Inethic Technologies."
+2026-12-27T11:19:58.187Z,zinn-digital.zinn-hub,zinn-digital,Zinn Hub: Freelancers and Launches,1.0.0,"Search freelance tech services, see today's product launches, and connect your AI app to Zinn Hub."
+2026-12-27T11:20:42.56Z,xieyanke.blood-lang-analyzer,xieyanke,blood-analyzer,0.1.0,Blood Language support for for Visual Studio Code.
+2026-12-27T11:24:22.83Z,Sn0walice.rowdeo,Sn0walice,Rowdeo,0.1.0,"Rope in your data. Browse and query PostgreSQL, MySQL, MariaDB, ClickHouse, SQLite and more without leaving VS Code. Read-only by default."
+2026-12-27T11:24:45.263Z,visualcraft-lab.dxf-geometry-check,visualcraft-lab,DXF Geometry Check,0.1.0,"Compute 2D CAD/DXF polyline metrics, raster DPI-to-millimeter calibration, 1:N architectural scale conversion, and quick ASCII DXF structure inspection from the VS Code Command Palette."
+2026-12-27T11:29:49.73Z,laith-abinajem.devreps,laith-abinajem,DevReps,0.1.0,"Short training moves while your builds, tests and AI agents run."
+2026-12-27T11:55:57.957Z,C0d3N1nJ4.pharos-for-kubernetes,C0d3N1nJ4,Pharos for Kubernetes,0.1.0,A developer-first Kubernetes workbench for Visual Studio Code.
+2026-12-27T11:58:28.847Z,leanidx.leanidx,leanidx,Leanidx,0.4.12,Search Lean declarations and find premises for a proof goal using a local CPU index.
+2026-12-27T12:02:53.483Z,SiripiredyGiri.cwv-local-inspector,SiripiredyGiri,CWV Local Inspector,0.1.0,"Audit the open project for Core Web Vitals: Lighthouse lab runs, lab INP journeys, CrUX field data and source-level findings with proposed fixes. Optional GitHub Copilot advice. Reports saved locally as HTML, JSON and PDF."
+2026-12-27T12:05:22.057Z,MKarapiperakis.pluginmap,MKarapiperakis,PluginMap,0.2.0,"See how the skills, agents, commands, hooks, MCP servers and rules of a Claude Code plugin connect, in several interactive views."
