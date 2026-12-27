@@ -12,20 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 06:19 UTC
+## Latest list — 2026-12-27 07:19 UTC
 
-New extensions published between 2026-12-27 04:19 UTC and 2026-12-27 06:19 UTC.
+New extensions published between 2026-12-27 05:19 UTC and 2026-12-27 07:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T06-19-00-520357Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T07-19-25-978373Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 05:19:56 | [flightcoders.veyra-salesforce-ai](https://marketplace.visualstudio.com/items?itemName=flightcoders.veyra-salesforce-ai) | Veyra AI for Salesforce: Apex, LWC & SO… | 1.0.0 | Free AI for Salesforce developers that knows your whole project. Explain, fix a… |
-| 2026-12-27 05:35:44 | [def-phrase.def-phrase](https://marketplace.visualstudio.com/items?itemName=def-phrase.def-phrase) | def-phrase | 0.99.61 | Code like a story: write programs in plain English with def-phrase. Colors, com… |
-| 2026-12-27 05:37:08 | [m0m0.m0m0-35-folding](https://marketplace.visualstudio.com/items?itemName=m0m0.m0m0-35-folding) | m0m0-35-folding | 0.1.0 | Richer folding for source files and for code inside Markdown fences, including… |
-| 2026-12-27 05:38:42 | [Shmuelie.shmuelie-msix-packaging](https://marketplace.visualstudio.com/items?itemName=Shmuelie.shmuelie-msix-packaging) | Shmuelie.MSBuild MSIX Packaging | 1.2.0 | IntelliSense, XSD schemas, snippets, and tooling for Shmuelie.MSBuild.MsixPacka… |
-| 2026-12-27 05:48:18 | [Shaikafrid.loadscope-vscode](https://marketplace.visualstudio.com/items?itemName=Shaikafrid.loadscope-vscode) | LoadScope API & Load Tester | 0.1.0 | Thunder Client-style HTTP request builder powered by LoadScope: send single req… |
-| 2026-12-27 05:51:19 | [ChenhuiDai.codex-repository-navigator](https://marketplace.visualstudio.com/items?itemName=ChenhuiDai.codex-repository-navigator) | Repository Navigator | 0.1.4 | Browse Codex chats by tracked directory in each open repository. |
+| 2026-12-27 06:25:32 | [shokirovsh01.zyron-language](https://marketplace.visualstudio.com/items?itemName=shokirovsh01.zyron-language) | ZYRON — подсказки для .zy | 0.2.2 | Подсветка ZYRON, автодополнение и справка на русском языке. |
+| 2026-12-27 06:28:53 | [VoChiCuong-23520210.mcp-data-gateway](https://marketplace.visualstudio.com/items?itemName=VoChiCuong-23520210.mcp-data-gateway) | MCP Data Gateway | 0.1.0 | Kết nối GitHub Copilot (agent mode) với MCP Data Gateway: agent truy vấn dữ liệ… |
+| 2026-12-27 06:35:59 | [yizhiaiwan.oi-manager](https://marketplace.visualstudio.com/items?itemName=yizhiaiwan.oi-manager) | OI 刷题记录 | 0.1.1 | 记录 OI 做题进度，整理洛谷题单并导出练习报告。 |
+| 2026-12-27 06:46:11 | [sakshidb.bugbuddy-rage-room](https://marketplace.visualstudio.com/items?itemName=sakshidb.bugbuddy-rage-room) | BugBuddy: Rage Room | 0.2.0 | A mischievous, sarcastic 3D jelly ragdoll game living inside VS Code. |
+| 2026-12-27 06:54:44 | [nmoualek.dovy](https://marketplace.visualstudio.com/items?itemName=nmoualek.dovy) | Dovy | 0.5.3 | Dovy language support: highlighting, the dovy language server, debugging throug… |
+| 2026-12-27 07:00:37 | [synkronyx.synkronyx-astro-builder](https://marketplace.visualstudio.com/items?itemName=synkronyx.synkronyx-astro-builder) | Synkronyx Astro Builder | 0.2.1 | Visual editing for Astro projects in VS Code, with source files as the single s… |
+| 2026-12-27 07:08:23 | [InExSu.drakon-2-railway](https://marketplace.visualstudio.com/items?itemName=InExSu.drakon-2-railway) | DRAKON Railway | 0.1.2 | Offline interactive railway map of DrakonHub DSL and native diagrams |
 
 ## Data source
 
