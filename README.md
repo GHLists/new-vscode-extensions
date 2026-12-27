@@ -12,23 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 13:19 UTC
+## Latest list — 2026-12-27 14:19 UTC
 
-New extensions published between 2026-12-27 11:19 UTC and 2026-12-27 13:19 UTC.
+New extensions published between 2026-12-27 12:19 UTC and 2026-12-27 14:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T13-19-50-983727Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T14-19-45-935487Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 12:17:54 | [xmikedigital.text-case-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.text-case-tools) | Text Case Converter — camelCase, snake_… | 1.0.0 | Convert selected text between camelCase, PascalCase, snake_case, kebab-case, Ti… |
-| 2026-12-27 12:22:18 | [Hsk0120.send2maya](https://marketplace.visualstudio.com/items?itemName=Hsk0120.send2maya) | Send2Maya | 1.0.0 | Run Python in Autodesk Maya from VS Code or GitHub Copilot on Windows. See outp… |
-| 2026-12-27 12:23:10 | [tison.vscode-ezt](https://marketplace.visualstudio.com/items?itemName=tison.vscode-ezt) | EaZy Templating (EZT & EZMD) | 0.1.0 | TextMate grammars and Visual Studio Code syntax highlighting for EZT (.ezt) and… |
-| 2026-12-27 12:35:09 | [kolay-lang.kolay](https://marketplace.visualstudio.com/items?itemName=kolay-lang.kolay) | Kolay | 0.10.0 | Highlighting, live errors, completion, formatting and running for the Kolay pro… |
-| 2026-12-27 12:37:09 | [raohj.open-source-radar](https://marketplace.visualstudio.com/items?itemName=raohj.open-source-radar) | 开源热榜 · GitHub / Gitee | 0.2.1 | 在 VS Code 中浏览 GitHub 与 Gitee 上 Star 最多、上升最快的开源项目 |
-| 2026-12-27 12:40:05 | [puneetsaini-me.cursor-local-ai-assistant](https://marketplace.visualstudio.com/items?itemName=puneetsaini-me.cursor-local-ai-assistant) | Local AI Assistant (Sqry + Ollama) | 0.2.1 | Local-first AI coding assistant for Cursor: Sqry code intelligence + Ollama (Qw… |
-| 2026-12-27 12:45:56 | [lucasdvillegas.sqlite-vscode-viewer](https://marketplace.visualstudio.com/items?itemName=lucasdvillegas.sqlite-vscode-viewer) | SQLite Studio - Local Database Editor | 0.1.0 | Abre, edita y guarda tus bases SQLite dentro de VS Code. Gratis, local y open s… |
-| 2026-12-27 12:56:04 | [conquerstyles.conquerstyles](https://marketplace.visualstudio.com/items?itemName=conquerstyles.conquerstyles) | ConquerStyles | 0.1.0 | One consistent style across everything your AI makes: finished website sections… |
-| 2026-12-27 13:00:47 | [caetanofacco.azul-profundo](https://marketplace.visualstudio.com/items?itemName=caetanofacco.azul-profundo) | Azul Profundo | 1.0.0 | Tema escuro e minimalista em azul profundo. |
+| 2026-12-27 13:10:43 | [machineblocks.machineblocks-vscode](https://marketplace.visualstudio.com/items?itemName=machineblocks.machineblocks-vscode) | MachineBlocks | 0.4.2 | MachineBlocks add-on for BlockML: compiles Blocks and previews them in 3D with… |
+| 2026-12-27 13:20:07 | [udkone.udkone-ifc-quantities](https://marketplace.visualstudio.com/items?itemName=udkone.udkone-ifc-quantities) | UDKone IFC Quantities & Revisions | 1.0.0 | Extract local IFC2x3 and IFC4 quantities, export reports, and compare building… |
+| 2026-12-27 13:20:16 | [udkone.tracefold](https://marketplace.visualstudio.com/items?itemName=udkone.tracefold) | Tracefold — Log Viewer, JSON Logs & Mer… | 1.0.0 | Offline log viewer for JSON, logfmt and plain-text logs, with error grouping, m… |
+| 2026-12-27 13:20:54 | [Urquelle.sss-lsp](https://marketplace.visualstudio.com/items?itemName=Urquelle.sss-lsp) | SSS Language Support (LSP) | 0.5.0 | Sprachunterstützung, Syntaxhervorhebung, Language-Server (sss --lsp) und Inspek… |
+| 2026-12-27 13:31:03 | [Shubham-malale.ai-config-doctor-mcp](https://marketplace.visualstudio.com/items?itemName=Shubham-malale.ai-config-doctor-mcp) | AI Config Doctor for MCP | 0.1.0 | Check the active MCP JSON profile for configuration mistakes offline. No server… |
+| 2026-12-27 13:39:31 | [samehelhawary.golara](https://marketplace.visualstudio.com/items?itemName=samehelhawary.golara) | Golara | 0.1.0 | Katana templates and tools for Golara, the Go web framework modelled on Laravel. |
+| 2026-12-27 13:55:06 | [mgerhold.backseat-language](https://marketplace.visualstudio.com/items?itemName=mgerhold.backseat-language) | Backseat Language | 0.1.0 | Backseat language support through the Backseat language server |
+| 2026-12-27 14:03:40 | [raohj.news-hot-aggregator](https://marketplace.visualstudio.com/items?itemName=raohj.news-hot-aggregator) | 热榜聚合 News Hot List | 1.1.0 | 在 VS Code 侧边栏与看板中聚合多平台热榜与自定义 RSS 订阅，并在编辑器内直接阅读原文。 |
+| 2026-12-27 14:04:20 | [suhaib-ahmad-salmani.diagram-preview-for-mermaid](https://marketplace.visualstudio.com/items?itemName=suhaib-ahmad-salmani.diagram-preview-for-mermaid) | Diagram Preview for Mermaid | 1.0.1 | Preview Mermaid diagrams beside their text. Works offline. |
 
 ## Data source
 

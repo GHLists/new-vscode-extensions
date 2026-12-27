@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T13:10:43.677Z,machineblocks.machineblocks-vscode,machineblocks,MachineBlocks,0.4.2,"MachineBlocks add-on for BlockML: compiles Blocks and previews them in 3D with the selected geometry engine, with STL and 3MF export. The engine is installed on first use; OpenSCAD WASM is the reference engine."
+2026-12-27T13:20:07.957Z,udkone.udkone-ifc-quantities,udkone,UDKone IFC Quantities & Revisions,1.0.0,"Extract local IFC2x3 and IFC4 quantities, export reports, and compare building model revisions."
+2026-12-27T13:20:16.863Z,udkone.tracefold,udkone,"Tracefold — Log Viewer, JSON Logs & Merge Logs",1.0.0,"Offline log viewer for JSON, logfmt and plain-text logs, with error grouping, multi-service timelines and redacted incident reports."
+2026-12-27T13:20:54.813Z,Urquelle.sss-lsp,Urquelle,SSS Language Support (LSP),0.5.0,"Sprachunterstützung, Syntaxhervorhebung, Language-Server (sss --lsp) und Inspektor (sss inspizieren) für SSS"
+2026-12-27T13:31:03.41Z,Shubham-malale.ai-config-doctor-mcp,Shubham-malale,AI Config Doctor for MCP,0.1.0,Check the active MCP JSON profile for configuration mistakes offline. No server execution or value logging.
+2026-12-27T13:39:31.51Z,samehelhawary.golara,samehelhawary,Golara,0.1.0,"Katana templates and tools for Golara, the Go web framework modelled on Laravel."
+2026-12-27T13:55:06.657Z,mgerhold.backseat-language,mgerhold,Backseat Language,0.1.0,Backseat language support through the Backseat language server
+2026-12-27T14:03:40.167Z,raohj.news-hot-aggregator,raohj,热榜聚合 News Hot List,1.1.0,在 VS Code 侧边栏与看板中聚合多平台热榜与自定义 RSS 订阅，并在编辑器内直接阅读原文。
+2026-12-27T14:04:20.797Z,suhaib-ahmad-salmani.diagram-preview-for-mermaid,suhaib-ahmad-salmani,Diagram Preview for Mermaid,1.0.1,Preview Mermaid diagrams beside their text. Works offline.
