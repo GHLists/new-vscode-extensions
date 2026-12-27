@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 05:18 UTC
+## Latest list — 2026-12-27 06:19 UTC
 
-New extensions published between 2026-12-27 03:18 UTC and 2026-12-27 05:18 UTC.
+New extensions published between 2026-12-27 04:19 UTC and 2026-12-27 06:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T05-18-57-422166Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T06-19-00-520357Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 04:48:56 | [researchersajid.sydra-care](https://marketplace.visualstudio.com/items?itemName=researchersajid.sydra-care) | Sydra Care — Eye Rest, Water & Focus Re… | 1.0.0 | Eye rest, water and focus reminders for developers: 20-20-20 eye breaks, drink-… |
-| 2026-12-27 04:56:15 | [DeallistSoftwareLtd.agentspec-guard](https://marketplace.visualstudio.com/items?itemName=DeallistSoftwareLtd.agentspec-guard) | AgentSpec Guard | 1.0.0 | Real-time security, compliance, and AI-readiness linter for MCP configs (JSON/J… |
-| 2026-12-27 05:06:05 | [cda-studio.code-chaos](https://marketplace.visualstudio.com/items?itemName=cda-studio.code-chaos) | CODE CHAOS | 2.0.0 | Six VS Code themes, from acid lime to warm paper. Trace calls, focus on a funct… |
-| 2026-12-27 05:13:57 | [Yared-betsega.nightglass-theme](https://marketplace.visualstudio.com/items?itemName=Yared-betsega.nightglass-theme) | Nightglass | 1.0.1 | Calm dark, black, eye comfort and light themes, with an optional see-through le… |
+| 2026-12-27 05:19:56 | [flightcoders.veyra-salesforce-ai](https://marketplace.visualstudio.com/items?itemName=flightcoders.veyra-salesforce-ai) | Veyra AI for Salesforce: Apex, LWC & SO… | 1.0.0 | Free AI for Salesforce developers that knows your whole project. Explain, fix a… |
+| 2026-12-27 05:35:44 | [def-phrase.def-phrase](https://marketplace.visualstudio.com/items?itemName=def-phrase.def-phrase) | def-phrase | 0.99.61 | Code like a story: write programs in plain English with def-phrase. Colors, com… |
+| 2026-12-27 05:37:08 | [m0m0.m0m0-35-folding](https://marketplace.visualstudio.com/items?itemName=m0m0.m0m0-35-folding) | m0m0-35-folding | 0.1.0 | Richer folding for source files and for code inside Markdown fences, including… |
+| 2026-12-27 05:38:42 | [Shmuelie.shmuelie-msix-packaging](https://marketplace.visualstudio.com/items?itemName=Shmuelie.shmuelie-msix-packaging) | Shmuelie.MSBuild MSIX Packaging | 1.2.0 | IntelliSense, XSD schemas, snippets, and tooling for Shmuelie.MSBuild.MsixPacka… |
+| 2026-12-27 05:48:18 | [Shaikafrid.loadscope-vscode](https://marketplace.visualstudio.com/items?itemName=Shaikafrid.loadscope-vscode) | LoadScope API & Load Tester | 0.1.0 | Thunder Client-style HTTP request builder powered by LoadScope: send single req… |
+| 2026-12-27 05:51:19 | [ChenhuiDai.codex-repository-navigator](https://marketplace.visualstudio.com/items?itemName=ChenhuiDai.codex-repository-navigator) | Repository Navigator | 0.1.4 | Browse Codex chats by tracked directory in each open repository. |
 
 ## Data source
 
