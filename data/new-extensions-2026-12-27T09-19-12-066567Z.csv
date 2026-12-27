@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T08:19:04.853Z,arts-ict.theme-arts,arts-ict,Theme Arts,1.0.2,"Design, preview and package VS Code color themes locally."
+2026-12-27T08:25:14.123Z,behdadkd.persian-voice-typer,behdadkd,Persian Voice Typer,1.0.2,"Persian (Farsi) voice typing for VS Code. Hold Right Ctrl and speak; text is typed where your cursor is, including Copilot Chat. Runs locally on your GPU, nothing leaves your computer."
+2026-12-27T08:39:39.93Z,tabulane.regexlab,tabulane,"RegexLab - Regex Tester, Highlighter & Replacer",1.0.0,"Test regular expressions, highlight matches and replace text locally in VS Code. Pro unlocks replace-all and code snippet generation."
+2026-12-27T08:39:46.233Z,tabulane.cronexplain,tabulane,CronExplain - Cron Expression Explainer & Next Runs,1.0.0,Explain cron expressions in plain English and preview upcoming runs locally in VS Code. Pro unlocks file-wide explain and .ics export.
+2026-12-27T08:43:10.267Z,Kylin6.git-slate,Kylin6,GitSlate,0.5.2,"Lightweight, free, high-density all-in-one Git workflow for VS Code: partial checkbox commits, +N -M stats, worktree manager, inline blame, combined diff, and 3-column Git Log."
+2026-12-27T08:43:44.17Z,aztechaz357.zoomd,aztechaz357,zoomd,0.2.1,Turn the Markdown you are editing into a presentation that zooms across one big canvas.
+2026-12-27T08:44:06.153Z,tabulane.envmanager-pro,tabulane,"EnvManager - .env Editor, Validator & Exporter",1.0.0,"Validate, mask and export .env files locally in VS Code. Pro unlocks JSON/YAML/example export."
+2026-12-27T08:52:35.337Z,arsenyyt908-byte.codeworld-city,arsenyyt908-byte,CodeWorld — 3D Code City,1.7.0,"Explore your workspace as an interactive city, jump to files and visualize recent Git changes."
+2026-12-27T08:55:43.467Z,istalang.ista,istalang,Ista,0.1.0,"Ista (.ista): colors, errors as you type, completion, hover, navigation, rename and formatting"
+2026-12-27T08:56:04.75Z,thummanun.dataforge-table-viewer,thummanun,"DataForge — CSV, XLSX, Parquet Viewer, Diff & AI Export",1.0.1,"Local-first viewer, visual diff, and smart exporter for CSV, TSV, XLSX, and Parquet. Export clean Excel, SQL INSERT, Markdown, JSON, and compact TOON for AI agents."
+2026-12-27T09:04:42.857Z,vektor-memory.vorwatch-findings,vektor-memory,Vorwatch findings,0.17.0,Shows Vorwatch SARIF findings in the Problems panel and inline. Can run a local scan in trusted workspaces.
+2026-12-27T09:11:03.347Z,velvetrunner.quiet-epub-reader,velvetrunner,Quiet EPUB Reader,1.0.3,"A distraction-free EPUB reader for Latin, Bulgarian Cyrillic and Indic scripts, and for books with MathML or TeX."

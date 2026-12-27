@@ -12,19 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 08:19 UTC
+## Latest list — 2026-12-27 09:19 UTC
 
-New extensions published between 2026-12-27 06:19 UTC and 2026-12-27 08:19 UTC.
+New extensions published between 2026-12-27 07:19 UTC and 2026-12-27 09:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T08-19-49-471557Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T09-19-12-066567Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 07:27:29 | [flightcoders.salesforce-studio](https://marketplace.visualstudio.com/items?itemName=flightcoders.salesforce-studio) | Salesforce Studio | 1.0.0 | Open any Salesforce org in VS Code in one click with the session you already ha… |
-| 2026-12-27 07:30:06 | [snapapp.snapapp-markup](https://marketplace.visualstudio.com/items?itemName=snapapp.snapapp-markup) | SnapApp Markup — Screenshot Annotate &… | 1.0.0 | Annotate, add numbered steps, crop, and destructively Safe Redact screenshots i… |
-| 2026-12-27 07:40:34 | [ferrocup.ferrocup](https://marketplace.visualstudio.com/items?itemName=ferrocup.ferrocup) | Ferrocup | 0.0.0 | Placeholder for Ferrocup, a toolchain for Java written in Rust. It does nothing… |
-| 2026-12-27 08:01:28 | [khoand7.vscode-json-reference](https://marketplace.visualstudio.com/items?itemName=khoand7.vscode-json-reference) | JSON Reference | 0.1.0 | Show inline human-readable meanings, hover details, and autocomplete for enum v… |
-| 2026-12-27 08:10:08 | [tabulane.mdtable](https://marketplace.visualstudio.com/items?itemName=tabulane.mdtable) | MdTable - Markdown Table Editor & Conve… | 1.0.0 | Format, sort and convert Markdown tables locally in VS Code. Pro unlocks sortin… |
+| 2026-12-27 08:19:04 | [arts-ict.theme-arts](https://marketplace.visualstudio.com/items?itemName=arts-ict.theme-arts) | Theme Arts | 1.0.2 | Design, preview and package VS Code color themes locally. |
+| 2026-12-27 08:25:14 | [behdadkd.persian-voice-typer](https://marketplace.visualstudio.com/items?itemName=behdadkd.persian-voice-typer) | Persian Voice Typer | 1.0.2 | Persian (Farsi) voice typing for VS Code. Hold Right Ctrl and speak; text is ty… |
+| 2026-12-27 08:39:39 | [tabulane.regexlab](https://marketplace.visualstudio.com/items?itemName=tabulane.regexlab) | RegexLab - Regex Tester, Highlighter &… | 1.0.0 | Test regular expressions, highlight matches and replace text locally in VS Code… |
+| 2026-12-27 08:39:46 | [tabulane.cronexplain](https://marketplace.visualstudio.com/items?itemName=tabulane.cronexplain) | CronExplain - Cron Expression Explainer… | 1.0.0 | Explain cron expressions in plain English and preview upcoming runs locally in… |
+| 2026-12-27 08:43:10 | [Kylin6.git-slate](https://marketplace.visualstudio.com/items?itemName=Kylin6.git-slate) | GitSlate | 0.5.2 | Lightweight, free, high-density all-in-one Git workflow for VS Code: partial ch… |
+| 2026-12-27 08:43:44 | [aztechaz357.zoomd](https://marketplace.visualstudio.com/items?itemName=aztechaz357.zoomd) | zoomd | 0.2.1 | Turn the Markdown you are editing into a presentation that zooms across one big… |
+| 2026-12-27 08:44:06 | [tabulane.envmanager-pro](https://marketplace.visualstudio.com/items?itemName=tabulane.envmanager-pro) | EnvManager - .env Editor, Validator & E… | 1.0.0 | Validate, mask and export .env files locally in VS Code. Pro unlocks JSON/YAML/… |
+| 2026-12-27 08:52:35 | [arsenyyt908-byte.codeworld-city](https://marketplace.visualstudio.com/items?itemName=arsenyyt908-byte.codeworld-city) | CodeWorld — 3D Code City | 1.7.0 | Explore your workspace as an interactive city, jump to files and visualize rece… |
+| 2026-12-27 08:55:43 | [istalang.ista](https://marketplace.visualstudio.com/items?itemName=istalang.ista) | Ista | 0.1.0 | Ista (.ista): colors, errors as you type, completion, hover, navigation, rename… |
+| 2026-12-27 08:56:04 | [thummanun.dataforge-table-viewer](https://marketplace.visualstudio.com/items?itemName=thummanun.dataforge-table-viewer) | DataForge — CSV, XLSX, Parquet Viewer,… | 1.0.1 | Local-first viewer, visual diff, and smart exporter for CSV, TSV, XLSX, and Par… |
+| 2026-12-27 09:04:42 | [vektor-memory.vorwatch-findings](https://marketplace.visualstudio.com/items?itemName=vektor-memory.vorwatch-findings) | Vorwatch findings | 0.17.0 | Shows Vorwatch SARIF findings in the Problems panel and inline. Can run a local… |
+| 2026-12-27 09:11:03 | [velvetrunner.quiet-epub-reader](https://marketplace.visualstudio.com/items?itemName=velvetrunner.quiet-epub-reader) | Quiet EPUB Reader | 1.0.3 | A distraction-free EPUB reader for Latin, Bulgarian Cyrillic and Indic scripts,… |
 
 ## Data source
 
