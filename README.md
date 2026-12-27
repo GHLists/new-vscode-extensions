@@ -12,23 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 20:21 UTC
+## Latest list — 2026-12-27 21:20 UTC
 
-New extensions published between 2026-12-27 18:21 UTC and 2026-12-27 20:21 UTC.
+New extensions published between 2026-12-27 19:20 UTC and 2026-12-27 21:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T20-21-33-923355Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T21-20-17-512021Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 19:18:48 | [gersonfreire.blipflow](https://marketplace.visualstudio.com/items?itemName=gersonfreire.blipflow) | Blipflow | 0.8.1 | Edita os scripts, simula conversas, roda roteiros, compara e desenha fluxos do… |
-| 2026-12-27 19:25:32 | [PanayiotisLiotatis.easy-3d-print-viewer](https://marketplace.visualstudio.com/items?itemName=PanayiotisLiotatis.easy-3d-print-viewer) | Easy 3D Print Viewer: STL & 3MF | 1.0.1 | Click an STL or 3MF file and see it. Move and arrange 3MF objects and save the… |
-| 2026-12-27 19:32:36 | [CALLIDUSHUMANUS.abuya-lang](https://marketplace.visualstudio.com/items?itemName=CALLIDUSHUMANUS.abuya-lang) | Abuya (Dholuo Programming Language) | 0.2.0 | Syntax highlighting, bracket/indentation rules, and LSP support for Abuya (.aby… |
-| 2026-12-27 19:44:35 | [tolbert-innovation-hub.grandpa-ai-page-builder](https://marketplace.visualstudio.com/items?itemName=tolbert-innovation-hub.grandpa-ai-page-builder) | Grandpa AI Page Builder | 0.1.0 | Build and edit websites by dragging parts onto the page. Change words, pictures… |
-| 2026-12-27 19:44:48 | [MartinBoeschen.edifact-energy](https://marketplace.visualstudio.com/items?itemName=MartinBoeschen.edifact-energy) | EDIFACT Energy | 0.0.1 | EDIFACT-Nachrichten der deutschen Energiewirtschaft in VS Code: Baumansicht und… |
-| 2026-12-27 19:45:12 | [MeghaManoj.review-surface](https://marketplace.visualstudio.com/items?itemName=MeghaManoj.review-surface) | The Review Surface | 0.1.0 | Compare what your Python code does with what it was designed to do, and find wh… |
-| 2026-12-27 19:48:25 | [dziok-studio.one-dark-graphite](https://marketplace.visualstudio.com/items?itemName=dziok-studio.one-dark-graphite) | One Dark Graphite | 1.0.0 | One Dark syntax colors on a neutral graphite background, in the style of JetBra… |
-| 2026-12-27 19:51:09 | [thelynxden.lynxlang](https://marketplace.visualstudio.com/items?itemName=thelynxden.lynxlang) | Lynxlang Den Tools | 0.1.0 | Errors, completion, formatting, running and debugging for the Lynx programming… |
-| 2026-12-27 20:13:17 | [Smartapes.reviewquest](https://marketplace.visualstudio.com/items?itemName=Smartapes.reviewquest) | ReviewQuest | 0.1.0 | Guided, AI-assisted code review: big pull requests split into short quests, ins… |
+| 2026-12-27 20:19:52 | [aryanmori.dsa-lodestar](https://marketplace.visualstudio.com/items?itemName=aryanmori.dsa-lodestar) | Lodestar DSA: LeetCode & Algorithm Visu… | 1.5.0 | Solve LeetCode in VS Code with local tests, a debugger and stress tests. Watch… |
+| 2026-12-27 20:21:51 | [quod-lang.quodlang](https://marketplace.visualstudio.com/items?itemName=quod-lang.quodlang) | Quodlang | 0.1.0 | Rules proved for every input, in your editor: what breaks a contract, what a co… |
+| 2026-12-27 20:27:24 | [DanielVerse.danielverse-lexicon](https://marketplace.visualstudio.com/items?itemName=DanielVerse.danielverse-lexicon) | DanielVerse Lexicon | 1.0.0 | Word lookup, IPA, idiom/collocation and wording-risk checks via the DanielVerse… |
+| 2026-12-27 20:33:50 | [wifi-x.we-crawl](https://marketplace.visualstudio.com/items?itemName=wifi-x.we-crawl) | WE-Crawl | 2.4.0 | Lets your AI assistant read web pages, PDFs and video transcripts as Markdown,… |
+| 2026-12-27 20:34:45 | [yttertind.htmlviewercat](https://marketplace.visualstudio.com/items?itemName=yttertind.htmlviewercat) | HTML Viewer Cat: Live HTML Preview | 0.1.0 | See your HTML beside the code as you type, on phone and tablet screens too, and… |
+| 2026-12-27 20:53:50 | [DimitarTsonev.mobile-workbench](https://marketplace.visualstudio.com/items?itemName=DimitarTsonev.mobile-workbench) | Mobile Workbench | 1.2.0 | Preview SwiftUI, Jetpack Compose and Flutter layouts in VS Code. Compare phone… |
+| 2026-12-27 20:56:11 | [bored-pixels.agent-vm](https://marketplace.visualstudio.com/items?itemName=bored-pixels.agent-vm) | Agent VM | 0.9.0 | Run Claude Code, Codex and Mistral Vibe in isolated virtual machines that reach… |
+| 2026-12-27 21:00:17 | [vanitasx.vanitas-tools](https://marketplace.visualstudio.com/items?itemName=vanitasx.vanitas-tools) | Vanitas Tools | 1.1.0 | Run Vanitas public tools, check API access and connect Copilot to Vanitas. |
 
 ## Data source
 

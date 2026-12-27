@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T20:19:52.123Z,aryanmori.dsa-lodestar,aryanmori,Lodestar DSA: LeetCode & Algorithm Visualizer,1.5.0,"Solve LeetCode in VS Code with local tests, a debugger and stress tests. Watch 335 algorithms run step by step beside their C++ code."
+2026-12-27T20:21:51.16Z,quod-lang.quodlang,quod-lang,Quodlang,0.1.0,"Rules proved for every input, in your editor: what breaks a contract, what a contract leaves open, and which results change when you change a rule. Quod and Z3 are included."
+2026-12-27T20:27:24.143Z,DanielVerse.danielverse-lexicon,DanielVerse,DanielVerse Lexicon,1.0.0,"Word lookup, IPA, idiom/collocation and wording-risk checks via the DanielVerse Lexicon API (20,000-entry machine-rewritten WordNet-derived lexicon)."
+2026-12-27T20:33:50.423Z,wifi-x.we-crawl,wifi-x,WE-Crawl,2.4.0,"Lets your AI assistant read web pages, PDFs and video transcripts as Markdown, from your own computer."
+2026-12-27T20:34:45.787Z,yttertind.htmlviewercat,yttertind,HTML Viewer Cat: Live HTML Preview,0.1.0,"See your HTML beside the code as you type, on phone and tablet screens too, and share the page as a link."
+2026-12-27T20:53:50.663Z,DimitarTsonev.mobile-workbench,DimitarTsonev,Mobile Workbench,1.2.0,"Preview SwiftUI, Jetpack Compose and Flutter layouts in VS Code. Compare phone sizes, try SwiftUI on Windows and test on iPhone or Android."
+2026-12-27T20:56:11.31Z,bored-pixels.agent-vm,bored-pixels,Agent VM,0.9.0,"Run Claude Code, Codex and Mistral Vibe in isolated virtual machines that reach only the domains you allow."
+2026-12-27T21:00:17.617Z,vanitasx.vanitas-tools,vanitasx,Vanitas Tools,1.1.0,"Run Vanitas public tools, check API access and connect Copilot to Vanitas."
