@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T22:22:05.243Z,kelvoapp.kelvo,kelvoapp,Kelvo: whiteboard and diagrams,0.1.0,Draw hand-drawn diagrams and whiteboards in VS Code. Boards are .kelvo.svg files: pictures that show on GitHub and open as boards you can edit.
+2026-12-27T22:22:35.103Z,Hsk0120.send2m,Hsk0120,Send2M,1.0.2,Run Python in Autodesk® Maya® locally on Windows. Chat tools run Python without an extra Send2M prompt and return unredacted results and errors to the caller (e.g. GitHub Copilot and its model providers). Processing may occur in the US or elsewhere. Retention depends on provider and settings. No pub
+2026-12-27T22:34:01.83Z,ninaclark.memorymap,ninaclark,MemoryMap: C++ Memory Visualizer,0.1.0,See your C++ linked lists and trees drawn live while you debug.
+2026-12-27T22:43:55.187Z,flintbits.vscode-stopwatch,flintbits,CodeLap Stopwatch,0.1.1,"A small, offline stopwatch in the VS Code status bar."
+2026-12-27T22:45:54.663Z,MannanJain.glyphforge-icons,MannanJain,GlyphForge Icons,1.0.0,A comprehensive file and folder icon theme for modern developers.
+2026-12-27T23:07:15.27Z,silvazZzZ.Vanilla,silvazZzZ,Vanilla Theme,0.0.1,"A minimal dark theme designed for clarity, balance, and comfortable coding."
+2026-12-27T23:12:55.32Z,caprock.caprock,caprock,"Caprock: usage, limits and waiting agents for Claude Code and Codex",0.1.0,"Claude Code usage, Codex limits and which agent waits for you, in the status bar. Reads your local Caprock; sends nothing."

@@ -12,20 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 22:21 UTC
+## Latest list — 2026-12-27 23:19 UTC
 
-New extensions published between 2026-12-27 20:21 UTC and 2026-12-27 22:21 UTC.
+New extensions published between 2026-12-27 21:19 UTC and 2026-12-27 23:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T22-21-21-961776Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T23-19-21-42255Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 21:27:39 | [LuniZunie.mediawiki-intellisense](https://marketplace.visualstudio.com/items?itemName=LuniZunie.mediawiki-intellisense) | MediaWiki IntelliSense | 1.0.0 | IntelliSense for MediaWiki user scripts |
-| 2026-12-27 21:45:10 | [Knowvah.plantuml-vscode](https://marketplace.visualstudio.com/items?itemName=Knowvah.plantuml-vscode) | PlantUML Preview & Syntax | 0.1.0 | PlantUML syntax highlighting, live preview, and Markdown-preview rendering — no… |
-| 2026-12-27 21:47:23 | [maksydab.lemur-syntax](https://marketplace.visualstudio.com/items?itemName=maksydab.lemur-syntax) | Lemur Syntax | 0.1.0 | Syntax highlighting and autocomplete for Lemur, with python-like, c-like, and l… |
-| 2026-12-27 21:47:57 | [zecro.importhop](https://marketplace.visualstudio.com/items?itemName=zecro.importhop) | Importhop | 0.1.0 | Free trial: 5 full explanations of failing Python imports, then Pro ($9.99 one-… |
-| 2026-12-27 21:52:43 | [zecro.headerloom](https://marketplace.visualstudio.com/items?itemName=zecro.headerloom) | Headerloom | 0.1.0 | Free trial: 10 applied sync runs, then Pro ($9.99 one-time). Sync a whole C++ h… |
-| 2026-12-27 21:56:08 | [orls0xF.blood-theme](https://marketplace.visualstudio.com/items?itemName=orls0xF.blood-theme) | Blood Theme | 0.1.0 | Unofficial color theme based on blood-lang.org. Not affiliated with the Blood p… |
+| 2026-12-27 22:22:05 | [kelvoapp.kelvo](https://marketplace.visualstudio.com/items?itemName=kelvoapp.kelvo) | Kelvo: whiteboard and diagrams | 0.1.0 | Draw hand-drawn diagrams and whiteboards in VS Code. Boards are .kelvo.svg file… |
+| 2026-12-27 22:22:35 | [Hsk0120.send2m](https://marketplace.visualstudio.com/items?itemName=Hsk0120.send2m) | Send2M | 1.0.2 | Run Python in Autodesk® Maya® locally on Windows. Chat tools run Python without… |
+| 2026-12-27 22:34:01 | [ninaclark.memorymap](https://marketplace.visualstudio.com/items?itemName=ninaclark.memorymap) | MemoryMap: C++ Memory Visualizer | 0.1.0 | See your C++ linked lists and trees drawn live while you debug. |
+| 2026-12-27 22:43:55 | [flintbits.vscode-stopwatch](https://marketplace.visualstudio.com/items?itemName=flintbits.vscode-stopwatch) | CodeLap Stopwatch | 0.1.1 | A small, offline stopwatch in the VS Code status bar. |
+| 2026-12-27 22:45:54 | [MannanJain.glyphforge-icons](https://marketplace.visualstudio.com/items?itemName=MannanJain.glyphforge-icons) | GlyphForge Icons | 1.0.0 | A comprehensive file and folder icon theme for modern developers. |
+| 2026-12-27 23:07:15 | [silvazZzZ.Vanilla](https://marketplace.visualstudio.com/items?itemName=silvazZzZ.Vanilla) | Vanilla Theme | 0.0.1 | A minimal dark theme designed for clarity, balance, and comfortable coding. |
+| 2026-12-27 23:12:55 | [caprock.caprock](https://marketplace.visualstudio.com/items?itemName=caprock.caprock) | Caprock: usage, limits and waiting agen… | 0.1.0 | Claude Code usage, Codex limits and which agent waits for you, in the status ba… |
 
 ## Data source
 
