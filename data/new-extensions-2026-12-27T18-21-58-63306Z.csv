@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T17:20:47.36Z,InExSu.vscode-drakon-railway-petri-model-checker,InExSu,"DRAKON Railway, Petri & Model Checker",0.9.1,"Offline DRAKON / DrakonHub preview: diagram, railway, finite model checking and colored Petri nets (read-only)"
+2026-12-27T17:24:12.843Z,shuka-planet.encoding-rescue,shuka-planet,Encoding Rescue: GBK / Big5 / Shift-JIS to UTF-8,0.1.0,"Detect legacy encodings (GBK, GB18030, Big5, Shift-JIS, EUC-KR, Windows-1252), repair mojibake, and batch-convert whole projects to UTF-8 with backup and a dry-run report. Built for Keil/STM32 and legacy CJK codebases."
+2026-12-27T17:26:14.743Z,nekomata-engine.nekomata,nekomata-engine,Nekomata,0.1.0,"Script errors, commands and completion snippets for games made with the Nekomata engine."
+2026-12-27T17:43:29.093Z,smart1line.excel-csv-file-viewer,smart1line,Viewer for Excel and CSV Files,1.0.0,"Open .xlsx, .xls, .ods, .csv and .tsv files as tables: switch sheets, sort, filter, search, copy, export CSV. Read-only: your files are never changed. Free, no sign-in, works offline."
+2026-12-27T17:45:53.837Z,Shahzaib30.glass-anthracite,Shahzaib30,Glass Anthracite,0.5.0,A calm anthracite dark theme with a soft blue accent.
+2026-12-27T17:59:06Z,x-withu.lang-withu,x-withu,Lang WithU,0.4.1,在 VS Code 里逐段写中文 LaTeX，按 Ctrl+S 翻译改动，预览整篇英文论文。
+2026-12-27T18:04:33.497Z,sqlcj.sqlcj,sqlcj,sqlcj,0.1.0,"See SQL errors while you type, and jump between a PostgreSQL query and its generated Java method."
+2026-12-27T18:14:00.507Z,dsadost-dev.dsa-dost,dsadost-dev,DSA Dost,0.2.2,"Write a DSA problem as a comment and press Enter. The code appears in grey, and Tab inserts it."
+2026-12-27T18:16:36.967Z,EntglDb.blite,EntglDb,BLite,0.1.0,"Browse, query and edit BLite databases: a fast document grid, simple filters, JSON editing that keeps your types, indexes, import and export."
