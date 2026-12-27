@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 04:20 UTC
+## Latest list — 2026-12-27 05:18 UTC
 
-New extensions published between 2026-12-27 02:20 UTC and 2026-12-27 04:20 UTC.
+New extensions published between 2026-12-27 03:18 UTC and 2026-12-27 05:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T04-20-30-998641Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T05-18-57-422166Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 03:17:03 | [charmingpark.dracula-second](https://marketplace.visualstudio.com/items?itemName=charmingpark.dracula-second) | Dracula Second | 0.0.4 | A pastel-inspired Dracula color theme with rainbow indentation guides |
-| 2026-12-27 03:26:32 | [leanexplain.leanexplain](https://marketplace.visualstudio.com/items?itemName=leanexplain.leanexplain) | LeanExplain | 0.3.0 | Explains Lean 4 theorems, proof steps and maths notation in plain language, wit… |
-| 2026-12-27 03:29:41 | [wingfold.wingfold-vscode](https://marketplace.visualstudio.com/items?itemName=wingfold.wingfold-vscode) | Wingfold | 0.1.2 | .wf components: highlighting, and from the Wingfold language server: errors, ho… |
-| 2026-12-27 03:31:35 | [crownplum.crownmap](https://marketplace.visualstudio.com/items?itemName=crownplum.crownmap) | CrownMap for Salesforce | 0.9.0 | See how your Salesforce project works, then deploy, test and package it without… |
-| 2026-12-27 03:50:43 | [AlgoShack.algoqa-agents](https://marketplace.visualstudio.com/items?itemName=AlgoShack.algoqa-agents) | algoQA Agents | 2.1.7 | Write, fix and run automated tests with two AI assistants: Koda for test code,… |
-| 2026-12-27 04:00:29 | [YetAnotherDeveloper.chat-handoff](https://marketplace.visualstudio.com/items?itemName=YetAnotherDeveloper.chat-handoff) | Chat Handoff | 1.0.0 | Write a short handoff from a Claude Code chat in one click, so your next chat c… |
-| 2026-12-27 04:06:08 | [Upstrel.draw-ui](https://marketplace.visualstudio.com/items?itemName=Upstrel.draw-ui) | Draw UI | 0.21.0 | Design UI in VS Code, by hand or with your own AI. Designs are files in your pr… |
+| 2026-12-27 04:48:56 | [researchersajid.sydra-care](https://marketplace.visualstudio.com/items?itemName=researchersajid.sydra-care) | Sydra Care — Eye Rest, Water & Focus Re… | 1.0.0 | Eye rest, water and focus reminders for developers: 20-20-20 eye breaks, drink-… |
+| 2026-12-27 04:56:15 | [DeallistSoftwareLtd.agentspec-guard](https://marketplace.visualstudio.com/items?itemName=DeallistSoftwareLtd.agentspec-guard) | AgentSpec Guard | 1.0.0 | Real-time security, compliance, and AI-readiness linter for MCP configs (JSON/J… |
+| 2026-12-27 05:06:05 | [cda-studio.code-chaos](https://marketplace.visualstudio.com/items?itemName=cda-studio.code-chaos) | CODE CHAOS | 2.0.0 | Six VS Code themes, from acid lime to warm paper. Trace calls, focus on a funct… |
+| 2026-12-27 05:13:57 | [Yared-betsega.nightglass-theme](https://marketplace.visualstudio.com/items?itemName=Yared-betsega.nightglass-theme) | Nightglass | 1.0.1 | Calm dark, black, eye comfort and light themes, with an optional see-through le… |
 
 ## Data source
 
