@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-26T22:49:04.193Z,imlst.depspug,imlst,DepsPug – Dependency Checker,1.3.1,"Get notified about missing dependencies and version mismatches in package.json. Install from the notification or use Quick Fix. Supports npm, Yarn and monorepos."
+2026-12-26T23:21:40.277Z,sdtcz.final-boss-check,sdtcz,Final Boss Check: Security Scanner for Vibe-Coded Apps,1.0.0,"Scan your Lovable, Bolt, Cursor or v0 app before launch. Catch leaked API keys, exposed .env files and missing headers."
+2026-12-26T23:25:35.79Z,Finch13.agent-custodian,Finch13,Agent Custodian,1.3.1,"Explore storage, inspect agent folders and preview cleanup candidates locally."
+2026-12-26T23:29:55.083Z,will-phillips.n8n-workflow-lint,will-phillips,n8n Workflow Lint,1.0.0,"Checks n8n workflow JSON files for stray credentials, broken connections, duplicate node names, missing error paths, hard-coded emails or IDs and dry-run switches that are off."
+2026-12-26T23:51:30.23Z,BrainyTech.provia,BrainyTech,Provia,1.0.0,"Provia's AI chats, terminals and code editor in your editor. Needs a Provia account with Pro or a trial."
+2026-12-26T23:57:11.393Z,ThinhLamQuoc.doppel,ThinhLamQuoc,DoppelGeist,0.3.12,"Review the architecture Kiro proposes, approve it, and keep the code in sync with it."
+2026-12-27T00:09:18.523Z,shanqayyum.runsight,shanqayyum,Runsight,0.6.2,"See your real program as a picture while you debug: the call stack, objects and arrows beside your code, with each step's changes. Python, JavaScript and TypeScript. One click to start."
