@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T16:26:40.307Z,mohinska.arkush,mohinska,Arkush,1.0.0,"A clean file viewer for people who live on shortcuts: Markdown, PDF, CSV, XLSX, Parquet and JSONL."
+2026-12-27T16:31:20.707Z,visualcraft-lab.live2d-psd-lint,visualcraft-lab,Live2D PSD Layer Lint,0.1.0,"Offline Live2D Cubism PSD layer manifest linter: validate canonical 7-part groups, _L/_R anatomical symmetry pairs, naming hygiene, folder depth, and deterministic rig readiness score (0-100) from the VS Code Command Palette."
+2026-12-27T16:33:27.947Z,moyang.mdmo,moyang,墨阳 · Markdown,1.0.2,优雅预览 Markdown，快捷演示
+2026-12-27T16:57:43.877Z,0xp.panio-vscode,0xp,Panio,0.2.1,"Pin-aware completions, instant diagnostics, build, flash and monitor for Panio firmware"
+2026-12-27T17:02:17.35Z,mueller-schoebel.pdf-presenter-view,mueller-schoebel,PDF Presenter View,0.1.0,Present PDF slides with a presenter view and an audience view
+2026-12-27T17:02:50.9Z,MemLite.memlite-extension,MemLite,MemLite — Local AI Memory & Context Recovery Hub,2.5.3,Offline-first memory engine and tiered context recovery system for AI coding assistants.
+2026-12-27T17:09:40.35Z,klassic.klassic,klassic,Klassic,0.12.1,"Highlighting, errors, completion, formatting, debugging and tests for Klassic programs"
+2026-12-27T17:12:49.647Z,aztechaz357.stextage,aztechaz357,Stextage – Markdown Presentations,0.9.0,Turn the Markdown you are editing into a presentation that zooms across one big canvas.
+2026-12-27T17:14:51.64Z,sproates.panackelty,sproates,Panackelty,0.1.0,"Panackelty language support: syntax highlighting, comments, bracket pairing and indentation."
