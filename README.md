@@ -12,21 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 19:19 UTC
+## Latest list — 2026-12-27 20:21 UTC
 
-New extensions published between 2026-12-27 17:19 UTC and 2026-12-27 19:19 UTC.
+New extensions published between 2026-12-27 18:21 UTC and 2026-12-27 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T19-19-08-264542Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T20-21-33-923355Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 18:15:00 | [veyll-lang.veyll](https://marketplace.visualstudio.com/items?itemName=veyll-lang.veyll) | Veyll | 1.0.4 | Official Veyll language support, Veyll Trace temporal debugger, and Loom packag… |
-| 2026-12-27 18:18:18 | [visualcraft-lab.script-pacing-lint](https://marketplace.visualstudio.com/items?itemName=visualcraft-lab.script-pacing-lint) | Script Pacing Lint | 0.1.0 | Offline spoken narration duration estimator, storyboard shot pacing auditor, an… |
-| 2026-12-27 18:21:45 | [tolbert-innovation-hub.grandpa-ai-ritual-coding](https://marketplace.visualstudio.com/items?itemName=tolbert-innovation-hub.grandpa-ai-ritual-coding) | Grandpa AI Ritual Coding | 0.1.0 | Make or change a website or app by chatting with Grandpa, and see it on the sam… |
-| 2026-12-27 18:33:55 | [fibber.workbench-color-customizations](https://marketplace.visualstudio.com/items?itemName=fibber.workbench-color-customizations) | Workbench Color Editor: Title Bar, Stat… | 0.3.3 | Change the colors of VS Code's title bar, side bar, tabs, status bar and the re… |
-| 2026-12-27 18:45:45 | [niksphere.niksphere](https://marketplace.visualstudio.com/items?itemName=niksphere.niksphere) | Niksphere | 1.0.1 | Develop, debug and publish Niksphere business applications in YAML and Pascal. |
-| 2026-12-27 18:53:55 | [raicerk.oas-local-preview](https://marketplace.visualstudio.com/items?itemName=raicerk.oas-local-preview) | OAS Local Preview | 0.1.0 | Vista previa local de OpenAPI (OAS) y Swagger UI para YAML y JSON, con actualiz… |
-| 2026-12-27 18:59:55 | [evoal.evoal-workbench](https://marketplace.visualstudio.com/items?itemName=evoal.evoal-workbench) | EvoAl Workbench | 0.9.57 | Runs EvoAl from VS Code: searches, evaluations, trainings of surrogates and dat… |
+| 2026-12-27 19:18:48 | [gersonfreire.blipflow](https://marketplace.visualstudio.com/items?itemName=gersonfreire.blipflow) | Blipflow | 0.8.1 | Edita os scripts, simula conversas, roda roteiros, compara e desenha fluxos do… |
+| 2026-12-27 19:25:32 | [PanayiotisLiotatis.easy-3d-print-viewer](https://marketplace.visualstudio.com/items?itemName=PanayiotisLiotatis.easy-3d-print-viewer) | Easy 3D Print Viewer: STL & 3MF | 1.0.1 | Click an STL or 3MF file and see it. Move and arrange 3MF objects and save the… |
+| 2026-12-27 19:32:36 | [CALLIDUSHUMANUS.abuya-lang](https://marketplace.visualstudio.com/items?itemName=CALLIDUSHUMANUS.abuya-lang) | Abuya (Dholuo Programming Language) | 0.2.0 | Syntax highlighting, bracket/indentation rules, and LSP support for Abuya (.aby… |
+| 2026-12-27 19:44:35 | [tolbert-innovation-hub.grandpa-ai-page-builder](https://marketplace.visualstudio.com/items?itemName=tolbert-innovation-hub.grandpa-ai-page-builder) | Grandpa AI Page Builder | 0.1.0 | Build and edit websites by dragging parts onto the page. Change words, pictures… |
+| 2026-12-27 19:44:48 | [MartinBoeschen.edifact-energy](https://marketplace.visualstudio.com/items?itemName=MartinBoeschen.edifact-energy) | EDIFACT Energy | 0.0.1 | EDIFACT-Nachrichten der deutschen Energiewirtschaft in VS Code: Baumansicht und… |
+| 2026-12-27 19:45:12 | [MeghaManoj.review-surface](https://marketplace.visualstudio.com/items?itemName=MeghaManoj.review-surface) | The Review Surface | 0.1.0 | Compare what your Python code does with what it was designed to do, and find wh… |
+| 2026-12-27 19:48:25 | [dziok-studio.one-dark-graphite](https://marketplace.visualstudio.com/items?itemName=dziok-studio.one-dark-graphite) | One Dark Graphite | 1.0.0 | One Dark syntax colors on a neutral graphite background, in the style of JetBra… |
+| 2026-12-27 19:51:09 | [thelynxden.lynxlang](https://marketplace.visualstudio.com/items?itemName=thelynxden.lynxlang) | Lynxlang Den Tools | 0.1.0 | Errors, completion, formatting, running and debugging for the Lynx programming… |
+| 2026-12-27 20:13:17 | [Smartapes.reviewquest](https://marketplace.visualstudio.com/items?itemName=Smartapes.reviewquest) | ReviewQuest | 0.1.0 | Guided, AI-assisted code review: big pull requests split into short quests, ins… |
 
 ## Data source
 
