@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T09:15:35.123Z,project-sop-agent.sop-vscode-plugin,project-sop-agent,SOP 控制台,0.9.52,配置驱动的 SOP 控制台：原生 TreeView 展示 config.json5，行内图标一键执行工作区能力脚本
+2026-12-27T09:27:19.11Z,Magiquip.magiquip-builds,Magiquip,Magiquip: Mobile Build Uploads,1.1.1,"Finds your Android and iOS builds and uploads them to Magiquip, so testers get an install link. Works with Flutter, React Native, Expo and native apps."
+2026-12-27T09:36:48.307Z,CrunchyCodes.conatus,CrunchyCodes,Conatus,1.4.10,Chat with ChatGPT and run Codex tasks in VS Code. Get a suggested thinking effort based on your draft.
+2026-12-27T09:37:05.6Z,tabulane.portdeck,tabulane,PortDeck - Port Manager & EADDRINUSE Killer,1.0.1,"See listening ports and their processes, free busy ports, and detect your project's ports locally in VS Code. Pro unlocks project scans, bulk stop and profiles."
+2026-12-27T09:37:11.56Z,tabulane.driftguard,tabulane,DriftGuard - Secret Scanner & Config Drift Detector,1.0.1,"Scan your workspace for leaked secrets and detect .env drift between files locally in VS Code. Pro unlocks drift reports, baselines and exports."
+2026-12-27T09:37:30.047Z,tabulane.releasenote,tabulane,ReleaseNote - Changelog Generator from Git History,1.0.1,Generate categorized release notes from your git history locally in VS Code. Pro unlocks custom ranges and writing CHANGELOG.md.
+2026-12-27T09:41:39.067Z,AIDK.pm-start,AIDK,PM Start,0.1.0,"From a proposal to a project that is ready to run: scope, plan, backlog, code base and onboarding for the whole team."
+2026-12-27T09:49:22.433Z,bittercoder.lispish,bittercoder,Lispish,0.6.2,"Language support for Lispish: diagnostics, formatting, symbols, hover, go to definition and completion."
+2026-12-27T09:49:28.107Z,AliCheraghi.ai-assistant-code,AliCheraghi,AI Assistant:Code Completion and Chat,0.1.0,"Free, inline code completion + chat AI assistant that run on your own model server (Local, server)."
+2026-12-27T10:07:55.483Z,andrianllmm.uling-theme,andrianllmm,Uling,1.0.0,"Warm, quiet colors on charcoal-black."
+2026-12-27T10:12:26.817Z,Vertyni.local-history-restore,Vertyni,Local History Restore,0.0.1,Restore a deleted project folder from VS Code Local History. Works even if installed after the loss.
+2026-12-27T10:15:11.967Z,Xpt0xZv.tvek,Xpt0xZv,tvek (JSON),0.1.4,"Fast RFC 8259 JSON & JSONC linter, formatter, and Language Server powered by tvek."
