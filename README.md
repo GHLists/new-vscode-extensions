@@ -12,26 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 10:20 UTC
+## Latest list — 2026-12-27 11:19 UTC
 
-New extensions published between 2026-12-27 08:20 UTC and 2026-12-27 10:20 UTC.
+New extensions published between 2026-12-27 09:19 UTC and 2026-12-27 11:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T10-20-56-584833Z.csv)
+[Full CSV](data/new-extensions-2026-12-27T11-19-50-872056Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 09:15:35 | [project-sop-agent.sop-vscode-plugin](https://marketplace.visualstudio.com/items?itemName=project-sop-agent.sop-vscode-plugin) | SOP 控制台 | 0.9.52 | 配置驱动的 SOP 控制台：原生 TreeView 展示 config.json5，行内图标一键执行工作区能力脚本 |
-| 2026-12-27 09:27:19 | [Magiquip.magiquip-builds](https://marketplace.visualstudio.com/items?itemName=Magiquip.magiquip-builds) | Magiquip: Mobile Build Uploads | 1.1.1 | Finds your Android and iOS builds and uploads them to Magiquip, so testers get… |
-| 2026-12-27 09:36:48 | [CrunchyCodes.conatus](https://marketplace.visualstudio.com/items?itemName=CrunchyCodes.conatus) | Conatus | 1.4.10 | Chat with ChatGPT and run Codex tasks in VS Code. Get a suggested thinking effo… |
-| 2026-12-27 09:37:05 | [tabulane.portdeck](https://marketplace.visualstudio.com/items?itemName=tabulane.portdeck) | PortDeck - Port Manager & EADDRINUSE Ki… | 1.0.1 | See listening ports and their processes, free busy ports, and detect your proje… |
-| 2026-12-27 09:37:11 | [tabulane.driftguard](https://marketplace.visualstudio.com/items?itemName=tabulane.driftguard) | DriftGuard - Secret Scanner & Config Dr… | 1.0.1 | Scan your workspace for leaked secrets and detect .env drift between files loca… |
-| 2026-12-27 09:37:30 | [tabulane.releasenote](https://marketplace.visualstudio.com/items?itemName=tabulane.releasenote) | ReleaseNote - Changelog Generator from… | 1.0.1 | Generate categorized release notes from your git history locally in VS Code. Pr… |
-| 2026-12-27 09:41:39 | [AIDK.pm-start](https://marketplace.visualstudio.com/items?itemName=AIDK.pm-start) | PM Start | 0.1.0 | From a proposal to a project that is ready to run: scope, plan, backlog, code b… |
-| 2026-12-27 09:49:22 | [bittercoder.lispish](https://marketplace.visualstudio.com/items?itemName=bittercoder.lispish) | Lispish | 0.6.2 | Language support for Lispish: diagnostics, formatting, symbols, hover, go to de… |
-| 2026-12-27 09:49:28 | [AliCheraghi.ai-assistant-code](https://marketplace.visualstudio.com/items?itemName=AliCheraghi.ai-assistant-code) | AI Assistant:Code Completion and Chat | 0.1.0 | Free, inline code completion + chat AI assistant that run on your own model ser… |
-| 2026-12-27 10:07:55 | [andrianllmm.uling-theme](https://marketplace.visualstudio.com/items?itemName=andrianllmm.uling-theme) | Uling | 1.0.0 | Warm, quiet colors on charcoal-black. |
-| 2026-12-27 10:12:26 | [Vertyni.local-history-restore](https://marketplace.visualstudio.com/items?itemName=Vertyni.local-history-restore) | Local History Restore | 0.0.1 | Restore a deleted project folder from VS Code Local History. Works even if inst… |
-| 2026-12-27 10:15:11 | [Xpt0xZv.tvek](https://marketplace.visualstudio.com/items?itemName=Xpt0xZv.tvek) | tvek (JSON) | 0.1.4 | Fast RFC 8259 JSON & JSONC linter, formatter, and Language Server powered by tv… |
+| 2026-12-27 10:28:44 | [AshTriedToCode.uvirun](https://marketplace.visualstudio.com/items?itemName=AshTriedToCode.uvirun) | UviRun | 0.0.1 | Run Uvicorn with one click |
+| 2026-12-27 10:30:29 | [westyn.westyn](https://marketplace.visualstudio.com/items?itemName=westyn.westyn) | Westyn | 1.0.0 | Langage Westyn (.wy) : erreurs soulignées pendant la frappe avec correctifs en… |
+| 2026-12-27 10:40:15 | [boxDev2008.floof-vscode](https://marketplace.visualstudio.com/items?itemName=boxDev2008.floof-vscode) | Floof Language | 0.1.0 | Syntax highlighting and language server support for the Floof language |
+| 2026-12-27 10:40:57 | [rublbit.rublbit](https://marketplace.visualstudio.com/items?itemName=rublbit.rublbit) | Rublbit | 0.5.0 | Показывает рекламную карточку во время ожидания ИИ, сборки и отладки. Тестовый… |
+| 2026-12-27 10:44:35 | [smart1line.sqlite-file-viewer-editor](https://marketplace.visualstudio.com/items?itemName=smart1line.sqlite-file-viewer-editor) | Viewer & Editor for SQLite Files | 1.0.0 | Open .db, .sqlite, .sqlite3 and .db3 files: browse, sort and filter tables, run… |
+| 2026-12-27 11:00:17 | [vstiago.vice-vscode](https://marketplace.visualstudio.com/items?itemName=vstiago.vice-vscode) | vice — Interactive Compiler Explorer | 0.9.1 | Live assembly, LLVM IR, CUDA PTX/SASS, MLIR, and bytecode inspector powered by… |
+| 2026-12-27 11:01:14 | [anubhav-n-mishra.gran-language](https://marketplace.visualstudio.com/items?itemName=anubhav-n-mishra.gran-language) | GRAN Language | 0.2.0 | GRAN diagnostics, completion, formatting, linting and Core debugging. |
+| 2026-12-27 11:01:17 | [lin17.svn-for-vscode](https://marketplace.visualstudio.com/items?itemName=lin17.svn-for-vscode) | SVN for VSCode | 2.26.0 | Fast, maintained Subversion source control for VS Code |
+| 2026-12-27 11:08:56 | [niyamvora.kamakura](https://marketplace.visualstudio.com/items?itemName=niyamvora.kamakura) | Kamakura | 1.0.0 | A level crossing by the sea: soft colours for night and day, and 191 file icons… |
+| 2026-12-27 11:09:17 | [niyamvora.kamkhoi](https://marketplace.visualstudio.com/items?itemName=niyamvora.kamkhoi) | Kamkhoi | 1.0.0 | A malamute at home: soft colours for night and day, and 191 file icons with a p… |
 
 ## Data source
 

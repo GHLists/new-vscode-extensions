@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T10:28:44.84Z,AshTriedToCode.uvirun,AshTriedToCode,UviRun,0.0.1,Run Uvicorn with one click
+2026-12-27T10:30:29.963Z,westyn.westyn,westyn,Westyn,1.0.0,"Langage Westyn (.wy) : erreurs soulignées pendant la frappe avec correctifs en un clic, aide au survol, complétion, lexique, lancement (F5), exécutable (Ctrl+F5) et explication pas à pas (F6). Gratuit, hors ligne, sans compte."
+2026-12-27T10:40:15.397Z,boxDev2008.floof-vscode,boxDev2008,Floof Language,0.1.0,Syntax highlighting and language server support for the Floof language
+2026-12-27T10:40:57.01Z,rublbit.rublbit,rublbit,Rublbit,0.5.0,"Показывает рекламную карточку во время ожидания ИИ, сборки и отладки. Тестовый баланс без реальных выплат."
+2026-12-27T10:44:35.677Z,smart1line.sqlite-file-viewer-editor,smart1line,Viewer & Editor for SQLite Files,1.0.0,"Open .db, .sqlite, .sqlite3 and .db3 files: browse, sort and filter tables, run SQL, edit cells and rows, export CSV and JSON. Free, no ads, no sign-in, works offline."
+2026-12-27T11:00:17.493Z,vstiago.vice-vscode,vstiago,vice — Interactive Compiler Explorer,0.9.1,"Live assembly, LLVM IR, CUDA PTX/SASS, MLIR, and bytecode inspector powered by vice-core (NDJSON JSON-RPC 2.0)."
+2026-12-27T11:01:14.683Z,anubhav-n-mishra.gran-language,anubhav-n-mishra,GRAN Language,0.2.0,"GRAN diagnostics, completion, formatting, linting and Core debugging."
+2026-12-27T11:01:17.02Z,lin17.svn-for-vscode,lin17,SVN for VSCode,2.26.0,"Fast, maintained Subversion source control for VS Code"
+2026-12-27T11:08:56.507Z,niyamvora.kamakura,niyamvora,Kamakura,1.0.0,"A level crossing by the sea: soft colours for night and day, and 191 file icons with folders painted like the barriers"
+2026-12-27T11:09:17.5Z,niyamvora.kamkhoi,niyamvora,Kamkhoi,1.0.0,"A malamute at home: soft colours for night and day, and 191 file icons with a pup in every folder"
