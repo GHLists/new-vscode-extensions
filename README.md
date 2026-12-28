@@ -12,25 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 06:20 UTC
+## Latest list — 2026-12-28 07:20 UTC
 
-New extensions published between 2026-12-28 04:20 UTC and 2026-12-28 06:20 UTC.
+New extensions published between 2026-12-28 05:20 UTC and 2026-12-28 07:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T06-20-54-981195Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T07-20-17-004049Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 05:15:56 | [Binchitects.binchitects-code-arena](https://marketplace.visualstudio.com/items?itemName=Binchitects.binchitects-code-arena) | Code Arena | 2.13.0 | Chat with a coding agent in the VS Code side bar. It runs the Code Arena progra… |
-| 2026-12-28 05:21:16 | [EstevamSouza.aft-language](https://marketplace.visualstudio.com/items?itemName=EstevamSouza.aft-language) | Aft Language | 2.0.0 | Suporte completo à linguagem Aft (.aft): cores, autocompletar, 177 snippets, er… |
-| 2026-12-28 05:21:25 | [polarrank.polarrank](https://marketplace.visualstudio.com/items?itemName=polarrank.polarrank) | PolarRank — AI Search (GEO) Auditor, ll… | 0.1.0 | Audit your web project for AI search readiness (robots.txt AI crawlers, llms.tx… |
-| 2026-12-28 05:22:59 | [stalkchain.stalkchain](https://marketplace.visualstudio.com/items?itemName=stalkchain.stalkchain) | StalkChain — On-Chain Data & MCP | 0.1.0 | Query StalkChain on-chain analytics, inspect contract and address activity, and… |
-| 2026-12-28 05:33:05 | [AustinSenna.aespa-buddy](https://marketplace.visualstudio.com/items?itemName=AustinSenna.aespa-buddy) | aespa Buddy | 0.1.1 | A pixel Karina, Giselle, Winter or Ningning beside your editor. She sings while… |
-| 2026-12-28 05:33:10 | [dsrkafuu.vscode-kobako](https://marketplace.visualstudio.com/items?itemName=dsrkafuu.vscode-kobako) | Kobako | 0.2.1 | Sort JSON and JSONC keys without losing comments or changing array order. Reloa… |
-| 2026-12-28 05:40:58 | [PhamDucDuy.commentors](https://marketplace.visualstudio.com/items?itemName=PhamDucDuy.commentors) | Commentors | 1.0.0 | Draw customizable Unicode text boxes around comments in any language, with cust… |
-| 2026-12-28 05:44:56 | [Teamsprint.sprinter](https://marketplace.visualstudio.com/items?itemName=Teamsprint.sprinter) | Sprinter | 0.1.0 | Local code history, diagnostic guidance, reference explorer, secret detection a… |
-| 2026-12-28 05:52:03 | [Sandstorm12.hermes-ask](https://marketplace.visualstudio.com/items?itemName=Sandstorm12.hermes-ask) | Hermes Ask | 0.1.0 | Ask your local Hermes agent about the selection or the file you are editing — o… |
-| 2026-12-28 05:55:46 | [Astria1108.suzurimd](https://marketplace.visualstudio.com/items?itemName=Astria1108.suzurimd) | SuzuriMD | 0.2.1 | A Markdown reader that marks what changed while AI agents, people or commits ed… |
-| 2026-12-28 06:06:39 | [davidfischer-ch.markmot](https://marketplace.visualstudio.com/items?itemName=davidfischer-ch.markmot) | markmot | 0.1.0 | Format Markdown without changing how it renders, and find its mistakes |
+| 2026-12-28 06:39:07 | [dkone-magic-script-highlight.magic-script-highlight](https://marketplace.visualstudio.com/items?itemName=dkone-magic-script-highlight.magic-script-highlight) | Magic-API Syntax Highlight | 0.0.1 | Syntax highlighting and switchable color presets (Darcula / IDEA Light / One Da… |
+| 2026-12-28 06:50:06 | [imqi1.vscode-ext-zh-cn](https://marketplace.visualstudio.com/items?itemName=imqi1.vscode-ext-zh-cn) | VS Code 扩展汉化器 | 0.1.0 | 通过补丁规则汉化第三方 VS Code 扩展：源码字符串替换、清单翻译、备份/还原与更新后自动重打 |
+| 2026-12-28 06:58:32 | [ChiragKachhela.my-commit-graph](https://marketplace.visualstudio.com/items?itemName=ChiragKachhela.my-commit-graph) | My Commit Graph | 0.13.1 | See your Git history as a graph, show only your branch's commits, search, compa… |
 
 ## Data source
 

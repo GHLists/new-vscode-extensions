@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T06:39:07.857Z,dkone-magic-script-highlight.magic-script-highlight,dkone-magic-script-highlight,Magic-API Syntax Highlight,0.0.1,Syntax highlighting and switchable color presets (Darcula / IDEA Light / One Dark / High Contrast) for magic-api .ms scripts (VS Code / Qoder / Trae).
+2026-12-28T06:50:06.58Z,imqi1.vscode-ext-zh-cn,imqi1,VS Code 扩展汉化器,0.1.0,通过补丁规则汉化第三方 VS Code 扩展：源码字符串替换、清单翻译、备份/还原与更新后自动重打
+2026-12-28T06:58:32.387Z,ChiragKachhela.my-commit-graph,ChiragKachhela,My Commit Graph,0.13.1,"See your Git history as a graph, show only your branch's commits, search, compare, and run everyday Git actions."
