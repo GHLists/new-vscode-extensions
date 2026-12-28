@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T09:29:32.883Z,AkhileshKumarSingh.unified-debug-ide,AkhileshKumarSingh,Unified Debug IDE,0.1.0,"From a production error to the UI, trace, pod, commit and line of code behind it. Offline-first."
+2026-12-28T09:37:10.287Z,kiem-build.kiem,kiem-build,Kiem,0.0.1,"Language support for .kiem templates with syntax highlighting, completion, Go to Definition, formatting and Quick Fixes."
+2026-12-28T09:45:47.323Z,Inethic.mindspace,Inethic,Mindspace: 3D map of Claude Code,1.0.0,"Explore your whole Claude Code setup in a full-screen 3D space: context, tokens, cost, files, tools, skills, memory, settings, accounts and every session. Free, by Inethic Technologies."
+2026-12-28T09:50:16.303Z,AIDK.ai-test-suite,AIDK,AI Test Suite,0.5.0,"Nối yêu cầu với test và kết quả chạy test: yêu cầu nào chưa có test, test nào đã cũ so với spec, yêu cầu nào đang fail."
+2026-12-28T10:05:10.753Z,delin-lang.vscode-delin,delin-lang,Delin,0.1.0,Syntax highlighting and language configuration for Delin (.dln)
+2026-12-28T10:10:27.067Z,zeile30.zeile30-theme,zeile30,Zeile 30,1.4.0,"Basalt & Kalkstein · Dark and light themes with file icons, UI icons, a grid and animated trails."
+2026-12-28T10:13:09.603Z,zeile30.zeile30-pulse,zeile30,Zeile 30 Pulse,1.0.0,"Builds, Tests und Fehler direkt in der Statusleiste. Mit Zeile 30 wechseln auch die Lichtspuren ihre Farbe."
+2026-12-28T10:13:57.413Z,zeile30.zeile30-mission-control,zeile30,Zeile 30 Mission Control,1.0.0,"Projekte, Git, Skripte und lokale Server mit Ports in einer Seitenleiste. Für npm, pnpm, Yarn und Bun."
+2026-12-28T10:14:50.22Z,zeile30.zeile30-circuit,zeile30,Zeile 30 Circuit,1.0.0,"Verfolge Aufrufe, Modulimporte und API-Aufrufe im animierten Schaltplan. Springe von jedem Knoten in den Code."

@@ -12,26 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 09:20 UTC
+## Latest list — 2026-12-28 10:20 UTC
 
-New extensions published between 2026-12-28 07:20 UTC and 2026-12-28 09:20 UTC.
+New extensions published between 2026-12-28 08:20 UTC and 2026-12-28 10:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T09-20-11-215602Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T10-20-18-629319Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 08:23:04 | [shiv-jani.localhost-atlas](https://marketplace.visualstudio.com/items?itemName=shiv-jani.localhost-atlas) | Localhost Atlas | 0.4.2 | See everything running on your localhost without leaving VS Code. |
-| 2026-12-28 08:39:53 | [tabulane.aicommitmate](https://marketplace.visualstudio.com/items?itemName=tabulane.aicommitmate) | AiCommitMate - BYOK Commit Message Gene… | 1.0.0 | Generate Conventional Commits messages from your staged diff locally. Free temp… |
-| 2026-12-28 08:40:29 | [MishaAntonenko.jj-view-atm-mod](https://marketplace.visualstudio.com/items?itemName=MishaAntonenko.jj-view-atm-mod) | JJ View (ATM mod) | 4.1.0 | Integrates Jujutsu (jj) version control into VS Code. |
-| 2026-12-28 08:44:36 | [kawaiisource.codechan-effects](https://marketplace.visualstudio.com/items?itemName=kawaiisource.codechan-effects) | CodeChan Effects | 1.1.1 | Playful, short desktop feedback for editing and building. |
-| 2026-12-28 08:44:51 | [OhenebaBosompem.handwritten-csharp](https://marketplace.visualstudio.com/items?itemName=OhenebaBosompem.handwritten-csharp) | Handwritten C# | 1.0.0 | Write code with a stylus. Handwriting is recognized by the Windows ink recogniz… |
-| 2026-12-28 08:45:09 | [zylwin.zyl-i18n](https://marketplace.visualstudio.com/items?itemName=zylwin.zyl-i18n) | zyl-i18n | 0.5.0 | Vue and React i18n tools: inline translations, key completion, navigation and m… |
-| 2026-12-28 08:48:24 | [tuanminhit.runsprig](https://marketplace.visualstudio.com/items?itemName=tuanminhit.runsprig) | RunSprig — Frontend & Backend Runner | 0.1.1 | Start the frontend and backend for the file you’re editing. Check local ports a… |
-| 2026-12-28 08:51:20 | [noindent.noindent-extension](https://marketplace.visualstudio.com/items?itemName=noindent.noindent-extension) | NoIndent Extension (YAML ⇄ KYAML ⇄ JSON) | 0.1.2 | Fast, seamless conversion and live syntax diagnostics across YAML, KYAML (Kuber… |
-| 2026-12-28 09:05:34 | [AnandShah.mobiqon](https://marketplace.visualstudio.com/items?itemName=AnandShah.mobiqon) | Mobiqon - MobileDev Studio | 0.6.0 | All-in-One Mobile App Development Environment for Visual Studio Code. Supports… |
-| 2026-12-28 09:05:48 | [AnandShah.extforge](https://marketplace.visualstudio.com/items?itemName=AnandShah.extforge) | ExtForge | 0.1.4 | Professional toolkit for developing, managing, testing, debugging, and maintain… |
-| 2026-12-28 09:06:04 | [AnandShah.extora](https://marketplace.visualstudio.com/items?itemName=AnandShah.extora) | Extora — Universal Browser Extension To… | 1.0.0 | Professional all-in-one VS Code extension for creating, developing, debugging,… |
-| 2026-12-28 09:09:59 | [specworks.locasync](https://marketplace.visualstudio.com/items?itemName=specworks.locasync) | LocaSync | 0.1.0 | AST-powered i18n linter and Excel (.xlsx) round-trip sync for react-i18next and… |
+| 2026-12-28 09:29:32 | [AkhileshKumarSingh.unified-debug-ide](https://marketplace.visualstudio.com/items?itemName=AkhileshKumarSingh.unified-debug-ide) | Unified Debug IDE | 0.1.0 | From a production error to the UI, trace, pod, commit and line of code behind i… |
+| 2026-12-28 09:37:10 | [kiem-build.kiem](https://marketplace.visualstudio.com/items?itemName=kiem-build.kiem) | Kiem | 0.0.1 | Language support for .kiem templates with syntax highlighting, completion, Go t… |
+| 2026-12-28 09:45:47 | [Inethic.mindspace](https://marketplace.visualstudio.com/items?itemName=Inethic.mindspace) | Mindspace: 3D map of Claude Code | 1.0.0 | Explore your whole Claude Code setup in a full-screen 3D space: context, tokens… |
+| 2026-12-28 09:50:16 | [AIDK.ai-test-suite](https://marketplace.visualstudio.com/items?itemName=AIDK.ai-test-suite) | AI Test Suite | 0.5.0 | Nối yêu cầu với test và kết quả chạy test: yêu cầu nào chưa có test, test nào đ… |
+| 2026-12-28 10:05:10 | [delin-lang.vscode-delin](https://marketplace.visualstudio.com/items?itemName=delin-lang.vscode-delin) | Delin | 0.1.0 | Syntax highlighting and language configuration for Delin (.dln) |
+| 2026-12-28 10:10:27 | [zeile30.zeile30-theme](https://marketplace.visualstudio.com/items?itemName=zeile30.zeile30-theme) | Zeile 30 | 1.4.0 | Basalt & Kalkstein · Dark and light themes with file icons, UI icons, a grid an… |
+| 2026-12-28 10:13:09 | [zeile30.zeile30-pulse](https://marketplace.visualstudio.com/items?itemName=zeile30.zeile30-pulse) | Zeile 30 Pulse | 1.0.0 | Builds, Tests und Fehler direkt in der Statusleiste. Mit Zeile 30 wechseln auch… |
+| 2026-12-28 10:13:57 | [zeile30.zeile30-mission-control](https://marketplace.visualstudio.com/items?itemName=zeile30.zeile30-mission-control) | Zeile 30 Mission Control | 1.0.0 | Projekte, Git, Skripte und lokale Server mit Ports in einer Seitenleiste. Für n… |
+| 2026-12-28 10:14:50 | [zeile30.zeile30-circuit](https://marketplace.visualstudio.com/items?itemName=zeile30.zeile30-circuit) | Zeile 30 Circuit | 1.0.0 | Verfolge Aufrufe, Modulimporte und API-Aufrufe im animierten Schaltplan. Spring… |
 
 ## Data source
 
