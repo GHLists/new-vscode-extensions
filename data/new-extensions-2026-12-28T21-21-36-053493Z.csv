@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T20:13:52.37Z,carlw36.uml-cpp-class-diagram,carlw36,UML Class Diagram for C++,1.0.0,Right-click a project folder to generate a UML class diagram from C++ sources. Fully offline: parser and PlantUML renderer are bundled.
+2026-12-28T20:26:59.68Z,ludas.ludas-portable,ludas,LUDAS Portable,1.0.0,Single-file LUDAS interpreter
+2026-12-28T20:36:20.803Z,KorczakTechnologiesBR.nebula-markup-language,KorczakTechnologiesBR,Nebula Markup Language,0.1.1,Suporte oficial à linguagem NML (.nml).
+2026-12-28T20:36:27.207Z,KorczakTechnologiesBR.nebula-stylish-language,KorczakTechnologiesBR,Nebula Stylish Language,0.1.1,Suporte oficial à linguagem NSL (.nsl).
+2026-12-28T20:40:10.283Z,kribble.kribble,kribble,Kribble,0.1.0,"Markdown with tabs, steps, cards, diagrams and charts, shown as the finished page in the Markdown preview."
+2026-12-28T20:40:52.683Z,yassworks.kubelint,yassworks,kubelint,0.44.0,"Fast, friendly linting for Kubernetes manifests, with quick fixes."
+2026-12-28T20:49:48.243Z,barbaragianazi.gnz-cockpit,barbaragianazi,GNZ Cockpit,0.4.0,"Limites, contexto e conta do Claude Code, sempre acima do prompt."
+2026-12-28T20:56:40.977Z,ArtemKlimanski.project-git-graph,ArtemKlimanski,Project Git Graph,0.1.1,"Commit graph, diffs, and Bitbucket Cloud / GitHub pull requests in VS Code, plus Copilot MCP tools and skills."
+2026-12-28T21:02:02.853Z,MuralidharanMahendiran.cata,MuralidharanMahendiran,Catalyst AI Harness,0.29.3,"Enterprise AI harness for GitHub Copilot: Catalyst agents with a verified feature loop, graph workflow, guards and human-ticked PRs."
