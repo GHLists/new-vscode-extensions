@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T00:25:24.877Z,veylas.locai-vscode,veylas,locai: Local Coding Agent,0.1.0,A coding agent for VS Code that runs on your own local model.
+2026-12-28T00:36:07.887Z,SahanAnjana.opencode-for-vs-code,SahanAnjana,OpenCode in VS Code,1.0.1,"OpenCode sidebar for VS Code with a Claude Code-inspired look, auto-start, and editor integrations"
+2026-12-28T00:51:15.107Z,Moovendhan-the-cybertechmind.md2db,Moovendhan-the-cybertechmind,md2db: Database Docs from DBML and SQL,0.1.0,"Opens a DBML, SQL or Markdown file as database docs: why every table is there, a diagram of all of them, and what changed in every commit."
+2026-12-28T00:51:20.71Z,Moovendhan-the-cybertechmind.md2api,Moovendhan-the-cybertechmind,md2api: API Docs from OpenAPI and Swagger,0.1.0,"Opens an OpenAPI or Swagger file as API docs: every endpoint in plain words, code in nine languages, Try it without CORS, and what changed in every commit."
+2026-12-28T00:58:57.85Z,WaddahMoghram.vscode-copilot-bridge,WaddahMoghram,Copilot Session Bridge,0.1.0,"A bridge between VS Code and Copilot CLI sessions, allowing for interactive session management and control."
+2026-12-28T01:05:11.53Z,husniabdillah.mandailang,husniabdillah,MandaiLang,1.0.0,"Syntax highlighting dan snippet untuk MandaiLang, bahasa pemrograman berkata kunci Mandailing"
+2026-12-28T01:10:38.63Z,terribleturtle.spt-id-lens,terribleturtle,SPT ID Lens,0.1.0,"Offline VS Code extension and local MCP server for SPT 24-hex MongoIds: inline labels, hover stats, raw JSON inspection, category browser, WTT mod indexing, and unknown-ID checks."
+2026-12-28T01:14:21.033Z,modelbill.modelbill-guard,modelbill,ModelBill Guard — LLM Price Cliff & Model Audit,0.1.0,"Catch LLM long-context price cliffs, scheduled rate hikes, cache savings, and outdated model IDs right in VS Code, Cursor & Windsurf. 100% local, zero telemetry."
