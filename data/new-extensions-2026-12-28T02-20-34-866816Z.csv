@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T01:16:58.517Z,AzuraLight.openapi-explorer,AzuraLight,OpenAPI Explorer,1.4.0,"Browse Swagger/OpenAPI from an editor sidebar tree and Swagger UI. Auto-discovers the real spec even from a UI URL. Supports corporate proxy, private CA, and token auth."
+2026-12-28T01:19:16.49Z,nodeforge-tools.licenselens,nodeforge-tools,LicenseLens,1.0.0,"Offline SPDX license inventory for npm, Python, Rust and Go workspaces — permissive / weak copyleft / strong copyleft / unknown, with diagnostics, summary report and CSV/Markdown export."
+2026-12-28T01:21:44.917Z,nodeforge-tools.nodeforge-envguard,nodeforge-tools,EnvGuard Local,1.0.0,"Offline, real-time detection of accidentally committed API keys, tokens, private keys and PII — local diagnostics only, secrets always redacted, zero network, zero telemetry."
+2026-12-28T01:32:18.147Z,nodegetout.unity-shader-ada,nodegetout,UnityShaderAda,1.0.0,Unity project-aware ShaderLab and HLSL navigation
+2026-12-28T01:37:47.483Z,JianxiangChan.prompt-vault-vscode,JianxiangChan,Prompt Vault — 本地提示词模板库,0.1.2,"A private, local-first prompt template library for VS Code: search, preview, insert at the caret, manage categories and favorites, and import/export validated JSON backups."
+2026-12-28T02:05:07.453Z,hakpurum.opencode-agent-manager,hakpurum,OpenCode Agent Manager,0.1.0,Manage project and global OpenCode agent permissions directly from VS Code.
+2026-12-28T02:05:55.427Z,Visaudit.visaudit,Visaudit,Visaudit: code graph and audit of a Python folder,0.1.0,"Draws the Python code of the folder open in VS Code as an interactive graph of its folders, files, classes, functions and settings and the relationships between them, and audits it."
+2026-12-28T02:13:14.973Z,yushilab.yapigo,yushilab,YApiGo,1.0.0,从 Java Spring Controller 预览和上传 YApi 文档，支持单方法与整类。
