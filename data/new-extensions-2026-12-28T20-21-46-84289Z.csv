@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T19:24:50.213Z,alexander-demin.vscode-plm,alexander-demin,PL/M,0.1.0,"Syntax highlighting for PL/M, Intel's language for the 8080 and 8086"
+2026-12-28T19:25:06.547Z,FranciscoOntiveros.playdate-strings,FranciscoOntiveros,Playdate Strings,1.0.0,
+2026-12-28T19:28:40.493Z,mashurr.visual-git,mashurr,Visual Git,0.1.0,"See what every agent and worktree is doing as one live graph, and merge, rebase or squash by dragging."
+2026-12-28T19:38:26.413Z,MCPBundles.mcpbundles-uk-property-intelligence,MCPBundles,UK Property Intelligence MCP by MCPBundles,0.1.0,"Ask GitHub Copilot about UK property: sold prices, EPC ratings, price per square foot, council tax bands, planning applications and planning constraints."
+2026-12-28T19:38:38.217Z,mniak.iso8583gen,mniak,ISO 8583 Schemas,0.0.1,Syntax highlighting and language server support for iso8583gen schemas.
+2026-12-28T19:42:03.673Z,nico-ledesma.markdown-comfort,nico-ledesma,Markdown Comfort,1.2.0,"A comfortable, distraction-free reading experience for Markdown source files and previews."
+2026-12-28T19:43:02.29Z,NovrelyaClara.testforge-python,NovrelyaClara,TestForge Python,0.3.0,"Generates pytest tests with a local Ollama model, then proves they work: each one must pass, add coverage and catch planted bugs."
+2026-12-28T19:45:48.753Z,qfortier.vscode-mpi-exercices,qfortier,Exercices MPI,0.1.4,"Rechercher, composer et compiler les exercices et cours Typst MPI."
+2026-12-28T19:46:48.95Z,nikolajbl.keinplan,nikolajbl,Keinplan,0.1.2,Visual maps of your code that you and Claude read and draw on together.
+2026-12-28T19:52:21.42Z,smeltworks.vscode-cnx,smeltworks,cnx,1.0.0,"Syntax highlighting, live C preview, and IntelliSense for cnx, a safer C for embedded systems"

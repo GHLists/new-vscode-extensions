@@ -12,23 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 19:21 UTC
+## Latest list — 2026-12-28 20:21 UTC
 
-New extensions published between 2026-12-28 17:21 UTC and 2026-12-28 19:21 UTC.
+New extensions published between 2026-12-28 18:21 UTC and 2026-12-28 20:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T19-21-20-744038Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T20-21-46-84289Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 18:15:59 | [mantle-lang.mantle](https://marketplace.visualstudio.com/items?itemName=mantle-lang.mantle) | Mantle Language Support | 0.1.0 | Syntax highlighting and Language Server (LSP) support for the Mantle bare-metal… |
-| 2026-12-28 18:21:46 | [nikahai.restwren](https://marketplace.visualstudio.com/items?itemName=nikahai.restwren) | Restwren - REST & HTTP API Client | 1.0.0 | Local-first, no-login API client for .http/.rest files. REST Client compatible,… |
-| 2026-12-28 18:23:13 | [lasfh.resqui](https://marketplace.visualstudio.com/items?itemName=lasfh.resqui) | Resqui | 0.1.0 | Resqui inside the editor: the full app in a tab, and Swagger/OpenAPI documents… |
-| 2026-12-28 18:31:13 | [lees-oz.em-studio-vscode](https://marketplace.visualstudio.com/items?itemName=lees-oz.em-studio-vscode) | Event Modeling Studio | 0.1.0 | Visual Event Modeling editor for *.eventmodel.json files: slices, GWT specifica… |
-| 2026-12-28 18:50:57 | [MohSahrilApandi.errornesia](https://marketplace.visualstudio.com/items?itemName=MohSahrilApandi.errornesia) | ErrorNesia | 0.1.1 | Penjelasan error pemrograman JavaScript, TypeScript, dan React dalam Bahasa Ind… |
-| 2026-12-28 18:56:39 | [dishant-kathiriya.sea-beach-security](https://marketplace.visualstudio.com/items?itemName=dishant-kathiriya.sea-beach-security) | Sea Beach Security | 0.2.0 | An offline-first 3D coastal beach defence game inside VS Code and Antigravity.… |
-| 2026-12-28 19:04:49 | [qfortier.vscode-mpi-tp](https://marketplace.visualstudio.com/items?itemName=qfortier.vscode-mpi-tp) | TP MPI | 0.1.1 | Rechercher, télécharger et reprendre les TP MPI avec leur énoncé PDF. |
-| 2026-12-28 19:07:23 | [rimaz-lang.rimaz-og](https://marketplace.visualstudio.com/items?itemName=rimaz-lang.rimaz-og) | Rimaz Language Support | 2.2.1 | Syntax highlighting, snippets, hover examples and local syntax checks for Rimaz… |
-| 2026-12-28 19:13:51 | [tnejmandev.clangd-index-prune](https://marketplace.visualstudio.com/items?itemName=tnejmandev.clangd-index-prune) | Clangd Index Prune | 0.0.1 | Removes clangd background-index entries for deleted files, so Go to Definition… |
+| 2026-12-28 19:24:50 | [alexander-demin.vscode-plm](https://marketplace.visualstudio.com/items?itemName=alexander-demin.vscode-plm) | PL/M | 0.1.0 | Syntax highlighting for PL/M, Intel's language for the 8080 and 8086 |
+| 2026-12-28 19:25:06 | [FranciscoOntiveros.playdate-strings](https://marketplace.visualstudio.com/items?itemName=FranciscoOntiveros.playdate-strings) | Playdate Strings | 1.0.0 |  |
+| 2026-12-28 19:28:40 | [mashurr.visual-git](https://marketplace.visualstudio.com/items?itemName=mashurr.visual-git) | Visual Git | 0.1.0 | See what every agent and worktree is doing as one live graph, and merge, rebase… |
+| 2026-12-28 19:38:26 | [MCPBundles.mcpbundles-uk-property-intelligence](https://marketplace.visualstudio.com/items?itemName=MCPBundles.mcpbundles-uk-property-intelligence) | UK Property Intelligence MCP by MCPBund… | 0.1.0 | Ask GitHub Copilot about UK property: sold prices, EPC ratings, price per squar… |
+| 2026-12-28 19:38:38 | [mniak.iso8583gen](https://marketplace.visualstudio.com/items?itemName=mniak.iso8583gen) | ISO 8583 Schemas | 0.0.1 | Syntax highlighting and language server support for iso8583gen schemas. |
+| 2026-12-28 19:42:03 | [nico-ledesma.markdown-comfort](https://marketplace.visualstudio.com/items?itemName=nico-ledesma.markdown-comfort) | Markdown Comfort | 1.2.0 | A comfortable, distraction-free reading experience for Markdown source files an… |
+| 2026-12-28 19:43:02 | [NovrelyaClara.testforge-python](https://marketplace.visualstudio.com/items?itemName=NovrelyaClara.testforge-python) | TestForge Python | 0.3.0 | Generates pytest tests with a local Ollama model, then proves they work: each o… |
+| 2026-12-28 19:45:48 | [qfortier.vscode-mpi-exercices](https://marketplace.visualstudio.com/items?itemName=qfortier.vscode-mpi-exercices) | Exercices MPI | 0.1.4 | Rechercher, composer et compiler les exercices et cours Typst MPI. |
+| 2026-12-28 19:46:48 | [nikolajbl.keinplan](https://marketplace.visualstudio.com/items?itemName=nikolajbl.keinplan) | Keinplan | 0.1.2 | Visual maps of your code that you and Claude read and draw on together. |
+| 2026-12-28 19:52:21 | [smeltworks.vscode-cnx](https://marketplace.visualstudio.com/items?itemName=smeltworks.vscode-cnx) | cnx | 1.0.0 | Syntax highlighting, live C preview, and IntelliSense for cnx, a safer C for em… |
 
 ## Data source
 
