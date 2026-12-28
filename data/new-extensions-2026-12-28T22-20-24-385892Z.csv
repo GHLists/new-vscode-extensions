@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T21:20:58.243Z,SoftForge.softforge-tabs,SoftForge,SoftForge Tabs,0.5.1,"Open your Guitar Pro 3 tabs and read, hear and write them right where you work: every track, every sign, in the colours of your window."
+2026-12-28T21:21:00.397Z,prannesshkva.ael-isom-r2,prannesshkva,Ael ISOM-R2: 10M-Token Neural Memory & MCP,2.5.2,"Bounded O(1) long-context memory (9M-10M+ tokens in <256 MB RAM) via Model Context Protocol for VS Code Copilot Agent Mode, Cursor, and Windsurf."
+2026-12-28T21:24:29.75Z,bulkseedsinternational.seedpacket-calc,bulkseedsinternational,Seed Packet Fill & Trade Unit Calculator,0.1.0,"Calculator for seed packet filling, seeds per gram, thousand-kernel weight, trade units, germination and plug trays."
+2026-12-28T21:25:50.263Z,mrkbac.digitalis,mrkbac,Digitalis,0.2.0,Open MCAP and ROS bag recordings in VS Code with Digitalis
+2026-12-28T21:46:07.76Z,iammihirpanchal.contextscout,iammihirpanchal,ContextScout,1.0.0,"Help Claude Code and Codex find the right function without reading whole files. Less code to read, private and local, no API key."
+2026-12-28T21:53:16.793Z,nabilcodhu7360.rattle-replay-vscode,nabilcodhu7360,Rattle Replay (unofficial),0.3.0,"Record, compare and review local AnTT proof checks: what was checked, with which inputs, and what changed."
+2026-12-28T21:53:44.277Z,v-kamoh.testng-dataprovider-explorer,v-kamoh,TestNG DataProvider Explorer,1.0.0,"Lists every TestNG data-provider case (parameterized row) — including rows of dynamic @Factory-created test classes (one instance per dimension) — in a native Test Explorer tree, supports parameter-based filtering, and runs only the selected cases via a Maven scenario-filtered run."

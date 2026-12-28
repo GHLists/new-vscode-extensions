@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 21:21 UTC
+## Latest list — 2026-12-28 22:20 UTC
 
-New extensions published between 2026-12-28 19:21 UTC and 2026-12-28 21:21 UTC.
+New extensions published between 2026-12-28 20:20 UTC and 2026-12-28 22:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T21-21-36-053493Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T22-20-24-385892Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 20:13:52 | [carlw36.uml-cpp-class-diagram](https://marketplace.visualstudio.com/items?itemName=carlw36.uml-cpp-class-diagram) | UML Class Diagram for C++ | 1.0.0 | Right-click a project folder to generate a UML class diagram from C++ sources.… |
-| 2026-12-28 20:26:59 | [ludas.ludas-portable](https://marketplace.visualstudio.com/items?itemName=ludas.ludas-portable) | LUDAS Portable | 1.0.0 | Single-file LUDAS interpreter |
-| 2026-12-28 20:36:20 | [KorczakTechnologiesBR.nebula-markup-language](https://marketplace.visualstudio.com/items?itemName=KorczakTechnologiesBR.nebula-markup-language) | Nebula Markup Language | 0.1.1 | Suporte oficial à linguagem NML (.nml). |
-| 2026-12-28 20:36:27 | [KorczakTechnologiesBR.nebula-stylish-language](https://marketplace.visualstudio.com/items?itemName=KorczakTechnologiesBR.nebula-stylish-language) | Nebula Stylish Language | 0.1.1 | Suporte oficial à linguagem NSL (.nsl). |
-| 2026-12-28 20:40:10 | [kribble.kribble](https://marketplace.visualstudio.com/items?itemName=kribble.kribble) | Kribble | 0.1.0 | Markdown with tabs, steps, cards, diagrams and charts, shown as the finished pa… |
-| 2026-12-28 20:40:52 | [yassworks.kubelint](https://marketplace.visualstudio.com/items?itemName=yassworks.kubelint) | kubelint | 0.44.0 | Fast, friendly linting for Kubernetes manifests, with quick fixes. |
-| 2026-12-28 20:49:48 | [barbaragianazi.gnz-cockpit](https://marketplace.visualstudio.com/items?itemName=barbaragianazi.gnz-cockpit) | GNZ Cockpit | 0.4.0 | Limites, contexto e conta do Claude Code, sempre acima do prompt. |
-| 2026-12-28 20:56:40 | [ArtemKlimanski.project-git-graph](https://marketplace.visualstudio.com/items?itemName=ArtemKlimanski.project-git-graph) | Project Git Graph | 0.1.1 | Commit graph, diffs, and Bitbucket Cloud / GitHub pull requests in VS Code, plu… |
-| 2026-12-28 21:02:02 | [MuralidharanMahendiran.cata](https://marketplace.visualstudio.com/items?itemName=MuralidharanMahendiran.cata) | Catalyst AI Harness | 0.29.3 | Enterprise AI harness for GitHub Copilot: Catalyst agents with a verified featu… |
+| 2026-12-28 21:20:58 | [SoftForge.softforge-tabs](https://marketplace.visualstudio.com/items?itemName=SoftForge.softforge-tabs) | SoftForge Tabs | 0.5.1 | Open your Guitar Pro 3 tabs and read, hear and write them right where you work:… |
+| 2026-12-28 21:21:00 | [prannesshkva.ael-isom-r2](https://marketplace.visualstudio.com/items?itemName=prannesshkva.ael-isom-r2) | Ael ISOM-R2: 10M-Token Neural Memory &… | 2.5.2 | Bounded O(1) long-context memory (9M-10M+ tokens in <256 MB RAM) via Model Cont… |
+| 2026-12-28 21:24:29 | [bulkseedsinternational.seedpacket-calc](https://marketplace.visualstudio.com/items?itemName=bulkseedsinternational.seedpacket-calc) | Seed Packet Fill & Trade Unit Calculator | 0.1.0 | Calculator for seed packet filling, seeds per gram, thousand-kernel weight, tra… |
+| 2026-12-28 21:25:50 | [mrkbac.digitalis](https://marketplace.visualstudio.com/items?itemName=mrkbac.digitalis) | Digitalis | 0.2.0 | Open MCAP and ROS bag recordings in VS Code with Digitalis |
+| 2026-12-28 21:46:07 | [iammihirpanchal.contextscout](https://marketplace.visualstudio.com/items?itemName=iammihirpanchal.contextscout) | ContextScout | 1.0.0 | Help Claude Code and Codex find the right function without reading whole files.… |
+| 2026-12-28 21:53:16 | [nabilcodhu7360.rattle-replay-vscode](https://marketplace.visualstudio.com/items?itemName=nabilcodhu7360.rattle-replay-vscode) | Rattle Replay (unofficial) | 0.3.0 | Record, compare and review local AnTT proof checks: what was checked, with whic… |
+| 2026-12-28 21:53:44 | [v-kamoh.testng-dataprovider-explorer](https://marketplace.visualstudio.com/items?itemName=v-kamoh.testng-dataprovider-explorer) | TestNG DataProvider Explorer | 1.0.0 | Lists every TestNG data-provider case (parameterized row) — including rows of d… |
 
 ## Data source
 
