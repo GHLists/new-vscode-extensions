@@ -12,26 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 16:19 UTC
+## Latest list — 2026-12-28 17:20 UTC
 
-New extensions published between 2026-12-28 14:19 UTC and 2026-12-28 16:19 UTC.
+New extensions published between 2026-12-28 15:20 UTC and 2026-12-28 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T16-19-44-532575Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T17-20-26-053202Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 15:23:16 | [rb-language.rb-language](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language) | RB Language | 0.1.3 | Language support for RB - Rule Breaker Language. |
-| 2026-12-28 15:39:34 | [AlgoshredTechnologies.cosmicintersection-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.cosmicintersection-code-extension) | Cosmicintersection | 0.1.0 | The Cosmicintersection unified data platform for space & science in your editor… |
-| 2026-12-28 15:41:19 | [manmith-git.vs-meet-extension](https://marketplace.visualstudio.com/items?itemName=manmith-git.vs-meet-extension) | VS Meet | 0.11.0 | Pair program with up to four people in VS Code. Share selected files, edit toge… |
-| 2026-12-28 15:43:12 | [Niccaswilliams.codevello](https://marketplace.visualstudio.com/items?itemName=Niccaswilliams.codevello) | Codevello | 0.1.0 | Coding agent for your own model endpoint. Every file change is a diff you appro… |
-| 2026-12-28 15:49:02 | [null-studio.null-studio](https://marketplace.visualstudio.com/items?itemName=null-studio.null-studio) | Null Studio | 1.0.0 | Beyond Dark. beyond Distractions. |
-| 2026-12-28 15:51:06 | [KleberSantanadeOliveira.flast-fhx](https://marketplace.visualstudio.com/items?itemName=KleberSantanadeOliveira.flast-fhx) | Flast FHX | 0.2.0 | Flast: syntax highlighting e LSP para arquivos .fhx (JSX do Jinga). |
-| 2026-12-28 15:58:51 | [JerryCrozet-ElectronicEngineer.stormworks-lua-studio](https://marketplace.visualstudio.com/items?itemName=JerryCrozet-ElectronicEngineer.stormworks-lua-studio) | Stormworks Lua Studio | 0.22.0 | IDE Lua pour Stormworks avec designer tactile, simulation, débogage, moniteurs,… |
-| 2026-12-28 15:59:00 | [kovalang.vscode-kova](https://marketplace.visualstudio.com/items?itemName=kovalang.vscode-kova) | Kova Language | 0.3.0 | Kova highlighting, live diagnostics, quick fixes, formatting and tests |
-| 2026-12-28 16:03:01 | [TMOEfeTacev.bread-language-extension](https://marketplace.visualstudio.com/items?itemName=TMOEfeTacev.bread-language-extension) | Bread Programming Language Extension | 2.0.1 | Syntax highlighting and language support for Bread (.br, .bros, .bruh) |
-| 2026-12-28 16:04:52 | [trustzeledgers.ledgerwell-verifiers](https://marketplace.visualstudio.com/items?itemName=trustzeledgers.ledgerwell-verifiers) | LedgerWell Verifiers | 0.3.5 | Offline verification of LedgerWell proof bundles: seal hashes, Ed25519 signatur… |
-| 2026-12-28 16:05:51 | [Gillesto66.preuve](https://marketplace.visualstudio.com/items?itemName=Gillesto66.preuve) | Preuve : dater un fichier ou un commit | 0.1.0 | Prouvez qu'un fichier ou une version Git existait à une date. Seule une emprein… |
-| 2026-12-28 16:13:44 | [kittyDev0622.pyflow-lab-h](https://marketplace.visualstudio.com/items?itemName=kittyDev0622.pyflow-lab-h) | PyFlow Lab H | 1.1.0 | Python snippets for search algorithms and lab exercises. Type pflh. to see them. |
+| 2026-12-28 16:19:11 | [Five9sThemes.tinthouse](https://marketplace.visualstudio.com/items?itemName=Five9sThemes.tinthouse) | Tinthouse High Contrast | 1.0.1 | High contrast dark and light themes in 13 accent colours, so each VS Code profi… |
+| 2026-12-28 16:20:51 | [TheHouseofGalahad.thog-ready-cbm](https://marketplace.visualstudio.com/items?itemName=TheHouseofGalahad.thog-ready-cbm) | THOG: Ready — Commodore BASIC | 0.1.0 | Write, check, build and run Commodore BASIC with VICE. |
+| 2026-12-28 16:31:15 | [calibrum.xbpm-vsc](https://marketplace.visualstudio.com/items?itemName=calibrum.xbpm-vsc) | XBPM | 0.1.0 | Run XBPM processes from VS Code and read their results. |
+| 2026-12-28 16:37:14 | [furokawa-dev.tasker-extension](https://marketplace.visualstudio.com/items?itemName=furokawa-dev.tasker-extension) | Tasker Extension | 0.0.1 | Organize workspace tasks with colored categories and task markers. |
+| 2026-12-28 16:42:24 | [BrandonHimpfen.vscode-gosc](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-gosc) | gosclang | 0.1.0 | Syntax highlighting, snippets, and language configuration for gosclang (.gsc) f… |
+| 2026-12-28 16:45:58 | [AbdiTolesa.claude-session-search](https://marketplace.visualstudio.com/items?itemName=AbdiTolesa.claude-session-search) | Claude Code Session Search | 0.1.2 | Search the full text of your local Claude Code sessions, across every project.… |
+| 2026-12-28 16:46:31 | [gustavocoimbradev.rio](https://marketplace.visualstudio.com/items?itemName=gustavocoimbradev.rio) | rio | 0.1.0 | Colors, snippets and indentation for rio, the small language for personal apps. |
+| 2026-12-28 16:59:32 | [mrashutoshnigam.azure-service-bus-lens](https://marketplace.visualstudio.com/items?itemName=mrashutoshnigam.azure-service-bus-lens) | Azure Service Bus Lens | 0.0.4 | Browse, peek, receive and send Azure Service Bus messages from VS Code. |
+| 2026-12-28 17:01:42 | [pogo-p.pogo-lsp](https://marketplace.visualstudio.com/items?itemName=pogo-p.pogo-lsp) | P (pogo) | 0.1.0 | The P language: errors while you type, proofs too, go to definition, completion… |
+| 2026-12-28 17:04:02 | [Avenoxia.vscode-validfacture](https://marketplace.visualstudio.com/items?itemName=Avenoxia.vscode-validfacture) | Avenoxia ValidFacture | 0.1.3 | Local Factur-X and XRechnung validation with editor diagnostics |
 
 ## Data source
 
