@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T08:23:04.123Z,shiv-jani.localhost-atlas,shiv-jani,Localhost Atlas,0.4.2,See everything running on your localhost without leaving VS Code.
+2026-12-28T08:39:53.03Z,tabulane.aicommitmate,tabulane,AiCommitMate - BYOK Commit Message Generator,1.0.0,"Generate Conventional Commits messages from your staged diff locally. Free template mode, Pro AI mode with your own API key."
+2026-12-28T08:40:29.58Z,MishaAntonenko.jj-view-atm-mod,MishaAntonenko,JJ View (ATM mod),4.1.0,Integrates Jujutsu (jj) version control into VS Code.
+2026-12-28T08:44:36.147Z,kawaiisource.codechan-effects,kawaiisource,CodeChan Effects,1.1.1,"Playful, short desktop feedback for editing and building."
+2026-12-28T08:44:51.04Z,OhenebaBosompem.handwritten-csharp,OhenebaBosompem,Handwritten C#,1.0.0,"Write code with a stylus. Handwriting is recognized by the Windows ink recognizer, bundled with the extension, and written into the editor. Built and tested for C#."
+2026-12-28T08:45:09.507Z,zylwin.zyl-i18n,zylwin,zyl-i18n,0.5.0,"Vue and React i18n tools: inline translations, key completion, navigation and missing-key diagnostics."
+2026-12-28T08:48:24.617Z,tuanminhit.runsprig,tuanminhit,RunSprig — Frontend & Backend Runner,0.1.1,Start the frontend and backend for the file you’re editing. Check local ports and manage both dev servers from VS Code.
+2026-12-28T08:51:20.193Z,noindent.noindent-extension,noindent,NoIndent Extension (YAML ⇄ KYAML ⇄ JSON),0.1.2,"Fast, seamless conversion and live syntax diagnostics across YAML, KYAML (Kubernetes' safer flow-style YAML subset), and JSON."
+2026-12-28T09:05:34.283Z,AnandShah.mobiqon,AnandShah,Mobiqon - MobileDev Studio,0.6.0,"All-in-One Mobile App Development Environment for Visual Studio Code. Supports Android, iOS, Flutter, React Native, Expo, .NET MAUI, and more."
+2026-12-28T09:05:48.093Z,AnandShah.extforge,AnandShah,ExtForge,0.1.4,"Professional toolkit for developing, managing, testing, debugging, and maintaining VS Code extensions. Scaffold projects, manage manifests, generate code, validate quality, and streamline the full extension development lifecycle."
+2026-12-28T09:06:04.13Z,AnandShah.extora,AnandShah,Extora — Universal Browser Extension Toolkit,1.0.0,"Professional all-in-one VS Code extension for creating, developing, debugging, testing, packaging, and publishing browser extensions across Chromium, Firefox, Safari, and more."
+2026-12-28T09:09:59.37Z,specworks.locasync,specworks,LocaSync,0.1.0,AST-powered i18n linter and Excel (.xlsx) round-trip sync for react-i18next and next-intl
