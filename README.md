@@ -12,20 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 04:19 UTC
+## Latest list — 2026-12-28 05:21 UTC
 
-New extensions published between 2026-12-28 02:19 UTC and 2026-12-28 04:19 UTC.
+New extensions published between 2026-12-28 03:21 UTC and 2026-12-28 05:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T04-19-38-078405Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T05-21-31-150963Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 03:19:02 | [alhaq-studio.tesselforge](https://marketplace.visualstudio.com/items?itemName=alhaq-studio.tesselforge) | TesselForge 3D Studio | 0.1.0 | Interactive 3D viewport, Gemini procedural synthesis, HuggingFace mesh inferenc… |
-| 2026-12-28 03:40:00 | [tadokoro.uzupy](https://marketplace.visualstudio.com/items?itemName=tadokoro.uzupy) | uzupy for VS Code | 0.6.2 | Live code music in Python with patterns like those of TidalCycles. Run blocks w… |
-| 2026-12-28 03:50:28 | [greenoceanplanet.markdown-annotate-highlighter](https://marketplace.visualstudio.com/items?itemName=greenoceanplanet.markdown-annotate-highlighter) | Markdown Annotator & Highlighter for AI | 0.6.2 | Add comments and highlights in the Markdown preview, copy your comments as a pr… |
-| 2026-12-28 03:52:51 | [sshaizkhan.zpl-printer](https://marketplace.visualstudio.com/items?itemName=sshaizkhan.zpl-printer) | ZPL Label Preview | 6.14.0 | Preview Zebra ZPL II labels while you type, and find mistakes before a printer… |
-| 2026-12-28 04:00:38 | [alhaq-studio.synthomesh](https://marketplace.visualstudio.com/items?itemName=alhaq-studio.synthomesh) | SynthoMesh 3D Studio [DEPRECATED - Use… | 0.1.2 | DEPRECATED: SynthoMesh has been renamed to TesselForge 3D Studio. Please instal… |
-| 2026-12-28 04:07:06 | [JakeTuero.tuero-dark](https://marketplace.visualstudio.com/items?itemName=JakeTuero.tuero-dark) | Tuero Dark | 0.2.1 | One Dark theme with semantic highlighting, ported from onedark.nvim |
+| 2026-12-28 04:15:56 | [cmsdev.storelight](https://marketplace.visualstudio.com/items?itemName=cmsdev.storelight) | Storelight: safety check for SQL migrat… | 1.70.0 | Underlines the statements in a SQL file that lose data, stop an app or need a r… |
+| 2026-12-28 04:16:53 | [drakiaxyz.sptushonka-id-highlighter](https://marketplace.visualstudio.com/items?itemName=drakiaxyz.sptushonka-id-highlighter) | SPTushonka ID Highlighter | 2.0.0 | Hover over SPT IDs to see information about items, quests, traders, locations a… |
+| 2026-12-28 04:28:28 | [YashDhuliya.yd-usage-meter](https://marketplace.visualstudio.com/items?itemName=YashDhuliya.yd-usage-meter) | Claude Usage Meter by YD | 1.0.0 | See your Claude Code 5-hour session limit at a glance: a colour-coded gauge in… |
+| 2026-12-28 04:48:11 | [ghadirisoft.nego-strategy-language](https://marketplace.visualstudio.com/items?itemName=ghadirisoft.nego-strategy-language) | NEGO Strategy Language | 1.0.0 | Nego Strategy Language with support for strategy execution, simulation, and acc… |
+| 2026-12-28 05:01:04 | [straventa.tegas](https://marketplace.visualstudio.com/items?itemName=straventa.tegas) | Tegas | 0.2.0 | Check, format and preview .tegas documents. No program to install and no networ… |
+| 2026-12-28 05:01:17 | [mawlii-digital.envguard-dotenv-sync](https://marketplace.visualstudio.com/items?itemName=mawlii-digital.envguard-dotenv-sync) | EnvGuard — .env Sync, Secret Lint & Sch… | 1.0.0 | Catch missing .env variables, detect hardcoded secrets locally, sync .env.examp… |
+| 2026-12-28 05:15:15 | [JohnBac.serial-log-inspector](https://marketplace.visualstudio.com/items?itemName=JohnBac.serial-log-inspector) | Serial Log Inspector | 0.2.0 | Find crashes in embedded serial logs: health score, watchdog/HardFault/OTA sign… |
 
 ## Data source
 

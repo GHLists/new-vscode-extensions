@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T04:15:56.747Z,cmsdev.storelight,cmsdev,Storelight: safety check for SQL migrations,1.70.0,"Underlines the statements in a SQL file that lose data, stop an app or need a rewrite of the table, and adds the Storelight database client to AI tools through MCP."
+2026-12-28T04:16:53.3Z,drakiaxyz.sptushonka-id-highlighter,drakiaxyz,SPTushonka ID Highlighter,2.0.0,"Hover over SPT IDs to see information about items, quests, traders, locations and other game objects directly within Visual Studio Code."
+2026-12-28T04:28:28.207Z,YashDhuliya.yd-usage-meter,YashDhuliya,Claude Usage Meter by YD,1.0.0,"See your Claude Code 5-hour session limit at a glance: a colour-coded gauge in the status bar with % used and time to reset. Hover for weekly limits, reset times and pace."
+2026-12-28T04:48:11.523Z,ghadirisoft.nego-strategy-language,ghadirisoft,NEGO Strategy Language,1.0.0,"Nego Strategy Language with support for strategy execution, simulation, and access to the Strategy Hub."
+2026-12-28T05:01:04.397Z,straventa.tegas,straventa,Tegas,0.2.0,"Check, format and preview .tegas documents. No program to install and no network."
+2026-12-28T05:01:17.003Z,mawlii-digital.envguard-dotenv-sync,mawlii-digital,"EnvGuard — .env Sync, Secret Lint & Schema Export",1.0.0,"Catch missing .env variables, detect hardcoded secrets locally, sync .env.example in one click, and export TypeScript/Zod schemas. 100% offline."
+2026-12-28T05:15:15.587Z,JohnBac.serial-log-inspector,JohnBac,Serial Log Inspector,0.2.0,"Find crashes in embedded serial logs: health score, watchdog/HardFault/OTA signatures, error bursts, long gaps, repeated lines and hex/CRC decoding. 100% local."
