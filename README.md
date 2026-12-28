@@ -12,27 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 15:19 UTC
+## Latest list — 2026-12-28 16:19 UTC
 
-New extensions published between 2026-12-28 13:19 UTC and 2026-12-28 15:19 UTC.
+New extensions published between 2026-12-28 14:19 UTC and 2026-12-28 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T15-19-34-364763Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T16-19-44-532575Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 14:15:56 | [tanishbhandari24.did-it-run](https://marketplace.visualstudio.com/items?itemName=tanishbhandari24.did-it-run) | Did It Run? - Catch AI Code That Never… | 0.1.0 | Your AI says it's done. Check. Highlights the new lines no test ever executed,… |
-| 2026-12-28 14:17:48 | [sdum-liu.ssh-row-status](https://marketplace.visualstudio.com/items?itemName=sdum-liu.ssh-row-status) | SSH Row Status | 0.1.1 | Show SSH port reachability beside existing Remote Explorer hosts on Windows. 在原… |
-| 2026-12-28 14:18:31 | [inkmap.postguard-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.postguard-vscode) | Banned Words & Ad Compliance · PostGuard | 0.1.1 | Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Chann… |
-| 2026-12-28 14:18:59 | [inkmap.briefcheck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.briefcheck-vscode) | Sponsored Script & Brief Checker · Brie… | 0.1.1 | Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a… |
-| 2026-12-28 14:20:50 | [frenck.spook](https://marketplace.visualstudio.com/items?itemName=frenck.spook) | Spook for Home Assistant | 6.2.0 | Edit Home Assistant YAML files and UI-managed automations, scripts, scenes and… |
-| 2026-12-28 14:33:04 | [inkmap.penprint-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.penprint-vscode) | Writing Style & Content Analytics · Pen… | 0.1.1 | Writing style & content analytics for creators: learn your brand voice from pas… |
-| 2026-12-28 14:36:17 | [biking-network.gpx-viewer](https://marketplace.visualstudio.com/items?itemName=biking-network.gpx-viewer) | GPX Viewer: Map, Elevation Profile and… | 1.0.0 | Preview GPX, FIT, TCX and KML files on a map with the elevation profile, every… |
-| 2026-12-28 14:36:46 | [Khiops.khiops-visualization-vscode](https://marketplace.visualstudio.com/items?itemName=Khiops.khiops-visualization-vscode) | Khiops Visualization VSCode extension | 11.0.1 | Visualize Khiops and Khiops Coclustering reports in VS Code. |
-| 2026-12-28 14:46:36 | [aevo.aevo-project-composer](https://marketplace.visualstudio.com/items?itemName=aevo.aevo-project-composer) | AEVO Project Composer | 0.1.0 | Choose a Docker Compose environment and service profile, check readiness and op… |
-| 2026-12-28 14:51:51 | [IanWold.ians-forth](https://marketplace.visualstudio.com/items?itemName=IanWold.ians-forth) | Ian's Forth | 0.12.1 | Ian's Forth in VS Code: colors, errors and warnings as you type, help on hover,… |
-| 2026-12-28 14:51:59 | [MostafaRastegar.mrc-agent](https://marketplace.visualstudio.com/items?itemName=MostafaRastegar.mrc-agent) | MRCode Agent | 1.1.0 | OpenCode agent sidebar and Agent Center for MRCode and VS Code. |
-| 2026-12-28 15:00:00 | [saettaai.saetta-ai-code](https://marketplace.visualstudio.com/items?itemName=saettaai.saetta-ai-code) | Saetta AI Code: coding agent | 0.1.1 | AI coding agent for your terminal, beside your code. Ask about selected lines,… |
-| 2026-12-28 15:09:45 | [HarborFell.harborfell-sql](https://marketplace.visualstudio.com/items?itemName=HarborFell.harborfell-sql) | Harborfell SQL | 0.1.0 | Run SQL on MySQL, MariaDB, SQLite, Oracle and SQL Server: object browser, resul… |
+| 2026-12-28 15:23:16 | [rb-language.rb-language](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language) | RB Language | 0.1.3 | Language support for RB - Rule Breaker Language. |
+| 2026-12-28 15:39:34 | [AlgoshredTechnologies.cosmicintersection-code-extension](https://marketplace.visualstudio.com/items?itemName=AlgoshredTechnologies.cosmicintersection-code-extension) | Cosmicintersection | 0.1.0 | The Cosmicintersection unified data platform for space & science in your editor… |
+| 2026-12-28 15:41:19 | [manmith-git.vs-meet-extension](https://marketplace.visualstudio.com/items?itemName=manmith-git.vs-meet-extension) | VS Meet | 0.11.0 | Pair program with up to four people in VS Code. Share selected files, edit toge… |
+| 2026-12-28 15:43:12 | [Niccaswilliams.codevello](https://marketplace.visualstudio.com/items?itemName=Niccaswilliams.codevello) | Codevello | 0.1.0 | Coding agent for your own model endpoint. Every file change is a diff you appro… |
+| 2026-12-28 15:49:02 | [null-studio.null-studio](https://marketplace.visualstudio.com/items?itemName=null-studio.null-studio) | Null Studio | 1.0.0 | Beyond Dark. beyond Distractions. |
+| 2026-12-28 15:51:06 | [KleberSantanadeOliveira.flast-fhx](https://marketplace.visualstudio.com/items?itemName=KleberSantanadeOliveira.flast-fhx) | Flast FHX | 0.2.0 | Flast: syntax highlighting e LSP para arquivos .fhx (JSX do Jinga). |
+| 2026-12-28 15:58:51 | [JerryCrozet-ElectronicEngineer.stormworks-lua-studio](https://marketplace.visualstudio.com/items?itemName=JerryCrozet-ElectronicEngineer.stormworks-lua-studio) | Stormworks Lua Studio | 0.22.0 | IDE Lua pour Stormworks avec designer tactile, simulation, débogage, moniteurs,… |
+| 2026-12-28 15:59:00 | [kovalang.vscode-kova](https://marketplace.visualstudio.com/items?itemName=kovalang.vscode-kova) | Kova Language | 0.3.0 | Kova highlighting, live diagnostics, quick fixes, formatting and tests |
+| 2026-12-28 16:03:01 | [TMOEfeTacev.bread-language-extension](https://marketplace.visualstudio.com/items?itemName=TMOEfeTacev.bread-language-extension) | Bread Programming Language Extension | 2.0.1 | Syntax highlighting and language support for Bread (.br, .bros, .bruh) |
+| 2026-12-28 16:04:52 | [trustzeledgers.ledgerwell-verifiers](https://marketplace.visualstudio.com/items?itemName=trustzeledgers.ledgerwell-verifiers) | LedgerWell Verifiers | 0.3.5 | Offline verification of LedgerWell proof bundles: seal hashes, Ed25519 signatur… |
+| 2026-12-28 16:05:51 | [Gillesto66.preuve](https://marketplace.visualstudio.com/items?itemName=Gillesto66.preuve) | Preuve : dater un fichier ou un commit | 0.1.0 | Prouvez qu'un fichier ou une version Git existait à une date. Seule une emprein… |
+| 2026-12-28 16:13:44 | [kittyDev0622.pyflow-lab-h](https://marketplace.visualstudio.com/items?itemName=kittyDev0622.pyflow-lab-h) | PyFlow Lab H | 1.1.0 | Python snippets for search algorithms and lab exercises. Type pflh. to see them. |
 
 ## Data source
 

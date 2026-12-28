@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T15:23:16.923Z,rb-language.rb-language,rb-language,RB Language,0.1.3,Language support for RB - Rule Breaker Language.
+2026-12-28T15:39:34.203Z,AlgoshredTechnologies.cosmicintersection-code-extension,AlgoshredTechnologies,Cosmicintersection,0.1.0,"The Cosmicintersection unified data platform for space & science in your editor — data sources, dataset catalog, pipelines, research notebooks, and citable releases."
+2026-12-28T15:41:19.527Z,manmith-git.vs-meet-extension,manmith-git,VS Meet,0.11.0,"Pair program with up to four people in VS Code. Share selected files, edit together, chat and join WebRTC voice and video calls."
+2026-12-28T15:43:12.02Z,Niccaswilliams.codevello,Niccaswilliams,Codevello,0.1.0,"Coding agent for your own model endpoint. Every file change is a diff you approve, every command is shown before it runs."
+2026-12-28T15:49:02.587Z,null-studio.null-studio,null-studio,Null Studio,1.0.0,Beyond Dark. beyond Distractions.
+2026-12-28T15:51:06.257Z,KleberSantanadeOliveira.flast-fhx,KleberSantanadeOliveira,Flast FHX,0.2.0,Flast: syntax highlighting e LSP para arquivos .fhx (JSX do Jinga).
+2026-12-28T15:58:51.643Z,JerryCrozet-ElectronicEngineer.stormworks-lua-studio,JerryCrozet-ElectronicEngineer,Stormworks Lua Studio,0.22.0,"IDE Lua pour Stormworks avec designer tactile, simulation, débogage, moniteurs, circuits, véhicules et bibliothèques Lua intégrées."
+2026-12-28T15:59:00.417Z,kovalang.vscode-kova,kovalang,Kova Language,0.3.0,"Kova highlighting, live diagnostics, quick fixes, formatting and tests"
+2026-12-28T16:03:01.603Z,TMOEfeTacev.bread-language-extension,TMOEfeTacev,Bread Programming Language Extension,2.0.1,"Syntax highlighting and language support for Bread (.br, .bros, .bruh)"
+2026-12-28T16:04:52.217Z,trustzeledgers.ledgerwell-verifiers,trustzeledgers,LedgerWell Verifiers,0.3.5,"Offline verification of LedgerWell proof bundles: seal hashes, Ed25519 signatures, and fail-closed boundary spec."
+2026-12-28T16:05:51.247Z,Gillesto66.preuve,Gillesto66,Preuve : dater un fichier ou un commit,0.1.0,"Prouvez qu'un fichier ou une version Git existait à une date. Seule une empreinte de 32 octets part sur le réseau, jamais le contenu ni le nom. OpenTimestamps, vérifiable sans cette extension."
+2026-12-28T16:13:44.18Z,kittyDev0622.pyflow-lab-h,kittyDev0622,PyFlow Lab H,1.1.0,Python snippets for search algorithms and lab exercises. Type pflh. to see them.
