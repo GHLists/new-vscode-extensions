@@ -12,35 +12,28 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 12:20 UTC
+## Latest list — 2026-12-28 13:21 UTC
 
-New extensions published between 2026-12-28 10:20 UTC and 2026-12-28 12:20 UTC.
+New extensions published between 2026-12-28 11:21 UTC and 2026-12-28 13:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T12-20-43-8326Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T13-21-43-924751Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 11:14:12 | [tabulane.teamconfigsync](https://marketplace.visualstudio.com/items?itemName=tabulane.teamconfigsync) | TeamConfigSync - Share & Compare VS Cod… | 1.0.0 | Export, compare and merge VS Code user settings with your team locally. Pro unl… |
-| 2026-12-28 11:14:18 | [AnandShah.gamenex](https://marketplace.visualstudio.com/items?itemName=AnandShah.gamenex) | GameNex — Game Development Studio | 0.1.0 | Professional game development studio for VS Code. Supports Unity, Unreal, Godot… |
-| 2026-12-28 11:14:26 | [tabulane.updateradar](https://marketplace.visualstudio.com/items?itemName=tabulane.updateradar) | UpdateRadar - Dependency Update Watcher | 1.0.0 | Check npm dependencies against the registry and see what's outdated locally in… |
-| 2026-12-28 11:25:56 | [nbkdevs.g1-rules-drill](https://marketplace.visualstudio.com/items?itemName=nbkdevs.g1-rules-drill) | G1 Rules of the Road Drill | 1.0.0 | Drill Ontario G1 rules of the road by topic: right of way, parking, speed, scho… |
-| 2026-12-28 11:27:28 | [nbkdevs.emergency-mold-planner](https://marketplace.visualstudio.com/items?itemName=nbkdevs.emergency-mold-planner) | Emergency Mold Response Planner | 1.0.0 | Emergency mold response planner for VS Code: calculate urgency, EPA 24-48h dryi… |
-| 2026-12-28 11:27:56 | [nbkdevs.restoration-cost-estimator](https://marketplace.visualstudio.com/items?itemName=nbkdevs.restoration-cost-estimator) | Water Damage Restoration Cost Estimator | 1.0.0 | Interactive panel and Markdown generator in VS Code to estimate water damage ex… |
-| 2026-12-28 11:28:08 | [nbkdevs.basement-flood-recovery](https://marketplace.visualstudio.com/items?itemName=nbkdevs.basement-flood-recovery) | Basement Flood Recovery Estimator | 1.0.0 | Interactive VS Code panel to estimate basement flood water volume, pump-out hou… |
-| 2026-12-28 11:28:33 | [nbkdevs.flooring-damage-checker](https://marketplace.visualstudio.com/items?itemName=nbkdevs.flooring-damage-checker) | Flooring Water Damage Checker | 1.0.0 | Interactive VS Code panel for save-or-replace flooring water damage assessment… |
-| 2026-12-28 11:33:06 | [kxapp.kxapp-lite](https://marketplace.visualstudio.com/items?itemName=kxapp.kxapp-lite) | iOS Workbench — Build, Run & Debug Xcod… | 0.1.5 | Build iOS apps in VS Code and Cursor: run on the Simulator or iPhone, debug wit… |
-| 2026-12-28 11:33:50 | [tabulane.tabulane-dev-toolkit](https://marketplace.visualstudio.com/items?itemName=tabulane.tabulane-dev-toolkit) | Tabulane Dev Toolkit | 1.0.0 | All 13 Tabulane VS Code extensions in one pack: converters, log tools, security… |
-| 2026-12-28 11:42:58 | [nbkdevs.structural-drying-calculator](https://marketplace.visualstudio.com/items?itemName=nbkdevs.structural-drying-calculator) | Structural Drying Equipment Calculator | 1.0.0 | Estimate IICRC S500-style air movers, LGR dehumidifier capacity (AHAM PPD), and… |
-| 2026-12-28 11:43:09 | [nbkdevs.flood-extraction-calculator](https://marketplace.visualstudio.com/items?itemName=nbkdevs.flood-extraction-calculator) | Flood Water Volume & Extraction Calcula… | 1.0.0 | Calculate standing floodwater gallons, weight, and pump-out times across extrac… |
-| 2026-12-28 11:45:26 | [inkmap.crosspost-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.crosspost-vscode) | Content Repurpose & Cross-Post · CrossP… | 0.1.0 | Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeCh… |
-| 2026-12-28 11:50:32 | [gogoLeo.julia](https://marketplace.visualstudio.com/items?itemName=gogoLeo.julia) | Julia Minimal | 1.2.21 | A minimal light theme, no fancy highlights, eye-friendly |
-| 2026-12-28 11:57:45 | [MadhavJadvani.Synqloom](https://marketplace.visualstudio.com/items?itemName=MadhavJadvani.Synqloom) | Synqloom | 0.0.1 | Real-time collaborative code synchronization |
-| 2026-12-28 11:58:15 | [james-chenyuhang987.lean-coach](https://marketplace.visualstudio.com/items?itemName=james-chenyuhang987.lean-coach) | Lean Coach · Lean 卡壳教练 | 0.6.0 | 用本机 Lean 定位报错、验证改法，在思维导图里回看常见问题。 |
-| 2026-12-28 12:01:03 | [joellof.bun-lint-fmt](https://marketplace.visualstudio.com/items?itemName=joellof.bun-lint-fmt) | Bun Lint, Format & Check | 0.1.0 | Lint, auto-fix, format, and typecheck projects with Bun's built-in linter (bun… |
-| 2026-12-28 12:04:43 | [HiroyukiFuruno.vscode-katana-markdown-linter](https://marketplace.visualstudio.com/items?itemName=HiroyukiFuruno.vscode-katana-markdown-linter) | KatanA Markdown Linter | 0.21.1 | VS Code extension for KatanA Markdown Linter (kml) |
-| 2026-12-28 12:04:49 | [DOSTI.nanodrone](https://marketplace.visualstudio.com/items?itemName=DOSTI.nanodrone) | nanoDrone | 1.0.0 | Пульт, Python и блоки для учебного дрона на ESP32-CAM |
-| 2026-12-28 12:04:50 | [raohj.stock-watchlist](https://marketplace.visualstudio.com/items?itemName=raohj.stock-watchlist) | 自选股行情面板 | 0.3.9 | 在 VS Code 里盯自选股：A股/港股/美股实时行情 + 买卖五档 + 盯盘卡片（K线与盘口平铺），一个界面并排看几十只。 |
-| 2026-12-28 12:12:25 | [hookkeep.hookkeep](https://marketplace.visualstudio.com/items?itemName=hookkeep.hookkeep) | HookKeep: inspect and replay webhooks | 0.1.2 | See the webhooks Stripe, GitHub and others sent you, read headers and body, com… |
+| 2026-12-28 12:13:27 | [centralmacatuba.centralmacatuba-api-lsp](https://marketplace.visualstudio.com/items?itemName=centralmacatuba.centralmacatuba-api-lsp) | Central Macatuba - API LSP | 0.1.0 | Inteligência estática da API pública da Central Macatuba em arquivos .http/.res… |
+| 2026-12-28 12:21:35 | [codeDemolish.agent-map](https://marketplace.visualstudio.com/items?itemName=codeDemolish.agent-map) | Agent Map: Codebase Visualization | 0.0.3 | Your codebase as a live architecture diagram, from database to backend to scree… |
+| 2026-12-28 12:28:41 | [NIMAgentforCopilot.nim-agent-copilot](https://marketplace.visualstudio.com/items?itemName=NIMAgentforCopilot.nim-agent-copilot) | NIM Agent for Copilot | 0.3.2 | Use free NVIDIA NIM API models in GitHub Copilot Chat and Agent mode, with mode… |
+| 2026-12-28 12:29:19 | [timkuessner.shader-preview](https://marketplace.visualstudio.com/items?itemName=timkuessner.shader-preview) | Shader Preview | 0.0.1 | Live GLSL shader editor and preview for VS Code |
+| 2026-12-28 12:32:58 | [xmikedigital.color-contrast-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.color-contrast-tools) | Color Contrast Checker — WCAG AA & AAA | 1.0.0 | Check WCAG color contrast (AA/AAA) in the editor and fix colors to the nearest… |
+| 2026-12-28 12:35:34 | [a11y-journey.a11y-journey-vscode](https://marketplace.visualstudio.com/items?itemName=a11y-journey.a11y-journey-vscode) | A11y Journey Engine | 0.3.1 | Accessibility testing (WCAG 2.2) in VS Code: keyboard, NVDA, screen reader, zoo… |
+| 2026-12-28 12:36:11 | [labnol.project-mark](https://marketplace.visualstudio.com/items?itemName=labnol.project-mark) | Project Mark | 0.5.7 | Tell project windows apart at a glance. Pick a colored symbol for the editor to… |
+| 2026-12-28 12:39:52 | [Momazi.wakeel-agent](https://marketplace.visualstudio.com/items?itemName=Momazi.wakeel-agent) | وكيل — AI Agent | 1.2.0 | وكيل برمجي يقرأ ملفاتك ويعدّلها ويشغّل الأوامر بموافقتك |
+| 2026-12-28 12:42:25 | [orbfin.orbfin](https://marketplace.visualstudio.com/items?itemName=orbfin.orbfin) | Orbfin: Mermaid Editor & Image Annotati… | 0.10.0 | Drag Mermaid diagrams into shape, annotate screenshots and draw sketches inside… |
+| 2026-12-28 12:42:38 | [PortageTools.portage-sfdmu](https://marketplace.visualstudio.com/items?itemName=PortageTools.portage-sfdmu) | Portage for SFDMU | 0.1.0 | Pick Salesforce records in your browser and migrate them between orgs with SFDM… |
+| 2026-12-28 12:52:18 | [RVAnveshana.kiranalang](https://marketplace.visualstudio.com/items?itemName=RVAnveshana.kiranalang) | KiranaLang (English, Kannada & Kanglish) | 0.5.2 | Full KiranaLang IDE support for Desktop and VS Code for the Web: custom .krn fi… |
+| 2026-12-28 12:57:31 | [alexandrucpetrini.opencode-terminal-sidebar](https://marketplace.visualstudio.com/items?itemName=alexandrucpetrini.opencode-terminal-sidebar) | OpenCode Terminal Sidebar | 6.2.0 | Run the OpenCode AI coding agent in the VS Code sidebar with full terminal mana… |
+| 2026-12-28 13:08:50 | [saleswarm.saleswarm-vscode](https://marketplace.visualstudio.com/items?itemName=saleswarm.saleswarm-vscode) | SaleSwarm | 0.1.0 | Work with the SaleSwarm agent from VS Code: the same account tools as the web c… |
+| 2026-12-28 13:10:49 | [maybebio.claude2copilot-bridge-vscode](https://marketplace.visualstudio.com/items?itemName=maybebio.claude2copilot-bridge-vscode) | Claude2Copilot Bridge for VS Code | 0.8.6 | Browse and resume Claude Code sessions in VS Code Copilot Chat with the model o… |
 
 ## Data source
 
