@@ -12,28 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 13:21 UTC
+## Latest list — 2026-12-28 14:20 UTC
 
-New extensions published between 2026-12-28 11:21 UTC and 2026-12-28 13:21 UTC.
+New extensions published between 2026-12-28 12:20 UTC and 2026-12-28 14:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T13-21-43-924751Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T14-20-56-62294Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 12:13:27 | [centralmacatuba.centralmacatuba-api-lsp](https://marketplace.visualstudio.com/items?itemName=centralmacatuba.centralmacatuba-api-lsp) | Central Macatuba - API LSP | 0.1.0 | Inteligência estática da API pública da Central Macatuba em arquivos .http/.res… |
-| 2026-12-28 12:21:35 | [codeDemolish.agent-map](https://marketplace.visualstudio.com/items?itemName=codeDemolish.agent-map) | Agent Map: Codebase Visualization | 0.0.3 | Your codebase as a live architecture diagram, from database to backend to scree… |
-| 2026-12-28 12:28:41 | [NIMAgentforCopilot.nim-agent-copilot](https://marketplace.visualstudio.com/items?itemName=NIMAgentforCopilot.nim-agent-copilot) | NIM Agent for Copilot | 0.3.2 | Use free NVIDIA NIM API models in GitHub Copilot Chat and Agent mode, with mode… |
-| 2026-12-28 12:29:19 | [timkuessner.shader-preview](https://marketplace.visualstudio.com/items?itemName=timkuessner.shader-preview) | Shader Preview | 0.0.1 | Live GLSL shader editor and preview for VS Code |
-| 2026-12-28 12:32:58 | [xmikedigital.color-contrast-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.color-contrast-tools) | Color Contrast Checker — WCAG AA & AAA | 1.0.0 | Check WCAG color contrast (AA/AAA) in the editor and fix colors to the nearest… |
-| 2026-12-28 12:35:34 | [a11y-journey.a11y-journey-vscode](https://marketplace.visualstudio.com/items?itemName=a11y-journey.a11y-journey-vscode) | A11y Journey Engine | 0.3.1 | Accessibility testing (WCAG 2.2) in VS Code: keyboard, NVDA, screen reader, zoo… |
-| 2026-12-28 12:36:11 | [labnol.project-mark](https://marketplace.visualstudio.com/items?itemName=labnol.project-mark) | Project Mark | 0.5.7 | Tell project windows apart at a glance. Pick a colored symbol for the editor to… |
-| 2026-12-28 12:39:52 | [Momazi.wakeel-agent](https://marketplace.visualstudio.com/items?itemName=Momazi.wakeel-agent) | وكيل — AI Agent | 1.2.0 | وكيل برمجي يقرأ ملفاتك ويعدّلها ويشغّل الأوامر بموافقتك |
-| 2026-12-28 12:42:25 | [orbfin.orbfin](https://marketplace.visualstudio.com/items?itemName=orbfin.orbfin) | Orbfin: Mermaid Editor & Image Annotati… | 0.10.0 | Drag Mermaid diagrams into shape, annotate screenshots and draw sketches inside… |
-| 2026-12-28 12:42:38 | [PortageTools.portage-sfdmu](https://marketplace.visualstudio.com/items?itemName=PortageTools.portage-sfdmu) | Portage for SFDMU | 0.1.0 | Pick Salesforce records in your browser and migrate them between orgs with SFDM… |
-| 2026-12-28 12:52:18 | [RVAnveshana.kiranalang](https://marketplace.visualstudio.com/items?itemName=RVAnveshana.kiranalang) | KiranaLang (English, Kannada & Kanglish) | 0.5.2 | Full KiranaLang IDE support for Desktop and VS Code for the Web: custom .krn fi… |
-| 2026-12-28 12:57:31 | [alexandrucpetrini.opencode-terminal-sidebar](https://marketplace.visualstudio.com/items?itemName=alexandrucpetrini.opencode-terminal-sidebar) | OpenCode Terminal Sidebar | 6.2.0 | Run the OpenCode AI coding agent in the VS Code sidebar with full terminal mana… |
-| 2026-12-28 13:08:50 | [saleswarm.saleswarm-vscode](https://marketplace.visualstudio.com/items?itemName=saleswarm.saleswarm-vscode) | SaleSwarm | 0.1.0 | Work with the SaleSwarm agent from VS Code: the same account tools as the web c… |
-| 2026-12-28 13:10:49 | [maybebio.claude2copilot-bridge-vscode](https://marketplace.visualstudio.com/items?itemName=maybebio.claude2copilot-bridge-vscode) | Claude2Copilot Bridge for VS Code | 0.8.6 | Browse and resume Claude Code sessions in VS Code Copilot Chat with the model o… |
+| 2026-12-28 13:16:25 | [MohamedSaieddOdoo99.odoo-harness-chat](https://marketplace.visualstudio.com/items?itemName=MohamedSaieddOdoo99.odoo-harness-chat) | Odoo Harness: AI Agent for Odoo | 1.0.0 | AI coding agent for Odoo 17-19 developers: reads your real Odoo source before i… |
+| 2026-12-28 13:28:36 | [thehaseebabbas.avd-snap](https://marketplace.visualstudio.com/items?itemName=thehaseebabbas.avd-snap) | AVD Snap: Android Emulator Position & S… | 1.3.1 | Opens every Android emulator at the same place and size, and snaps open ones ba… |
+| 2026-12-28 13:35:47 | [Tapirmo.code-pet-parrot](https://marketplace.visualstudio.com/items?itemName=Tapirmo.code-pet-parrot) | Code Pet Parrot | 0.0.1 | A pixel art cockatiel that keeps you company while you code, with a pomodoro ti… |
+| 2026-12-28 13:38:33 | [RobBos.actions-marketplace](https://marketplace.visualstudio.com/items?itemName=RobBos.actions-marketplace) | Alternative GitHub Actions Marketplace | 0.1.0 | Browse the alternative GitHub Actions marketplace offline, and give AI agents t… |
+| 2026-12-28 14:01:28 | [gianganlam.sftp-neo-multi](https://marketplace.visualstudio.com/items?itemName=gianganlam.sftp-neo-multi) | SFTP Neo Multi | 1.0.1 | SFTP/FTP sync with .vscode/sftp.json discovered in any workspace folder |
+| 2026-12-28 14:07:01 | [LoomNext.loom-next-lang](https://marketplace.visualstudio.com/items?itemName=LoomNext.loom-next-lang) | Loom Language (.lm) | 3.11.1 | Syntax highlighting, LSP diagnostics, autocomplete, hover docs, signature help,… |
 
 ## Data source
 

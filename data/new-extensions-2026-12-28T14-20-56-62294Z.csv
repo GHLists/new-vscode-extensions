@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T13:16:25.397Z,MohamedSaieddOdoo99.odoo-harness-chat,MohamedSaieddOdoo99,Odoo Harness: AI Agent for Odoo,1.0.0,"AI coding agent for Odoo 17-19 developers: reads your real Odoo source before it answers, shows what a change will break, and edits addons only with your approval."
+2026-12-28T13:28:36.953Z,thehaseebabbas.avd-snap,thehaseebabbas,AVD Snap: Android Emulator Position & Size,1.3.1,"Opens every Android emulator at the same place and size, and snaps open ones back on Windows."
+2026-12-28T13:35:47.907Z,Tapirmo.code-pet-parrot,Tapirmo,Code Pet Parrot,0.0.1,"A pixel art cockatiel that keeps you company while you code, with a pomodoro timer and an off-work reminder. 陪你寫程式的像素風玄鳳鸚鵡番茄鐘（中文介面）"
+2026-12-28T13:38:33.19Z,RobBos.actions-marketplace,RobBos,Alternative GitHub Actions Marketplace,0.1.0,"Browse the alternative GitHub Actions marketplace offline, and give AI agents the real latest version and commit SHA of any action."
+2026-12-28T14:01:28.86Z,gianganlam.sftp-neo-multi,gianganlam,SFTP Neo Multi,1.0.1,SFTP/FTP sync with .vscode/sftp.json discovered in any workspace folder
+2026-12-28T14:07:01.043Z,LoomNext.loom-next-lang,LoomNext,Loom Language (.lm),3.11.1,"Syntax highlighting, LSP diagnostics, autocomplete, hover docs, signature help, quick-fixes, go-to-definition, and icon for .lm files."
