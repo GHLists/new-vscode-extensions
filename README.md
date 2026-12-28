@@ -12,17 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 07:20 UTC
+## Latest list — 2026-12-28 08:20 UTC
 
-New extensions published between 2026-12-28 05:20 UTC and 2026-12-28 07:20 UTC.
+New extensions published between 2026-12-28 06:20 UTC and 2026-12-28 08:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T07-20-17-004049Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T08-20-39-554011Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 06:39:07 | [dkone-magic-script-highlight.magic-script-highlight](https://marketplace.visualstudio.com/items?itemName=dkone-magic-script-highlight.magic-script-highlight) | Magic-API Syntax Highlight | 0.0.1 | Syntax highlighting and switchable color presets (Darcula / IDEA Light / One Da… |
-| 2026-12-28 06:50:06 | [imqi1.vscode-ext-zh-cn](https://marketplace.visualstudio.com/items?itemName=imqi1.vscode-ext-zh-cn) | VS Code 扩展汉化器 | 0.1.0 | 通过补丁规则汉化第三方 VS Code 扩展：源码字符串替换、清单翻译、备份/还原与更新后自动重打 |
-| 2026-12-28 06:58:32 | [ChiragKachhela.my-commit-graph](https://marketplace.visualstudio.com/items?itemName=ChiragKachhela.my-commit-graph) | My Commit Graph | 0.13.1 | See your Git history as a graph, show only your branch's commits, search, compa… |
+| 2026-12-28 07:15:52 | [banktp.easy-database-client](https://marketplace.visualstudio.com/items?itemName=banktp.easy-database-client) | Easy Database Client | 0.1.16 | Connect to MySQL, PostgreSQL, Oracle and SQL Server, directly or through an SSH… |
+| 2026-12-28 07:17:17 | [zylwin.zyl-vue-i18n](https://marketplace.visualstudio.com/items?itemName=zylwin.zyl-vue-i18n) | Zyl Vue i18n | 0.3.3 | Vue 3 JSON/TS/JS translations: inline preview, click to inspect, completion and… |
+| 2026-12-28 07:49:59 | [astrawork.astraflow-vscode](https://marketplace.visualstudio.com/items?itemName=astrawork.astraflow-vscode) | AstraWork | 0.1.0 | AstraFlow Agent in VS Code: chat, edit files, run commands, MCP and Skills. |
+| 2026-12-28 07:56:38 | [udkone.udkone-can-dbc-workbench](https://marketplace.visualstudio.com/items?itemName=udkone.udkone-can-dbc-workbench) | UDKone CAN DBC Workbench | 1.0.0 | Inspect and validate CAN DBC files, decode CAN frames and capture logs, and com… |
+| 2026-12-28 07:57:39 | [MingDia.code-camouflage](https://marketplace.visualstudio.com/items?itemName=MingDia.code-camouflage) | CodeCamouflage · 代码伪装阅读 | 2.1.1 | 把 TXT 小说编码进看似普通的 TS/JS/Go/C/C#/Java/Python/Rust 快照代码里阅读。支持持久书架、章节跳转、全文搜索、自动滚动、每… |
+| 2026-12-28 08:01:53 | [CodeHive.codehive](https://marketplace.visualstudio.com/items?itemName=CodeHive.codehive) | CodeHive — AI Software Development Team | 0.1.0 | Provider-independent AI software development assistant for VS Code with BYOK mu… |
 
 ## Data source
 

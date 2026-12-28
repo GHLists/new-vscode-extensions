@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T07:15:52.037Z,banktp.easy-database-client,banktp,Easy Database Client,0.1.16,"Connect to MySQL, PostgreSQL, Oracle and SQL Server, directly or through an SSH server. No telemetry. Drivers download from npm when you ask; sign-ins and queries go to the servers you set up."
+2026-12-28T07:17:17.177Z,zylwin.zyl-vue-i18n,zylwin,Zyl Vue i18n,0.3.3,"Vue 3 JSON/TS/JS translations: inline preview, click to inspect, completion and missing-key diagnostics."
+2026-12-28T07:49:59.82Z,astrawork.astraflow-vscode,astrawork,AstraWork,0.1.0,"AstraFlow Agent in VS Code: chat, edit files, run commands, MCP and Skills."
+2026-12-28T07:56:38.5Z,udkone.udkone-can-dbc-workbench,udkone,UDKone CAN DBC Workbench,1.0.0,"Inspect and validate CAN DBC files, decode CAN frames and capture logs, and compare database revisions offline."
+2026-12-28T07:57:39.563Z,MingDia.code-camouflage,MingDia,CodeCamouflage · 代码伪装阅读,2.1.1,把 TXT 小说编码进看似普通的 TS/JS/Go/C/C#/Java/Python/Rust 快照代码里阅读。支持持久书架、章节跳转、全文搜索、自动滚动、每 N 字穿插伪装代码、一键变回纯代码。
+2026-12-28T08:01:53.957Z,CodeHive.codehive,CodeHive,CodeHive — AI Software Development Team,0.1.0,"Provider-independent AI software development assistant for VS Code with BYOK multi-provider API management, streaming chat, specialized agents, workspace intelligence, and diff-based editing."
