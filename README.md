@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 02:20 UTC
+## Latest list — 2026-12-28 03:19 UTC
 
-New extensions published between 2026-12-28 00:20 UTC and 2026-12-28 02:20 UTC.
+New extensions published between 2026-12-28 01:19 UTC and 2026-12-28 03:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T02-20-34-866816Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T03-19-34-046563Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 01:16:58 | [AzuraLight.openapi-explorer](https://marketplace.visualstudio.com/items?itemName=AzuraLight.openapi-explorer) | OpenAPI Explorer | 1.4.0 | Browse Swagger/OpenAPI from an editor sidebar tree and Swagger UI. Auto-discove… |
-| 2026-12-28 01:19:16 | [nodeforge-tools.licenselens](https://marketplace.visualstudio.com/items?itemName=nodeforge-tools.licenselens) | LicenseLens | 1.0.0 | Offline SPDX license inventory for npm, Python, Rust and Go workspaces — permis… |
-| 2026-12-28 01:21:44 | [nodeforge-tools.nodeforge-envguard](https://marketplace.visualstudio.com/items?itemName=nodeforge-tools.nodeforge-envguard) | EnvGuard Local | 1.0.0 | Offline, real-time detection of accidentally committed API keys, tokens, privat… |
-| 2026-12-28 01:32:18 | [nodegetout.unity-shader-ada](https://marketplace.visualstudio.com/items?itemName=nodegetout.unity-shader-ada) | UnityShaderAda | 1.0.0 | Unity project-aware ShaderLab and HLSL navigation |
-| 2026-12-28 01:37:47 | [JianxiangChan.prompt-vault-vscode](https://marketplace.visualstudio.com/items?itemName=JianxiangChan.prompt-vault-vscode) | Prompt Vault — 本地提示词模板库 | 0.1.2 | A private, local-first prompt template library for VS Code: search, preview, in… |
-| 2026-12-28 02:05:07 | [hakpurum.opencode-agent-manager](https://marketplace.visualstudio.com/items?itemName=hakpurum.opencode-agent-manager) | OpenCode Agent Manager | 0.1.0 | Manage project and global OpenCode agent permissions directly from VS Code. |
-| 2026-12-28 02:05:55 | [Visaudit.visaudit](https://marketplace.visualstudio.com/items?itemName=Visaudit.visaudit) | Visaudit: code graph and audit of a Pyt… | 0.1.0 | Draws the Python code of the folder open in VS Code as an interactive graph of… |
-| 2026-12-28 02:13:14 | [yushilab.yapigo](https://marketplace.visualstudio.com/items?itemName=yushilab.yapigo) | YApiGo | 1.0.0 | 从 Java Spring Controller 预览和上传 YApi 文档，支持单方法与整类。 |
+| 2026-12-28 02:18:58 | [Karawangdev.kara-lang](https://marketplace.visualstudio.com/items?itemName=Karawangdev.kara-lang) | Kara Language (.kr) | 0.1.0 | Syntax highlighting and language support for the Kara (.kr) industrial & IoT au… |
+| 2026-12-28 02:19:30 | [Karawangdev.wang-lang](https://marketplace.visualstudio.com/items?itemName=Karawangdev.wang-lang) | Wang Language (.wg) | 1.2.0 | Syntax highlighting and language support for the Wang (.wg) programming languag… |
+| 2026-12-28 02:24:03 | [qinlinglong.git-harbor](https://marketplace.visualstudio.com/items?itemName=qinlinglong.git-harbor) | Git Harbor | 0.6.61 | Git workflow for VS Code: commit files or lines, searchable Git History, Stash/… |
+| 2026-12-28 02:28:39 | [MARCROCK22.vlupus](https://marketplace.visualstudio.com/items?itemName=MARCROCK22.vlupus) | vlupus — V language server | 0.2.0 | Fast language support for V: errors as you type, quick fixes, completion, navig… |
+| 2026-12-28 02:28:39 | [sduu.px-to-fluid](https://marketplace.visualstudio.com/items?itemName=sduu.px-to-fluid) | px-to-fluid | 0.0.1 | Convert px to vw, min(), clamp() and back in CSS/SCSS |
+| 2026-12-28 02:31:01 | [vincent-kkelvin.plumbline](https://marketplace.visualstudio.com/items?itemName=vincent-kkelvin.plumbline) | Plumbline | 1.0.0 | See who changed a line, when and why, work in the branch graph, and review pull… |
+| 2026-12-28 02:44:22 | [ArkadianGuard.arkguard](https://marketplace.visualstudio.com/items?itemName=ArkadianGuard.arkguard) | ArkadianGuard | 0.9.0 | Checks AI-assisted work on this computer: secrets and hidden characters in open… |
+| 2026-12-28 02:53:54 | [avalan-cc.avalanche-lua-sdk](https://marketplace.visualstudio.com/items?itemName=avalan-cc.avalanche-lua-sdk) | Avalanche Lua SDK | 0.0.2 | Lua 5.4 authoring + live bridge for Avalanche scripts |
 
 ## Data source
 

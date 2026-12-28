@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T02:18:58.887Z,Karawangdev.kara-lang,Karawangdev,Kara Language (.kr),0.1.0,Syntax highlighting and language support for the Kara (.kr) industrial & IoT automation DSL by KarawangDev.
+2026-12-28T02:19:30.097Z,Karawangdev.wang-lang,Karawangdev,Wang Language (.wg),1.2.0,Syntax highlighting and language support for the Wang (.wg) programming language by KarawangDev.
+2026-12-28T02:24:03.32Z,qinlinglong.git-harbor,qinlinglong,Git Harbor,0.6.61,"Git workflow for VS Code: commit files or lines, searchable Git History, Stash/Shelf, branch switching with safe Pull/Push, and compact Git Blame."
+2026-12-28T02:28:39.497Z,MARCROCK22.vlupus,MARCROCK22,vlupus — V language server,0.2.0,"Fast language support for V: errors as you type, quick fixes, completion, navigation, rename and formatting"
+2026-12-28T02:28:39.4Z,sduu.px-to-fluid,sduu,px-to-fluid,0.0.1,"Convert px to vw, min(), clamp() and back in CSS/SCSS"
+2026-12-28T02:31:01.043Z,vincent-kkelvin.plumbline,vincent-kkelvin,Plumbline,1.0.0,"See who changed a line, when and why, work in the branch graph, and review pull requests without leaving VS Code."
+2026-12-28T02:44:22.453Z,ArkadianGuard.arkguard,ArkadianGuard,ArkadianGuard,0.9.0,"Checks AI-assisted work on this computer: secrets and hidden characters in open editors, a verdict on what the AI changed since a snapshot, and snapshots with rollback. Pre-release / Non-official."
+2026-12-28T02:53:54.667Z,avalan-cc.avalanche-lua-sdk,avalan-cc,Avalanche Lua SDK,0.0.2,Lua 5.4 authoring + live bridge for Avalanche scripts
