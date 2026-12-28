@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T18:15:59.103Z,mantle-lang.mantle,mantle-lang,Mantle Language Support,0.1.0,Syntax highlighting and Language Server (LSP) support for the Mantle bare-metal systems programming language.
+2026-12-28T18:21:46.577Z,nikahai.restwren,nikahai,Restwren - REST & HTTP API Client,1.0.0,"Local-first, no-login API client for .http/.rest files. REST Client compatible, for VS Code and Open VSX editors (Cursor, Windsurf, VSCodium). Runs as a workspace extension. No telemetry."
+2026-12-28T18:23:13.963Z,lasfh.resqui,lasfh,Resqui,0.1.0,"Resqui inside the editor: the full app in a tab, and Swagger/OpenAPI documents synced as read-only collections (advanced mode)."
+2026-12-28T18:31:13.017Z,lees-oz.em-studio-vscode,lees-oz,Event Modeling Studio,0.1.0,"Visual Event Modeling editor for *.eventmodel.json files: slices, GWT specifications, anti-pattern guard, information-completeness check and code generation."
+2026-12-28T18:50:57.78Z,MohSahrilApandi.errornesia,MohSahrilApandi,ErrorNesia,0.1.1,"Penjelasan error pemrograman JavaScript, TypeScript, dan React dalam Bahasa Indonesia langsung di VS Code."
+2026-12-28T18:56:39.91Z,dishant-kathiriya.sea-beach-security,dishant-kathiriya,Sea Beach Security,0.2.0,"An offline-first 3D coastal beach defence game inside VS Code and Antigravity. Defend your bunker with twin guns, rockets, and air strikes across 25 themed campaigns."
+2026-12-28T19:04:49.307Z,qfortier.vscode-mpi-tp,qfortier,TP MPI,0.1.1,"Rechercher, télécharger et reprendre les TP MPI avec leur énoncé PDF."
+2026-12-28T19:07:23.16Z,rimaz-lang.rimaz-og,rimaz-lang,Rimaz Language Support,2.2.1,"Syntax highlighting, snippets, hover examples and local syntax checks for Rimaz (.rmz) files in Arabic and English."
+2026-12-28T19:13:51.267Z,tnejmandev.clangd-index-prune,tnejmandev,Clangd Index Prune,0.0.1,"Removes clangd background-index entries for deleted files, so Go to Definition never opens a file that no longer exists. Runs at startup and whenever files are deleted, then restarts clangd."
