@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T05:15:56.503Z,Binchitects.binchitects-code-arena,Binchitects,Code Arena,2.13.0,"Chat with a coding agent in the VS Code side bar. It runs the Code Arena program on the machine where your folder is; your files, models and sessions stay with that program."
+2026-12-28T05:21:16.76Z,EstevamSouza.aft-language,EstevamSouza,Aft Language,2.0.0,"Suporte completo à linguagem Aft (.aft): cores, autocompletar, 177 snippets, erros e riscos sublinhados, depurador, testes, tarefas, Big-O acima de cada ação e 83 comandos."
+2026-12-28T05:21:25.6Z,polarrank.polarrank,polarrank,"PolarRank — AI Search (GEO) Auditor, llms.txt & MCP",0.1.0,"Audit your web project for AI search readiness (robots.txt AI crawlers, llms.txt, JSON-LD, meta tags), scaffold llms.txt, and configure the PolarRank MCP server."
+2026-12-28T05:22:59.313Z,stalkchain.stalkchain,stalkchain,StalkChain — On-Chain Data & MCP,0.1.0,"Query StalkChain on-chain analytics, inspect contract and address activity, and configure the StalkChain MCP server in VS Code and Cursor."
+2026-12-28T05:33:05.407Z,AustinSenna.aespa-buddy,AustinSenna,aespa Buddy,0.1.1,"A pixel Karina, Giselle, Winter or Ningning beside your editor. She sings while you, or Claude Code, write code, and your work earns fans, gifts and photocards."
+2026-12-28T05:33:10.13Z,dsrkafuu.vscode-kobako,dsrkafuu,Kobako,0.2.1,Sort JSON and JSONC keys without losing comments or changing array order. Reload VS Code from the status bar.
+2026-12-28T05:40:58.073Z,PhamDucDuy.commentors,PhamDucDuy,Commentors,1.0.0,"Draw customizable Unicode text boxes around comments in any language, with custom style presets and a dedicated Preset Studio tab."
+2026-12-28T05:44:56.97Z,Teamsprint.sprinter,Teamsprint,Sprinter,0.1.0,"Local code history, diagnostic guidance, reference explorer, secret detection and cinematic code replays. Created by Team Sprint."
+2026-12-28T05:52:03.82Z,Sandstorm12.hermes-ask,Sandstorm12,Hermes Ask,0.1.0,"Ask your local Hermes agent about the selection or the file you are editing — one webview panel, a status bar health dot, no telemetry."
+2026-12-28T05:55:46.947Z,Astria1108.suzurimd,Astria1108,SuzuriMD,0.2.1,"A Markdown reader that marks what changed while AI agents, people or commits edit the file."
+2026-12-28T06:06:39.213Z,davidfischer-ch.markmot,davidfischer-ch,markmot,0.1.0,"Format Markdown without changing how it renders, and find its mistakes"
