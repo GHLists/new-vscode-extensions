@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-27T23:20:22.053Z,lvdilov.unrealbridgevs,lvdilov,Unreal Bridge VS,1.0.0,"Build Unreal Engine C++ projects from VS Code: Live Coding, live progress, clickable errors, Unreal's log and IntelliSense for the Unreal API."
+2026-12-27T23:30:32.863Z,jcbnesh.grind-codeforces-leetcode,jcbnesh,Grind for Codeforces & LeetCode,0.6.0,"Solve Codeforces and LeetCode problems, contests and rooms from jcbnesh.com/grind in VS Code: statement, tests and submit."
+2026-12-27T23:34:26.57Z,DeliciousGoatmeal.breadcrumb-reveal,DeliciousGoatmeal,Breadcrumb Reveal,1.0.0,Double-click a folder in the editor breadcrumbs to reveal it in the VS Code Explorer on Windows.
+2026-12-27T23:38:36.69Z,ruscode.ruscode-language,ruscode,РусьКодъ — язык программирования,0.1.1,Подсветка синтаксиса и запуск программ РусьКодъ в Visual Studio Code.

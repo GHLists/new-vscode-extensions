@@ -12,21 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 23:19 UTC
+## Latest list — 2026-12-28 00:22 UTC
 
-New extensions published between 2026-12-27 21:19 UTC and 2026-12-27 23:19 UTC.
+New extensions published between 2026-12-27 22:22 UTC and 2026-12-28 00:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-27T23-19-21-42255Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T00-22-48-386197Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-27 22:22:05 | [kelvoapp.kelvo](https://marketplace.visualstudio.com/items?itemName=kelvoapp.kelvo) | Kelvo: whiteboard and diagrams | 0.1.0 | Draw hand-drawn diagrams and whiteboards in VS Code. Boards are .kelvo.svg file… |
-| 2026-12-27 22:22:35 | [Hsk0120.send2m](https://marketplace.visualstudio.com/items?itemName=Hsk0120.send2m) | Send2M | 1.0.2 | Run Python in Autodesk® Maya® locally on Windows. Chat tools run Python without… |
-| 2026-12-27 22:34:01 | [ninaclark.memorymap](https://marketplace.visualstudio.com/items?itemName=ninaclark.memorymap) | MemoryMap: C++ Memory Visualizer | 0.1.0 | See your C++ linked lists and trees drawn live while you debug. |
-| 2026-12-27 22:43:55 | [flintbits.vscode-stopwatch](https://marketplace.visualstudio.com/items?itemName=flintbits.vscode-stopwatch) | CodeLap Stopwatch | 0.1.1 | A small, offline stopwatch in the VS Code status bar. |
-| 2026-12-27 22:45:54 | [MannanJain.glyphforge-icons](https://marketplace.visualstudio.com/items?itemName=MannanJain.glyphforge-icons) | GlyphForge Icons | 1.0.0 | A comprehensive file and folder icon theme for modern developers. |
-| 2026-12-27 23:07:15 | [silvazZzZ.Vanilla](https://marketplace.visualstudio.com/items?itemName=silvazZzZ.Vanilla) | Vanilla Theme | 0.0.1 | A minimal dark theme designed for clarity, balance, and comfortable coding. |
-| 2026-12-27 23:12:55 | [caprock.caprock](https://marketplace.visualstudio.com/items?itemName=caprock.caprock) | Caprock: usage, limits and waiting agen… | 0.1.0 | Claude Code usage, Codex limits and which agent waits for you, in the status ba… |
+| 2026-12-27 23:20:22 | [lvdilov.unrealbridgevs](https://marketplace.visualstudio.com/items?itemName=lvdilov.unrealbridgevs) | Unreal Bridge VS | 1.0.0 | Build Unreal Engine C++ projects from VS Code: Live Coding, live progress, clic… |
+| 2026-12-27 23:30:32 | [jcbnesh.grind-codeforces-leetcode](https://marketplace.visualstudio.com/items?itemName=jcbnesh.grind-codeforces-leetcode) | Grind for Codeforces & LeetCode | 0.6.0 | Solve Codeforces and LeetCode problems, contests and rooms from jcbnesh.com/gri… |
+| 2026-12-27 23:34:26 | [DeliciousGoatmeal.breadcrumb-reveal](https://marketplace.visualstudio.com/items?itemName=DeliciousGoatmeal.breadcrumb-reveal) | Breadcrumb Reveal | 1.0.0 | Double-click a folder in the editor breadcrumbs to reveal it in the VS Code Exp… |
+| 2026-12-27 23:38:36 | [ruscode.ruscode-language](https://marketplace.visualstudio.com/items?itemName=ruscode.ruscode-language) | РусьКодъ — язык программирования | 0.1.1 | Подсветка синтаксиса и запуск программ РусьКодъ в Visual Studio Code. |
 
 ## Data source
 
