@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T10:14:22.42Z,zeile30.zeile30-icons,zeile30,Zeile 30 Icons,1.0.0,"Datei-, Ordner- und Produktsymbole von Zeile 30. Für helle und dunkle Farbthemen."
+2026-12-28T10:15:16.147Z,zeile30.zeile30-launchpad,zeile30,Zeile 30 Launchpad,1.0.0,"Startseite mit animiertem Zeile-30-Logo, Projektverlauf und Schnellzugriff auf Dateien und Ordner."
+2026-12-28T10:15:41.95Z,zeile30.zeile30-language-radar,zeile30,Zeile 30 Language Radar,1.0.0,Zeigt fehlende und leere DE/EN-Übersetzungen und abweichende Platzhalter in Paraglide-Projekten.
+2026-12-28T10:28:13.063Z,an-dev.an-api-navigator,an-dev,AN API Navigator,1.0.0,"100% offline 2-way full-stack API & DB navigator. Paste a Network Tab URL, cURL, or SQL SP to trace across Component, UI Service, Controller, Service, Repo, and SQL/NoSQL—with 1-to-many fan-out, lazy SP EXEC tracing, Shared/Infra folding, Folder Scope, Auto-Unload RAM, and syntax-guarded isolated ed"
+2026-12-28T10:28:14.927Z,ultradevx.oopsdex,ultradevx,Oopsdex,0.19.0,"Shows possible security problems in your code, and explains error messages with the tested fixes of the Oopsdex handbook."
+2026-12-28T10:41:34.473Z,edwinarasu.mia-super-intelligence,edwinarasu,M.I.A. Studio — Autonomous AI Partner,1.0.0,"Self-Evolving AI Coding Partner, Zero-Prompt Bug Catcher, Cross-Platform OS Automator & Workspace Time-Machine"
+2026-12-28T10:51:03.373Z,itmecasey.modjs,itmecasey,ModJS,2026.12.25,"IntelliSense for ModJS Minecraft scripts: typings, ids, tags, recipes and language keys from a dump of the running game."
+2026-12-28T10:52:25.833Z,astrawork.astraflow-audio,astrawork,AstraWork Audio,1.0.0,"Microphone for voice input in AstraWork, including when the workspace is remote."
+2026-12-28T10:58:06.867Z,jeeem.abliterated-models,jeeem,Abliterated Models for VS Code,0.8.3,"1-click local abliterated coding models and zero-login codebase chat in VS Code with Ollama. Auto-fit to your RAM and GPU, 32K context. Works with or without GitHub Copilot."
+2026-12-28T11:06:24.39Z,skyblue.read-only-branch-diff,skyblue,Git Diff Viewer,0.2.2,在源代码管理侧栏只读对比两个分支或提交。
+2026-12-28T11:06:32.457Z,skyblue.jdk-manager,skyblue,JDK Manager,0.1.1,按项目识别 JDK，核对 Gradle 兼容性，从状态栏选择本地 Java 环境。
+2026-12-28T11:06:40.5Z,skyblue.skyblue-toolkit-pack,skyblue,Skyblue Toolkit,1.3.1,使用 Git Diff Viewer 对比 Git 分支，通过 JDK Manager 管理项目 Java 环境。
+2026-12-28T11:09:59.31Z,wonderland-tech.wonderland-codeflow-3d,wonderland-tech,CodeFlow 3D,0.6.69,"Explore local dependencies, construction and inferred runtime paths in an interactive graph."
+2026-12-28T11:14:18.447Z,tabulane.apideck-runner,tabulane,ApiDeck - .http File Runner & API Tester,1.0.0,"Run .http requests from VS Code, inspect responses, and export curl commands locally. Pro unlocks run-all, history and curl export."
+2026-12-28T11:14:21.66Z,tabulane.loglens-plus,tabulane,"LogLens - Log Filter, Summary & Exporter",1.0.0,"Filter logs by level and text, summarize counts and export filtered logs locally in VS Code. Pro unlocks export and repeat collapsing."
