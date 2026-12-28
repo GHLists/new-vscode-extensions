@@ -12,22 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 03:19 UTC
+## Latest list — 2026-12-28 04:19 UTC
 
-New extensions published between 2026-12-28 01:19 UTC and 2026-12-28 03:19 UTC.
+New extensions published between 2026-12-28 02:19 UTC and 2026-12-28 04:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T03-19-34-046563Z.csv)
+[Full CSV](data/new-extensions-2026-12-28T04-19-38-078405Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 02:18:58 | [Karawangdev.kara-lang](https://marketplace.visualstudio.com/items?itemName=Karawangdev.kara-lang) | Kara Language (.kr) | 0.1.0 | Syntax highlighting and language support for the Kara (.kr) industrial & IoT au… |
-| 2026-12-28 02:19:30 | [Karawangdev.wang-lang](https://marketplace.visualstudio.com/items?itemName=Karawangdev.wang-lang) | Wang Language (.wg) | 1.2.0 | Syntax highlighting and language support for the Wang (.wg) programming languag… |
-| 2026-12-28 02:24:03 | [qinlinglong.git-harbor](https://marketplace.visualstudio.com/items?itemName=qinlinglong.git-harbor) | Git Harbor | 0.6.61 | Git workflow for VS Code: commit files or lines, searchable Git History, Stash/… |
-| 2026-12-28 02:28:39 | [MARCROCK22.vlupus](https://marketplace.visualstudio.com/items?itemName=MARCROCK22.vlupus) | vlupus — V language server | 0.2.0 | Fast language support for V: errors as you type, quick fixes, completion, navig… |
-| 2026-12-28 02:28:39 | [sduu.px-to-fluid](https://marketplace.visualstudio.com/items?itemName=sduu.px-to-fluid) | px-to-fluid | 0.0.1 | Convert px to vw, min(), clamp() and back in CSS/SCSS |
-| 2026-12-28 02:31:01 | [vincent-kkelvin.plumbline](https://marketplace.visualstudio.com/items?itemName=vincent-kkelvin.plumbline) | Plumbline | 1.0.0 | See who changed a line, when and why, work in the branch graph, and review pull… |
-| 2026-12-28 02:44:22 | [ArkadianGuard.arkguard](https://marketplace.visualstudio.com/items?itemName=ArkadianGuard.arkguard) | ArkadianGuard | 0.9.0 | Checks AI-assisted work on this computer: secrets and hidden characters in open… |
-| 2026-12-28 02:53:54 | [avalan-cc.avalanche-lua-sdk](https://marketplace.visualstudio.com/items?itemName=avalan-cc.avalanche-lua-sdk) | Avalanche Lua SDK | 0.0.2 | Lua 5.4 authoring + live bridge for Avalanche scripts |
+| 2026-12-28 03:19:02 | [alhaq-studio.tesselforge](https://marketplace.visualstudio.com/items?itemName=alhaq-studio.tesselforge) | TesselForge 3D Studio | 0.1.0 | Interactive 3D viewport, Gemini procedural synthesis, HuggingFace mesh inferenc… |
+| 2026-12-28 03:40:00 | [tadokoro.uzupy](https://marketplace.visualstudio.com/items?itemName=tadokoro.uzupy) | uzupy for VS Code | 0.6.2 | Live code music in Python with patterns like those of TidalCycles. Run blocks w… |
+| 2026-12-28 03:50:28 | [greenoceanplanet.markdown-annotate-highlighter](https://marketplace.visualstudio.com/items?itemName=greenoceanplanet.markdown-annotate-highlighter) | Markdown Annotator & Highlighter for AI | 0.6.2 | Add comments and highlights in the Markdown preview, copy your comments as a pr… |
+| 2026-12-28 03:52:51 | [sshaizkhan.zpl-printer](https://marketplace.visualstudio.com/items?itemName=sshaizkhan.zpl-printer) | ZPL Label Preview | 6.14.0 | Preview Zebra ZPL II labels while you type, and find mistakes before a printer… |
+| 2026-12-28 04:00:38 | [alhaq-studio.synthomesh](https://marketplace.visualstudio.com/items?itemName=alhaq-studio.synthomesh) | SynthoMesh 3D Studio [DEPRECATED - Use… | 0.1.2 | DEPRECATED: SynthoMesh has been renamed to TesselForge 3D Studio. Please instal… |
+| 2026-12-28 04:07:06 | [JakeTuero.tuero-dark](https://marketplace.visualstudio.com/items?itemName=JakeTuero.tuero-dark) | Tuero Dark | 0.2.1 | One Dark theme with semantic highlighting, ported from onedark.nvim |
 
 ## Data source
 
