@@ -12,21 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 12:20 UTC
+## Latest list — 2026-12-29 13:19 UTC
 
-New extensions published between 2026-12-29 10:20 UTC and 2026-12-29 12:20 UTC.
+New extensions published between 2026-12-29 11:19 UTC and 2026-12-29 13:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T12-20-57-951847Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T13-19-20-689959Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 11:14:46 | [cnsharp.cnsharp-eye-care-themes](https://marketplace.visualstudio.com/items?itemName=cnsharp.cnsharp-eye-care-themes) | CnSharp Eye Care Themes | 1.0.0 | Soft, low-glare light color themes for VS Code — gentle tints (绿豆沙绿等柔和护眼色调) tha… |
-| 2026-12-29 11:26:33 | [xmikedigital.css-gradient-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.css-gradient-tools) | CSS Gradient Generator — Linear, Radial… | 1.0.0 | Insert CSS gradient presets and harmonious random palettes, convert gradients t… |
-| 2026-12-29 11:31:05 | [nehahulsurkar.spring-env-switcher](https://marketplace.visualstudio.com/items?itemName=nehahulsurkar.spring-env-switcher) | Env Switcher for Spring | 0.0.1 | See and switch the active Spring Boot profile from the status bar |
-| 2026-12-29 11:32:26 | [VelhoBit.vs-miau](https://marketplace.visualstudio.com/items?itemName=VelhoBit.vs-miau) | VS Miau | 0.1.1 | A cozy pixel-art virtual cat living inside VS Code, inspired by vscode-pets. Li… |
-| 2026-12-29 11:34:40 | [jr-devtools.ado-server-mcp](https://marketplace.visualstudio.com/items?itemName=jr-devtools.ado-server-mcp) | MCP Server for Azure DevOps Server | 1.0.1 | Registers an MCP server for on-premises Azure DevOps Server (work items, pull r… |
-| 2026-12-29 11:59:26 | [codebase-xray.xray-lens](https://marketplace.visualstudio.com/items?itemName=codebase-xray.xray-lens) | X-Ray Lens | 1.0.1 | Real-time static change-impact alerts from Codebase X-Ray on file save. |
-| 2026-12-29 12:02:31 | [devantler-tech.ksail-vscode](https://marketplace.visualstudio.com/items?itemName=devantler-tech.ksail-vscode) | KSail for VS Code | 7.228.1 | One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy… |
+| 2026-12-29 12:19:37 | [JiakeNiu.kimi-code-zh-hans](https://marketplace.visualstudio.com/items?itemName=JiakeNiu.kimi-code-zh-hans) | Kimi Code 汉化与字号 | 0.4.1 | 为 Kimi Code 提供简体中文界面汉化与正文字号、代码字号设置，支持一键还原官方界面 |
+| 2026-12-29 12:19:50 | [smartdude-trial.assessment-collector-trial](https://marketplace.visualstudio.com/items?itemName=smartdude-trial.assessment-collector-trial) | Smartdude Assessment (trial) | 0.1.0 | Records how a Smartdude take-home project was built, and runs its checks on you… |
+| 2026-12-29 12:27:14 | [MizharRjx.account-deck-claude-code](https://marketplace.visualstudio.com/items?itemName=MizharRjx.account-deck-claude-code) | Account Deck for Claude Code | 0.2.0 | Manage Claude accounts from the side bar, switch the current editor account and… |
+| 2026-12-29 12:31:36 | [kuen.sinteral](https://marketplace.visualstudio.com/items?itemName=kuen.sinteral) | Sinteral | 2.0.155 | Sinteral — your AI coding agent right in your IDE: creates/edits files, runs co… |
+| 2026-12-29 12:34:59 | [Kohaku-Lab.kohakuterrarium-vscode](https://marketplace.visualstudio.com/items?itemName=Kohaku-Lab.kohakuterrarium-vscode) | KohakuTerrarium | 3.0.0 | Work with the creatures of KohakuTerrarium beside your code: chat, graph, canva… |
+| 2026-12-29 12:51:30 | [linkopen.linkopen](https://marketplace.visualstudio.com/items?itemName=linkopen.linkopen) | LinkOpen | 0.1.0 | Copy an https link to this line that opens in the editor, for you or your team,… |
+| 2026-12-29 12:52:22 | [optona.atolye-vscode](https://marketplace.visualstudio.com/items?itemName=optona.atolye-vscode) | Atölye | 1.0.50 | AI workbench inside VS Code: its own agent engine for local LLMs, GitHub Copilo… |
+| 2026-12-29 13:01:04 | [ghemail.replace-json-yaml-edit](https://marketplace.visualstudio.com/items?itemName=ghemail.replace-json-yaml-edit) | Batch Replace for JSON & YAML | 0.2.22 | Batch replace values across JSON, YAML and any text files by path or regex - pr… |
+| 2026-12-29 13:01:22 | [kvalilabs.branch-studio](https://marketplace.visualstudio.com/items?itemName=kvalilabs.branch-studio) | Branch Studio | 0.3.0 | Visual Studio style Manage Branches window: branch tree, commit graph, incoming… |
+| 2026-12-29 13:02:34 | [EmreY.deskkeys](https://marketplace.visualstudio.com/items?itemName=EmreY.deskkeys) | DeskKeys | 1.0.0 | Run, debug, hot reload and pick devices from your phone or tablet with DeskKeys. |
+| 2026-12-29 13:02:37 | [voidconsole.tars-language](https://marketplace.visualstudio.com/items?itemName=voidconsole.tars-language) | Come on, Tars! | 0.1.0 | Syntax highlighting, snippets, comments, and bracket support for the Tars langu… |
+| 2026-12-29 13:08:56 | [AVNGR.avngr-vscode](https://marketplace.visualstudio.com/items?itemName=AVNGR.avngr-vscode) | AVNGR | 0.2.0 | Syntax highlighting and language configuration for the AVNGR language. |
 
 ## Data source
 

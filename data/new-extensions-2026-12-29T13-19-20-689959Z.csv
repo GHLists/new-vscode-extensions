@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T12:19:37.023Z,JiakeNiu.kimi-code-zh-hans,JiakeNiu,Kimi Code 汉化与字号,0.4.1,为 Kimi Code 提供简体中文界面汉化与正文字号、代码字号设置，支持一键还原官方界面
+2026-12-29T12:19:50.833Z,smartdude-trial.assessment-collector-trial,smartdude-trial,Smartdude Assessment (trial),0.1.0,"Records how a Smartdude take-home project was built, and runs its checks on your machine."
+2026-12-29T12:27:14.94Z,MizharRjx.account-deck-claude-code,MizharRjx,Account Deck for Claude Code,0.2.0,"Manage Claude accounts from the side bar, switch the current editor account and resume selected local conversations. Independent extension."
+2026-12-29T12:31:36.897Z,kuen.sinteral,kuen,Sinteral,2.0.155,"Sinteral — your AI coding agent right in your IDE: creates/edits files, runs commands, and orchestrates specialist agents, with your permission every step of the way."
+2026-12-29T12:34:59.58Z,Kohaku-Lab.kohakuterrarium-vscode,Kohaku-Lab,KohakuTerrarium,3.0.0,"Work with the creatures of KohakuTerrarium beside your code: chat, graph, canvas and changes you can take back."
+2026-12-29T12:51:30.58Z,linkopen.linkopen,linkopen,LinkOpen,0.1.0,"Copy an https link to this line that opens in the editor, for you or your team, and make obsidian://, slack:// and other app links clickable anywhere."
+2026-12-29T12:52:22.55Z,optona.atolye-vscode,optona,Atölye,1.0.50,"AI workbench inside VS Code: its own agent engine for local LLMs, GitHub Copilot CLI, Jira / Confluence / Bitbucket connections. Türkçe ve İngilizce arayüz."
+2026-12-29T13:01:04.473Z,ghemail.replace-json-yaml-edit,ghemail,Batch Replace for JSON & YAML,0.2.22,"Batch replace values across JSON, YAML and any text files by path or regex - preview every diff in a visual panel, apply to hundreds of files with one undo."
+2026-12-29T13:01:22.093Z,kvalilabs.branch-studio,kvalilabs,Branch Studio,0.3.0,"Visual Studio style Manage Branches window: branch tree, commit graph, incoming/outgoing commits and branch operations in one tab."
+2026-12-29T13:02:34.787Z,EmreY.deskkeys,EmreY,DeskKeys,1.0.0,"Run, debug, hot reload and pick devices from your phone or tablet with DeskKeys."
+2026-12-29T13:02:37.81Z,voidconsole.tars-language,voidconsole,"Come on, Tars!",0.1.0,"Syntax highlighting, snippets, comments, and bracket support for the Tars language."
+2026-12-29T13:08:56.65Z,AVNGR.avngr-vscode,AVNGR,AVNGR,0.2.0,Syntax highlighting and language configuration for the AVNGR language.
