@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T22:15:15.4Z,willy40-dev.claude-prompt-optimizer,willy40-dev,Claude Prompt Optimizer,0.0.28,Claude agent panel that rewrites prompts with Gemini or OpenAI before sending them.
+2026-12-29T22:25:29.683Z,PeterArsenaultIndustries.scopedrunner,PeterArsenaultIndustries,ScopedRunner,0.1.0,A trust-aware VS Code runner with explicit per-language commands and argument isolation.
+2026-12-29T22:36:30.547Z,ManishChavan.night-ferry,ManishChavan,Night Ferry,0.0.1,Dark blue and pure black themes with soft green text for working at night.
+2026-12-29T22:53:26.67Z,smlegg.vice-ca65-debug,smlegg,vice-ca65-debug,1.0.0,Debug extension for debugging CA65 code in VICE
