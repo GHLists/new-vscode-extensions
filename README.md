@@ -12,27 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 11:21 UTC
+## Latest list — 2026-12-29 12:20 UTC
 
-New extensions published between 2026-12-29 09:21 UTC and 2026-12-29 11:21 UTC.
+New extensions published between 2026-12-29 10:20 UTC and 2026-12-29 12:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T11-21-46-410302Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T12-20-57-951847Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 10:17:09 | [DANKEBIBI.fast-web-copilot-adapter](https://marketplace.visualstudio.com/items?itemName=DANKEBIBI.fast-web-copilot-adapter) | Fast Web for Copilot Chat | 0.2.1 | 用 Fast Web 账号登录，将可用高速模型注入 GitHub Copilot Chat，并提供用量与测速统计面板。 |
-| 2026-12-29 10:20:09 | [mysticcaliph.codeblocks-runner](https://marketplace.visualstudio.com/items?itemName=mysticcaliph.codeblocks-runner) | Code::Blocks Runner (C/C++) | 1.0.0 | Classic Code::Blocks F9 Build & Run experience for C and C++ in VS Code on Wind… |
-| 2026-12-29 10:28:06 | [lfern.vs-agent-mgr](https://marketplace.visualstudio.com/items?itemName=lfern.vs-agent-mgr) | Agent Session Manager | 0.3.0 | All your Claude Code sessions, grouped by repo and worktree: resume them, start… |
-| 2026-12-29 10:33:40 | [IkkoAyagawa.buntai](https://marketplace.visualstudio.com/items?itemName=IkkoAyagawa.buntai) | Buntai 文体モニター | 0.3.0 | 小説のセリフ率・改行率・固有名詞率と目標範囲をリアルタイム表示 |
-| 2026-12-29 10:33:44 | [dmsql.dmsql-auth](https://marketplace.visualstudio.com/items?itemName=dmsql.dmsql-auth) | DMSQL Auth Bridge | 1.0.0 | Optional local UI companion extension for DMSQL in air-gapped Remote-SSH, WSL,… |
-| 2026-12-29 10:39:02 | [Flawtrail.flawtrail-themes](https://marketplace.visualstudio.com/items?itemName=Flawtrail.flawtrail-themes) | Flawtrail Report Themes | 0.1.0 | Make report themes for Flawtrail: real pages beside the code, problems on their… |
-| 2026-12-29 10:39:48 | [develop4.open-outside](https://marketplace.visualstudio.com/items?itemName=develop4.open-outside) | Open Outside: Terminal File Opener | 1.1.3 | Ctrl+click a file in the terminal to open it in its default app, show it in its… |
-| 2026-12-29 10:44:21 | [niefz-dev.qoder-chat](https://marketplace.visualstudio.com/items?itemName=niefz-dev.qoder-chat) | Qoder 本地接入 | 0.1.0 | 在 Trae / VS Code 侧边栏使用 Qoder 模型，并接入 Codex、Cursor、Antigravity（本地桥接） |
-| 2026-12-29 10:49:51 | [mortalHammer92.humanreadable-vscode](https://marketplace.visualstudio.com/items?itemName=mortalHammer92.humanreadable-vscode) | HumanReadable | 1.1.0 | Readability linter for AI-generated code: a score out of 100, safe fixes in one… |
-| 2026-12-29 10:50:27 | [DMRun.vscode-dmrun](https://marketplace.visualstudio.com/items?itemName=DMRun.vscode-dmrun) | DMRun — DreamMaker (DM) Language, DMI S… | 0.1.0 | All-in-one DreamMaker (DM/BYOND) IDE support powered by dmrun-lsp, dmrun-dap, O… |
-| 2026-12-29 10:59:06 | [bigbang.bbg-vscode-extension](https://marketplace.visualstudio.com/items?itemName=bigbang.bbg-vscode-extension) | BigBang.MA Team Pack | 1.0.0 | The BigBang.MA VS Code setup in one install: the team's extensions, shared sett… |
-| 2026-12-29 11:00:29 | [loopback-kr.open-remote-tunnels](https://marketplace.visualstudio.com/items?itemName=loopback-kr.open-remote-tunnels) | Open Remote Tunnels | 0.1.0 | Open a remote window through a self-hosted tunnel. |
-| 2026-12-29 11:08:54 | [monosans.unlit](https://marketplace.visualstudio.com/items?itemName=monosans.unlit) | Unlit OLED Theme | 2026.12.1 | Pure black themes tuned for each kind of OLED screen: QD-OLED, WOLED (Tandem OL… |
+| 2026-12-29 11:14:46 | [cnsharp.cnsharp-eye-care-themes](https://marketplace.visualstudio.com/items?itemName=cnsharp.cnsharp-eye-care-themes) | CnSharp Eye Care Themes | 1.0.0 | Soft, low-glare light color themes for VS Code — gentle tints (绿豆沙绿等柔和护眼色调) tha… |
+| 2026-12-29 11:26:33 | [xmikedigital.css-gradient-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.css-gradient-tools) | CSS Gradient Generator — Linear, Radial… | 1.0.0 | Insert CSS gradient presets and harmonious random palettes, convert gradients t… |
+| 2026-12-29 11:31:05 | [nehahulsurkar.spring-env-switcher](https://marketplace.visualstudio.com/items?itemName=nehahulsurkar.spring-env-switcher) | Env Switcher for Spring | 0.0.1 | See and switch the active Spring Boot profile from the status bar |
+| 2026-12-29 11:32:26 | [VelhoBit.vs-miau](https://marketplace.visualstudio.com/items?itemName=VelhoBit.vs-miau) | VS Miau | 0.1.1 | A cozy pixel-art virtual cat living inside VS Code, inspired by vscode-pets. Li… |
+| 2026-12-29 11:34:40 | [jr-devtools.ado-server-mcp](https://marketplace.visualstudio.com/items?itemName=jr-devtools.ado-server-mcp) | MCP Server for Azure DevOps Server | 1.0.1 | Registers an MCP server for on-premises Azure DevOps Server (work items, pull r… |
+| 2026-12-29 11:59:26 | [codebase-xray.xray-lens](https://marketplace.visualstudio.com/items?itemName=codebase-xray.xray-lens) | X-Ray Lens | 1.0.1 | Real-time static change-impact alerts from Codebase X-Ray on file save. |
+| 2026-12-29 12:02:31 | [devantler-tech.ksail-vscode](https://marketplace.visualstudio.com/items?itemName=devantler-tech.ksail-vscode) | KSail for VS Code | 7.228.1 | One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy… |
 
 ## Data source
 

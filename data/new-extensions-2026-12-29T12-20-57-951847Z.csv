@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T11:14:46.627Z,cnsharp.cnsharp-eye-care-themes,cnsharp,CnSharp Eye Care Themes,1.0.0,"Soft, low-glare light color themes for VS Code — gentle tints (绿豆沙绿等柔和护眼色调) that reduce glare for comfortable daytime coding."
+2026-12-29T11:26:33.723Z,xmikedigital.css-gradient-tools,xmikedigital,"CSS Gradient Generator — Linear, Radial & Conic",1.0.0,"Insert CSS gradient presets and harmonious random palettes, convert gradients to Tailwind or SVG, fully offline."
+2026-12-29T11:31:05.663Z,nehahulsurkar.spring-env-switcher,nehahulsurkar,Env Switcher for Spring,0.0.1,See and switch the active Spring Boot profile from the status bar
+2026-12-29T11:32:26.607Z,VelhoBit.vs-miau,VelhoBit,VS Miau,0.1.1,"A cozy pixel-art virtual cat living inside VS Code, inspired by vscode-pets. Live demo: https://maui.velhobit.com.br"
+2026-12-29T11:34:40.903Z,jr-devtools.ado-server-mcp,jr-devtools,MCP Server for Azure DevOps Server,1.0.1,"Registers an MCP server for on-premises Azure DevOps Server (work items, pull requests, pipelines, test plans, wiki) with Copilot agent mode."
+2026-12-29T11:59:26.047Z,codebase-xray.xray-lens,codebase-xray,X-Ray Lens,1.0.1,Real-time static change-impact alerts from Codebase X-Ray on file save.
+2026-12-29T12:02:31.75Z,devantler-tech.ksail-vscode,devantler-tech,KSail for VS Code,7.228.1,One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy to them with GitOps.
