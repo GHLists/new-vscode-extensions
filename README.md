@@ -12,30 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 20:20 UTC
+## Latest list — 2026-12-29 21:22 UTC
 
-New extensions published between 2026-12-29 18:20 UTC and 2026-12-29 20:20 UTC.
+New extensions published between 2026-12-29 19:22 UTC and 2026-12-29 21:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T20-20-37-944933Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T21-22-43-393739Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 19:24:13 | [automatio.automatio](https://marketplace.visualstudio.com/items?itemName=automatio.automatio) | Automatio AI Agent | 1.0.0 | Give an AI agent a task from the editor, with your selection as context. Read a… |
-| 2026-12-29 19:40:01 | [VishalDodekar.ng-genie](https://marketplace.visualstudio.com/items?itemName=VishalDodekar.ng-genie) | NgGenie | 0.0.1 | Right-click context menu wizard to create Angular projects and run ng generate… |
-| 2026-12-29 19:42:03 | [oddball-studio.env-openapi-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.env-openapi-guard) | Env & OpenAPI Guard | 1.0.0 | 100% offline .env secret leak guard & OpenAPI 3.0/3.1 OWASP API Top-10 linter (… |
-| 2026-12-29 19:43:29 | [oddball-studio.docker-ci-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.docker-ci-guard) | Docker & CI Security Guard | 1.0.0 | 100% offline Dockerfile, Docker Compose & GitHub Actions/GitLab CI supply-chain… |
-| 2026-12-29 19:44:15 | [agentpulsestudio.specsnap-api](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.specsnap-api) | SpecSnap: OpenAPI/Swagger/Postman to Wo… | 1.0.0 | Export OpenAPI 3.x (JSON/YAML), Swagger 2.0 & Postman collections into editable… |
-| 2026-12-29 19:46:09 | [Reglet.reglet-preview](https://marketplace.visualstudio.com/items?itemName=Reglet.reglet-preview) | Reglet Preview | 0.3.0 | Write DITA with the real pages beside the source: a live PDF and web preview th… |
-| 2026-12-29 19:47:54 | [oddball-studio.k8s-iac-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.k8s-iac-guard) | Kubernetes & Terraform/IaC Security Gua… | 1.0.0 | Offline zero-binary Kubernetes YAML & Terraform/OpenTofu HCL security linter (1… |
-| 2026-12-29 19:49:37 | [oddball-studio.ai-rules-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.ai-rules-guard) | AI Prompt & Rules-File Security Guard | 1.0.0 | Offline IDE security guard for AI Rules-File Backdoors (.cursorrules, AGENTS.md… |
-| 2026-12-29 19:50:57 | [fsbraun.elan](https://marketplace.visualstudio.com/items?itemName=fsbraun.elan) | ELAN for Clang and LLVM | 1.0.0 | Edit, check and run ELAN programs and install packets. |
-| 2026-12-29 19:52:07 | [oddball-studio.graphql-rest-bola-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.graphql-rest-bola-guard) | GraphQL & REST API Auth/BOLA Security G… | 1.0.0 | 100% offline 16-rule IDE guard catching OWASP API1 BOLA/IDOR, GraphQL introspec… |
-| 2026-12-29 19:52:46 | [loopmew.loopmew-cart-cues](https://marketplace.visualstudio.com/items?itemName=loopmew.loopmew-cart-cues) | LoopMew Cart Cues | 1.0.0 | Add motion-aware cart confirmations to Liquid and HTML with three editable snip… |
-| 2026-12-29 19:54:34 | [oddball-studio.supply-chain-lockfile-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.supply-chain-lockfile-guard) | Supply-Chain & Lockfile Security Guard | 1.0.0 | 100% offline 16-rule IDE guard catching npm postinstall malware, pip --extra-in… |
-| 2026-12-29 19:54:36 | [FlatClaw.flatcode](https://marketplace.visualstudio.com/items?itemName=FlatClaw.flatcode) | FlatCode | 7.9.9 | The coding agent of FlatClaw, the open-source Private AI Platform. Use it with… |
-| 2026-12-29 19:55:57 | [rsi-exiqo.exiqo](https://marketplace.visualstudio.com/items?itemName=rsi-exiqo.exiqo) | EXiQO | 4.1.31 | EXiQO for VS Code by R Systems International: an autonomous coding agent on you… |
-| 2026-12-29 19:56:21 | [oddball-studio.nextjs-react-sec-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.nextjs-react-sec-guard) | Next.js & React Auth/XSS Security Guard | 1.0.0 | 100% offline 16-rule IDE guard catching Next.js Server Action BOLA, NEXT_PUBLIC… |
-| 2026-12-29 19:57:23 | [SHUBHAMGUPTA.ppt-pdf-viewer](https://marketplace.visualstudio.com/items?itemName=SHUBHAMGUPTA.ppt-pdf-viewer) | PPT & PDF Viewer | 0.1.0 | View PowerPoint (.pptx) and PDF files inside VS Code: thumbnails, search, zoom… |
+| 2026-12-29 20:13:46 | [IbrahimTayyab.helix-lang](https://marketplace.visualstudio.com/items?itemName=IbrahimTayyab.helix-lang) | Helix Language | 1.0.0 | Syntax highlighting and LSP support for Helix (.hlxs) |
+| 2026-12-29 20:26:16 | [henryng15.rewindspace](https://marketplace.visualstudio.com/items?itemName=henryng15.rewindspace) | Rewindspace | 0.1.0 | Local history for a whole folder: keeps versions of the files changed by the ed… |
+| 2026-12-29 20:26:37 | [fabricio-rojas.blood-language-server](https://marketplace.visualstudio.com/items?itemName=fabricio-rojas.blood-language-server) | Blood (Language Server) | 0.1.0 | Blood language support: live errors, hover, go to definition, symbols, folding… |
+| 2026-12-29 20:45:58 | [ngriebel1.genova-language](https://marketplace.visualstudio.com/items?itemName=ngriebel1.genova-language) | .gnv | 0.0.2 | Visual Studio Code extension for the Genova Programming Language. |
+| 2026-12-29 20:50:42 | [wilsonvargas.remote-simulator](https://marketplace.visualstudio.com/items?itemName=wilsonvargas.remote-simulator) | RemoteSimulator | 1.0.0 | Use the iOS Simulators of a Mac in a tab, from Windows or Linux |
+| 2026-12-29 20:50:52 | [Bouafia-Adam.map-my-cloud](https://marketplace.visualstudio.com/items?itemName=Bouafia-Adam.map-my-cloud) | Map My Cloud: Cost Calculator | 0.1.0 | A map of the Azure, AWS and Google Cloud infrastructure in your Terraform, Bice… |
+| 2026-12-29 20:51:49 | [StevenMedinaBatista.orbita-theme](https://marketplace.visualstudio.com/items?itemName=StevenMedinaBatista.orbita-theme) | Órbita Theme | 1.0.0 | Pastel Night para Visual Studio Code. Fondo azul nocturno, sintaxis pastel y co… |
+| 2026-12-29 21:00:26 | [yashinoha0302.separate-code-block](https://marketplace.visualstudio.com/items?itemName=yashinoha0302.separate-code-block) | Separate Code Block | 1.0.0 | コメントのマーカーで囲んだ範囲の背景を、タグごとに決めた色で塗り分けます。 / Color the background of code blocks enc… |
+| 2026-12-29 21:10:10 | [adilson889.portugoltipado](https://marketplace.visualstudio.com/items?itemName=adilson889.portugoltipado) | PortugolTipado | 0.1.0 | Cores, erros, geração de C e execução de ficheiros .port |
+| 2026-12-29 21:10:44 | [vulkill.mail-vulkill](https://marketplace.visualstudio.com/items?itemName=vulkill.mail-vulkill) | Mail VulKill – Email, Calendar, Contact… | 1.0.0 | Bring your inbox into your editor's AI chat. Find a conversation, draft the rep… |
+| 2026-12-29 21:13:11 | [serendipbrity.vcm](https://marketplace.visualstudio.com/items?itemName=serendipbrity.vcm) | VCM: View Comment Mirror | 0.1.0 | Keep private comments next to your code without committing them: a private copy… |
+| 2026-12-29 21:13:57 | [converserai.converserai](https://marketplace.visualstudio.com/items?itemName=converserai.converserai) | ConverserAI – AI Transcription, Transla… | 3.0.0 | Transcribe recordings and work with the transcripts, translate text and subtitl… |
 
 ## Data source
 
