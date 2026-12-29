@@ -12,29 +12,27 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 10:21 UTC
+## Latest list — 2026-12-29 11:21 UTC
 
-New extensions published between 2026-12-29 08:21 UTC and 2026-12-29 10:21 UTC.
+New extensions published between 2026-12-29 09:21 UTC and 2026-12-29 11:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T10-21-27-97566Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T11-21-46-410302Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 09:19:41 | [lecaohao2101.markdown-hover-translate](https://marketplace.visualstudio.com/items?itemName=lecaohao2101.markdown-hover-translate) | Markdown Hover Translate | 0.6.1 | Read English IT and AI docs in Vietnamese: hover a sentence or select text in a… |
-| 2026-12-29 09:24:35 | [abofficial.pixel-studio](https://marketplace.visualstudio.com/items?itemName=abofficial.pixel-studio) | Pixel Studio | 0.13.1 | Living 320x200 pixel rooftop workspace for VS Code, Antigravity, Cursor, Windsu… |
-| 2026-12-29 09:24:50 | [abofficial.dev-darshan](https://marketplace.visualstudio.com/items?itemName=abofficial.dev-darshan) | Dev Darshan — Sanatan Mandir | 0.13.1 | A serene, respectful, offline-first Sanatan Mandir inside your IDE with sculpte… |
-| 2026-12-29 09:25:30 | [AviralDhodi.forcetools-local](https://marketplace.visualstudio.com/items?itemName=AviralDhodi.forcetools-local) | ForceTools | 0.1.6 | Launch ForceTools locally in your browser, powered by your Salesforce CLI (sf)… |
-| 2026-12-29 09:26:32 | [RobertODonnell.rill](https://marketplace.visualstudio.com/items?itemName=RobertODonnell.rill) | Rill | 0.1.2 | Compile TypeScript programs for the Rill VM and debug them at their source. |
-| 2026-12-29 09:28:23 | [rajzalavadiya.devdesk](https://marketplace.visualstudio.com/items?itemName=rajzalavadiya.devdesk) | DevDesk | 1.1.0 | Developer tools in a VS Code tab: JSON, PDF, Word, images, encoding, hashes, AP… |
-| 2026-12-29 09:29:11 | [gladykilekwa.eliz](https://marketplace.visualstudio.com/items?itemName=gladykilekwa.eliz) | Eliz | 0.1.0 | Eliz language support: syntax highlighting, autocomplete, hover, go to definiti… |
-| 2026-12-29 09:35:30 | [saad-patil.apex-snippets](https://marketplace.visualstudio.com/items?itemName=saad-patil.apex-snippets) | Apex Snippets and Autocomplete | 1.5.0 | Salesforce Apex snippets plus IntelliSense: List/Set/Map, standard Apex class (… |
-| 2026-12-29 09:37:50 | [tanvir-yzu.lumenflow-studio](https://marketplace.visualstudio.com/items?itemName=tanvir-yzu.lumenflow-studio) | LumenFlow Studio — Color, Icons & Typog… | 1.0.0 | A coordinated modern editor suite with five readable palettes, colorful SVG fil… |
-| 2026-12-29 09:41:01 | [manulife-internal.chrome-native-tools](https://marketplace.visualstudio.com/items?itemName=manulife-internal.chrome-native-tools) | Chrome Native Tools for Copilot | 0.1.2 | Native VS Code language model tools for dedicated Chrome: multi-step UI tests,… |
-| 2026-12-29 09:50:06 | [aashish-prajapati.coding-break-eye-care-reminder](https://marketplace.visualstudio.com/items?itemName=aashish-prajapati.coding-break-eye-care-reminder) | Coding Break & Eye-Care Reminder | 0.0.1 | Har 45 minute mein yaad dilata hai: paani pee lo aur aankhon ko aaram do. A sim… |
-| 2026-12-29 09:50:27 | [fate2011947698.keyword-ui-builder](https://marketplace.visualstudio.com/items?itemName=fate2011947698.keyword-ui-builder) | 关键词 UI 搭建器 | 0.2.4 | 用前端关键词代替手写代码：选组件、调 CSS 参数、实时预览，一键生成原生 HTML+CSS / Tailwind / Vue 代码，还能把多个组件拼成整页 |
-| 2026-12-29 09:56:04 | [ai-code-router.ai-code-router](https://marketplace.visualstudio.com/items?itemName=ai-code-router.ai-code-router) | AI Code Router | 0.1.0 | AI-помощник для кода: читает и правит файлы, запускает команды. Оплата с баланс… |
-| 2026-12-29 09:56:21 | [safetopublish.safe-to-publish](https://marketplace.visualstudio.com/items?itemName=safetopublish.safe-to-publish) | Safe to Publish? Security check for AI-… | 0.1.0 | Finds open databases, leaked keys and missing login checks in sites built with… |
-| 2026-12-29 10:04:22 | [claquet-studio.claquet](https://marketplace.visualstudio.com/items?itemName=claquet-studio.claquet) | Claquet Connect | 0.2.3 | Edit video on a local timeline and share selected context between VS Code chats… |
+| 2026-12-29 10:17:09 | [DANKEBIBI.fast-web-copilot-adapter](https://marketplace.visualstudio.com/items?itemName=DANKEBIBI.fast-web-copilot-adapter) | Fast Web for Copilot Chat | 0.2.1 | 用 Fast Web 账号登录，将可用高速模型注入 GitHub Copilot Chat，并提供用量与测速统计面板。 |
+| 2026-12-29 10:20:09 | [mysticcaliph.codeblocks-runner](https://marketplace.visualstudio.com/items?itemName=mysticcaliph.codeblocks-runner) | Code::Blocks Runner (C/C++) | 1.0.0 | Classic Code::Blocks F9 Build & Run experience for C and C++ in VS Code on Wind… |
+| 2026-12-29 10:28:06 | [lfern.vs-agent-mgr](https://marketplace.visualstudio.com/items?itemName=lfern.vs-agent-mgr) | Agent Session Manager | 0.3.0 | All your Claude Code sessions, grouped by repo and worktree: resume them, start… |
+| 2026-12-29 10:33:40 | [IkkoAyagawa.buntai](https://marketplace.visualstudio.com/items?itemName=IkkoAyagawa.buntai) | Buntai 文体モニター | 0.3.0 | 小説のセリフ率・改行率・固有名詞率と目標範囲をリアルタイム表示 |
+| 2026-12-29 10:33:44 | [dmsql.dmsql-auth](https://marketplace.visualstudio.com/items?itemName=dmsql.dmsql-auth) | DMSQL Auth Bridge | 1.0.0 | Optional local UI companion extension for DMSQL in air-gapped Remote-SSH, WSL,… |
+| 2026-12-29 10:39:02 | [Flawtrail.flawtrail-themes](https://marketplace.visualstudio.com/items?itemName=Flawtrail.flawtrail-themes) | Flawtrail Report Themes | 0.1.0 | Make report themes for Flawtrail: real pages beside the code, problems on their… |
+| 2026-12-29 10:39:48 | [develop4.open-outside](https://marketplace.visualstudio.com/items?itemName=develop4.open-outside) | Open Outside: Terminal File Opener | 1.1.3 | Ctrl+click a file in the terminal to open it in its default app, show it in its… |
+| 2026-12-29 10:44:21 | [niefz-dev.qoder-chat](https://marketplace.visualstudio.com/items?itemName=niefz-dev.qoder-chat) | Qoder 本地接入 | 0.1.0 | 在 Trae / VS Code 侧边栏使用 Qoder 模型，并接入 Codex、Cursor、Antigravity（本地桥接） |
+| 2026-12-29 10:49:51 | [mortalHammer92.humanreadable-vscode](https://marketplace.visualstudio.com/items?itemName=mortalHammer92.humanreadable-vscode) | HumanReadable | 1.1.0 | Readability linter for AI-generated code: a score out of 100, safe fixes in one… |
+| 2026-12-29 10:50:27 | [DMRun.vscode-dmrun](https://marketplace.visualstudio.com/items?itemName=DMRun.vscode-dmrun) | DMRun — DreamMaker (DM) Language, DMI S… | 0.1.0 | All-in-one DreamMaker (DM/BYOND) IDE support powered by dmrun-lsp, dmrun-dap, O… |
+| 2026-12-29 10:59:06 | [bigbang.bbg-vscode-extension](https://marketplace.visualstudio.com/items?itemName=bigbang.bbg-vscode-extension) | BigBang.MA Team Pack | 1.0.0 | The BigBang.MA VS Code setup in one install: the team's extensions, shared sett… |
+| 2026-12-29 11:00:29 | [loopback-kr.open-remote-tunnels](https://marketplace.visualstudio.com/items?itemName=loopback-kr.open-remote-tunnels) | Open Remote Tunnels | 0.1.0 | Open a remote window through a self-hosted tunnel. |
+| 2026-12-29 11:08:54 | [monosans.unlit](https://marketplace.visualstudio.com/items?itemName=monosans.unlit) | Unlit OLED Theme | 2026.12.1 | Pure black themes tuned for each kind of OLED screen: QD-OLED, WOLED (Tandem OL… |
 
 ## Data source
 

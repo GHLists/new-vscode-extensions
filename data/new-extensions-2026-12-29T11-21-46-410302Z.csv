@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T10:17:09.207Z,DANKEBIBI.fast-web-copilot-adapter,DANKEBIBI,Fast Web for Copilot Chat,0.2.1,用 Fast Web 账号登录，将可用高速模型注入 GitHub Copilot Chat，并提供用量与测速统计面板。
+2026-12-29T10:20:09.927Z,mysticcaliph.codeblocks-runner,mysticcaliph,Code::Blocks Runner (C/C++),1.0.0,Classic Code::Blocks F9 Build & Run experience for C and C++ in VS Code on Windows with a native external console.
+2026-12-29T10:28:06.8Z,lfern.vs-agent-mgr,lfern,Agent Session Manager,0.3.0,"All your Claude Code sessions, grouped by repo and worktree: resume them, start new ones, get alerts and watch your quota. Interface in Spanish."
+2026-12-29T10:33:40.353Z,IkkoAyagawa.buntai,IkkoAyagawa,Buntai 文体モニター,0.3.0,小説のセリフ率・改行率・固有名詞率と目標範囲をリアルタイム表示
+2026-12-29T10:33:44.1Z,dmsql.dmsql-auth,dmsql,DMSQL Auth Bridge,1.0.0,"Optional local UI companion extension for DMSQL in air-gapped Remote-SSH, WSL, or Dev Container environments. Keeps credentials strictly local and bridges short-lived signed entitlement envelopes over VS Code's native tunnel."
+2026-12-29T10:39:02.61Z,Flawtrail.flawtrail-themes,Flawtrail,Flawtrail Report Themes,0.1.0,"Make report themes for Flawtrail: real pages beside the code, problems on their line, completion, and the PDF and Word file."
+2026-12-29T10:39:48.283Z,develop4.open-outside,develop4,Open Outside: Terminal File Opener,1.1.3,"Ctrl+click a file in the terminal to open it in its default app, show it in its folder, open it in VS Code or copy its path. Folders open in your file manager. Useful for previewing what Claude Code and other AI CLIs make for you."
+2026-12-29T10:44:21.747Z,niefz-dev.qoder-chat,niefz-dev,Qoder 本地接入,0.1.0,在 Trae / VS Code 侧边栏使用 Qoder 模型，并接入 Codex、Cursor、Antigravity（本地桥接）
+2026-12-29T10:49:51.737Z,mortalHammer92.humanreadable-vscode,mortalHammer92,HumanReadable,1.1.0,"Readability linter for AI-generated code: a score out of 100, safe fixes in one click, and a diagnosis that Claude Code, Codex, Copilot and Gemini can act on."
+2026-12-29T10:50:27.477Z,DMRun.vscode-dmrun,DMRun,"DMRun — DreamMaker (DM) Language, DMI Studio & Debugger",0.1.0,"All-in-one DreamMaker (DM/BYOND) IDE support powered by dmrun-lsp, dmrun-dap, Object Tree, Rust engine source peek, lossless DMI Pixel Studio, DMM map preview, hot reload, and DMRun Studio."
+2026-12-29T10:59:06.953Z,bigbang.bbg-vscode-extension,bigbang,BigBang.MA Team Pack,1.0.0,"The BigBang.MA VS Code setup in one install: the team's extensions, shared settings and a short setup guide."
+2026-12-29T11:00:29.807Z,loopback-kr.open-remote-tunnels,loopback-kr,Open Remote Tunnels,0.1.0,Open a remote window through a self-hosted tunnel.
+2026-12-29T11:08:54.233Z,monosans.unlit,monosans,Unlit OLED Theme,2026.12.1,"Pure black themes tuned for each kind of OLED screen: QD-OLED, WOLED (Tandem OLED too) and laptop OLED or AMOLED. Soft, readable colors and no gray panels."
