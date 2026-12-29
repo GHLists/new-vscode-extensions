@@ -12,26 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 23:19 UTC
+## Latest list — 2026-12-29 00:26 UTC
 
-New extensions published between 2026-12-28 21:19 UTC and 2026-12-28 23:19 UTC.
+New extensions published between 2026-12-28 22:26 UTC and 2026-12-29 00:26 UTC.
 
-[Full CSV](data/new-extensions-2026-12-28T23-19-09-308956Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T00-26-47-387937Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 22:16:45 | [nasrij.remapper](https://marketplace.visualstudio.com/items?itemName=nasrij.remapper) | Remapper: JSON, XML and YAML | 0.2.1 | Restructure JSON, XML, YAML, CSV and Excel data by dragging fields. Works offli… |
-| 2026-12-28 22:26:25 | [zorzalabs.nawia](https://marketplace.visualstudio.com/items?itemName=zorzalabs.nawia) | Nawia | 1.0.0 | The Nawia language: error messages that teach while you type, with fixes, types… |
-| 2026-12-28 22:28:27 | [sumika-electronic-materials.vsc-helper](https://marketplace.visualstudio.com/items?itemName=sumika-electronic-materials.vsc-helper) | Sumika VSCode Helper | 1.131.0 | Sumika VSCode Helper - https://dev.azure.com/sumikaelectronicmaterials/ - https… |
-| 2026-12-28 22:33:01 | [catalyst-meta.harness](https://marketplace.visualstudio.com/items?itemName=catalyst-meta.harness) | Catalyst Meta AI Harness | 0.29.3 | Enterprise AI harness for GitHub Copilot: Catalyst agents with a verified featu… |
-| 2026-12-28 22:37:48 | [datadock-labs.eu-cra-sbom-auditor](https://marketplace.visualstudio.com/items?itemName=datadock-labs.eu-cra-sbom-auditor) | EU CRA SBOM & OSS License Auditor | 1.0.0 | Local zero-dependency EU CRA (Regulation (EU) 2024/2847) & BSI TR-03183-2 v2.1.… |
-| 2026-12-28 22:38:37 | [datadock-labs.cert-tls-config-inspector](https://marketplace.visualstudio.com/items?itemName=datadock-labs.cert-tls-config-inspector) | Cert & TLS SC-081v3 Config Inspector | 1.0.0 | Local zero-dependency X.509 certificate, CA/B Forum SC-081v3 (200d/100d/47d) re… |
-| 2026-12-28 22:40:42 | [ChamaraIresh.dataverse-solution-atlas-vscode](https://marketplace.visualstudio.com/items?itemName=ChamaraIresh.dataverse-solution-atlas-vscode) | Dataverse Solution Atlas | 1.4.1 | Right-click any Dynamics 365 / Power Platform .zip or unpacked solution folder… |
-| 2026-12-28 22:48:30 | [datadock-labs.iac-finops-security-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.iac-finops-security-guard) | IaC & Cloud FinOps Security Guard | 1.0.0 | Local zero-dependency Terraform, Kubernetes, Helm, and Docker blast-radius secu… |
-| 2026-12-28 22:52:07 | [IrakliGzirishvili.aiwa](https://marketplace.visualstudio.com/items?itemName=IrakliGzirishvili.aiwa) | AIWA | 0.1.0 | The AI Workflow Admin for Claude Code. Design and run multi-agent workflows on… |
-| 2026-12-28 23:04:16 | [pcorna.ai-config-explorer](https://marketplace.visualstudio.com/items?itemName=pcorna.ai-config-explorer) | AI Config Explorer | 1.0.0 | Browse, check and sync your Claude Code and GitHub Copilot configuration: skill… |
-| 2026-12-28 23:07:22 | [RetinaLab.chewie](https://marketplace.visualstudio.com/items?itemName=RetinaLab.chewie) | chewie | 0.1.0 | Colours and a file icon for .chewie files: tags, column names and types. |
-| 2026-12-28 23:11:52 | [joor0x.tmux-agents](https://marketplace.visualstudio.com/items?itemName=joor0x.tmux-agents) | TmuxAgents — Multi-Agent Tmux Panel & S… | 1.0.1 | Run multiple instances of Claude Code, Codex, Antigravity, OpenCode, Hermes, Pi… |
+| 2026-12-28 23:15:20 | [Elma.package-focus](https://marketplace.visualstudio.com/items?itemName=Elma.package-focus) | Package Focus | 0.2.2 | Show only the folders you are working on in the normal Explorer. Made for monor… |
+| 2026-12-28 23:18:40 | [mdalhagg.ai-uses-report](https://marketplace.visualstudio.com/items?itemName=mdalhagg.ai-uses-report) | AiUsesReport — AI Token Usage & Models | 1.2.2 | Track local AI token usage (today, yesterday, 7/30/90 days), cache efficiency,… |
+| 2026-12-28 23:23:15 | [LeTorky.python-visual-changes](https://marketplace.visualstudio.com/items?itemName=LeTorky.python-visual-changes) | python_visual_changes | 0.3.0 | See the Python and TypeScript classes and functions you are changing, and what… |
+| 2026-12-28 23:24:37 | [GPeSoS.lilypond-assistent](https://marketplace.visualstudio.com/items?itemName=GPeSoS.lilypond-assistent) | LilyPond-Assistent | 0.5.0 | Ein Assistent, der das Erstellen und Bearbeiten von LilyPond-Dateien vereinfach… |
+| 2026-12-28 23:44:16 | [zys-x.yang-workbench](https://marketplace.visualstudio.com/items?itemName=zys-x.yang-workbench) | YANG Workbench — NETCONF | 0.1.0 | VS Code 内的 YANG 驱动 NETCONF 配置编辑器（当前仅支持 NETCONF）：设备连接、模型浏览与导入、文本/XML 与可视化配置树双向联动… |
+| 2026-12-28 23:48:09 | [anas-siddique.desi-enter](https://marketplace.visualstudio.com/items?itemName=anas-siddique.desi-enter) | Desi Enter – Meme Sounds | 0.2.1 | Offline meme sound reactions for Enter, Shift+Enter and Delete. |
+| 2026-12-29 00:02:35 | [ethanpubliccloud.copilot-instructions-sync](https://marketplace.visualstudio.com/items?itemName=ethanpubliccloud.copilot-instructions-sync) | ETHAN - Copilot Instructions Sync | 0.1.1 | Keeps shared Copilot custom instructions files up to date in the user profile p… |
+| 2026-12-29 00:12:49 | [carna-robotics.plan-editor](https://marketplace.visualstudio.com/items?itemName=carna-robotics.plan-editor) | Plan | 0.1.8 | A small visual editor for .plan files |
 
 ## Data source
 

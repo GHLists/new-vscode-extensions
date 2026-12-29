@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-28T23:15:20.183Z,Elma.package-focus,Elma,Package Focus,0.2.2,Show only the folders you are working on in the normal Explorer. Made for monorepos.
+2026-12-28T23:18:40.657Z,mdalhagg.ai-uses-report,mdalhagg,AiUsesReport — AI Token Usage & Models,1.2.2,"Track local AI token usage (today, yesterday, 7/30/90 days), cache efficiency, estimated API costs, and discovered AI models for Antigravity, T3 Code, Codex, Ollama, and LM Studio."
+2026-12-28T23:23:15.557Z,LeTorky.python-visual-changes,LeTorky,python_visual_changes,0.3.0,"See the Python and TypeScript classes and functions you are changing, and what they connect to, as folders on a desk. Made for showing a change to someone."
+2026-12-28T23:24:37.44Z,GPeSoS.lilypond-assistent,GPeSoS,LilyPond-Assistent,0.5.0,"Ein Assistent, der das Erstellen und Bearbeiten von LilyPond-Dateien vereinfacht."
+2026-12-28T23:44:16.577Z,zys-x.yang-workbench,zys-x,YANG Workbench — NETCONF,0.1.0,VS Code 内的 YANG 驱动 NETCONF 配置编辑器（当前仅支持 NETCONF）：设备连接、模型浏览与导入、文本/XML 与可视化配置树双向联动、变更对比、下发与响应查看
+2026-12-28T23:48:09.527Z,anas-siddique.desi-enter,anas-siddique,Desi Enter – Meme Sounds,0.2.1,"Offline meme sound reactions for Enter, Shift+Enter and Delete."
+2026-12-29T00:02:35.213Z,ethanpubliccloud.copilot-instructions-sync,ethanpubliccloud,ETHAN - Copilot Instructions Sync,0.1.1,Keeps shared Copilot custom instructions files up to date in the user profile prompts folder.
+2026-12-29T00:12:49.603Z,carna-robotics.plan-editor,carna-robotics,Plan,0.1.8,A small visual editor for .plan files
