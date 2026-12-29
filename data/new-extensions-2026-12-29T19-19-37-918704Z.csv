@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T18:16:13.963Z,peacekeeper.pulado-arcade-studio-mcp,peacekeeper,Pulado Arcade Studio MCP,1.0.3,Remote MCP server extension for VS Code.
+2026-12-29T18:16:29.223Z,Lucas-Lt.lampalagua-oficial,Lucas-Lt,Lampalagua (Lenguaje de ProgramaciÃ³n 100% en EspaÃ±ol),1.0.0,"Soporte oficial, coloreado de sintaxis limpio por indentaciÃ³n y herramientas integradas 100% en espaÃ±ol para archivos .lamp"
+2026-12-29T18:25:14.067Z,Mammut.esp32-plc-studio,Mammut,ESP32 PLC Studio,1.9.10,"IEC 61131-3 PLC/SPS IDE (ST, FUP/FBD, KOP/Ladder, AS/SFC) that compiles to a bytecode VM and generates ready-to-flash ESP32 firmware — runs entirely offline inside VS Code."
+2026-12-29T18:37:31.747Z,RahulBaruah.uronix,RahulBaruah,Uronix,1.0.0,"Put your project online from VS Code: type uronix in the terminal, or press Deploy."
+2026-12-29T18:43:11.297Z,catalystcode.sftp-esy,catalystcode,SFTP Esy,0.1.1,"Connect to SFTP servers from VS Code: browse remote files, edit them in place, and upload or download with progress."
+2026-12-29T18:44:11.213Z,qazaqscript.qazaqscript-language,qazaqscript,QazaqScript: .qzs Syntax Highlighter,0.1.0,QazaqScript тіліндегі .qzs файлдарына арналған синтаксистік бояу.
+2026-12-29T18:46:04.593Z,mfahadiqbal.sect,mfahadiqbal,Sect for Shopify,1.0.0,"Write a Shopify section in one short file. Sect builds the Liquid and the schema on save, with live preview, diagnostics, completion and rename."
+2026-12-29T18:48:04.377Z,liontech.lauda,liontech,Lauda,0.1.0,"Edit Markdown already formatted, side by side with the code, and draw Mermaid diagrams with the mouse."
+2026-12-29T18:53:09.81Z,SpecialDesigns.contract-designer-converter,SpecialDesigns,Contract Designer Multi format converter json<->multi format,1.0.0,Convert between multiple data formats within Contract Designer.
+2026-12-29T19:02:56.793Z,Tusharkumar200.unfoldstack-vscode,Tusharkumar200,UnfoldStack,1.0.0,"Your architecture, unfolded. See how a codebase fits together, what a change can affect, and where it has drifted from its design. Every diagram links back to source."
+2026-12-29T19:10:27.01Z,Kliques.kliques-vscode,Kliques,Kliques Local LLM,0.1.38,Use your local LLM in VS Code Chat through your Kliques Bridge.
