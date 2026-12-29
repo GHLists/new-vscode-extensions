@@ -12,29 +12,24 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 07:21 UTC
+## Latest list — 2026-12-29 08:19 UTC
 
-New extensions published between 2026-12-29 05:21 UTC and 2026-12-29 07:21 UTC.
+New extensions published between 2026-12-29 06:19 UTC and 2026-12-29 08:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T07-21-21-883746Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T08-19-57-255409Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 06:19:14 | [specdraw.specdraw](https://marketplace.visualstudio.com/items?itemName=specdraw.specdraw) | SpecDraw — AI-Native Engineering Diagra… | 0.13.1 | Zero-backend Pure-Rust WASM live preview, line/column IR diagnostics, JSON Sche… |
-| 2026-12-29 06:20:01 | [weaccess-ai.accessibility-studio](https://marketplace.visualstudio.com/items?itemName=weaccess-ai.accessibility-studio) | WeAccess Studio | 0.1.31 | Catch WCAG accessibility issues as you write UI code: 14 mobile and web platfor… |
-| 2026-12-29 06:23:07 | [yunboom.yuelan](https://marketplace.visualstudio.com/items?itemName=yunboom.yuelan) | 阅栏 | 0.1.0 | 在 VS Code 状态栏读书，支持 Legado、微信读书和番茄小说。 |
-| 2026-12-29 06:23:12 | [sky-digital-dreams.msuo-ai-studio](https://marketplace.visualstudio.com/items?itemName=sky-digital-dreams.msuo-ai-studio) | MSUO AI Studio | 0.7.17 | The Platform for Human-AI Co-Engineered Distributed Systems. MSUO AI Studio int… |
-| 2026-12-29 06:26:56 | [imqi1.vscode-ui-style-preset](https://marketplace.visualstudio.com/items?itemName=imqi1.vscode-ui-style-preset) | VSCode UI Style Preset（侧边栏风格预设） | 0.2.0 | 仿 Custom UI Style 的本地 UI 风格预设扩展：用一条设置项切换侧边栏风格（VSCode 原生 / 仿 JetBrains IDE 竖向风格）… |
-| 2026-12-29 06:36:30 | [inkmap.runwatch-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.runwatch-vscode) | Scheduled Task Monitor · RunWatch | 0.1.1 | Scheduled Task Monitor — Check scheduled reports against receipts and business… |
-| 2026-12-29 06:36:52 | [inkmap.batchdoc-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.batchdoc-vscode) | Word Mail Merge · BatchDoc | 0.1.1 | Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview sa… |
-| 2026-12-29 06:37:08 | [inkmap.diskradar-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.diskradar-vscode) | Disk Space Monitor · DiskRadar | 0.1.1 | Disk Space Monitor — Track free space and fast growth in selected folders. Esti… |
-| 2026-12-29 06:37:25 | [inkmap.collectcheck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.collectcheck-vscode) | Assignment Submission Tracker · Collect… | 0.1.1 | Assignment Submission Tracker — Match submitted files to a class roster. Compar… |
-| 2026-12-29 06:37:43 | [inkmap.revisioncheck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.revisioncheck-vscode) | Manuscript Revision Review · RevisionCh… | 0.1.1 | Manuscript Revision Review — Cross-check reviewer comments against replies and… |
-| 2026-12-29 06:38:24 | [inkmap.toolscope-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.toolscope-vscode) | MCP Configuration Audit · ToolScope | 0.1.1 | MCP Configuration Audit — Compare tool declarations across local configurations… |
-| 2026-12-29 06:40:36 | [inkmap.actioninbox-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.actioninbox-vscode) | Agent Approval Inbox · ActionInbox | 0.1.1 | Agent Approval Inbox — Organize pending approvals and failed events. Group repe… |
-| 2026-12-29 06:43:14 | [voluma-labs.voluma-api-client](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-api-client) | Voluma API Client – REST & HTTP Requests | 1.0.0 | Send HTTP requests from .http files and see the response next to your code. Wor… |
-| 2026-12-29 06:47:04 | [Pragmax500.roc-theme-unofficial](https://marketplace.visualstudio.com/items?itemName=Pragmax500.roc-theme-unofficial) | Roc Theme (Unofficial) | 0.2.0 | Light and dark themes for Roc: interface colors inspired by the Joy guide, synt… |
-| 2026-12-29 06:57:43 | [chrisyesaya.laravel-map](https://marketplace.visualstudio.com/items?itemName=chrisyesaya.laravel-map) | Laravel Map | 1.0.0 | See which tables and columns each API of a Laravel project reads, changes and s… |
+| 2026-12-29 07:19:34 | [zylwin.team-format](https://marketplace.visualstudio.com/items?itemName=zylwin.team-format) | Team Format | 0.1.9 | 团队代码格式规范：Prettier 风格选择、配置保存、批量格式化与变更审查。 |
+| 2026-12-29 07:25:24 | [aymanhamdoun.smart-search-everywhere](https://marketplace.visualstudio.com/items?itemName=aymanhamdoun.smart-search-everywhere) | Smart Search: Search Everywhere & Repla… | 0.5.1 | Search Everywhere and Replace in Files in one popup (Shift Shift): All / Classe… |
+| 2026-12-29 07:26:04 | [aymanhamdoun.smart-goto-usages](https://marketplace.visualstudio.com/items?itemName=aymanhamdoun.smart-goto-usages) | Smart Go To: Declaration, Implementatio… | 0.5.1 | One shortcut (and Cmd/Ctrl+Click) to follow code: from a usage to its declarati… |
+| 2026-12-29 07:35:37 | [priyanshu-dev.love-bomb](https://marketplace.visualstudio.com/items?itemName=priyanshu-dev.love-bomb) | Love Bomb 💗 | 0.2.0 | One click. A whole VS Code window full of soft, floating pink hearts. For Windo… |
+| 2026-12-29 07:51:33 | [ThomasRohde.saydraw-diagrams](https://marketplace.visualstudio.com/items?itemName=ThomasRohde.saydraw-diagrams) | Saydraw: diagrams from text | 0.2.0 | Write what a diagram means and see the drawing next to it. 101 types of diagram… |
+| 2026-12-29 08:04:07 | [githugs.githugs-theme](https://marketplace.visualstudio.com/items?itemName=githugs.githugs-theme) | GitHugs Theme | 1.1.1 | Near black with neon and purple. Comes in dark, soft, and light. Every part of… |
+| 2026-12-29 08:05:15 | [PlayoLUHA.luha-lang](https://marketplace.visualstudio.com/items?itemName=PlayoLUHA.luha-lang) | LUHA — Ngôn ngữ lập trình tiếng Việt | 0.2.0 | Hỗ trợ ngôn ngữ lập trình tiếng Việt LUHA (.lha): tô màu cú pháp, gợi ý lệnh //… |
+| 2026-12-29 08:08:57 | [SakanaCodeforVSCode.sakana-code-sidebar](https://marketplace.visualstudio.com/items?itemName=SakanaCodeforVSCode.sakana-code-sidebar) | Sakana Code Sidebar | 0.1.0 | An unofficial Claude-style VS Code sidebar powered by the Sakana Code CLI. |
+| 2026-12-29 08:11:05 | [Zabon.zabon](https://marketplace.visualstudio.com/items?itemName=Zabon.zabon) | Zabon | 0.4.6 | Errors while you type, completions, types, definitions, renaming and colors for… |
+| 2026-12-29 08:11:08 | [whythohh.nord-luminous](https://marketplace.visualstudio.com/items?itemName=whythohh.nord-luminous) | Nord Luminous | 2.6.0 | A crisp, eye-friendly Nord theme on Deep Obsidian Polar Night (#171B23) — authe… |
 
 ## Data source
 

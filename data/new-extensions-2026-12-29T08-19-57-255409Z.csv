@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T07:19:34.52Z,zylwin.team-format,zylwin,Team Format,0.1.9,团队代码格式规范：Prettier 风格选择、配置保存、批量格式化与变更审查。
+2026-12-29T07:25:24.39Z,aymanhamdoun.smart-search-everywhere,aymanhamdoun,Smart Search: Search Everywhere & Replace in Files,0.5.1,"Search Everywhere and Replace in Files in one popup (Shift Shift): All / Classes / Files / Folders / Symbols / Actions / Text tabs, typo-tolerant matching, collapsible results and in-place replace."
+2026-12-29T07:26:04.333Z,aymanhamdoun.smart-goto-usages,aymanhamdoun,"Smart Go To: Declaration, Implementations & Usages",0.5.1,"One shortcut (and Cmd/Ctrl+Click) to follow code: from a usage to its declaration, from a declaration to its implementations, or to its usages when there are none."
+2026-12-29T07:35:37.65Z,priyanshu-dev.love-bomb,priyanshu-dev,Love Bomb 💗,0.2.0,"One click. A whole VS Code window full of soft, floating pink hearts. For Windows."
+2026-12-29T07:51:33.917Z,ThomasRohde.saydraw-diagrams,ThomasRohde,Saydraw: diagrams from text,0.2.0,"Write what a diagram means and see the drawing next to it. 101 types of diagrams and charts, five styles, SVG and editable PowerPoint."
+2026-12-29T08:04:07.683Z,githugs.githugs-theme,githugs,GitHugs Theme,1.1.1,"Near black with neon and purple. Comes in dark, soft, and light. Every part of your code gets its own color."
+2026-12-29T08:05:15.123Z,PlayoLUHA.luha-lang,PlayoLUHA,LUHA — Ngôn ngữ lập trình tiếng Việt,0.2.0,"Hỗ trợ ngôn ngữ lập trình tiếng Việt LUHA (.lha): tô màu cú pháp, gợi ý lệnh //, chọn màu tiếng Việt trực quan, báo lỗi tức thì, giao diện LUHA Rose và chạy tệp ngay trong VS Code."
+2026-12-29T08:08:57.647Z,SakanaCodeforVSCode.sakana-code-sidebar,SakanaCodeforVSCode,Sakana Code Sidebar,0.1.0,An unofficial Claude-style VS Code sidebar powered by the Sakana Code CLI.
+2026-12-29T08:11:05.183Z,Zabon.zabon,Zabon,Zabon,0.4.6,"Errors while you type, completions, types, definitions, renaming and colors for zabon."
+2026-12-29T08:11:08.08Z,whythohh.nord-luminous,whythohh,Nord Luminous,2.6.0,"A crisp, eye-friendly Nord theme on Deep Obsidian Polar Night (#171B23) — authentic Scandinavian hues, minimal 3-color Nord brackets, darker outer chrome, and synchronized IDE interactions. Includes standard and No Italic editions."
