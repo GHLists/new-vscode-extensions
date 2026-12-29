@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T15:20:25.71Z,bencoden.code-notes-map,bencoden,Code Notes & Map,0.3.0,"Pin sticky notes to your code, see the classes and methods in the open file in a side panel, and mark what matters with colors and highlights."
+2026-12-29T15:26:44.83Z,AhmedMHussein.review-desk-azure-devops,AhmedMHussein,Review Desk for Azure DevOps,2.4.2,"Review Azure DevOps pull requests, branches and releases in VS Code."
+2026-12-29T15:41:00.767Z,AkhilaBabu.git-change-transfer,AkhilaBabu,Git Change Transfer,0.1.2,Preview and selectively apply changes between Git branches.
+2026-12-29T15:43:26.937Z,TSDigitalWorkshop.diff-reel,TSDigitalWorkshop,Diff Reel: Code Animation & Screenshots,1.0.0,"Turn Git changes into animated videos and code into beautiful screenshots. MP4, GIF and PNG, made on your computer in your own theme."
+2026-12-29T15:43:43.14Z,TSDigitalWorkshop.rewind-deploy,TSDigitalWorkshop,Rewind Deploy: SFTP/FTP with Undo,1.0.0,"Upload to your server over SFTP, FTP or FTPS and undo it with one click. Every file is backed up before it changes, passwords stay in the system keychain."
+2026-12-29T15:54:55.963Z,junpeiwada.jpexplorer,junpeiwada,JP Explorer,0.2.0,常設のファイル名フィルターと Finder 風のアイコン表示を備えた、macOS 用のエクスプローラー。Git の色分け、ドラッグ移動、Cmd+Z での取り消し、プレビューつき。
+2026-12-29T15:58:52.437Z,anarchy54.renkov,anarchy54,renkov: Trino SQL Formatter,0.7.2,"Fast formatter for Trino SQL: queries, DDL, DML, WITH FUNCTION, SQL routines, MATCH_RECOGNIZE and more"
+2026-12-29T16:02:15.857Z,Schocktools.rapid-template,Schocktools,Rapid Template,0.0.1,"Generate text from a template and clipboard CSV data, in either direction."
+2026-12-29T16:03:09.187Z,regexpilot.regexpilot-2,regexpilot,RegexPilot 2: Visualise Your Regular Expressions,2.0.0,"Hover over a regular expression to see it as a drawing, with what it matches in plain words. Works in 21 languages and needs no app or account."
+2026-12-29T16:03:50.19Z,regexpilot.regexpilot-2-container,regexpilot,RegexPilot 2 Container Engines,2.0.0,Runs a regex on the engines of your dev container and shows the matches in the RegexPilot app
+2026-12-29T16:14:13.14Z,agentpulsestudio.slidesnap-pptx,agentpulsestudio,SlideSnap: Markdown to Editable PowerPoint (.pptx),1.0.0,"Export Markdown files & outlines into native editable 16:9 PowerPoint (.pptx) decks with KPI cards, tables, dark code panels & speaker notes. 100% local, zero Pandoc."
+2026-12-29T16:14:56.903Z,KleberSantanadeOliveira.jinga,KleberSantanadeOliveira,Jinga,8.6.17,"Suporte à linguagem Jinga: realce, autocomplete que sabe o tipo (métodos por tipo, argumentos nomeados, libs instaladas), hover, definição, diagnóstico e depurador."

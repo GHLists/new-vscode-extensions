@@ -12,30 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 15:22 UTC
+## Latest list — 2026-12-29 16:21 UTC
 
-New extensions published between 2026-12-29 13:22 UTC and 2026-12-29 15:22 UTC.
+New extensions published between 2026-12-29 14:21 UTC and 2026-12-29 16:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T15-22-41-436779Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T16-21-45-919264Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 14:17:21 | [NeelODE.submarine](https://marketplace.visualstudio.com/items?itemName=NeelODE.submarine) | Submarine | 0.2.0 | Lightweight room-based plain-text sync utility for saved files. |
-| 2026-12-29 14:17:29 | [chuta2323.totonou-editor](https://marketplace.visualstudio.com/items?itemName=chuta2323.totonou-editor) | totonou. | 8.1.2 | JSONやMarkdownの文書をマインドマップとテキストで編集できる日本語エディターです。 |
-| 2026-12-29 14:27:44 | [kh4f.strawl](https://marketplace.visualstudio.com/items?itemName=kh4f.strawl) | Strawl | 1.0.1 | 🪶 CSS Language Support for Strawl Blocks |
-| 2026-12-29 14:28:16 | [flyinghippo.eu-cbam-2027-xml-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-cbam-2027-xml-linter) | EU CBAM 2026/1740 XML & CN/TARIC Linter | 1.0.0 | Free local EU CBAM Definitive Registry XML linter (Reg 2026/1740): checks EORI,… |
-| 2026-12-29 14:28:21 | [flyinghippo.eu-eudr-geojson-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-eudr-geojson-linter) | EU EUDR GeoJSON Polygon Linter (TRACES… | 1.0.0 | Free local GeoJSON linter for EU EUDR TRACES NT: catches <6 decimal coordinates… |
-| 2026-12-29 14:28:23 | [flyinghippo.irs-aca-1095c-xml-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.irs-aca-1095c-xml-linter) | IRS ACA 1095-C AIR XML Preflight Linter | 1.0.0 | Free local IRS ACA 1094-C/1095-C AIR XML & CSV linter: checks SSN prefixes, Lin… |
-| 2026-12-29 14:31:05 | [Minato3000.bring-me-model-vscode](https://marketplace.visualstudio.com/items?itemName=Minato3000.bring-me-model-vscode) | Bring Me Model | 1.0.0 | Load, run and manage LLMs on your own GPUs: see whether a model fits, choose it… |
-| 2026-12-29 14:48:34 | [DaudRaza.easy-html](https://marketplace.visualstudio.com/items?itemName=DaudRaza.easy-html) | Easy HTML | 0.9.0 | Easy HTML by Daud Raza, Deivoho Enterprises. Turn HTML tasks into web pages wit… |
-| 2026-12-29 14:56:26 | [lital-hagayan.markdown-preview-studio](https://marketplace.visualstudio.com/items?itemName=lital-hagayan.markdown-preview-studio) | Markdown Preview Studio | 1.2.0 | Read what your coding agent wrote: see what changed, copy for your agent, track… |
-| 2026-12-29 15:00:14 | [jianlv-lang.jian-lang](https://marketplace.visualstudio.com/items?itemName=jianlv-lang.jian-lang) | Jian (简律) Language Support | 0.10.5 | 简律 (Jian / JianLv) 语言官方 VS Code 插件：语法高亮、函数级增量 LSP（诊断/QuickFix/跨文件跳转与引用/安全重命名/SM… |
-| 2026-12-29 15:00:16 | [dikayx.predawn-ember](https://marketplace.visualstudio.com/items?itemName=dikayx.predawn-ember) | Predawn Ember | 1.1.2 | Warm dark and light themes for Visual Studio Code. Based on the Predawn theme f… |
-| 2026-12-29 15:06:10 | [ruediste.vscode-java-mcp](https://marketplace.visualstudio.com/items?itemName=ruediste.vscode-java-mcp) | Java MCP Bridge for Claude Code | 0.2.2 | Exposes Java compiler diagnostics (JDT LS) and the VS Code Test Runner to Claud… |
-| 2026-12-29 15:06:29 | [OricodeAI.oricodeai](https://marketplace.visualstudio.com/items?itemName=OricodeAI.oricodeai) | Oricode AI Assistant | 2.1.49 | AI for SAP development and customizing in VS Code — write ABAP classes, RAP bus… |
-| 2026-12-29 15:13:21 | [0x15b3f.egy-clap](https://marketplace.visualstudio.com/items?itemName=0x15b3f.egy-clap) | Egyptian Clap | 0.1.0 | A cartoon Egyptian character claps and says a short Egyptian line when your bui… |
-| 2026-12-29 15:14:19 | [israel-requena-arzuaga.brakvo](https://marketplace.visualstudio.com/items?itemName=israel-requena-arzuaga.brakvo) | Brakvo — lenguaje súper seguro de Junco… | 0.4.0 | Resaltado de sintaxis ES/EN, snippets y configuración para archivos .brakvo. Du… |
-| 2026-12-29 15:15:02 | [anas-siddique.desi-keys](https://marketplace.visualstudio.com/items?itemName=anas-siddique.desi-keys) | Desi Keys – Meme Sounds | 0.1.0 | Offline meme sound effects for undo, copy, delete, enter and Shift combinations… |
+| 2026-12-29 15:20:25 | [bencoden.code-notes-map](https://marketplace.visualstudio.com/items?itemName=bencoden.code-notes-map) | Code Notes & Map | 0.3.0 | Pin sticky notes to your code, see the classes and methods in the open file in… |
+| 2026-12-29 15:26:44 | [AhmedMHussein.review-desk-azure-devops](https://marketplace.visualstudio.com/items?itemName=AhmedMHussein.review-desk-azure-devops) | Review Desk for Azure DevOps | 2.4.2 | Review Azure DevOps pull requests, branches and releases in VS Code. |
+| 2026-12-29 15:41:00 | [AkhilaBabu.git-change-transfer](https://marketplace.visualstudio.com/items?itemName=AkhilaBabu.git-change-transfer) | Git Change Transfer | 0.1.2 | Preview and selectively apply changes between Git branches. |
+| 2026-12-29 15:43:26 | [TSDigitalWorkshop.diff-reel](https://marketplace.visualstudio.com/items?itemName=TSDigitalWorkshop.diff-reel) | Diff Reel: Code Animation & Screenshots | 1.0.0 | Turn Git changes into animated videos and code into beautiful screenshots. MP4,… |
+| 2026-12-29 15:43:43 | [TSDigitalWorkshop.rewind-deploy](https://marketplace.visualstudio.com/items?itemName=TSDigitalWorkshop.rewind-deploy) | Rewind Deploy: SFTP/FTP with Undo | 1.0.0 | Upload to your server over SFTP, FTP or FTPS and undo it with one click. Every… |
+| 2026-12-29 15:54:55 | [junpeiwada.jpexplorer](https://marketplace.visualstudio.com/items?itemName=junpeiwada.jpexplorer) | JP Explorer | 0.2.0 | 常設のファイル名フィルターと Finder 風のアイコン表示を備えた、macOS 用のエクスプローラー。Git の色分け、ドラッグ移動、Cmd+Z での取り消… |
+| 2026-12-29 15:58:52 | [anarchy54.renkov](https://marketplace.visualstudio.com/items?itemName=anarchy54.renkov) | renkov: Trino SQL Formatter | 0.7.2 | Fast formatter for Trino SQL: queries, DDL, DML, WITH FUNCTION, SQL routines, M… |
+| 2026-12-29 16:02:15 | [Schocktools.rapid-template](https://marketplace.visualstudio.com/items?itemName=Schocktools.rapid-template) | Rapid Template | 0.0.1 | Generate text from a template and clipboard CSV data, in either direction. |
+| 2026-12-29 16:03:09 | [regexpilot.regexpilot-2](https://marketplace.visualstudio.com/items?itemName=regexpilot.regexpilot-2) | RegexPilot 2: Visualise Your Regular Ex… | 2.0.0 | Hover over a regular expression to see it as a drawing, with what it matches in… |
+| 2026-12-29 16:03:50 | [regexpilot.regexpilot-2-container](https://marketplace.visualstudio.com/items?itemName=regexpilot.regexpilot-2-container) | RegexPilot 2 Container Engines | 2.0.0 | Runs a regex on the engines of your dev container and shows the matches in the… |
+| 2026-12-29 16:14:13 | [agentpulsestudio.slidesnap-pptx](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx) | SlideSnap: Markdown to Editable PowerPo… | 1.0.0 | Export Markdown files & outlines into native editable 16:9 PowerPoint (.pptx) d… |
+| 2026-12-29 16:14:56 | [KleberSantanadeOliveira.jinga](https://marketplace.visualstudio.com/items?itemName=KleberSantanadeOliveira.jinga) | Jinga | 8.6.17 | Suporte à linguagem Jinga: realce, autocomplete que sabe o tipo (métodos por ti… |
 
 ## Data source
 
