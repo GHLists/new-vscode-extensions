@@ -12,25 +12,29 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 06:22 UTC
+## Latest list — 2026-12-29 07:21 UTC
 
-New extensions published between 2026-12-29 04:22 UTC and 2026-12-29 06:22 UTC.
+New extensions published between 2026-12-29 05:21 UTC and 2026-12-29 07:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T06-22-44-449332Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T07-21-21-883746Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 05:28:57 | [Umut-btb.orderpeek](https://marketplace.visualstudio.com/items?itemName=Umut-btb.orderpeek) | OrderPeek — Time & Space Complexity | 0.3.2 | Live Big O estimates for Python, C++, Java, JavaScript and TypeScript. |
-| 2026-12-29 05:31:17 | [hellorester.remote-native-bridge](https://marketplace.visualstudio.com/items?itemName=hellorester.remote-native-bridge) | Remote Native Bridge | 0.1.0 | Open and reveal Remote SSH files directly in local desktop apps and Finder/Expl… |
-| 2026-12-29 05:32:55 | [Slankydudl.Repo-snippets](https://marketplace.visualstudio.com/items?itemName=Slankydudl.Repo-snippets) | GitHub Repo Snippets | 1.0.2 | Autocomplete, Browse and insert snippets from a GitHub repository. |
-| 2026-12-29 05:49:34 | [dhruv4023.git-markdown-link](https://marketplace.visualstudio.com/items?itemName=dhruv4023.git-markdown-link) | Git Markdown Link | 1.0.0 | Copy the selected code as a Markdown link to its GitHub location. |
-| 2026-12-29 05:54:38 | [MimikkAi.playwright-cli-vscode-copilot](https://marketplace.visualstudio.com/items?itemName=MimikkAi.playwright-cli-vscode-copilot) | Playwright CLI for Copilot | 26.1229.16 | Control local Playwright CLI browser sessions from GitHub Copilot and VS Code. |
-| 2026-12-29 05:57:32 | [invincible2511.titrate](https://marketplace.visualstudio.com/items?itemName=invincible2511.titrate) | Titrate | 0.1.0 | See the AI sessions at work in your project, the files they hold and the skills… |
-| 2026-12-29 06:00:55 | [jarmatage.plume-tcl](https://marketplace.visualstudio.com/items?itemName=jarmatage.plume-tcl) | plume for Tcl | 0.1.0 | Findings, formatting and navigation for Tcl 8.6, from the plume language server |
-| 2026-12-29 06:01:37 | [Rusp.rusp](https://marketplace.visualstudio.com/items?itemName=Rusp.rusp) | Rusp | 0.1.0 | Rusp language server client: diagnostics while you type, completion, go to defi… |
-| 2026-12-29 06:07:48 | [wenjing-cao.latex-bilingual-studio](https://marketplace.visualstudio.com/items?itemName=wenjing-cao.latex-bilingual-studio) | LaTeX Bilingual Studio | 0.1.0 | Side-by-side real-time English-Chinese LaTeX paper editor with KaTeX math rende… |
-| 2026-12-29 06:11:42 | [tools-hub.doodle-vscode](https://marketplace.visualstudio.com/items?itemName=tools-hub.doodle-vscode) | Doodle · 自由画板 | 1.0.0 | 在代码旁画流程图、整理思路。支持 Mermaid、手绘模板、工作区草稿和 .doodle 文件，离线可用。 |
-| 2026-12-29 06:16:39 | [sourav2024.patangbaaz](https://marketplace.visualstudio.com/items?itemName=sourav2024.patangbaaz) | Patangbaaz | 1.0.0 | Fly Indian fighter kites from a Punjab rooftop, cut your neighbours' strings, a… |
+| 2026-12-29 06:19:14 | [specdraw.specdraw](https://marketplace.visualstudio.com/items?itemName=specdraw.specdraw) | SpecDraw — AI-Native Engineering Diagra… | 0.13.1 | Zero-backend Pure-Rust WASM live preview, line/column IR diagnostics, JSON Sche… |
+| 2026-12-29 06:20:01 | [weaccess-ai.accessibility-studio](https://marketplace.visualstudio.com/items?itemName=weaccess-ai.accessibility-studio) | WeAccess Studio | 0.1.31 | Catch WCAG accessibility issues as you write UI code: 14 mobile and web platfor… |
+| 2026-12-29 06:23:07 | [yunboom.yuelan](https://marketplace.visualstudio.com/items?itemName=yunboom.yuelan) | 阅栏 | 0.1.0 | 在 VS Code 状态栏读书，支持 Legado、微信读书和番茄小说。 |
+| 2026-12-29 06:23:12 | [sky-digital-dreams.msuo-ai-studio](https://marketplace.visualstudio.com/items?itemName=sky-digital-dreams.msuo-ai-studio) | MSUO AI Studio | 0.7.17 | The Platform for Human-AI Co-Engineered Distributed Systems. MSUO AI Studio int… |
+| 2026-12-29 06:26:56 | [imqi1.vscode-ui-style-preset](https://marketplace.visualstudio.com/items?itemName=imqi1.vscode-ui-style-preset) | VSCode UI Style Preset（侧边栏风格预设） | 0.2.0 | 仿 Custom UI Style 的本地 UI 风格预设扩展：用一条设置项切换侧边栏风格（VSCode 原生 / 仿 JetBrains IDE 竖向风格）… |
+| 2026-12-29 06:36:30 | [inkmap.runwatch-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.runwatch-vscode) | Scheduled Task Monitor · RunWatch | 0.1.1 | Scheduled Task Monitor — Check scheduled reports against receipts and business… |
+| 2026-12-29 06:36:52 | [inkmap.batchdoc-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.batchdoc-vscode) | Word Mail Merge · BatchDoc | 0.1.1 | Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview sa… |
+| 2026-12-29 06:37:08 | [inkmap.diskradar-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.diskradar-vscode) | Disk Space Monitor · DiskRadar | 0.1.1 | Disk Space Monitor — Track free space and fast growth in selected folders. Esti… |
+| 2026-12-29 06:37:25 | [inkmap.collectcheck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.collectcheck-vscode) | Assignment Submission Tracker · Collect… | 0.1.1 | Assignment Submission Tracker — Match submitted files to a class roster. Compar… |
+| 2026-12-29 06:37:43 | [inkmap.revisioncheck-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.revisioncheck-vscode) | Manuscript Revision Review · RevisionCh… | 0.1.1 | Manuscript Revision Review — Cross-check reviewer comments against replies and… |
+| 2026-12-29 06:38:24 | [inkmap.toolscope-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.toolscope-vscode) | MCP Configuration Audit · ToolScope | 0.1.1 | MCP Configuration Audit — Compare tool declarations across local configurations… |
+| 2026-12-29 06:40:36 | [inkmap.actioninbox-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.actioninbox-vscode) | Agent Approval Inbox · ActionInbox | 0.1.1 | Agent Approval Inbox — Organize pending approvals and failed events. Group repe… |
+| 2026-12-29 06:43:14 | [voluma-labs.voluma-api-client](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-api-client) | Voluma API Client – REST & HTTP Requests | 1.0.0 | Send HTTP requests from .http files and see the response next to your code. Wor… |
+| 2026-12-29 06:47:04 | [Pragmax500.roc-theme-unofficial](https://marketplace.visualstudio.com/items?itemName=Pragmax500.roc-theme-unofficial) | Roc Theme (Unofficial) | 0.2.0 | Light and dark themes for Roc: interface colors inspired by the Joy guide, synt… |
+| 2026-12-29 06:57:43 | [chrisyesaya.laravel-map](https://marketplace.visualstudio.com/items?itemName=chrisyesaya.laravel-map) | Laravel Map | 1.0.0 | See which tables and columns each API of a Laravel project reads, changes and s… |
 
 ## Data source
 
