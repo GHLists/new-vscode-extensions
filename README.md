@@ -12,26 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 21:22 UTC
+## Latest list — 2026-12-29 22:21 UTC
 
-New extensions published between 2026-12-29 19:22 UTC and 2026-12-29 21:22 UTC.
+New extensions published between 2026-12-29 20:21 UTC and 2026-12-29 22:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T21-22-43-393739Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T22-21-32-899174Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 20:13:46 | [IbrahimTayyab.helix-lang](https://marketplace.visualstudio.com/items?itemName=IbrahimTayyab.helix-lang) | Helix Language | 1.0.0 | Syntax highlighting and LSP support for Helix (.hlxs) |
-| 2026-12-29 20:26:16 | [henryng15.rewindspace](https://marketplace.visualstudio.com/items?itemName=henryng15.rewindspace) | Rewindspace | 0.1.0 | Local history for a whole folder: keeps versions of the files changed by the ed… |
-| 2026-12-29 20:26:37 | [fabricio-rojas.blood-language-server](https://marketplace.visualstudio.com/items?itemName=fabricio-rojas.blood-language-server) | Blood (Language Server) | 0.1.0 | Blood language support: live errors, hover, go to definition, symbols, folding… |
-| 2026-12-29 20:45:58 | [ngriebel1.genova-language](https://marketplace.visualstudio.com/items?itemName=ngriebel1.genova-language) | .gnv | 0.0.2 | Visual Studio Code extension for the Genova Programming Language. |
-| 2026-12-29 20:50:42 | [wilsonvargas.remote-simulator](https://marketplace.visualstudio.com/items?itemName=wilsonvargas.remote-simulator) | RemoteSimulator | 1.0.0 | Use the iOS Simulators of a Mac in a tab, from Windows or Linux |
-| 2026-12-29 20:50:52 | [Bouafia-Adam.map-my-cloud](https://marketplace.visualstudio.com/items?itemName=Bouafia-Adam.map-my-cloud) | Map My Cloud: Cost Calculator | 0.1.0 | A map of the Azure, AWS and Google Cloud infrastructure in your Terraform, Bice… |
-| 2026-12-29 20:51:49 | [StevenMedinaBatista.orbita-theme](https://marketplace.visualstudio.com/items?itemName=StevenMedinaBatista.orbita-theme) | Órbita Theme | 1.0.0 | Pastel Night para Visual Studio Code. Fondo azul nocturno, sintaxis pastel y co… |
-| 2026-12-29 21:00:26 | [yashinoha0302.separate-code-block](https://marketplace.visualstudio.com/items?itemName=yashinoha0302.separate-code-block) | Separate Code Block | 1.0.0 | コメントのマーカーで囲んだ範囲の背景を、タグごとに決めた色で塗り分けます。 / Color the background of code blocks enc… |
-| 2026-12-29 21:10:10 | [adilson889.portugoltipado](https://marketplace.visualstudio.com/items?itemName=adilson889.portugoltipado) | PortugolTipado | 0.1.0 | Cores, erros, geração de C e execução de ficheiros .port |
-| 2026-12-29 21:10:44 | [vulkill.mail-vulkill](https://marketplace.visualstudio.com/items?itemName=vulkill.mail-vulkill) | Mail VulKill – Email, Calendar, Contact… | 1.0.0 | Bring your inbox into your editor's AI chat. Find a conversation, draft the rep… |
-| 2026-12-29 21:13:11 | [serendipbrity.vcm](https://marketplace.visualstudio.com/items?itemName=serendipbrity.vcm) | VCM: View Comment Mirror | 0.1.0 | Keep private comments next to your code without committing them: a private copy… |
-| 2026-12-29 21:13:57 | [converserai.converserai](https://marketplace.visualstudio.com/items?itemName=converserai.converserai) | ConverserAI – AI Transcription, Transla… | 3.0.0 | Transcribe recordings and work with the transcripts, translate text and subtitl… |
+| 2026-12-29 21:10:26 | [taiiot.taiiot](https://marketplace.visualstudio.com/items?itemName=taiiot.taiiot) | Tai-IoT | 0.8.1 | 为 224 种开发板新建并编译工程，其中 178 种可烧录并读取串口；命令与 AI 对话都能用。Projects for 224 development bo… |
+| 2026-12-29 21:20:16 | [flashapx.flash-apx](https://marketplace.visualstudio.com/items?itemName=flashapx.flash-apx) | FlashApx | 0.3.5 | Run and debug Salesforce Apex tests on your own machine, with results and code… |
+| 2026-12-29 21:21:02 | [aymlabs.pio-projects](https://marketplace.visualstudio.com/items?itemName=aymlabs.pio-projects) | PIO Projects | 0.1.2 | All PlatformIO projects of the workspace in one tree. Expand a project, right-c… |
+| 2026-12-29 21:33:04 | [diluxon.insegna](https://marketplace.visualstudio.com/items?itemName=diluxon.insegna) | Insegna | 0.1.6 | The logo, the colour and the name of the project, always visible in every VS Co… |
+| 2026-12-29 21:34:53 | [fareselshinawy.code-clarimap](https://marketplace.visualstudio.com/items?itemName=fareselshinawy.code-clarimap) | Code Clarimap | 1.0.0 | Your PHP and Laravel code, made clear. See how it works together as a map, flow… |
+| 2026-12-29 21:36:02 | [KaneBaltazarAlanoca.markdown-beautiful](https://marketplace.visualstudio.com/items?itemName=KaneBaltazarAlanoca.markdown-beautiful) | KloUtility | 0.6.3 | Abre Markdown con estilos en el navegador o expórtalo a HTML. |
+| 2026-12-29 21:41:49 | [signaldatalab.recall-radar](https://marketplace.visualstudio.com/items?itemName=signaldatalab.recall-radar) | Recall Radar — Local Product Recall Che… | 0.1.10 | Check product names, models and UPCs against official U.S. CPSC and FDA recall… |
+| 2026-12-29 21:48:09 | [jisungshin.pseudocode-lens](https://marketplace.visualstudio.com/items?itemName=jisungshin.pseudocode-lens) | Pseudocode Lens | 0.3.1 | Read AI-written TypeScript as pseudocode linked to the real code, and edit the… |
+| 2026-12-29 22:02:27 | [inkmap.dossierkit-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.dossierkit-vscode) | PDF Binder & Bookmarks · DossierKit | 0.1.2 | PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF page… |
+| 2026-12-29 22:04:37 | [inkmap.grantproof-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.grantproof-vscode) | Grant Proposal & Checklist · GrantProof | 0.1.2 | Grant Proposal & Checklist: Review NSFC application requirements, flag missing… |
+| 2026-12-29 22:04:39 | [inkmap.researchmap-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.researchmap-vscode) | Research Flowchart & PPTX · ResearchMap | 0.1.2 | Research Flowchart & PPTX: Turn a research outline into an editable PowerPoint… |
+| 2026-12-29 22:04:43 | [inkmap.dataproof-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.dataproof-vscode) | Manuscript Data & Excel Check · DataPro… | 0.1.2 | Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tab… |
+| 2026-12-29 22:04:45 | [inkmap.grantbudget-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.grantbudget-vscode) | Grant Budget & Justification · GrantBud… | 0.1.2 | Grant Budget & Justification: Build a research budget, reconcile partner transf… |
+| 2026-12-29 22:04:49 | [inkmap.granttrack-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.granttrack-vscode) | Grant Number & Funding Check · GrantTra… | 0.1.2 | Grant Number & Funding Check: Find grant numbers in PDF acknowledgments. Check… |
+| 2026-12-29 22:04:51 | [inkmap.statproof-vscode](https://marketplace.visualstudio.com/items?itemName=inkmap.statproof-vscode) | Statistics Check & P-value Review · Sta… | 0.1.2 | Statistics Check & P-value Review: Recalculate p-values from t and F tests, acc… |
+| 2026-12-29 22:07:37 | [wilsonvargas.git-dusted](https://marketplace.visualstudio.com/items?itemName=wilsonvargas.git-dusted) | Git Dusted | 0.1.0 | Lines nobody has touched in years gather dust and cobwebs. |
 
 ## Data source
 
