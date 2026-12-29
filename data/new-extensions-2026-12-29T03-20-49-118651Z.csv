@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T02:29:39.663Z,Saw-mon-and-Natalie.sui-move-test-adapter,Saw-mon-and-Natalie,Sui Move Test Adapter,0.2.0,"Discover, run and debug Sui Move unit tests in the native Testing view."
+2026-12-29T02:53:22.363Z,vsclip.phone-clip,vsclip,Phone Clip,0.4.1,Beta
+2026-12-29T02:53:40.353Z,vanetec.aspec-vscode,vanetec,Aspec Language,0.1.0,Support du langage Aspec (coloration syntaxique et serveur LSP)
+2026-12-29T02:55:41.877Z,kriyadhya.aita,kriyadhya,Kriyadhya,0.1.3,"Kriyadhya in VS Code's side bar: check, preview and upload notebook assignments, and draft them with the assistant."
+2026-12-29T02:56:14.09Z,lumecomputer.lume-computer,lumecomputer,Lume Computer,0.1.0,"Lume's agent for your code: it reads the project, edits files and runs commands, and you approve what matters."
