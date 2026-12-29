@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T16:19:00.993Z,revcol.extensor,revcol,Extensor,0.1.0,"Share project decisions across Codex, Claude Code and Antigravity sessions, verify handoffs, restore context and track local token usage."
+2026-12-29T16:23:34.557Z,jojin1709.krell-lang,jojin1709,Krell,0.5.1,"Syntax highlighting, snippets, live LSP errors, and Run/Format commands for Krell (.krl)."
+2026-12-29T16:24:31.857Z,agentpulsestudio.tablesnap-xlsx,agentpulsestudio,"TableSnap: CSV, JSON & JSONL to Safe Excel (.xlsx)",1.0.0,"Export CSV, TSV, JSON, JSONL, NDJSON & Markdown tables into multi-sheet Excel (.xlsx) with leading-zero SKU & long-ID protection. 100% local."
+2026-12-29T16:24:55.9Z,agentpulsestudio.chat2office-docx,agentpulsestudio,Chat2Office: Markdown & LaTeX to Word (.docx),1.0.1,"Export Markdown files with LaTeX math equations, tables & code into editable Microsoft Word (.docx) with native OMML equations. 100% local, zero Pandoc."
+2026-12-29T16:40:39.503Z,MeerSaadMarri.muntazir-sql-formatter,MeerSaadMarri,Muntazir SQL Formatter,0.0.1,Formats raw SQL embedded in PHP and Laravel files without changing the PHP code or the meaning of the SQL.
+2026-12-29T16:42:13.287Z,nujtech.lockkeeper,nujtech,Nujtech Lockkeeper,0.1.0,"One list of MCP servers for Claude Code, Claude Desktop, Cursor, VS Code, Codex and Windsurf, with API keys kept in your OS keychain instead of config files. Free from Nujtech."
+2026-12-29T16:45:38.003Z,dmitrach.pop-php-snippets,dmitrach,Pop PHP Snippets,1.0.0,"PHP code snippets for VS Code: classes, methods, properties, constructors, constants, closures, and arrow functions."
+2026-12-29T16:47:16.36Z,farhanahmad.dbscope,farhanahmad,DBScope,0.1.0,"Simple, clean, read-only PostgreSQL and MongoDB browser. Parent connections show every child database."
+2026-12-29T16:53:07.5Z,alexcassol.vscode-vb6-designer,alexcassol,VB6 Form Designer,0.28.1,"Visual Basic 6 form designer for VS Code: open, draw and edit .frm and .ctl files."
+2026-12-29T16:57:13.087Z,Zerobig.typedbsl,Zerobig,TypedBSL,0.9.0,"TypedBSL language support: hover, completion, diagnostics, quick fixes, navigation, outline, typedbsl.json schema"
+2026-12-29T17:10:36.697Z,hector-ae21.sharedgraph-vscode,hector-ae21,Sharedgraph,0.1.0,"See who calls a function and what a change affects, from the code graph of your repository"
+2026-12-29T17:16:54.267Z,DenersonNobre.kortex-flutter,DenersonNobre,Kortex for Flutter,0.1.0,"CLI generators, doctor checks, and Dart snippets for the Kortex architecture."

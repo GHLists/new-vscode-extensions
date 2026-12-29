@@ -12,26 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 16:21 UTC
+## Latest list — 2026-12-29 17:20 UTC
 
-New extensions published between 2026-12-29 14:21 UTC and 2026-12-29 16:21 UTC.
+New extensions published between 2026-12-29 15:20 UTC and 2026-12-29 17:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T16-21-45-919264Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T17-20-23-090068Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 15:20:25 | [bencoden.code-notes-map](https://marketplace.visualstudio.com/items?itemName=bencoden.code-notes-map) | Code Notes & Map | 0.3.0 | Pin sticky notes to your code, see the classes and methods in the open file in… |
-| 2026-12-29 15:26:44 | [AhmedMHussein.review-desk-azure-devops](https://marketplace.visualstudio.com/items?itemName=AhmedMHussein.review-desk-azure-devops) | Review Desk for Azure DevOps | 2.4.2 | Review Azure DevOps pull requests, branches and releases in VS Code. |
-| 2026-12-29 15:41:00 | [AkhilaBabu.git-change-transfer](https://marketplace.visualstudio.com/items?itemName=AkhilaBabu.git-change-transfer) | Git Change Transfer | 0.1.2 | Preview and selectively apply changes between Git branches. |
-| 2026-12-29 15:43:26 | [TSDigitalWorkshop.diff-reel](https://marketplace.visualstudio.com/items?itemName=TSDigitalWorkshop.diff-reel) | Diff Reel: Code Animation & Screenshots | 1.0.0 | Turn Git changes into animated videos and code into beautiful screenshots. MP4,… |
-| 2026-12-29 15:43:43 | [TSDigitalWorkshop.rewind-deploy](https://marketplace.visualstudio.com/items?itemName=TSDigitalWorkshop.rewind-deploy) | Rewind Deploy: SFTP/FTP with Undo | 1.0.0 | Upload to your server over SFTP, FTP or FTPS and undo it with one click. Every… |
-| 2026-12-29 15:54:55 | [junpeiwada.jpexplorer](https://marketplace.visualstudio.com/items?itemName=junpeiwada.jpexplorer) | JP Explorer | 0.2.0 | 常設のファイル名フィルターと Finder 風のアイコン表示を備えた、macOS 用のエクスプローラー。Git の色分け、ドラッグ移動、Cmd+Z での取り消… |
-| 2026-12-29 15:58:52 | [anarchy54.renkov](https://marketplace.visualstudio.com/items?itemName=anarchy54.renkov) | renkov: Trino SQL Formatter | 0.7.2 | Fast formatter for Trino SQL: queries, DDL, DML, WITH FUNCTION, SQL routines, M… |
-| 2026-12-29 16:02:15 | [Schocktools.rapid-template](https://marketplace.visualstudio.com/items?itemName=Schocktools.rapid-template) | Rapid Template | 0.0.1 | Generate text from a template and clipboard CSV data, in either direction. |
-| 2026-12-29 16:03:09 | [regexpilot.regexpilot-2](https://marketplace.visualstudio.com/items?itemName=regexpilot.regexpilot-2) | RegexPilot 2: Visualise Your Regular Ex… | 2.0.0 | Hover over a regular expression to see it as a drawing, with what it matches in… |
-| 2026-12-29 16:03:50 | [regexpilot.regexpilot-2-container](https://marketplace.visualstudio.com/items?itemName=regexpilot.regexpilot-2-container) | RegexPilot 2 Container Engines | 2.0.0 | Runs a regex on the engines of your dev container and shows the matches in the… |
-| 2026-12-29 16:14:13 | [agentpulsestudio.slidesnap-pptx](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx) | SlideSnap: Markdown to Editable PowerPo… | 1.0.0 | Export Markdown files & outlines into native editable 16:9 PowerPoint (.pptx) d… |
-| 2026-12-29 16:14:56 | [KleberSantanadeOliveira.jinga](https://marketplace.visualstudio.com/items?itemName=KleberSantanadeOliveira.jinga) | Jinga | 8.6.17 | Suporte à linguagem Jinga: realce, autocomplete que sabe o tipo (métodos por ti… |
+| 2026-12-29 16:19:00 | [revcol.extensor](https://marketplace.visualstudio.com/items?itemName=revcol.extensor) | Extensor | 0.1.0 | Share project decisions across Codex, Claude Code and Antigravity sessions, ver… |
+| 2026-12-29 16:23:34 | [jojin1709.krell-lang](https://marketplace.visualstudio.com/items?itemName=jojin1709.krell-lang) | Krell | 0.5.1 | Syntax highlighting, snippets, live LSP errors, and Run/Format commands for Kre… |
+| 2026-12-29 16:24:31 | [agentpulsestudio.tablesnap-xlsx](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.tablesnap-xlsx) | TableSnap: CSV, JSON & JSONL to Safe Ex… | 1.0.0 | Export CSV, TSV, JSON, JSONL, NDJSON & Markdown tables into multi-sheet Excel (… |
+| 2026-12-29 16:24:55 | [agentpulsestudio.chat2office-docx](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.chat2office-docx) | Chat2Office: Markdown & LaTeX to Word (… | 1.0.1 | Export Markdown files with LaTeX math equations, tables & code into editable Mi… |
+| 2026-12-29 16:40:39 | [MeerSaadMarri.muntazir-sql-formatter](https://marketplace.visualstudio.com/items?itemName=MeerSaadMarri.muntazir-sql-formatter) | Muntazir SQL Formatter | 0.0.1 | Formats raw SQL embedded in PHP and Laravel files without changing the PHP code… |
+| 2026-12-29 16:42:13 | [nujtech.lockkeeper](https://marketplace.visualstudio.com/items?itemName=nujtech.lockkeeper) | Nujtech Lockkeeper | 0.1.0 | One list of MCP servers for Claude Code, Claude Desktop, Cursor, VS Code, Codex… |
+| 2026-12-29 16:45:38 | [dmitrach.pop-php-snippets](https://marketplace.visualstudio.com/items?itemName=dmitrach.pop-php-snippets) | Pop PHP Snippets | 1.0.0 | PHP code snippets for VS Code: classes, methods, properties, constructors, cons… |
+| 2026-12-29 16:47:16 | [farhanahmad.dbscope](https://marketplace.visualstudio.com/items?itemName=farhanahmad.dbscope) | DBScope | 0.1.0 | Simple, clean, read-only PostgreSQL and MongoDB browser. Parent connections sho… |
+| 2026-12-29 16:53:07 | [alexcassol.vscode-vb6-designer](https://marketplace.visualstudio.com/items?itemName=alexcassol.vscode-vb6-designer) | VB6 Form Designer | 0.28.1 | Visual Basic 6 form designer for VS Code: open, draw and edit .frm and .ctl fil… |
+| 2026-12-29 16:57:13 | [Zerobig.typedbsl](https://marketplace.visualstudio.com/items?itemName=Zerobig.typedbsl) | TypedBSL | 0.9.0 | TypedBSL language support: hover, completion, diagnostics, quick fixes, navigat… |
+| 2026-12-29 17:10:36 | [hector-ae21.sharedgraph-vscode](https://marketplace.visualstudio.com/items?itemName=hector-ae21.sharedgraph-vscode) | Sharedgraph | 0.1.0 | See who calls a function and what a change affects, from the code graph of your… |
+| 2026-12-29 17:16:54 | [DenersonNobre.kortex-flutter](https://marketplace.visualstudio.com/items?itemName=DenersonNobre.kortex-flutter) | Kortex for Flutter | 0.1.0 | CLI generators, doctor checks, and Dart snippets for the Kortex architecture. |
 
 ## Data source
 
