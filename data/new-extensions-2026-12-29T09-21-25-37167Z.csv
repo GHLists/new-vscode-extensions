@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T08:15:45.523Z,fastestrank.fastestrank-seo,fastestrank,FastestRank SEO,0.1.0,"Set up FastestRank MCP in Cursor, Windsurf, or VS Code, catch on-page SEO issues offline, apply quick fixes, and check remaining credits."
+2026-12-29T08:18:22.717Z,amldi.result-language,amldi,Result Language,0.2.14,The Result programming language interpreter and VS Code syntax support.
+2026-12-29T08:23:49.55Z,ozgen.orpheus,ozgen,Orpheus,0.1.4,"Local-first multi-agent orchestration for AI coding with Codex, Copilot, Claude and Gemini (Antigravity). Your agents. Your accounts. Your rules."
+2026-12-29T08:38:59.777Z,SakanaCodeforVSCode.sakana-code-for-vscode,SakanaCodeforVSCode,Sakana Code Agent Panel,0.2.0,"An unofficial, movable Claude-style chat panel powered by the Sakana Code CLI."
+2026-12-29T08:47:00.173Z,pasteveil.pasteveil-vscode-windows,pasteveil,Pasteveil (Windows),0.1.0,"For Windows. Stops registered secrets reaching AI tools from your editor, terminal, Claude Code, Codex and Antigravity. Zero-knowledge: only keyed fingerprints are ever compared."
+2026-12-29T08:51:00.55Z,tanvir-yzu.blood-project-studio,tanvir-yzu,Blood Project Studio,0.3.1,"Unofficial Blood Lang tooling: Blood-only auto theme, standalone SVG file icons, animated dashboard, native LSP, toolchain doctor, templates and tasks."
+2026-12-29T08:53:06.577Z,Mammut.xiao-esp32s3-tflite,Mammut,XIAO ESP32-S3 TensorFlow Studio,0.9.0,"Programmieren von ESP32-S3-Boards (u. a. XIAO ESP32-S3 Sense) mit TensorFlow Lite Micro – Projektgenerator für mehrere Boards, viele Beispiele mit Weboberfläche, Modell-Training und Workshop."
+2026-12-29T09:02:47.377Z,Yang-Jiashu.opencoconut,Yang-Jiashu,OpenCoconut – LaTeX & PDF Preview,0.1.0,"Compile LaTeX locally on save, preview the PDF side by side and jump to errors. 本地编译 LaTeX，保存后刷新 PDF，点击定位报错。"
+2026-12-29T09:07:46.77Z,Lusure.ReadNovels,Lusure,ReadNovels,0.1.0,在资源管理器中分页阅读本地 TXT
