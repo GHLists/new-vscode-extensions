@@ -12,32 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 14:22 UTC
+## Latest list — 2026-12-29 15:22 UTC
 
-New extensions published between 2026-12-29 12:22 UTC and 2026-12-29 14:22 UTC.
+New extensions published between 2026-12-29 13:22 UTC and 2026-12-29 15:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T14-22-02-286629Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T15-22-41-436779Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 13:17:16 | [Dainellihimself.sublime-theme-for-wayland](https://marketplace.visualstudio.com/items?itemName=Dainellihimself.sublime-theme-for-wayland) | Sublime Theme for Wayland users | 1.0.0 | A VSCode theme that accurately reproduces Sublime Text's Mariana theme for mult… |
-| 2026-12-29 13:18:40 | [DevOrbit.codex-accounts-panel](https://marketplace.visualstudio.com/items?itemName=DevOrbit.codex-accounts-panel) | DevOrbit Codex Accounts | 0.5.4 | See each Codex account’s plan, usage and reset times. Switch accounts from the… |
-| 2026-12-29 13:24:33 | [allratestoday.official-exchange-rates](https://marketplace.visualstudio.com/items?itemName=allratestoday.official-exchange-rates) | Official Exchange Rates by AllRatesToday | 0.1.0 | Convert currency amounts in your code and look up official central bank, tax an… |
-| 2026-12-29 13:24:41 | [Taoist.super-git](https://marketplace.visualstudio.com/items?itemName=Taoist.super-git) | Super Git | 0.1.18 | Explore Git graphs, tags, and revision diffs, and read snapshots with native VS… |
-| 2026-12-29 13:36:33 | [datadock-labs.event-schema-evolution-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.event-schema-evolution-guard) | Event Schema Evolution Guard (Kafka / A… | 1.0.0 | Offline zero-dependency Kafka, Avro (.avsc), Protobuf (.proto), AsyncAPI, and J… |
-| 2026-12-29 13:36:40 | [whm04.deepcsim-vscode](https://marketplace.visualstudio.com/items?itemName=whm04.deepcsim-vscode) | DeepCSIM | 0.3.0 | Find similar and duplicated Python functions as you work, powered by AST analys… |
-| 2026-12-29 13:37:15 | [birchseek.seo-check](https://marketplace.visualstudio.com/items?itemName=birchseek.seo-check) | BirchSeek SEO Check | 1.0.0 | Check Markdown and MDX posts for SEO problems while you write: title and descri… |
-| 2026-12-29 13:37:16 | [datadock-labs.gdpr-pii-residency-auditor](https://marketplace.visualstudio.com/items?itemName=datadock-labs.gdpr-pii-residency-auditor) | GDPR / HIPAA / SOC 2 PII & Data-Residen… | 1.0.0 | Offline zero-dependency multi-language PII/PHI log-leakage, DTO redaction, Luhn… |
-| 2026-12-29 13:44:45 | [soupler-oss.markdown-highlighter](https://marketplace.visualstudio.com/items?itemName=soupler-oss.markdown-highlighter) | Markdown Highlighter | 0.1.0 | Highlight text in a Markdown preview. Highlights are remembered, and your .md f… |
-| 2026-12-29 13:44:48 | [dungeon2k.dungeon-language](https://marketplace.visualstudio.com/items?itemName=dungeon2k.dungeon-language) | Dungeon Language | 0.2.1 | Write Dungeon (.dg), a fast, memory-safe compiled language: live errors, comple… |
-| 2026-12-29 13:46:32 | [Baykus.baykus](https://marketplace.visualstudio.com/items?itemName=Baykus.baykus) | Baykus | 0.2.0 | Your project's Baykus findings, next to the code. |
-| 2026-12-29 13:48:37 | [56498180.audiodeck](https://marketplace.visualstudio.com/items?itemName=56498180.audiodeck) | AudioDeck | 0.1.0 | Audio file browser for VS Code on Windows, macOS, and Linux. Browse and play re… |
-| 2026-12-29 13:59:25 | [nirguk.simple-browser-push](https://marketplace.visualstudio.com/items?itemName=nirguk.simple-browser-push) | Zero-Touch Simple Browser Push | 1.0.0 | Zero-touch preview: an agent or script writes a signal file, and the page opens… |
-| 2026-12-29 14:05:43 | [flyinghippo.ai-api-jan2027-sunset-migrator](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-api-jan2027-sunset-migrator) | AI API Jan 2027 Sunset Migrator (GPT-4o… | 1.0.1 | Free local scanner for Jan 2027 LLM API retirements: OpenAI tts-1 (Jan 6), Bedr… |
-| 2026-12-29 14:05:58 | [flyinghippo.sec-reg-sp-breach-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.sec-reg-sp-breach-linter) | SEC Reg S-P 30-Day Breach Notice Linter | 1.0.1 | Free local linter for amended SEC Regulation S-P (17 CFR 248.30) incident-respo… |
-| 2026-12-29 14:09:07 | [nishchay-joshi.port-master](https://marketplace.visualstudio.com/items?itemName=nishchay-joshi.port-master) | Port Master | 0.1.0 | See which processes are listening on your ports, then stop or restart them. |
-| 2026-12-29 14:09:53 | [trydroply.trydroply](https://marketplace.visualstudio.com/items?itemName=trydroply.trydroply) | Droply.so - Instant Publish | 0.1.0 | Publish HTML pages, static folders, PDFs, and assets from VS Code or Cursor to… |
-| 2026-12-29 14:16:18 | [LaReT.vibecode-env-guard](https://marketplace.visualstudio.com/items?itemName=LaReT.vibecode-env-guard) | VibeCode Env Guard | 0.1.0 | Local-first guardrails for VibeCode projects: hardcoded secrets, unignored .env… |
+| 2026-12-29 14:17:21 | [NeelODE.submarine](https://marketplace.visualstudio.com/items?itemName=NeelODE.submarine) | Submarine | 0.2.0 | Lightweight room-based plain-text sync utility for saved files. |
+| 2026-12-29 14:17:29 | [chuta2323.totonou-editor](https://marketplace.visualstudio.com/items?itemName=chuta2323.totonou-editor) | totonou. | 8.1.2 | JSONやMarkdownの文書をマインドマップとテキストで編集できる日本語エディターです。 |
+| 2026-12-29 14:27:44 | [kh4f.strawl](https://marketplace.visualstudio.com/items?itemName=kh4f.strawl) | Strawl | 1.0.1 | 🪶 CSS Language Support for Strawl Blocks |
+| 2026-12-29 14:28:16 | [flyinghippo.eu-cbam-2027-xml-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-cbam-2027-xml-linter) | EU CBAM 2026/1740 XML & CN/TARIC Linter | 1.0.0 | Free local EU CBAM Definitive Registry XML linter (Reg 2026/1740): checks EORI,… |
+| 2026-12-29 14:28:21 | [flyinghippo.eu-eudr-geojson-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-eudr-geojson-linter) | EU EUDR GeoJSON Polygon Linter (TRACES… | 1.0.0 | Free local GeoJSON linter for EU EUDR TRACES NT: catches <6 decimal coordinates… |
+| 2026-12-29 14:28:23 | [flyinghippo.irs-aca-1095c-xml-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.irs-aca-1095c-xml-linter) | IRS ACA 1095-C AIR XML Preflight Linter | 1.0.0 | Free local IRS ACA 1094-C/1095-C AIR XML & CSV linter: checks SSN prefixes, Lin… |
+| 2026-12-29 14:31:05 | [Minato3000.bring-me-model-vscode](https://marketplace.visualstudio.com/items?itemName=Minato3000.bring-me-model-vscode) | Bring Me Model | 1.0.0 | Load, run and manage LLMs on your own GPUs: see whether a model fits, choose it… |
+| 2026-12-29 14:48:34 | [DaudRaza.easy-html](https://marketplace.visualstudio.com/items?itemName=DaudRaza.easy-html) | Easy HTML | 0.9.0 | Easy HTML by Daud Raza, Deivoho Enterprises. Turn HTML tasks into web pages wit… |
+| 2026-12-29 14:56:26 | [lital-hagayan.markdown-preview-studio](https://marketplace.visualstudio.com/items?itemName=lital-hagayan.markdown-preview-studio) | Markdown Preview Studio | 1.2.0 | Read what your coding agent wrote: see what changed, copy for your agent, track… |
+| 2026-12-29 15:00:14 | [jianlv-lang.jian-lang](https://marketplace.visualstudio.com/items?itemName=jianlv-lang.jian-lang) | Jian (简律) Language Support | 0.10.5 | 简律 (Jian / JianLv) 语言官方 VS Code 插件：语法高亮、函数级增量 LSP（诊断/QuickFix/跨文件跳转与引用/安全重命名/SM… |
+| 2026-12-29 15:00:16 | [dikayx.predawn-ember](https://marketplace.visualstudio.com/items?itemName=dikayx.predawn-ember) | Predawn Ember | 1.1.2 | Warm dark and light themes for Visual Studio Code. Based on the Predawn theme f… |
+| 2026-12-29 15:06:10 | [ruediste.vscode-java-mcp](https://marketplace.visualstudio.com/items?itemName=ruediste.vscode-java-mcp) | Java MCP Bridge for Claude Code | 0.2.2 | Exposes Java compiler diagnostics (JDT LS) and the VS Code Test Runner to Claud… |
+| 2026-12-29 15:06:29 | [OricodeAI.oricodeai](https://marketplace.visualstudio.com/items?itemName=OricodeAI.oricodeai) | Oricode AI Assistant | 2.1.49 | AI for SAP development and customizing in VS Code — write ABAP classes, RAP bus… |
+| 2026-12-29 15:13:21 | [0x15b3f.egy-clap](https://marketplace.visualstudio.com/items?itemName=0x15b3f.egy-clap) | Egyptian Clap | 0.1.0 | A cartoon Egyptian character claps and says a short Egyptian line when your bui… |
+| 2026-12-29 15:14:19 | [israel-requena-arzuaga.brakvo](https://marketplace.visualstudio.com/items?itemName=israel-requena-arzuaga.brakvo) | Brakvo — lenguaje súper seguro de Junco… | 0.4.0 | Resaltado de sintaxis ES/EN, snippets y configuración para archivos .brakvo. Du… |
+| 2026-12-29 15:15:02 | [anas-siddique.desi-keys](https://marketplace.visualstudio.com/items?itemName=anas-siddique.desi-keys) | Desi Keys – Meme Sounds | 0.1.0 | Offline meme sound effects for undo, copy, delete, enter and Shift combinations… |
 
 ## Data source
 

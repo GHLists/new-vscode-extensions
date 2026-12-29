@@ -1,0 +1,17 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T14:17:21.73Z,NeelODE.submarine,NeelODE,Submarine,0.2.0,Lightweight room-based plain-text sync utility for saved files.
+2026-12-29T14:17:29.8Z,chuta2323.totonou-editor,chuta2323,totonou.,8.1.2,JSONやMarkdownの文書をマインドマップとテキストで編集できる日本語エディターです。
+2026-12-29T14:27:44.94Z,kh4f.strawl,kh4f,Strawl,1.0.1,🪶 CSS Language Support for Strawl Blocks
+2026-12-29T14:28:16.327Z,flyinghippo.eu-cbam-2027-xml-linter,flyinghippo,EU CBAM 2026/1740 XML & CN/TARIC Linter,1.0.0,"Free local EU CBAM Definitive Registry XML linter (Reg 2026/1740): checks EORI, deprecated pre-markup nodes, BaseSpecificEmbeddedEmissions, 8/10-digit CN/TARIC & 50t threshold."
+2026-12-29T14:28:21.11Z,flyinghippo.eu-eudr-geojson-linter,flyinghippo,EU EUDR GeoJSON Polygon Linter (TRACES NT),1.0.0,"Free local GeoJSON linter for EU EUDR TRACES NT: catches <6 decimal coordinates, unclosed rings, WGS84 bounds, right-hand winding & self-intersecting polygons."
+2026-12-29T14:28:23.523Z,flyinghippo.irs-aca-1095c-xml-linter,flyinghippo,IRS ACA 1095-C AIR XML Preflight Linter,1.0.0,"Free local IRS ACA 1094-C/1095-C AIR XML & CSV linter: checks SSN prefixes, Line 14/15/16 safe harbor rules & 2026 9.96% affordability with zero SSN uploads."
+2026-12-29T14:31:05.663Z,Minato3000.bring-me-model-vscode,Minato3000,Bring Me Model,1.0.0,"Load, run and manage LLMs on your own GPUs: see whether a model fits, choose its GPU memory, and start it with SGLang, vLLM or llama.cpp."
+2026-12-29T14:48:34.64Z,DaudRaza.easy-html,DaudRaza,Easy HTML,0.9.0,"Easy HTML by Daud Raza, Deivoho Enterprises. Turn HTML tasks into web pages with one press of Tab."
+2026-12-29T14:56:26.707Z,lital-hagayan.markdown-preview-studio,lital-hagayan,Markdown Preview Studio,1.2.0,"Read what your coding agent wrote: see what changed, copy for your agent, track tasks, themes and table of contents. Works in VS Code's built-in Markdown preview."
+2026-12-29T15:00:14.577Z,jianlv-lang.jian-lang,jianlv-lang,Jian (简律) Language Support,0.10.5,简律 (Jian / JianLv) 语言官方 VS Code 插件：语法高亮、函数级增量 LSP（诊断/QuickFix/跨文件跳转与引用/安全重命名/SMT反例悬停/格式化）与源码级 DAP 断点调试器。
+2026-12-29T15:00:16.297Z,dikayx.predawn-ember,dikayx,Predawn Ember,1.1.2,Warm dark and light themes for Visual Studio Code. Based on the Predawn theme for Sublime Text.
+2026-12-29T15:06:10.24Z,ruediste.vscode-java-mcp,ruediste,Java MCP Bridge for Claude Code,0.2.2,Exposes Java compiler diagnostics (JDT LS) and the VS Code Test Runner to Claude Code over a local MCP server.
+2026-12-29T15:06:29.187Z,OricodeAI.oricodeai,OricodeAI,Oricode AI Assistant,2.1.49,"AI for SAP development and customizing in VS Code — write ABAP classes, RAP business objects, CDS views and Fiori/Vue/React frontends, and configure tables, domains, data elements and IMG, from natural-language prompts. Free to start: 500 credits, no credit card. Works with ABAP Cloud and on-premise"
+2026-12-29T15:13:21.02Z,0x15b3f.egy-clap,0x15b3f,Egyptian Clap,0.1.0,"A cartoon Egyptian character claps and says a short Egyptian line when your build, test or run succeeds."
+2026-12-29T15:14:19.147Z,israel-requena-arzuaga.brakvo,israel-requena-arzuaga,"Brakvo — lenguaje súper seguro de Juncos, Puerto Rico",0.4.0,"Resaltado de sintaxis ES/EN, snippets y configuración para archivos .brakvo. Dueño: Israel Requena Arzuaga."
+2026-12-29T15:15:02.313Z,anas-siddique.desi-keys,anas-siddique,Desi Keys – Meme Sounds,0.1.0,"Offline meme sound effects for undo, copy, delete, enter and Shift combinations. Explicit language."
