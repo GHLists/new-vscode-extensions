@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T00:26:03.96Z,satoshihirata.seals-sftp-client,satoshihirata,SEALs_SFTP,0.0.2,SFTP client with a read-only/download/delete Remote Explorer
+2026-12-29T00:35:36.05Z,shenyingge.vichat,shenyingge,ViChat,0.43.0,"Chat with AI coding tools in the sidebar. Use Vim keys to read replies, jump to source lines and navigate Markdown previews."
+2026-12-29T00:57:15.693Z,DomerCD.mq-workbench,DomerCD,MQ Workbench,0.7.0,"Extensión no oficial para administrar IBM MQ: colas, canales, tópicos, seguridad, conexiones, browse de mensajes, MQSC e inyector request/reply. Sin afiliación con IBM."
+2026-12-29T01:15:16.897Z,datadock-labs.sql-migration-safety-guard,datadock-labs,SQL & Migration Safety Guard,1.0.0,"Local zero-dependency SQL & database migration safety guard for Flyway, Liquibase, Prisma, Alembic, EF Core, Drizzle, and raw SQL with 14 deterministic rules, Quick Fixes, SARIF 2.1.0, and stdio MCP server for VS Code & Open VSX. No external binaries, zero egress, zero telemetry."

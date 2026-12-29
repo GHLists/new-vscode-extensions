@@ -12,22 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 00:26 UTC
+## Latest list — 2026-12-29 01:20 UTC
 
-New extensions published between 2026-12-28 22:26 UTC and 2026-12-29 00:26 UTC.
+New extensions published between 2026-12-28 23:20 UTC and 2026-12-29 01:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T00-26-47-387937Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T01-20-25-464018Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-28 23:15:20 | [Elma.package-focus](https://marketplace.visualstudio.com/items?itemName=Elma.package-focus) | Package Focus | 0.2.2 | Show only the folders you are working on in the normal Explorer. Made for monor… |
-| 2026-12-28 23:18:40 | [mdalhagg.ai-uses-report](https://marketplace.visualstudio.com/items?itemName=mdalhagg.ai-uses-report) | AiUsesReport — AI Token Usage & Models | 1.2.2 | Track local AI token usage (today, yesterday, 7/30/90 days), cache efficiency,… |
-| 2026-12-28 23:23:15 | [LeTorky.python-visual-changes](https://marketplace.visualstudio.com/items?itemName=LeTorky.python-visual-changes) | python_visual_changes | 0.3.0 | See the Python and TypeScript classes and functions you are changing, and what… |
-| 2026-12-28 23:24:37 | [GPeSoS.lilypond-assistent](https://marketplace.visualstudio.com/items?itemName=GPeSoS.lilypond-assistent) | LilyPond-Assistent | 0.5.0 | Ein Assistent, der das Erstellen und Bearbeiten von LilyPond-Dateien vereinfach… |
-| 2026-12-28 23:44:16 | [zys-x.yang-workbench](https://marketplace.visualstudio.com/items?itemName=zys-x.yang-workbench) | YANG Workbench — NETCONF | 0.1.0 | VS Code 内的 YANG 驱动 NETCONF 配置编辑器（当前仅支持 NETCONF）：设备连接、模型浏览与导入、文本/XML 与可视化配置树双向联动… |
-| 2026-12-28 23:48:09 | [anas-siddique.desi-enter](https://marketplace.visualstudio.com/items?itemName=anas-siddique.desi-enter) | Desi Enter – Meme Sounds | 0.2.1 | Offline meme sound reactions for Enter, Shift+Enter and Delete. |
-| 2026-12-29 00:02:35 | [ethanpubliccloud.copilot-instructions-sync](https://marketplace.visualstudio.com/items?itemName=ethanpubliccloud.copilot-instructions-sync) | ETHAN - Copilot Instructions Sync | 0.1.1 | Keeps shared Copilot custom instructions files up to date in the user profile p… |
-| 2026-12-29 00:12:49 | [carna-robotics.plan-editor](https://marketplace.visualstudio.com/items?itemName=carna-robotics.plan-editor) | Plan | 0.1.8 | A small visual editor for .plan files |
+| 2026-12-29 00:26:03 | [satoshihirata.seals-sftp-client](https://marketplace.visualstudio.com/items?itemName=satoshihirata.seals-sftp-client) | SEALs_SFTP | 0.0.2 | SFTP client with a read-only/download/delete Remote Explorer |
+| 2026-12-29 00:35:36 | [shenyingge.vichat](https://marketplace.visualstudio.com/items?itemName=shenyingge.vichat) | ViChat | 0.43.0 | Chat with AI coding tools in the sidebar. Use Vim keys to read replies, jump to… |
+| 2026-12-29 00:57:15 | [DomerCD.mq-workbench](https://marketplace.visualstudio.com/items?itemName=DomerCD.mq-workbench) | MQ Workbench | 0.7.0 | Extensión no oficial para administrar IBM MQ: colas, canales, tópicos, segurida… |
+| 2026-12-29 01:15:16 | [datadock-labs.sql-migration-safety-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.sql-migration-safety-guard) | SQL & Migration Safety Guard | 1.0.0 | Local zero-dependency SQL & database migration safety guard for Flyway, Liquiba… |
 
 ## Data source
 
