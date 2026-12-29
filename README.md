@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 04:20 UTC
+## Latest list — 2026-12-29 05:19 UTC
 
-New extensions published between 2026-12-29 02:20 UTC and 2026-12-29 04:20 UTC.
+New extensions published between 2026-12-29 03:19 UTC and 2026-12-29 05:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-29T04-20-49-034573Z.csv)
+[Full CSV](data/new-extensions-2026-12-29T05-19-46-456309Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 03:33:13 | [OpenCSG.scion-vscode](https://marketplace.visualstudio.com/items?itemName=OpenCSG.scion-vscode) | Scion | 0.2.0 | Native diff, inline Quick Diff gutter markers, Timeline history, inline blame,… |
-| 2026-12-29 03:39:48 | [eriweb.my-snippit](https://marketplace.visualstudio.com/items?itemName=eriweb.my-snippit) | My-Snippit | 0.1.0 | Search your My-Snippit snippets, commands, prompts and notes, insert them witho… |
-| 2026-12-29 03:41:03 | [spidertox.intelli-vscode-extension](https://marketplace.visualstudio.com/items?itemName=spidertox.intelli-vscode-extension) | AntiTox Code for VS Code | 0.4.0 | One chat UI for Antigravity (agy), Claude Code, Codex and OpenCode — AntiTox Co… |
-| 2026-12-29 03:53:55 | [mdp-lang.mdp-vscode](https://marketplace.visualstudio.com/items?itemName=mdp-lang.mdp-vscode) | MDP (Markdown Plus) | 0.0.1 | MDP（Markdown Plus）语法高亮，早期实验版 / Syntax highlighting for MDP, early experimental… |
-| 2026-12-29 03:57:53 | [event-spec.event-spec](https://marketplace.visualstudio.com/items?itemName=event-spec.event-spec) | Event Spec | 0.21.1 | Tracking plans as code: diagnostics, completion and hover for event-spec files,… |
-| 2026-12-29 04:00:51 | [wardtest.ward-lang](https://marketplace.visualstudio.com/items?itemName=wardtest.ward-lang) | Ward | 0.1.0 | Syntax highlighting and language configuration for Ward (.ward) formal verifica… |
-| 2026-12-29 04:08:14 | [miguelacaceresr.pecten](https://marketplace.visualstudio.com/items?itemName=miguelacaceresr.pecten) | Pecten | 0.2.0 | Todas las páginas de tu web, vivas y en una sola pantalla mientras editas. |
-| 2026-12-29 04:11:56 | [hypnotic-assembly.harnesskit-ide](https://marketplace.visualstudio.com/items?itemName=hypnotic-assembly.harnesskit-ide) | HarnessKit: Claude Code & Codex Usage,… | 2.2.0 | Visual AI Harness X-Ray (ICM architecture, agent delegation graphs, execution l… |
-| 2026-12-29 04:12:05 | [hypnotic-assembly.auditproof-ide](https://marketplace.visualstudio.com/items?itemName=hypnotic-assembly.auditproof-ide) | AuditProof: SOC 2, ISO 42001 & AI Engin… | 2.1.0 | Action-first SOC 2 & ISO/IEC 42001 Compliance Fix Cockpit: 60s risk scorecard,… |
+| 2026-12-29 04:17:47 | [junax.jun-code](https://marketplace.visualstudio.com/items?itemName=junax.jun-code) | Jun Code | 0.0.31 | An easy-to-use generative AI coding agent for VS Code. Review changes in your e… |
+| 2026-12-29 04:19:39 | [velxio.velxio-simulator](https://marketplace.visualstudio.com/items?itemName=velxio.velxio-simulator) | Velxio Simulator | 1.0.0 | Run the real Velxio simulator for Arduino, ESP32, Raspberry Pi Pico and more in… |
+| 2026-12-29 04:26:46 | [pauli.pauli-ros-toolkit](https://marketplace.visualstudio.com/items?itemName=pauli.pauli-ros-toolkit) | Pauli's ROS Toolkit | 0.1.0 | One install for Pauli's four ROS 2 extensions: URDF Editor, Rosbag Analyzer, RO… |
+| 2026-12-29 04:54:21 | [hellorester.vscode-office-preview](https://marketplace.visualstudio.com/items?itemName=hellorester.vscode-office-preview) | Office Preview • Read Only | 0.1.1 | Preview Word, Excel and PowerPoint files in VS Code, including legacy formats a… |
+| 2026-12-29 04:55:26 | [Slankydudl.Repo-Search](https://marketplace.visualstudio.com/items?itemName=Slankydudl.Repo-Search) | GitHub Repo Search | 1.0.3 | Full-text search for full file code templates stored in a GitHub repository. |
+| 2026-12-29 05:01:56 | [spidertox.antitox-vscode-extension](https://marketplace.visualstudio.com/items?itemName=spidertox.antitox-vscode-extension) | AntiTox Code — VS Code | 0.4.0 | One chat UI for Antigravity (agy), Claude Code, Codex and OpenCode — AntiTox Co… |
 
 ## Data source
 

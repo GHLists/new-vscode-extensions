@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T04:17:47.247Z,junax.jun-code,junax,Jun Code,0.0.31,An easy-to-use generative AI coding agent for VS Code. Review changes in your editor. Requests send relevant project context to the AI service. See the privacy notice.
+2026-12-29T04:19:39.37Z,velxio.velxio-simulator,velxio,Velxio Simulator,1.0.0,"Run the real Velxio simulator for Arduino, ESP32, Raspberry Pi Pico and more inside VS Code, with the firmware of your project or built in the cloud. Requires a paid Velxio plan."
+2026-12-29T04:26:46.313Z,pauli.pauli-ros-toolkit,pauli,Pauli's ROS Toolkit,0.1.0,"One install for Pauli's four ROS 2 extensions: URDF Editor, Rosbag Analyzer, ROS Node Designer and ROS Darshann."
+2026-12-29T04:54:21.047Z,hellorester.vscode-office-preview,hellorester,Office Preview • Read Only,0.1.1,"Preview Word, Excel and PowerPoint files in VS Code, including legacy formats and Remote SSH workspaces."
+2026-12-29T04:55:26.557Z,Slankydudl.Repo-Search,Slankydudl,GitHub Repo Search,1.0.3,Full-text search for full file code templates stored in a GitHub repository.
+2026-12-29T05:01:56.917Z,spidertox.antitox-vscode-extension,spidertox,AntiTox Code — VS Code,0.4.0,"One chat UI for Antigravity (agy), Claude Code, Codex and OpenCode — AntiTox Code (formerly Intelli) inside VS Code and the browser (https://github.com/Spidertox-Labs/Antitox-Code)."
