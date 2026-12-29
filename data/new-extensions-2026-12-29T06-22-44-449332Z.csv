@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T05:28:57.643Z,Umut-btb.orderpeek,Umut-btb,OrderPeek — Time & Space Complexity,0.3.2,"Live Big O estimates for Python, C++, Java, JavaScript and TypeScript."
+2026-12-29T05:31:17.39Z,hellorester.remote-native-bridge,hellorester,Remote Native Bridge,0.1.0,Open and reveal Remote SSH files directly in local desktop apps and Finder/Explorer via local mounts or on-demand SMB reconnect.
+2026-12-29T05:32:55.563Z,Slankydudl.Repo-snippets,Slankydudl,GitHub Repo Snippets,1.0.2,"Autocomplete, Browse and insert snippets from a GitHub repository."
+2026-12-29T05:49:34.517Z,dhruv4023.git-markdown-link,dhruv4023,Git Markdown Link,1.0.0,Copy the selected code as a Markdown link to its GitHub location.
+2026-12-29T05:54:38.757Z,MimikkAi.playwright-cli-vscode-copilot,MimikkAi,Playwright CLI for Copilot,26.1229.16,Control local Playwright CLI browser sessions from GitHub Copilot and VS Code.
+2026-12-29T05:57:32.983Z,invincible2511.titrate,invincible2511,Titrate,0.1.0,"See the AI sessions at work in your project, the files they hold and the skills you can use. A companion for the free Titrate toolkit."
+2026-12-29T06:00:55.963Z,jarmatage.plume-tcl,jarmatage,plume for Tcl,0.1.0,"Findings, formatting and navigation for Tcl 8.6, from the plume language server"
+2026-12-29T06:01:37.67Z,Rusp.rusp,Rusp,Rusp,0.1.0,"Rusp language server client: diagnostics while you type, completion, go to definition, hover and outlines for Rusp apps (rusp lsp)."
+2026-12-29T06:07:48.66Z,wenjing-cao.latex-bilingual-studio,wenjing-cao,LaTeX Bilingual Studio,0.1.0,"Side-by-side real-time English-Chinese LaTeX paper editor with KaTeX math rendering, figure/table/algorithm previews, and free Google Translate."
+2026-12-29T06:11:42.103Z,tools-hub.doodle-vscode,tools-hub,Doodle · 自由画板,1.0.0,在代码旁画流程图、整理思路。支持 Mermaid、手绘模板、工作区草稿和 .doodle 文件，离线可用。
+2026-12-29T06:16:39.303Z,sourav2024.patangbaaz,sourav2024,Patangbaaz,1.0.0,"Fly Indian fighter kites from a Punjab rooftop, cut your neighbours' strings, and take a break without leaving VS Code. Offline, no accounts, no telemetry."
