@@ -12,21 +12,29 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 05:22 UTC
+## Latest list — 2026-12-30 06:20 UTC
 
-New extensions published between 2026-12-30 03:22 UTC and 2026-12-30 05:22 UTC.
+New extensions published between 2026-12-30 04:20 UTC and 2026-12-30 06:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T05-22-06-79547Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T06-20-10-093707Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 04:22:23 | [Tacex.flex](https://marketplace.visualstudio.com/items?itemName=Tacex.flex) | FLEX — Git Automation Studio | 1.2.1 | Smart Git automation for VS Code and Antigravity: adaptive commits, unified Sta… |
-| 2026-12-30 04:39:00 | [JulianDLondono.luck-vscode](https://marketplace.visualstudio.com/items?itemName=JulianDLondono.luck-vscode) | Luck - SQL Runner | 0.1.0 | Runs SQL files on ODBC data sources, with their results in a table. It needs th… |
-| 2026-12-30 04:40:06 | [brishstack.brishstack-theme](https://marketplace.visualstudio.com/items?itemName=brishstack.brishstack-theme) | BrishStack Theme | 1.0.0 | Three calm, readable themes in dark and light: Official, colourful Raindrops, a… |
-| 2026-12-30 04:42:27 | [GravionLabs.ariadne-vscode](https://marketplace.visualstudio.com/items?itemName=GravionLabs.ariadne-vscode) | Ariadne | 2.1.1 | Edit MassTransit saga diagrams (*.saga.yaml) next to the code. |
-| 2026-12-30 05:04:13 | [datadock-labs.pqc-cbom-crypto-inspector](https://marketplace.visualstudio.com/items?itemName=datadock-labs.pqc-cbom-crypto-inspector) | Post-Quantum Cryptography (PQC) & Cyclo… | 1.0.0 | Offline zero-dependency post-quantum cryptography readiness (RSA, ECDSA, DSA, D… |
-| 2026-12-30 05:04:46 | [datadock-labs.dora-nis2-resilience-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.dora-nis2-resilience-guard) | DORA & NIS2 ICT Resilience & Subprocess… | 1.0.0 | Offline zero-dependency DORA, NIS2 & EU Data Act ICT resilience, third-party su… |
-| 2026-12-30 05:16:28 | [boka.boka-code](https://marketplace.visualstudio.com/items?itemName=boka.boka-code) | Boka Code | 0.9.7 | Trợ lý lập trình AI: chat, sửa file, chạy lệnh, xem số dư và mua thêm token. |
+| 2026-12-30 05:22:24 | [nehahulsurkar.sql-peek](https://marketplace.visualstudio.com/items?itemName=nehahulsurkar.sql-peek) | SQL Peek | 0.0.6 | Run and explain PostgreSQL queries from Spring Boot Java code. |
+| 2026-12-30 05:24:41 | [ShawnD-OG.markdown-outline-reader](https://marketplace.visualstudio.com/items?itemName=ShawnD-OG.markdown-outline-reader) | Markdown Outline Reader | 1.0.0 | A floating outline for VS Code Markdown previews, heading level hints, and sepa… |
+| 2026-12-30 05:29:52 | [deveshsharma2201.daily-dsa](https://marketplace.visualstudio.com/items?itemName=deveshsharma2201.daily-dsa) | Daily DSA | 1.1.0 | Today's LeetCode and Codeforces problems in your sidebar. Solve them, push them… |
+| 2026-12-30 05:36:21 | [sitehowl.sitehowl](https://marketplace.visualstudio.com/items?itemName=sitehowl.sitehowl) | SiteHowl | 0.1.0 | Check a public homepage from GitHub Copilot. See HTTP status, redirects and tim… |
+| 2026-12-30 05:40:39 | [Bluetonomous.bluetonomous](https://marketplace.visualstudio.com/items?itemName=Bluetonomous.bluetonomous) | Bluetonomous: find security problems in… | 1.0.0 | Shows security problems while you write, with the reason and the fix. Your code… |
+| 2026-12-30 05:46:52 | [noctivue.noctivue](https://marketplace.visualstudio.com/items?itemName=noctivue.noctivue) | Noctivue Phoenix | 0.1.2 | Noctivue Phoenix language support for source and nestpkg package, lock, and wor… |
+| 2026-12-30 05:47:51 | [Kratugautam99-victorodecverse.victor-odec-verse](https://marketplace.visualstudio.com/items?itemName=Kratugautam99-victorodecverse.victor-odec-verse) | VictorOdecVerse (VOV) | 0.1.0 | 10-in-1 local-first Software Intelligence Universe for VS Code: CodeBrain Knowl… |
+| 2026-12-30 05:53:48 | [binhtran432k.binhtd-test-pack](https://marketplace.visualstudio.com/items?itemName=binhtran432k.binhtd-test-pack) | BinhTD Test Pack | 1.0.0 | On-demand JDK 11, Maven and Allure for VS Code integrated and external shells,… |
+| 2026-12-30 05:55:22 | [Yquietyyqy624.rollui](https://marketplace.visualstudio.com/items?itemName=Yquietyyqy624.rollui) | RollUI — Offline UI, Layout & Theme Pla… | 1.0.0 | Right-click any React (.tsx/.jsx), Vue (.vue), or HTML file/folder to roll 2x2… |
+| 2026-12-30 05:55:59 | [AnandShah.gamix](https://marketplace.visualstudio.com/items?itemName=AnandShah.gamix) | Gamix – Game Studio | 0.1.0 | Play arcade & puzzle games inside VS Code. Import HTML5 games, track achievemen… |
+| 2026-12-30 05:57:00 | [PotterMakes.vscode-claude-agent-watch](https://marketplace.visualstudio.com/items?itemName=PotterMakes.vscode-claude-agent-watch) | Claude Agent Watch (PotterMakes) | 0.1.0 | See what Claude Code's workflow sub-agents are doing, live: one panel per agent… |
+| 2026-12-30 05:58:22 | [PotterMakes.vscode-claude-ultracode-bulletin-board](https://marketplace.visualstudio.com/items?itemName=PotterMakes.vscode-claude-ultracode-bulletin-board) | Ultracode Bulletin Board (PotterMakes) | 0.1.0 | A message board for you and your coding agents, kept as plain Markdown files: b… |
+| 2026-12-30 06:00:01 | [VishalDodekar.ng-kit](https://marketplace.visualstudio.com/items?itemName=VishalDodekar.ng-kit) | NgKit | 0.0.1 | Right-click Angular CLI wizard and scaffolding extension for VS Code. |
+| 2026-12-30 06:06:55 | [trihm.claude-code-session-token-inspector](https://marketplace.visualstudio.com/items?itemName=trihm.claude-code-session-token-inspector) | Claude Code Session Token Inspector · b… | 1.0.0 | See tokens, cache state and estimated cost of every Claude Code session, prompt… |
+| 2026-12-30 06:08:46 | [black-observatory.black-observatory](https://marketplace.visualstudio.com/items?itemName=black-observatory.black-observatory) | Black Observatory | 0.1.0 | A pure black theme where light means something. Colored like stars, layered wit… |
 
 ## Data source
 
