@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T06:18:19.927Z,LuaArtificial.erd-diff,LuaArtificial,ERD Diff,0.6.0,ERD visualization with git-diff-aware change tracking
+2026-12-30T06:25:50.797Z,JansonLv.go-focus-lens,JansonLv,Go Focus Lens,1.5.0,"Navigate Go interface implementations, implemented interfaces and references with one shared CodeLens switch for *_test.go results."
+2026-12-30T06:34:09.353Z,CAUCOLabs.cauco-ai-connect,CAUCOLabs,CAUCO AI Connect,0.1.0,Connect VS Code to the native CAUCO AI macOS app for private local context and controlled editing.
+2026-12-30T06:56:49.85Z,luutuankiet.teach-ide,luutuankiet,teach-ide,0.1.0,"Small coding exercises with a Claude Code tutor: a list of exercises, a check for your solution, and a chat on the right."
+2026-12-30T06:58:34.717Z,JonasHedberg.rpn-48gx,JonasHedberg,RPN 48GX,0.9.4,"The HP 48GX coding environment: User RPL, System RPL, Saturn assembly, ROM R Help Explorer, typed stack analysis, native builds, Object Explorer, Saturn disassembly, GROB designer and unit tests."
+2026-12-30T07:02:37.86Z,anityalab.compose-sarif-offline-guard,anityalab,Compose & SARIF Offline Guard,1.0.0,"100% offline Docker Compose security linter (DCK-001..008 + Quick Fixes), .env AI-agent secret exposure guard, and SARIF 2.1.0 report explorer. Zero telemetry, zero network calls."
+2026-12-30T07:09:02.313Z,exelsior87.devicetree-mapper,exelsior87,DeviceTree Mapper,0.1.0,Inspect resolved Zephyr Devicetree nodes from C and C++ macro hovers.
+2026-12-30T07:09:02.463Z,tanujatiwari.log-todo-helper,tanujatiwari,Log and TODO Helper,0.1.0,Insert debug log lines and see every TODO in your workspace.
+2026-12-30T07:09:46.373Z,abofficial.extpulse,abofficial,ExtPulse — Extension & Repo Analytics,0.1.2,"Unified live analytics cockpit for VS Code Marketplace, Open VSX Registry, GitHub Repos & Releases, npm, and PyPI. Tracks combined downloads, historical growth deltas, version drift across stores, release .vsix downloads, reviews, publisher health score, watchlist benchmarking, README badges, and ex"
+2026-12-30T07:12:26.33Z,openmathmodel.open-math-os,openmathmodel,Open Math OS,0.0.2,Your Open Math OS projects and chats in VS Code
+2026-12-30T07:13:08.337Z,goldwatch.gold-watch,goldwatch,黄金观察,0.2.0,在编辑器中查看黄金行情与走势，自动收集并归档金价相关消息
