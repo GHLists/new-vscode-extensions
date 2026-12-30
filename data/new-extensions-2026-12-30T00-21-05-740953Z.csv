@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2026-12-29T23:21:08.91Z,coreforge10.codeforge10-mcp,coreforge10,CodeForge 10 MCP,1.1.0,Use ten local CodeForge 10 tools from your AI client through the installed desktop engine.
+2026-12-29T23:29:04.993Z,basicnext.basic-next,basicnext,Basic Next Language,0.7.8,"Language support for Basic Next 0.7.8: bni/bnc toolchain, language server, BN* modules and HOST providers."
+2026-12-29T23:29:43.477Z,gp02.dsj4-hill-editor,gp02,DSJ4 Hill Editor,1.0.0,Live 3D preview of Deluxe Ski Jump 4 hill files while you edit them
+2026-12-29T23:30:56.403Z,AcorusDev-ThrynSec.bloodform,AcorusDev-ThrynSec,BloodForm,0.2.0,Visual UI builder for Blood pkg/ui inside VS Code
+2026-12-29T23:34:22.37Z,iexpertcomputing.codex-thread-bridge,iexpertcomputing,Codex Thread Bridge,0.1.1,Synchronize native Codex conversations between authorized computers and continue them in the official Codex interface.
+2026-12-29T23:35:55.99Z,cillianwork.lichen-moss,cillianwork,Lichen Moss,1.0.3,Minimal muted slate-graphite & olive and warm sand color themes.
+2026-12-29T23:42:11.067Z,simscuit.simscuit,simscuit,Simscuit,0.1.0,"Run your Arduino, ESP32, Pico and STM32 firmware in Simscuit's circuit simulator inside VS Code: the circuit's own diagram, buttons and sensors, the Serial Monitor, reload on build, test scenarios and GDB. Runs on your computer, no account needed."
+2026-12-30T00:01:51.573Z,TheCraftedTech.runpilot,TheCraftedTech,RunPilot - One-Click Start & Stop,1.0.0,"One status bar button to start and stop your project. Detects start.bat, run.py, app.py and more, no terminal needed."
+2026-12-30T00:10:10.957Z,ChrisWiegman.vscode-hugo-linker,ChrisWiegman,Hugo Linker,0.1.0,"Autocomplete internal links in Hugo markdown content. Start a link, type part of a page title and get the page's real permalink."
+2026-12-30T00:17:18.813Z,krankvoid.dad-language,krankvoid,الضاد — Dad Language,0.8.0,"Arabic programming language support for Dad 0.8.0: syntax, snippets, vivid theme, and Arabic-friendly editor defaults."
