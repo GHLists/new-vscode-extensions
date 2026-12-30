@@ -12,26 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 01:22 UTC
+## Latest list — 2026-12-30 02:19 UTC
 
-New extensions published between 2026-12-29 23:22 UTC and 2026-12-30 01:22 UTC.
+New extensions published between 2026-12-30 00:19 UTC and 2026-12-30 02:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T01-22-26-35603Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T02-19-44-513194Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 00:16:42 | [arronei.bikeshed-extension](https://marketplace.visualstudio.com/items?itemName=arronei.bikeshed-extension) | Bikeshed Preview | 0.1.1 | Edit Bikeshed (.bs) specs with a live preview to the side, like VS Code's Markd… |
-| 2026-12-30 00:19:10 | [datadock-labs.llm-retirement-finops-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.llm-retirement-finops-guard) | LLM Model Retirement & AI Token FinOps… | 1.0.0 | Offline zero-dependency LLM model retirement (OpenAI, Anthropic, Gemini, Bedroc… |
-| 2026-12-30 00:19:13 | [UnifiedEngineeringSystems.sysml-fabric](https://marketplace.visualstudio.com/items?itemName=UnifiedEngineeringSystems.sysml-fabric) | SysML Fabric | 0.7.13 | SysML v2 / KerML language support with interactive IBD and BDD diagrams. Declar… |
-| 2026-12-30 00:24:57 | [datadock-labs.runtime-ai-license-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.runtime-ai-license-guard) | Commercial Runtime & AI-Weights License… | 1.0.0 | Offline zero-dependency commercial runtime (Oracle JDK, BSL, SSPL, AGPL) and AI… |
-| 2026-12-30 00:25:29 | [datadock-labs.ai-crawler-llms-txt-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.ai-crawler-llms-txt-guard) | AI-Crawler (robots.txt / llms.txt / TDM… | 1.0.0 | Offline zero-dependency robots.txt AI-bot policy, EU TDMRep, llms.txt, sitemap.… |
-| 2026-12-30 00:26:09 | [datadock-labs.eu-ai-act-aibom-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.eu-ai-act-aibom-guard) | EU AI Act, Model Card & AI-BOM Guard | 1.0.0 | Offline zero-dependency EU AI Act (Art. 5, Art. 50), Model Card, AI-BOM manifes… |
-| 2026-12-30 00:26:36 | [datadock-labs.pci-dss-script-sri-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.pci-dss-script-sri-guard) | PCI-DSS 6.4.3 Payment Script SRI & CSP… | 1.0.0 | Offline zero-dependency PCI-DSS 6.4.3 / 11.6.1 payment script Subresource Integ… |
-| 2026-12-30 00:30:51 | [WindowMaker.data-lens](https://marketplace.visualstudio.com/items?itemName=WindowMaker.data-lens) | Data Lens — Fast JSONL, CSV & Log Viewer | 0.1.0 | Open huge JSONL, NDJSON, CSV and log files instantly with streaming paging, liv… |
-| 2026-12-30 00:46:05 | [Orion-services.bella-vscode](https://marketplace.visualstudio.com/items?itemName=Orion-services.bella-vscode) | Bella | 0.1.0 | Converse com a Bella no VS Code, com login Orion Users, anexo do projeto aberto… |
-| 2026-12-30 00:49:08 | [voluma-labs.voluma-live-server](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-live-server) | Voluma Live Server – Live Reload & Loca… | 1.0.0 | A safe, maintained Live Server alternative: one click to preview HTML with live… |
-| 2026-12-30 00:57:54 | [flynt-theme.flynt](https://marketplace.visualstudio.com/items?itemName=flynt-theme.flynt) | Flynt | 2.0.0 | Warm tones. Zero visual noise. |
-| 2026-12-30 01:10:25 | [abdelrahman-magdy.one-row-tabs](https://marketplace.visualstudio.com/items?itemName=abdelrahman-magdy.one-row-tabs) | One Row Tabs | 1.1.0 | A calm, modern tab bar: one row, readable names, and every open tab one shortcu… |
+| 2026-12-30 01:26:34 | [golmok-local.bung-street-mini](https://marketplace.visualstudio.com/items?itemName=golmok-local.bung-street-mini) | 붕어빵 골목왕 Mini | 1.1.2 | 탐색기에서 즐기는 무음 방치형 붕어빵 가게 |
+| 2026-12-30 01:28:39 | [markdownvibe.markdownvibe](https://marketplace.visualstudio.com/items?itemName=markdownvibe.markdownvibe) | MarkdownVibe | 0.3.2 | Live local Markdown preview with diagrams, slides, browser export, rendered dif… |
+| 2026-12-30 01:36:00 | [Shmuelie.embedded-languages](https://marketplace.visualstudio.com/items?itemName=Shmuelie.embedded-languages) | YAML & Markdown Embedded Languages | 0.2.1 | Syntax highlighting and interactive language tooling forwarded from installed p… |
+| 2026-12-30 01:36:34 | [bitlumen.editlume](https://marketplace.visualstudio.com/items?itemName=bitlumen.editlume) | EditLume | 0.1.1 | 通过自选模型提供行内代码补全和同文件下一处编辑建议。两项功能可分别指定 API 地址、协议和模型。 |
+| 2026-12-30 01:39:11 | [Zevriel.cpp-auto-format-idle](https://marketplace.visualstudio.com/items?itemName=Zevriel.cpp-auto-format-idle) | C++ Auto Format (Idle) | 0.3.1 | Format edited C and C++ lines as you type. 在输入停顿、分号、右花括号或换行时，整理修改行的空格与缩进。 |
+| 2026-12-30 01:44:09 | [nathansan.cfx](https://marketplace.visualstudio.com/items?itemName=nathansan.cfx) | CFX | 0.2.0 | Edit, validate, format, compare, and manage Config Format eXtended (CFX) files… |
+| 2026-12-30 02:00:27 | [chen666.git-desk-cn](https://marketplace.visualstudio.com/items?itemName=chen666.git-desk-cn) | Git 工作台 · Git Desk | 0.2.2 | 中文 Git 工作台：在 VS Code 底部查看提交图和文件差异，按变更列表勾选提交，管理分支与搁置。 |
+| 2026-12-30 02:07:24 | [patrickhanna.trail-commits](https://marketplace.visualstudio.com/items?itemName=patrickhanna.trail-commits) | Trails for Git | 0.1.0 | Commit graph, branches, worktrees, stashes, GitHub pull requests and uncommitte… |
+| 2026-12-30 02:14:29 | [rattlebell.rattlebell](https://marketplace.visualstudio.com/items?itemName=rattlebell.rattlebell) | rattlebell | 0.1.0 | Completion, checks, and hints for rattlebell.json, the manifest of a package of… |
 
 ## Data source
 

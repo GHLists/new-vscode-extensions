@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T01:26:34.177Z,golmok-local.bung-street-mini,golmok-local,붕어빵 골목왕 Mini,1.1.2,탐색기에서 즐기는 무음 방치형 붕어빵 가게
+2026-12-30T01:28:39.533Z,markdownvibe.markdownvibe,markdownvibe,MarkdownVibe,0.3.2,"Live local Markdown preview with diagrams, slides, browser export, rendered diff, and tracked review."
+2026-12-30T01:36:00.29Z,Shmuelie.embedded-languages,Shmuelie,YAML & Markdown Embedded Languages,0.2.1,Syntax highlighting and interactive language tooling forwarded from installed providers within YAML block-scalars and Markdown code blocks.
+2026-12-30T01:36:34.37Z,bitlumen.editlume,bitlumen,EditLume,0.1.1,通过自选模型提供行内代码补全和同文件下一处编辑建议。两项功能可分别指定 API 地址、协议和模型。
+2026-12-30T01:39:11.113Z,Zevriel.cpp-auto-format-idle,Zevriel,C++ Auto Format (Idle),0.3.1,Format edited C and C++ lines as you type. 在输入停顿、分号、右花括号或换行时，整理修改行的空格与缩进。
+2026-12-30T01:44:09.433Z,nathansan.cfx,nathansan,CFX,0.2.0,"Edit, validate, format, compare, and manage Config Format eXtended (CFX) files in Visual Studio Code."
+2026-12-30T02:00:27.52Z,chen666.git-desk-cn,chen666,Git 工作台 · Git Desk,0.2.2,中文 Git 工作台：在 VS Code 底部查看提交图和文件差异，按变更列表勾选提交，管理分支与搁置。
+2026-12-30T02:07:24.25Z,patrickhanna.trail-commits,patrickhanna,Trails for Git,0.1.0,"Commit graph, branches, worktrees, stashes, GitHub pull requests and uncommitted changes in one side bar."
+2026-12-30T02:14:29.697Z,rattlebell.rattlebell,rattlebell,rattlebell,0.1.0,"Completion, checks, and hints for rattlebell.json, the manifest of a package of the language Rattle."
