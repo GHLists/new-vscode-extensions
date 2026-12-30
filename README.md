@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 22:19 UTC
+## Latest list — 2026-12-30 23:20 UTC
 
-New extensions published between 2026-12-30 20:19 UTC and 2026-12-30 22:19 UTC.
+New extensions published between 2026-12-30 21:20 UTC and 2026-12-30 23:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T22-19-48-877301Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T23-20-49-40211Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 21:27:38 | [rbcesar.omni-canvas](https://marketplace.visualstudio.com/items?itemName=rbcesar.omni-canvas) | Omni Canvas | 0.1.7 | Visual freedom with structured organization. A dynamic hub for managing notes,… |
-| 2026-12-30 21:30:26 | [knowlesy.simple-log-viewer](https://marketplace.visualstudio.com/items?itemName=knowlesy.simple-log-viewer) | Simple Log Viewer | 0.1.0 | Colours log files, shows their dates in one format, follows them as they grow,… |
-| 2026-12-30 21:31:15 | [ip-dev-code-publisher.dev-tool-kit](https://marketplace.visualstudio.com/items?itemName=ip-dev-code-publisher.dev-tool-kit) | Dev Tool Kit | 1.4.2 | Utility toolkits for coding |
-| 2026-12-30 21:33:23 | [Noshpotosh.stashtag](https://marketplace.visualstudio.com/items?itemName=Noshpotosh.stashtag) | Stashtag | 1.0.1 | Browse, group, compare, and safely manage Git stashes in Source Control |
-| 2026-12-30 21:39:51 | [knowlesy.simple-file-formatter](https://marketplace.visualstudio.com/items?itemName=knowlesy.simple-file-formatter) | Simple File Formatter | 0.1.0 | Remove blank lines, trim spaces and format code, without changing what a file m… |
-| 2026-12-30 21:40:02 | [YVCodeApps.samethread](https://marketplace.visualstudio.com/items?itemName=YVCodeApps.samethread) | SameThread | 0.0.1 | Every coding agent you have, paid or local, on one thread. |
-| 2026-12-30 21:45:43 | [Iroh2000.handy](https://marketplace.visualstudio.com/items?itemName=Iroh2000.handy) | Handy | 0.3.3 | A tiny foreman who lives in your side bar and shows what Claude Code is doing:… |
-| 2026-12-30 21:46:27 | [tarvitave.keelspec](https://marketplace.visualstudio.com/items?itemName=tarvitave.keelspec) | KeelSpec | 1.0.0 | Diagnostics, completion and navigation for a KeelSpec product/ tree, from the s… |
-| 2026-12-30 21:51:06 | [integrations-at.agentic-teacher](https://marketplace.visualstudio.com/items?itemName=integrations-at.agentic-teacher) | Class Teacher | 0.3.0 | Browse and download Class Builder classes, demos, labs and assets in VS Code, a… |
+| 2026-12-30 22:07:10 | [aiermolenko.klynt](https://marketplace.visualstudio.com/items?itemName=aiermolenko.klynt) | Klynt | 2026.12.37 | Klynt delivers polished context and compaction control for Local AI. It pairs l… |
+| 2026-12-30 22:16:52 | [bitno.bitno-pkl](https://marketplace.visualstudio.com/items?itemName=bitno.bitno-pkl) | Language Server for Pkl by bitno | 2026.12.3000 | A private, fast Pkl language server for VS Code: completion, hover, go to defin… |
+| 2026-12-30 22:17:43 | [knowlesy.vscode-ggraph](https://marketplace.visualstudio.com/items?itemName=knowlesy.vscode-ggraph) | G Graph | 0.1.0 | See who changed a line and why, browse the repository as a graph, and compare v… |
+| 2026-12-30 22:20:43 | [MorningLightDevelopmentLLC.sqlight-viewer](https://marketplace.visualstudio.com/items?itemName=MorningLightDevelopmentLLC.sqlight-viewer) | SQLight Viewer | 0.1.2 | Fast, accessible, theme-native SQLite database viewer and editor with no size l… |
+| 2026-12-30 22:23:02 | [DavidYakobi.dbpro-vscode](https://marketplace.visualstudio.com/items?itemName=DavidYakobi.dbpro-vscode) | DarkBASIC Pro IDE for Visual Studio Code | 1.16.4 | Edit, compile, run and debug DarkBASIC Professional projects. |
+| 2026-12-30 22:40:44 | [policycortex.policycortex-evidence](https://marketplace.visualstudio.com/items?itemName=policycortex.policycortex-evidence) | PolicyCortex OSCAL POA&M Review | 1.0.0 | Review an OSCAL plan of action and milestones locally. Find overdue risks, miss… |
+| 2026-12-30 23:03:13 | [OumNote.oumnote](https://marketplace.visualstudio.com/items?itemName=OumNote.oumnote) | OumNote – Developer Notes & Code Snippe… | 1.0.0 | Save code snippets and notes from VS Code to OumNote, search your developer kno… |
 
 ## Data source
 
