@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T20:16:12.313Z,dylan-daniel.toggle-explorer-files,dylan-daniel,Toggle Explorer File Groups,0.1.0,Hide and show named groups of files and folders in the VS Code Explorer.
+2026-12-30T20:26:06.64Z,antigravity-quick-switcher.antigravity-quick-switcher-companion,antigravity-quick-switcher,Antigravity Quick Switcher Status Bar,1.0.0,Local Windows 11 status bar companion for Antigravity Quick Switcher. Displays active account and quota inside Antigravity.
+2026-12-30T20:27:38.22Z,ilackarms.supercomplete,ilackarms,Supercomplete,0.6.0,"Write a change in several repositories together with the agent of your chat. The agent leads through the code, and you write it."
+2026-12-30T20:52:46.327Z,CanticaTech.correlate,CanticaTech,correlate,0.1.15,"Correlate container telemetry with service logs on a shared, clickable timeline, inside VS Code"
+2026-12-30T20:57:05.673Z,joppi588.rstu,joppi588,RST Utils,0.0.31,Diagnostics for reStructuredText.
+2026-12-30T20:57:39.177Z,igloo15.wsl-watcher,igloo15,WSL Watcher,0.1.0,File watching for folders on Windows drives (/mnt/...) opened in VS Code on WSL2.
+2026-12-30T21:07:32.98Z,deuteridayo.ramune-theme,deuteridayo,Ramune – Pastel Blue Theme,1.0.0,A cute light blue theme for VS Code. 水色をベースにしたかわいいVSCodeのテーマです。
+2026-12-30T21:07:59.91Z,flux30.nidaan-debugger,flux30,निदान — Nidaan AI Debugger,0.3.0,"Real-time AI code diagnostics, root cause analysis and suggested fixes."
