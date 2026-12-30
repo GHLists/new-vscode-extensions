@@ -1,0 +1,14 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T11:15:43.86Z,sheetdiffhq.protoguard,sheetdiffhq,"ProtoGuard — Protobuf (.proto) Linter, Breaking Diff, Wire Decoder & gRPC",0.1.0,"Zero-protoc Protocol Buffers (proto3/proto2) IntelliSense, formatter, Git breaking-change guard, Hex/Base64 binary wire decoder, and HTTP/2 gRPC client."
+2026-12-30T11:21:08.847Z,local-notes.inknote-moji,local-notes,InkNote（墨记）,1.0.0,本地 Markdown 笔记本，支持可视化编辑、全文搜索、拖动排序、图片预览、数学公式、流程图与历史版本。
+2026-12-30T11:31:37.35Z,misabjj.opinionated-rust-formatter,misabjj,Opinionated Rust Formatter,0.1.49,"Format Rust with rustfmt, aligned struct literals, spaced control flow and multiline method chains."
+2026-12-30T11:38:35.813Z,xmikedigital.markdown-table-tools,xmikedigital,Markdown Table Generator — CSV to MD,1.0.0,"Convert CSV/TSV selections to padded Markdown tables, insert templates, export CSV/HTML, format and transpose tables, fully offline."
+2026-12-30T11:44:29.39Z,meteor-xx20.codetree-reader,meteor-xx20,CodeTree · 代码阅读树,2.0.1,单击节点直达 C/C++ 源码，按文件和函数探索调用关系、阅读进度与笔记。
+2026-12-30T11:45:38.877Z,ronlievens.codex-quota-pulse,ronlievens,Codex Quota Pulse,1.0.0,Track Codex CLI quota and refill times in your status bar.
+2026-12-30T11:45:51.143Z,dundun.dundun-git-worktree-changes,dundun,Git Worktree Changes,1.2.0,在源代码管理中按父目录汇总多仓库 Git 变动，保留原工作区。
+2026-12-30T11:49:19.91Z,ShivNakil.better-fold,ShivNakil,Better Fold,0.0.2,Automatically detect the folding level at the cursor and fold at that level.
+2026-12-30T11:51:04.503Z,hardiksavaliya.driplock-secret-scanner,hardiksavaliya,DripLock - Secret Scanner,0.2.0,"Finds API keys and passwords in your code, moves them to .env, and blocks commits that contain them."
+2026-12-30T11:52:13.743Z,rooflinelab.agentshield-ide-guard,rooflinelab,AgentShield IDE Guard,1.0.0,"Real-time AI Agent & MCP Server security diagnostics, 1-click Quick Fixes, and SARIF 2.1.0 auditing (AS-001..AS-012)."
+2026-12-30T11:59:47.39Z,ChristopheSEPCHAT.structure-rpg,ChristopheSEPCHAT,IBMi Structure xDI like,1.1.3,"Vue Structure des sources RPG, SQLRPG, RPGLE et SQLRPGLE : fichiers, structures de données, zones, constantes, indicateurs, prototypes, sous-programmes et procédures."
+2026-12-30T12:05:21.08Z,suho-han.seoul-night,suho-han,Seoul Night,0.1.0,서울의 밤을 담은 다크 테마 · A dark theme inspired by Seoul at night
+2026-12-30T12:13:40.78Z,abofficial.shipenv,abofficial,ShipEnv — Profile & Artifact Builder,0.1.5,"One-click environment profile switcher (dev/qa/staging/prod) and deployment artifact builder (.war, .jar, .whl, .zip, .NET publish, Go binary, Docker image) across Spring Boot (Maven/Gradle), Vite, Angular, Next.js, Python, .NET, and Go — with pre-build & post-build prod guardrail scanning, SHA-256"
