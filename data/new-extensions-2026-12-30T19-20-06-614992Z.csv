@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T18:17:34.017Z,JaimeRamirez.mmd-viewer,JaimeRamirez,MMD Viewer,0.0.1,"Vista previa de Mermaid con búsqueda en el diagrama, temas y exportación JPG en alta resolución."
+2026-12-30T18:25:09.327Z,MartinSpler.remote-control-your-agents,MartinSpler,Remote Control your Agents,0.22.9,Follow and steer the VS Code chat agent from your phone.
+2026-12-30T18:47:49.62Z,brishstack.brishstack-themes,brishstack,BrishStack Themes,1.0.0,"Three calm, readable themes in dark and light: Official, colourful Raindrops, and high-contrast Lightning. With optional cursive."
+2026-12-30T18:48:09.917Z,tomnagengast.blood-blood-blood,tomnagengast,Blood Blood Blood,0.2.0,"Blood language support for VS Code, written in Blood, for those who love Blood."
+2026-12-30T18:56:02.187Z,shdennlin.superwatch,shdennlin,superwatch — Git Graph for submodules,0.1.1,Git graph dashboard for superproject and submodule monitoring
+2026-12-30T18:57:13.727Z,JNBridge.jnbridgepro,JNBridge,JNBridgePro,13.0.0,Proxy generation editor for JNBridgePro v13.0 (.jnb projects for Java-to-.NET and .NET-to-Java interoperability).
+2026-12-30T19:05:53.077Z,JaiSinha.line-refs-for-claude-code,JaiSinha,Line Refs for Claude Code,0.1.0,"Unofficial. Select lines and send @file#L references to the Claude Code CLI, with an Obsidian Violet context drawer."
