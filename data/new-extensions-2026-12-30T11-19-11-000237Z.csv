@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T10:20:04.78Z,VanillaMeow.qqef,VanillaMeow,qqef (QML formatter),0.1.0,Formats QML files with qqef
+2026-12-30T10:20:43.407Z,dundun.worktree-changes,dundun,Worktree 变动,1.2.0,在源代码管理中按父目录汇总多仓库 Git 变动，保留原工作区。
+2026-12-30T10:24:35.85Z,adport.adport,adport,Adport,0.1.0,"Check ad spend, conversions and ROAS in the Explorer sidebar and open Adport to review changes."
+2026-12-30T10:33:03.823Z,prism-universe.prism-flow-lang,prism-universe,Flow Language (Prism),1.0.1,"Syntax highlighting, live type/contract diagnostics, hover proofs, go-to-definition, outline, Quick Fix, and formatting for Flow (.fl)"
+2026-12-30T10:33:22.16Z,gozcelik.pinned-task-buttons,gozcelik,Pinned Task Buttons,0.1.0,Pin VS Code tasks as one-click buttons on the status bar and editor title bar.
+2026-12-30T10:37:51.9Z,policyguard-tools.policyguard-rls-auditor,policyguard-tools,PolicyGuard — PostgreSQL & Supabase RLS Auditor,0.1.0,"100% local static RLS & security auditor for PostgreSQL and Supabase migrations, .env leaks, and client queries. Free diagnostics + optional Pro toolkit."
+2026-12-30T10:41:02.643Z,GravionLabs.cartouche-vscode,GravionLabs,Cartouche,0.8.0,"Edit class, sequence, state, activity, component, use case, deployment (*.uml.yaml), entity-relationship (*.er.yaml), C4 diagrams (*.c4.yaml), mind maps (*.mindmap.yaml), flowcharts (*.flow.yaml) and data flow diagrams (*.dfd.yaml) as diagrams, next to the text."
+2026-12-30T10:56:32.507Z,varunsv.cascade-ai-vscode,varunsv,Cascade AI,0.7.1,"Ask about your code and watch a team of AI agents plan, do the work and check the answer. Works with your own AI providers."
+2026-12-30T11:07:16.257Z,rowline.sqlite-diff-viewer,rowline,SQLite Diff & Viewer,0.1.0,Browse SQLite files and see what changed since your last Git commit. Free viewer and 20-row diff preview. Full diff and SQL patch: $29 Pro.

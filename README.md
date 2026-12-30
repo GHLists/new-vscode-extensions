@@ -12,27 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 10:19 UTC
+## Latest list — 2026-12-30 11:19 UTC
 
-New extensions published between 2026-12-30 08:19 UTC and 2026-12-30 10:19 UTC.
+New extensions published between 2026-12-30 09:19 UTC and 2026-12-30 11:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T10-19-45-085589Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T11-19-11-000237Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 09:17:14 | [voluma-labs.voluma-run](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-run) | Voluma Run – Code Runner for 30+ Langua… | 1.0.0 | A safe Code Runner alternative: run any file or selection in Python, JavaScript… |
-| 2026-12-30 09:26:57 | [lanternpix.lanternpix-vscode](https://marketplace.visualstudio.com/items?itemName=lanternpix.lanternpix-vscode) | LanternPix — Free SVG Icons & React TSX | 1.0.0 | Search 16,600+ open-source SVG icons, React TSX components, Vue snippets, and C… |
-| 2026-12-30 09:34:50 | [voluma-labs.voluma-code-snap](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-code-snap) | Voluma Snap – Beautiful Code Screenshots | 1.0.0 | Turn selected code into a beautiful image with your VS Code theme colors. Backg… |
-| 2026-12-30 09:36:48 | [oddball-studio.oddball-offline-security-guard-pack](https://marketplace.visualstudio.com/items?itemName=oddball-studio.oddball-offline-security-guard-pack) | Oddball Offline Security Guard Pack (13… | 1.0.0 | 100% offline 13-in-1 IDE security guard pack (208 rules): .env, OpenAPI, AI rul… |
-| 2026-12-30 09:37:02 | [subarctic9072.line-explorer](https://marketplace.visualstudio.com/items?itemName=subarctic9072.line-explorer) | Line Explorer | 0.1.15 | Shows line counts and code structure metrics per file in the Explorer, and line… |
-| 2026-12-30 09:43:46 | [newtech-lab.newtech-code](https://marketplace.visualstudio.com/items?itemName=newtech-lab.newtech-code) | NewTech Code | 1.0.0 | Trợ lý lập trình AI của Lab Công nghệ mới (NewTech), tích hợp sẵn Bộ Harness Kỹ… |
-| 2026-12-30 09:47:26 | [neon-devtools.model-weights-offline-studio](https://marketplace.visualstudio.com/items?itemName=neon-devtools.model-weights-offline-studio) | GGUF, Safetensors & ONNX AI Model Inspe… | 1.0.0 | 100% offline, zero-RAM header inspector for AI model weights (.gguf, .safetenso… |
-| 2026-12-30 09:52:05 | [tulis-app.tulis](https://marketplace.visualstudio.com/items?itemName=tulis-app.tulis) | Tulis | 1.0.0 | See where a page drifts from your docs' house style. |
-| 2026-12-30 09:53:19 | [sheetdiffhq.sheetdiff](https://marketplace.visualstudio.com/items?itemName=sheetdiffhq.sheetdiff) | SheetDiff — Excel (.xlsx) Editor, Git D… | 0.1.0 | Fast local Excel (.xlsx, .xls, .ods) & CSV spreadsheet editor with Git cell-by-… |
-| 2026-12-30 09:59:30 | [ZhimengrenTools.datakit-csv-json-sql](https://marketplace.visualstudio.com/items?itemName=ZhimengrenTools.datakit-csv-json-sql) | DataKit — CSV, JSON, SQL & Markdown Con… | 1.0.0 | Convert JSON arrays and CSV/TSV data into Markdown tables, SQL INSERT statement… |
-| 2026-12-30 10:01:07 | [certduedate.agent-config-doctor](https://marketplace.visualstudio.com/items?itemName=certduedate.agent-config-doctor) | Agent Config Doctor | 0.1.0 | Validate MCP server configs and SKILL.md files before your agent breaks silentl… |
-| 2026-12-30 10:06:13 | [thinotmandresy.age3xs-vs](https://marketplace.visualstudio.com/items?itemName=thinotmandresy.age3xs-vs) | XS for Age of Empires III (Legacy) | 0.0.1 | AoE3 (Legacy) XS language extension for Visual Studio Code. |
-| 2026-12-30 10:13:53 | [layia.layia](https://marketplace.visualstudio.com/items?itemName=layia.layia) | Layia | 1.0.0 | Building guide maps as text: preview, formatting, errors and warnings, syntax h… |
+| 2026-12-30 10:20:04 | [VanillaMeow.qqef](https://marketplace.visualstudio.com/items?itemName=VanillaMeow.qqef) | qqef (QML formatter) | 0.1.0 | Formats QML files with qqef |
+| 2026-12-30 10:20:43 | [dundun.worktree-changes](https://marketplace.visualstudio.com/items?itemName=dundun.worktree-changes) | Worktree 变动 | 1.2.0 | 在源代码管理中按父目录汇总多仓库 Git 变动，保留原工作区。 |
+| 2026-12-30 10:24:35 | [adport.adport](https://marketplace.visualstudio.com/items?itemName=adport.adport) | Adport | 0.1.0 | Check ad spend, conversions and ROAS in the Explorer sidebar and open Adport to… |
+| 2026-12-30 10:33:03 | [prism-universe.prism-flow-lang](https://marketplace.visualstudio.com/items?itemName=prism-universe.prism-flow-lang) | Flow Language (Prism) | 1.0.1 | Syntax highlighting, live type/contract diagnostics, hover proofs, go-to-defini… |
+| 2026-12-30 10:33:22 | [gozcelik.pinned-task-buttons](https://marketplace.visualstudio.com/items?itemName=gozcelik.pinned-task-buttons) | Pinned Task Buttons | 0.1.0 | Pin VS Code tasks as one-click buttons on the status bar and editor title bar. |
+| 2026-12-30 10:37:51 | [policyguard-tools.policyguard-rls-auditor](https://marketplace.visualstudio.com/items?itemName=policyguard-tools.policyguard-rls-auditor) | PolicyGuard — PostgreSQL & Supabase RLS… | 0.1.0 | 100% local static RLS & security auditor for PostgreSQL and Supabase migrations… |
+| 2026-12-30 10:41:02 | [GravionLabs.cartouche-vscode](https://marketplace.visualstudio.com/items?itemName=GravionLabs.cartouche-vscode) | Cartouche | 0.8.0 | Edit class, sequence, state, activity, component, use case, deployment (*.uml.y… |
+| 2026-12-30 10:56:32 | [varunsv.cascade-ai-vscode](https://marketplace.visualstudio.com/items?itemName=varunsv.cascade-ai-vscode) | Cascade AI | 0.7.1 | Ask about your code and watch a team of AI agents plan, do the work and check t… |
+| 2026-12-30 11:07:16 | [rowline.sqlite-diff-viewer](https://marketplace.visualstudio.com/items?itemName=rowline.sqlite-diff-viewer) | SQLite Diff & Viewer | 0.1.0 | Browse SQLite files and see what changed since your last Git commit. Free viewe… |
 
 ## Data source
 
