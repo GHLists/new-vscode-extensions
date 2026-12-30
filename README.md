@@ -12,22 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 21:22 UTC
+## Latest list — 2026-12-30 22:19 UTC
 
-New extensions published between 2026-12-30 19:22 UTC and 2026-12-30 21:22 UTC.
+New extensions published between 2026-12-30 20:19 UTC and 2026-12-30 22:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T21-22-09-786236Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T22-19-48-877301Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 20:16:12 | [dylan-daniel.toggle-explorer-files](https://marketplace.visualstudio.com/items?itemName=dylan-daniel.toggle-explorer-files) | Toggle Explorer File Groups | 0.1.0 | Hide and show named groups of files and folders in the VS Code Explorer. |
-| 2026-12-30 20:26:06 | [antigravity-quick-switcher.antigravity-quick-switcher-companion](https://marketplace.visualstudio.com/items?itemName=antigravity-quick-switcher.antigravity-quick-switcher-companion) | Antigravity Quick Switcher Status Bar | 1.0.0 | Local Windows 11 status bar companion for Antigravity Quick Switcher. Displays… |
-| 2026-12-30 20:27:38 | [ilackarms.supercomplete](https://marketplace.visualstudio.com/items?itemName=ilackarms.supercomplete) | Supercomplete | 0.6.0 | Write a change in several repositories together with the agent of your chat. Th… |
-| 2026-12-30 20:52:46 | [CanticaTech.correlate](https://marketplace.visualstudio.com/items?itemName=CanticaTech.correlate) | correlate | 0.1.15 | Correlate container telemetry with service logs on a shared, clickable timeline… |
-| 2026-12-30 20:57:05 | [joppi588.rstu](https://marketplace.visualstudio.com/items?itemName=joppi588.rstu) | RST Utils | 0.0.31 | Diagnostics for reStructuredText. |
-| 2026-12-30 20:57:39 | [igloo15.wsl-watcher](https://marketplace.visualstudio.com/items?itemName=igloo15.wsl-watcher) | WSL Watcher | 0.1.0 | File watching for folders on Windows drives (/mnt/...) opened in VS Code on WSL… |
-| 2026-12-30 21:07:32 | [deuteridayo.ramune-theme](https://marketplace.visualstudio.com/items?itemName=deuteridayo.ramune-theme) | Ramune – Pastel Blue Theme | 1.0.0 | A cute light blue theme for VS Code. 水色をベースにしたかわいいVSCodeのテーマです。 |
-| 2026-12-30 21:07:59 | [flux30.nidaan-debugger](https://marketplace.visualstudio.com/items?itemName=flux30.nidaan-debugger) | निदान — Nidaan AI Debugger | 0.3.0 | Real-time AI code diagnostics, root cause analysis and suggested fixes. |
+| 2026-12-30 21:27:38 | [rbcesar.omni-canvas](https://marketplace.visualstudio.com/items?itemName=rbcesar.omni-canvas) | Omni Canvas | 0.1.7 | Visual freedom with structured organization. A dynamic hub for managing notes,… |
+| 2026-12-30 21:30:26 | [knowlesy.simple-log-viewer](https://marketplace.visualstudio.com/items?itemName=knowlesy.simple-log-viewer) | Simple Log Viewer | 0.1.0 | Colours log files, shows their dates in one format, follows them as they grow,… |
+| 2026-12-30 21:31:15 | [ip-dev-code-publisher.dev-tool-kit](https://marketplace.visualstudio.com/items?itemName=ip-dev-code-publisher.dev-tool-kit) | Dev Tool Kit | 1.4.2 | Utility toolkits for coding |
+| 2026-12-30 21:33:23 | [Noshpotosh.stashtag](https://marketplace.visualstudio.com/items?itemName=Noshpotosh.stashtag) | Stashtag | 1.0.1 | Browse, group, compare, and safely manage Git stashes in Source Control |
+| 2026-12-30 21:39:51 | [knowlesy.simple-file-formatter](https://marketplace.visualstudio.com/items?itemName=knowlesy.simple-file-formatter) | Simple File Formatter | 0.1.0 | Remove blank lines, trim spaces and format code, without changing what a file m… |
+| 2026-12-30 21:40:02 | [YVCodeApps.samethread](https://marketplace.visualstudio.com/items?itemName=YVCodeApps.samethread) | SameThread | 0.0.1 | Every coding agent you have, paid or local, on one thread. |
+| 2026-12-30 21:45:43 | [Iroh2000.handy](https://marketplace.visualstudio.com/items?itemName=Iroh2000.handy) | Handy | 0.3.3 | A tiny foreman who lives in your side bar and shows what Claude Code is doing:… |
+| 2026-12-30 21:46:27 | [tarvitave.keelspec](https://marketplace.visualstudio.com/items?itemName=tarvitave.keelspec) | KeelSpec | 1.0.0 | Diagnostics, completion and navigation for a KeelSpec product/ tree, from the s… |
+| 2026-12-30 21:51:06 | [integrations-at.agentic-teacher](https://marketplace.visualstudio.com/items?itemName=integrations-at.agentic-teacher) | Class Teacher | 0.3.0 | Browse and download Class Builder classes, demos, labs and assets in VS Code, a… |
 
 ## Data source
 
