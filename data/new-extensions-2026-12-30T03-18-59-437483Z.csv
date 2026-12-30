@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T02:32:56.367Z,ouba-studio.ouba-story-toolkit,ouba-studio,Ouba Story Toolkit,1.0.0,"Offline AI prose cliche diagnostics for Markdown, Ren'Py, Ink, and ChoiceScript, Tavern V2 character card token linting, and full-cast audiobook studio export."
+2026-12-30T02:39:02.583Z,bitlumen.gitlume-scm,bitlumen,GitLume SCM,0.1.1,查看 Git 提交图、文件与目录历史，追溯代码归属，使用自定义 AI 模型编写提交信息。
+2026-12-30T02:39:49.733Z,liuqioafeng.selection-stats-workshop,liuqioafeng,Selection Stats Workshop,0.0.1,Count Unicode code points and lines in the active selection.
+2026-12-30T02:39:59.797Z,moque.git-mr-preview,moque,Git MR Preview,0.1.7,Riffle-inspired Git branch MR diff preview for VS Code and RSCode — pick two branches and inspect differences.
+2026-12-30T03:02:45.327Z,bitlumen.editlume-ai,bitlumen,EditLume AI,0.1.1,通过自选模型提供行内代码补全和同文件下一处编辑建议。两项功能可分别指定 API 地址、协议和模型。
+2026-12-30T03:10:43.833Z,JayBeeDe.foss-mermaid,JayBeeDe,foss-mermaid: Visual Editor for Mermaid Diagrams (.mmd),0.0.1,"WYSIWYG, drag-and-drop visual editor for AI-friendly Mermaid diagrams — what you see is what you get. For architects and developers — build, edit, and save flowcharts, sequence, class, ER, and state diagrams as .mmd files. Fully offline (Mermaid 11.15.0 bundled), no network calls, no telemetry."
+2026-12-30T03:10:44.077Z,amateurish.unity-shader,amateurish,Unity Shader Language,0.1.0,"Local ShaderLab, HLSL, CG and Compute language services for Unity projects."

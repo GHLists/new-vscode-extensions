@@ -12,23 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 02:19 UTC
+## Latest list — 2026-12-30 03:18 UTC
 
-New extensions published between 2026-12-30 00:19 UTC and 2026-12-30 02:19 UTC.
+New extensions published between 2026-12-30 01:18 UTC and 2026-12-30 03:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T02-19-44-513194Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T03-18-59-437483Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 01:26:34 | [golmok-local.bung-street-mini](https://marketplace.visualstudio.com/items?itemName=golmok-local.bung-street-mini) | 붕어빵 골목왕 Mini | 1.1.2 | 탐색기에서 즐기는 무음 방치형 붕어빵 가게 |
-| 2026-12-30 01:28:39 | [markdownvibe.markdownvibe](https://marketplace.visualstudio.com/items?itemName=markdownvibe.markdownvibe) | MarkdownVibe | 0.3.2 | Live local Markdown preview with diagrams, slides, browser export, rendered dif… |
-| 2026-12-30 01:36:00 | [Shmuelie.embedded-languages](https://marketplace.visualstudio.com/items?itemName=Shmuelie.embedded-languages) | YAML & Markdown Embedded Languages | 0.2.1 | Syntax highlighting and interactive language tooling forwarded from installed p… |
-| 2026-12-30 01:36:34 | [bitlumen.editlume](https://marketplace.visualstudio.com/items?itemName=bitlumen.editlume) | EditLume | 0.1.1 | 通过自选模型提供行内代码补全和同文件下一处编辑建议。两项功能可分别指定 API 地址、协议和模型。 |
-| 2026-12-30 01:39:11 | [Zevriel.cpp-auto-format-idle](https://marketplace.visualstudio.com/items?itemName=Zevriel.cpp-auto-format-idle) | C++ Auto Format (Idle) | 0.3.1 | Format edited C and C++ lines as you type. 在输入停顿、分号、右花括号或换行时，整理修改行的空格与缩进。 |
-| 2026-12-30 01:44:09 | [nathansan.cfx](https://marketplace.visualstudio.com/items?itemName=nathansan.cfx) | CFX | 0.2.0 | Edit, validate, format, compare, and manage Config Format eXtended (CFX) files… |
-| 2026-12-30 02:00:27 | [chen666.git-desk-cn](https://marketplace.visualstudio.com/items?itemName=chen666.git-desk-cn) | Git 工作台 · Git Desk | 0.2.2 | 中文 Git 工作台：在 VS Code 底部查看提交图和文件差异，按变更列表勾选提交，管理分支与搁置。 |
-| 2026-12-30 02:07:24 | [patrickhanna.trail-commits](https://marketplace.visualstudio.com/items?itemName=patrickhanna.trail-commits) | Trails for Git | 0.1.0 | Commit graph, branches, worktrees, stashes, GitHub pull requests and uncommitte… |
-| 2026-12-30 02:14:29 | [rattlebell.rattlebell](https://marketplace.visualstudio.com/items?itemName=rattlebell.rattlebell) | rattlebell | 0.1.0 | Completion, checks, and hints for rattlebell.json, the manifest of a package of… |
+| 2026-12-30 02:32:56 | [ouba-studio.ouba-story-toolkit](https://marketplace.visualstudio.com/items?itemName=ouba-studio.ouba-story-toolkit) | Ouba Story Toolkit | 1.0.0 | Offline AI prose cliche diagnostics for Markdown, Ren'Py, Ink, and ChoiceScript… |
+| 2026-12-30 02:39:02 | [bitlumen.gitlume-scm](https://marketplace.visualstudio.com/items?itemName=bitlumen.gitlume-scm) | GitLume SCM | 0.1.1 | 查看 Git 提交图、文件与目录历史，追溯代码归属，使用自定义 AI 模型编写提交信息。 |
+| 2026-12-30 02:39:49 | [liuqioafeng.selection-stats-workshop](https://marketplace.visualstudio.com/items?itemName=liuqioafeng.selection-stats-workshop) | Selection Stats Workshop | 0.0.1 | Count Unicode code points and lines in the active selection. |
+| 2026-12-30 02:39:59 | [moque.git-mr-preview](https://marketplace.visualstudio.com/items?itemName=moque.git-mr-preview) | Git MR Preview | 0.1.7 | Riffle-inspired Git branch MR diff preview for VS Code and RSCode — pick two br… |
+| 2026-12-30 03:02:45 | [bitlumen.editlume-ai](https://marketplace.visualstudio.com/items?itemName=bitlumen.editlume-ai) | EditLume AI | 0.1.1 | 通过自选模型提供行内代码补全和同文件下一处编辑建议。两项功能可分别指定 API 地址、协议和模型。 |
+| 2026-12-30 03:10:43 | [JayBeeDe.foss-mermaid](https://marketplace.visualstudio.com/items?itemName=JayBeeDe.foss-mermaid) | foss-mermaid: Visual Editor for Mermaid… | 0.0.1 | WYSIWYG, drag-and-drop visual editor for AI-friendly Mermaid diagrams — what yo… |
+| 2026-12-30 03:10:44 | [amateurish.unity-shader](https://marketplace.visualstudio.com/items?itemName=amateurish.unity-shader) | Unity Shader Language | 0.1.0 | Local ShaderLab, HLSL, CG and Compute language services for Unity projects. |
 
 ## Data source
 
