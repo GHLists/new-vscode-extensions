@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T14:26:50.847Z,yumCommunication.y-lang,yumCommunication,y-lang,0.0.1,y-lang（.y）の構文ハイライト、診断、セマンティックトークン
+2026-12-30T14:36:46.593Z,naum-ai.arguss-forge,naum-ai,Arguss Forge,0.4.0,L'agent de code Arguss dans VS Code.
+2026-12-30T14:53:14.08Z,Ujjya.hemera,Ujjya,Hemera: Day & Sprint Planner,1.10.0,"Your next step, to-dos, sprint items, waiting-for and time in the side bar. Plain Markdown in your own Git repo. Works with Claude Code."
+2026-12-30T14:59:43.907Z,anoerak.git-atlas-vscode,anoerak,Git Atlas for VS Code,1.0.2,"A git graph for every local and remote branch, with commit details, working changes, branch comparison, history search, merge preview, release notes, hover cards, cherry-pick without a checkout an interactive rebase editor, and your GitHub pull requests with their conversation, files and checks, and"
+2026-12-30T14:59:55.373Z,inkmap.citefolio-vscode,inkmap,Citation Impact Report · CiteFolio,0.8.7,"Find citing papers, locate citations in PDFs, check author matches and export a report locally."
+2026-12-30T15:03:30.343Z,cyanoplan.cyanoplan,cyanoplan,Cyanoplan,1.0.0,"Conception logicielle Cyanoplan dans l'éditeur : problèmes en direct, survol, navigation et complétion des identifiants, vue des couches, commandes."
+2026-12-30T15:11:16.97Z,yhotta240.markdown-vars-preview,yhotta240,Markdown Vars Preview,1.0.0,Replace variables with YAML front matter values in the built-in Markdown preview.
