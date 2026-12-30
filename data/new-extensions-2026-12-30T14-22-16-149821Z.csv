@@ -1,0 +1,19 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T13:15:37.47Z,fishpane.fishpane,fishpane,FishPane Reader,0.1.5,"Read EPUB, TXT and Markdown offline in the VS Code sidebar. Search, bookmark and resume each book. 支持中文小说、自动分章和阅读进度恢复。"
+2026-12-30T13:16:16.933Z,stanislav-dimitrenco.tabledeck,stanislav-dimitrenco,TableDeck: PostgreSQL & MySQL Client,0.2.0,"Database client for PostgreSQL, MySQL and MariaDB: schema explorer, SQL console with autocomplete, editable data grid, foreign key navigation and export."
+2026-12-30T13:19:42.617Z,krischuang.cli-quick-reference,krischuang,CLI Quick Reference,0.1.0,"Git undo decision tree, gh CLI, pytest, regex, and shell command reference — right in the command palette, no tab-switching to look it up."
+2026-12-30T13:24:30.557Z,abiye-enzo.easy-language-elg,abiye-enzo,Easy Language (.elg),1.2.5,"Couleurs, suggestions et bouton Lancer pour les programmes .elg"
+2026-12-30T13:29:55.367Z,panacea.panacea-workflows,panacea,Panacea Workflows,1.0.0,"Build workflows on a visual canvas, automate terminal tasks and diagnose local runs in VS Code and Cursor."
+2026-12-30T13:38:13.587Z,SoftForge.softforge-3d-sketcher,SoftForge,SoftForge 3D Sketcher,0.1.0,"Draw in three dimensions, right where you work: draw a shape, pull it into a volume, type exact lengths and keep the model with your project."
+2026-12-30T13:41:13.203Z,keyframery.jsonglide,keyframery,JSONGlide,0.1.1,"See a JSON file as a map you can fly through, beside its text. Made for large files. Nothing leaves your computer."
+2026-12-30T13:41:51.077Z,kiracracker.blood-complete,kiracracker,Blood Complete,2.1.0,"Offline autocomplete for Blood. Explore 8,894 standard library symbols, insert typed calls and navigate local definitions."
+2026-12-30T13:46:30.89Z,flowering-purple-cherry-blossoms.pkn-046-genshin-impact-color-themes,flowering-purple-cherry-blossoms,原神 カラーテーマ集,1.0.0,原神のキャラクターをモチーフにしたカラーテーマ集
+2026-12-30T13:51:14.587Z,JonaMohar.bluej-barve,JonaMohar,BlueJ barve,1.1.0,"Obarva Java razrede, metode, pogoje in zanke podobno kot BlueJ; barve so nastavljive."
+2026-12-30T13:52:41.18Z,voidconsole.tars-lang,voidconsole,"Hey, Tars!",0.1.3,"Syntax highlighting, formatting, snippets, comments, and bracket support for the Tars language."
+2026-12-30T13:54:47.213Z,flowering-purple-cherry-blossoms.pkn-046-honkai-star-rail-themes,flowering-purple-cherry-blossoms,崩壊：スターレイル カラーテーマ集,1.0.0,崩壊：スターレイルのキャラクターをモチーフにしたカラーテーマ集
+2026-12-30T13:54:50.57Z,flowering-purple-cherry-blossoms.pkn-046-kantai-collection-themes,flowering-purple-cherry-blossoms,艦これ カラーテーマ集,1.0.0,艦これのキャラクターをモチーフにしたカラーテーマ集
+2026-12-30T13:54:51.877Z,flowering-purple-cherry-blossoms.pkn-046-touhou-project-color-themes,flowering-purple-cherry-blossoms,東方Project カラーテーマ集,1.0.0,東方Projectのキャラクターをモチーフにしたカラーテーマ集
+2026-12-30T13:54:57.25Z,flowering-purple-cherry-blossoms.pkn-046-onsen-musume-themes,flowering-purple-cherry-blossoms,温泉むすめ カラーテーマ集,1.0.0,温泉むすめのキャラクターをモチーフにしたカラーテーマ集
+2026-12-30T14:05:34.927Z,FreakLu.codesys-anywhere,FreakLu,CODESYS Anywhere,0.8.0,"Modern cross-platform CODESYS V3.5 IDE bridge & AI Agent MCP toolchain — save-to-auto-sync, Git 3-way merge, live compiler diagnostics."
+2026-12-30T14:11:31.9Z,ichorlabs.git-branch-studio,ichorlabs,Git Branch Studio,0.1.0,"Visual Studio style Manage Branches window: branch tree, commit graph, incoming/outgoing commits and branch operations in one tab."
+2026-12-30T14:12:09.043Z,mohibfaeq.plum-script-light,mohibfaeq,Plum Script,2.0.1,"Light and dark themes for HTML, CSS and JavaScript, created by Mohib Faeq and inspired by ChatGPT’s default code theme."
