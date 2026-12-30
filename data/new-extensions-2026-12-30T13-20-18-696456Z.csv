@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-30T12:13:11.183Z,RL-Dev.nevermetered-coder,RL-Dev,Nevermetered Coder,1.10.0,Independent coding agent chat in the VS Code sidebar for OpenAI-compatible endpoints.
+2026-12-30T12:17:18.237Z,efficienteer.decision-note-links,efficienteer,Decision Note Links,1.0.0,Link code locations to short local decision notes and check references on demand.
+2026-12-30T12:18:12.703Z,AceBesmonte.OphirScript-Analyzer,AceBesmonte,OphirScript Analyzer,1.0.1,JavaScript highlighting and IntelliSense for OphirScript (.oph) files
+2026-12-30T12:19:49.527Z,opcodeward.cppbuilddoctor,opcodeward,C/C++ Build Doctor,0.1.0,Diagnose a saved C or C++ file using an independent clangd check.
+2026-12-30T12:24:41.577Z,marcocello.foglio-markdown,marcocello,Foglio — Visual Markdown Editor,1.1.0,"Edit rendered Markdown in VS Code. See draw.io diagrams update on save, use a light theme in a dark editor and export to PDF or HTML."
+2026-12-30T12:47:26.053Z,webmcpworld.webmcp-validator,webmcpworld,WebMCP Validator,1.0.0,"Checks your WebMCP code as you type. Finds removed APIs, broken tool definitions and form mistakes in JavaScript, TypeScript, React and HTML, with quick fixes. Also scans live and localhost pages."
+2026-12-30T12:52:09.46Z,7032.webext7,7032,WebExt7,0.2.0,VS Code の中で WebM7 (FM-7 / FM-77 / FM77AV シリーズのシミュレータ) を動かすパネル。機種選択・ROM 指定・テープ装着・自動入力・T77 / WAV の保存と WAV の送出、他の拡張から呼べる API
+2026-12-30T12:52:17.41Z,ahmed7code.developer-theme-ahmed-dev,ahmed7code,Dev991 Theme,0.0.5,"A calm, eye-friendly dark theme with muted pastel tones and macOS-inspired selection."
+2026-12-30T12:55:43.037Z,SkywereIndustries.sparks-tool-suite,SkywereIndustries,Sparks Tool Suite,1.0.0,"Small, lazy-loaded editor utilities with no telemetry."
+2026-12-30T12:56:37.413Z,kubedeck.kubedeck,kubedeck,KubeDeck,0.1.1,"Explore Kubernetes clusters, inspect pods and logs, and troubleshoot workloads inside VS Code."
+2026-12-30T13:06:52.067Z,hayyaun.dwork,hayyaun,Dwork Workspaces,0.1.1,"Observe, preview and switch Dwork development workspaces from VS Code."
