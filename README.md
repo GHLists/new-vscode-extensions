@@ -12,25 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 07:19 UTC
+## Latest list — 2026-12-30 08:18 UTC
 
-New extensions published between 2026-12-30 05:19 UTC and 2026-12-30 07:19 UTC.
+New extensions published between 2026-12-30 06:18 UTC and 2026-12-30 08:18 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T07-19-26-949591Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T08-18-47-716233Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 06:18:19 | [LuaArtificial.erd-diff](https://marketplace.visualstudio.com/items?itemName=LuaArtificial.erd-diff) | ERD Diff | 0.6.0 | ERD visualization with git-diff-aware change tracking |
-| 2026-12-30 06:25:50 | [JansonLv.go-focus-lens](https://marketplace.visualstudio.com/items?itemName=JansonLv.go-focus-lens) | Go Focus Lens | 1.5.0 | Navigate Go interface implementations, implemented interfaces and references wi… |
-| 2026-12-30 06:34:09 | [CAUCOLabs.cauco-ai-connect](https://marketplace.visualstudio.com/items?itemName=CAUCOLabs.cauco-ai-connect) | CAUCO AI Connect | 0.1.0 | Connect VS Code to the native CAUCO AI macOS app for private local context and… |
-| 2026-12-30 06:56:49 | [luutuankiet.teach-ide](https://marketplace.visualstudio.com/items?itemName=luutuankiet.teach-ide) | teach-ide | 0.1.0 | Small coding exercises with a Claude Code tutor: a list of exercises, a check f… |
-| 2026-12-30 06:58:34 | [JonasHedberg.rpn-48gx](https://marketplace.visualstudio.com/items?itemName=JonasHedberg.rpn-48gx) | RPN 48GX | 0.9.4 | The HP 48GX coding environment: User RPL, System RPL, Saturn assembly, ROM R He… |
-| 2026-12-30 07:02:37 | [anityalab.compose-sarif-offline-guard](https://marketplace.visualstudio.com/items?itemName=anityalab.compose-sarif-offline-guard) | Compose & SARIF Offline Guard | 1.0.0 | 100% offline Docker Compose security linter (DCK-001..008 + Quick Fixes), .env… |
-| 2026-12-30 07:09:02 | [exelsior87.devicetree-mapper](https://marketplace.visualstudio.com/items?itemName=exelsior87.devicetree-mapper) | DeviceTree Mapper | 0.1.0 | Inspect resolved Zephyr Devicetree nodes from C and C++ macro hovers. |
-| 2026-12-30 07:09:02 | [tanujatiwari.log-todo-helper](https://marketplace.visualstudio.com/items?itemName=tanujatiwari.log-todo-helper) | Log and TODO Helper | 0.1.0 | Insert debug log lines and see every TODO in your workspace. |
-| 2026-12-30 07:09:46 | [abofficial.extpulse](https://marketplace.visualstudio.com/items?itemName=abofficial.extpulse) | ExtPulse — Extension & Repo Analytics | 0.1.2 | Unified live analytics cockpit for VS Code Marketplace, Open VSX Registry, GitH… |
-| 2026-12-30 07:12:26 | [openmathmodel.open-math-os](https://marketplace.visualstudio.com/items?itemName=openmathmodel.open-math-os) | Open Math OS | 0.0.2 | Your Open Math OS projects and chats in VS Code |
-| 2026-12-30 07:13:08 | [goldwatch.gold-watch](https://marketplace.visualstudio.com/items?itemName=goldwatch.gold-watch) | 黄金观察 | 0.2.0 | 在编辑器中查看黄金行情与走势，自动收集并归档金价相关消息 |
+| 2026-12-30 07:02:58 | [ProbeXEmbedded.probex-debug](https://marketplace.visualstudio.com/items?itemName=ProbeXEmbedded.probex-debug) | ProbeX Debug | 0.1.2 | Embedded debugging with ProbeX, linked source and disassembly, memory, register… |
+| 2026-12-30 07:31:48 | [saiyedmaaz.ui-component-network](https://marketplace.visualstudio.com/items?itemName=saiyedmaaz.ui-component-network) | UI Component Network | 1.0.0 |  |
+| 2026-12-30 07:41:55 | [kairyou.zentao-workbench](https://marketplace.visualstudio.com/items?itemName=kairyou.zentao-workbench) | ZenTao Workbench | 0.1.3 | ZenTao PMS workbench for tasks, bugs, stories, reminders, agent handoff, and AI… |
+| 2026-12-30 07:53:24 | [deionchaudhary.code-map-live](https://marketplace.visualstudio.com/items?itemName=deionchaudhary.code-map-live) | Code Map — Live Dependency Graph | 0.3.0 | Map JavaScript and TypeScript imports as you type. Trace change impact, spot ci… |
+| 2026-12-30 07:59:09 | [microsfttwtester01.calc-poc-test](https://marketplace.visualstudio.com/items?itemName=microsfttwtester01.calc-poc-test) | Calc PoC Test Extension | 0.0.1 | Benign PoC extension that bundles cmd.exe/calc.exe and launches calc.exe via cm… |
+| 2026-12-30 08:04:45 | [manjul-tamrakar.peephole](https://marketplace.visualstudio.com/items?itemName=manjul-tamrakar.peephole) | Peephole | 0.5.0 | See the network traffic and databases of your Android, iOS, React Native, Expo… |
+| 2026-12-30 08:10:35 | [XWIlluDelu.light-reading](https://marketplace.visualstudio.com/items?itemName=XWIlluDelu.light-reading) | Light Reading | 1.0.1 | Light reading. Deep research. A focused Markdown preview with balanced typograp… |
 
 ## Data source
 
