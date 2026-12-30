@@ -12,21 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 08:18 UTC
+## Latest list — 2026-12-30 09:20 UTC
 
-New extensions published between 2026-12-30 06:18 UTC and 2026-12-30 08:18 UTC.
+New extensions published between 2026-12-30 07:20 UTC and 2026-12-30 09:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T08-18-47-716233Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T09-20-05-612701Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-30 07:02:58 | [ProbeXEmbedded.probex-debug](https://marketplace.visualstudio.com/items?itemName=ProbeXEmbedded.probex-debug) | ProbeX Debug | 0.1.2 | Embedded debugging with ProbeX, linked source and disassembly, memory, register… |
-| 2026-12-30 07:31:48 | [saiyedmaaz.ui-component-network](https://marketplace.visualstudio.com/items?itemName=saiyedmaaz.ui-component-network) | UI Component Network | 1.0.0 |  |
-| 2026-12-30 07:41:55 | [kairyou.zentao-workbench](https://marketplace.visualstudio.com/items?itemName=kairyou.zentao-workbench) | ZenTao Workbench | 0.1.3 | ZenTao PMS workbench for tasks, bugs, stories, reminders, agent handoff, and AI… |
-| 2026-12-30 07:53:24 | [deionchaudhary.code-map-live](https://marketplace.visualstudio.com/items?itemName=deionchaudhary.code-map-live) | Code Map — Live Dependency Graph | 0.3.0 | Map JavaScript and TypeScript imports as you type. Trace change impact, spot ci… |
-| 2026-12-30 07:59:09 | [microsfttwtester01.calc-poc-test](https://marketplace.visualstudio.com/items?itemName=microsfttwtester01.calc-poc-test) | Calc PoC Test Extension | 0.0.1 | Benign PoC extension that bundles cmd.exe/calc.exe and launches calc.exe via cm… |
-| 2026-12-30 08:04:45 | [manjul-tamrakar.peephole](https://marketplace.visualstudio.com/items?itemName=manjul-tamrakar.peephole) | Peephole | 0.5.0 | See the network traffic and databases of your Android, iOS, React Native, Expo… |
-| 2026-12-30 08:10:35 | [XWIlluDelu.light-reading](https://marketplace.visualstudio.com/items?itemName=XWIlluDelu.light-reading) | Light Reading | 1.0.1 | Light reading. Deep research. A focused Markdown preview with balanced typograp… |
+| 2026-12-30 08:09:50 | [AliShakibaUSYD.sydforgy](https://marketplace.visualstudio.com/items?itemName=AliShakibaUSYD.sydforgy) | SydForgy | 0.16.0 | Learn Git while you work on your real course repository, with friendly guidance… |
+| 2026-12-30 08:13:05 | [kpchen.vscode-viewer](https://marketplace.visualstudio.com/items?itemName=kpchen.vscode-viewer) | Office Viewer by kpchen | 4.4.26 | View Office files, PDFs, archives and media. Edit Markdown and JSON, inspect lo… |
+| 2026-12-30 08:19:34 | [oddball-studio.oddball-sql-migration-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.oddball-sql-migration-guard) | SQL Migration & RLS Safety Guard | 1.0.0 | 100% offline SQL migration & PostgreSQL/Supabase RLS linter (16 zero-downtime l… |
+| 2026-12-30 08:21:10 | [antov-arqdev.beecomb-agents](https://marketplace.visualstudio.com/items?itemName=antov-arqdev.beecomb-agents) | Beecomb Agents | 0.1.1 | %text.your-claude-code-agents-and-local-models% |
+| 2026-12-30 08:21:24 | [oddball-studio.mcp-config-doctor](https://marketplace.visualstudio.com/items?itemName=oddball-studio.mcp-config-doctor) | MCP Config Doctor & Server Hub | 1.1.0 | Offline MCP config linter for .mcp.json, Cursor, Windsurf & Claude: secret-leak… |
+| 2026-12-30 08:22:46 | [oddball-studio.go-rust-crypto-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.go-rust-crypto-guard) | Go & Rust Cloud-Native Crypto Security… | 1.0.0 | 100% offline 16-rule IDE guard catching Go TLS/math-rand/SQLi/Slowloris/Zip-Sli… |
+| 2026-12-30 08:25:08 | [oddball-studio.python-fastapi-django-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.python-fastapi-django-guard) | Python FastAPI, Django & Flask Security… | 1.0.0 | 100% offline 16-rule IDE guard catching FastAPI, Django & Flask SSTI/SQLi/pickl… |
+| 2026-12-30 08:26:27 | [oddball-studio.otel-logging-pii-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.otel-logging-pii-guard) | OpenTelemetry & Logging PII/Secret Reda… | 1.0.0 | 100% offline 16-rule IDE guard catching PII, secrets, auth headers, cleartext O… |
+| 2026-12-30 08:29:48 | [oddball-studio.spring-boot-jvm-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.spring-boot-jvm-guard) | Spring Boot, Hibernate & JVM Security G… | 1.0.0 | 100% offline 16-rule IDE guard catching Spring Security, Actuator, SpEL, Jackso… |
+| 2026-12-30 08:40:22 | [jez-lang.jez](https://marketplace.visualstudio.com/items?itemName=jez-lang.jez) | jez | 0.5.0 | Errors, completion, colors and formatting for the jez programming language |
+| 2026-12-30 08:42:09 | [wander-pets.wander-pets](https://marketplace.visualstudio.com/items?itemName=wander-pets.wander-pets) | Wander Pets: Find What Broke | 1.8.0 | A pixel dog that acts out what Claude Code is doing, calls you when it needs yo… |
+| 2026-12-30 08:53:41 | [gitdebt.gitdebt](https://marketplace.visualstudio.com/items?itemName=gitdebt.gitdebt) | gitdebt: Dependency Star History | 1.0.0 | Point at a dependency to see the star history, commits and contributors of its… |
+| 2026-12-30 08:54:01 | [allswap-dev-tools.allswap-format-snippets](https://marketplace.visualstudio.com/items?itemName=allswap-dev-tools.allswap-format-snippets) | AllSwap Format & Checksum Snippets | 1.0.0 | Ready-to-use regex validation snippets for hex, Bech32, Base58, and Base64url i… |
+| 2026-12-30 09:04:46 | [Fanby1.interrupt-mcp](https://marketplace.visualstudio.com/items?itemName=Fanby1.interrupt-mcp) | Interrupt MCP | 0.3.1 | 在当前 VS Code 宿主配置 Codex 启动器，查看 Interrupt V2 服务与任务，切换原生及 Full 模式。 |
+| 2026-12-30 09:07:10 | [Yquietyyqy624.open-zebra](https://marketplace.visualstudio.com/items?itemName=Yquietyyqy624.open-zebra) | OpenZebra — MS Project (.mpp) / P6 (.xe… | 2.7.0 | Right-click any MS Project (.mpp), Primavera P6 (.xer), Zebra (.gzp), or Excel… |
+| 2026-12-30 09:10:11 | [zodz-dev.semdiff-json-yaml](https://marketplace.visualstudio.com/items?itemName=zodz-dev.semdiff-json-yaml) | SemDiff — Semantic JSON, YAML & JSONL D… | 0.2.0 | 100% local semantic diff for JSON, JSONC, YAML & JSONL. Ignores key order, alig… |
 
 ## Data source
 
