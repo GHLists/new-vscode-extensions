@@ -12,24 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 00:21 UTC
+## Latest list — 2026-12-30 01:22 UTC
 
-New extensions published between 2026-12-29 22:21 UTC and 2026-12-30 00:21 UTC.
+New extensions published between 2026-12-29 23:22 UTC and 2026-12-30 01:22 UTC.
 
-[Full CSV](data/new-extensions-2026-12-30T00-21-05-740953Z.csv)
+[Full CSV](data/new-extensions-2026-12-30T01-22-26-35603Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-29 23:21:08 | [coreforge10.codeforge10-mcp](https://marketplace.visualstudio.com/items?itemName=coreforge10.codeforge10-mcp) | CodeForge 10 MCP | 1.1.0 | Use ten local CodeForge 10 tools from your AI client through the installed desk… |
-| 2026-12-29 23:29:04 | [basicnext.basic-next](https://marketplace.visualstudio.com/items?itemName=basicnext.basic-next) | Basic Next Language | 0.7.8 | Language support for Basic Next 0.7.8: bni/bnc toolchain, language server, BN*… |
-| 2026-12-29 23:29:43 | [gp02.dsj4-hill-editor](https://marketplace.visualstudio.com/items?itemName=gp02.dsj4-hill-editor) | DSJ4 Hill Editor | 1.0.0 | Live 3D preview of Deluxe Ski Jump 4 hill files while you edit them |
-| 2026-12-29 23:30:56 | [AcorusDev-ThrynSec.bloodform](https://marketplace.visualstudio.com/items?itemName=AcorusDev-ThrynSec.bloodform) | BloodForm | 0.2.0 | Visual UI builder for Blood pkg/ui inside VS Code |
-| 2026-12-29 23:34:22 | [iexpertcomputing.codex-thread-bridge](https://marketplace.visualstudio.com/items?itemName=iexpertcomputing.codex-thread-bridge) | Codex Thread Bridge | 0.1.1 | Synchronize native Codex conversations between authorized computers and continu… |
-| 2026-12-29 23:35:55 | [cillianwork.lichen-moss](https://marketplace.visualstudio.com/items?itemName=cillianwork.lichen-moss) | Lichen Moss | 1.0.3 | Minimal muted slate-graphite & olive and warm sand color themes. |
-| 2026-12-29 23:42:11 | [simscuit.simscuit](https://marketplace.visualstudio.com/items?itemName=simscuit.simscuit) | Simscuit | 0.1.0 | Run your Arduino, ESP32, Pico and STM32 firmware in Simscuit's circuit simulato… |
-| 2026-12-30 00:01:51 | [TheCraftedTech.runpilot](https://marketplace.visualstudio.com/items?itemName=TheCraftedTech.runpilot) | RunPilot - One-Click Start & Stop | 1.0.0 | One status bar button to start and stop your project. Detects start.bat, run.py… |
-| 2026-12-30 00:10:10 | [ChrisWiegman.vscode-hugo-linker](https://marketplace.visualstudio.com/items?itemName=ChrisWiegman.vscode-hugo-linker) | Hugo Linker | 0.1.0 | Autocomplete internal links in Hugo markdown content. Start a link, type part o… |
-| 2026-12-30 00:17:18 | [krankvoid.dad-language](https://marketplace.visualstudio.com/items?itemName=krankvoid.dad-language) | الضاد — Dad Language | 0.8.0 | Arabic programming language support for Dad 0.8.0: syntax, snippets, vivid them… |
+| 2026-12-30 00:16:42 | [arronei.bikeshed-extension](https://marketplace.visualstudio.com/items?itemName=arronei.bikeshed-extension) | Bikeshed Preview | 0.1.1 | Edit Bikeshed (.bs) specs with a live preview to the side, like VS Code's Markd… |
+| 2026-12-30 00:19:10 | [datadock-labs.llm-retirement-finops-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.llm-retirement-finops-guard) | LLM Model Retirement & AI Token FinOps… | 1.0.0 | Offline zero-dependency LLM model retirement (OpenAI, Anthropic, Gemini, Bedroc… |
+| 2026-12-30 00:19:13 | [UnifiedEngineeringSystems.sysml-fabric](https://marketplace.visualstudio.com/items?itemName=UnifiedEngineeringSystems.sysml-fabric) | SysML Fabric | 0.7.13 | SysML v2 / KerML language support with interactive IBD and BDD diagrams. Declar… |
+| 2026-12-30 00:24:57 | [datadock-labs.runtime-ai-license-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.runtime-ai-license-guard) | Commercial Runtime & AI-Weights License… | 1.0.0 | Offline zero-dependency commercial runtime (Oracle JDK, BSL, SSPL, AGPL) and AI… |
+| 2026-12-30 00:25:29 | [datadock-labs.ai-crawler-llms-txt-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.ai-crawler-llms-txt-guard) | AI-Crawler (robots.txt / llms.txt / TDM… | 1.0.0 | Offline zero-dependency robots.txt AI-bot policy, EU TDMRep, llms.txt, sitemap.… |
+| 2026-12-30 00:26:09 | [datadock-labs.eu-ai-act-aibom-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.eu-ai-act-aibom-guard) | EU AI Act, Model Card & AI-BOM Guard | 1.0.0 | Offline zero-dependency EU AI Act (Art. 5, Art. 50), Model Card, AI-BOM manifes… |
+| 2026-12-30 00:26:36 | [datadock-labs.pci-dss-script-sri-guard](https://marketplace.visualstudio.com/items?itemName=datadock-labs.pci-dss-script-sri-guard) | PCI-DSS 6.4.3 Payment Script SRI & CSP… | 1.0.0 | Offline zero-dependency PCI-DSS 6.4.3 / 11.6.1 payment script Subresource Integ… |
+| 2026-12-30 00:30:51 | [WindowMaker.data-lens](https://marketplace.visualstudio.com/items?itemName=WindowMaker.data-lens) | Data Lens — Fast JSONL, CSV & Log Viewer | 0.1.0 | Open huge JSONL, NDJSON, CSV and log files instantly with streaming paging, liv… |
+| 2026-12-30 00:46:05 | [Orion-services.bella-vscode](https://marketplace.visualstudio.com/items?itemName=Orion-services.bella-vscode) | Bella | 0.1.0 | Converse com a Bella no VS Code, com login Orion Users, anexo do projeto aberto… |
+| 2026-12-30 00:49:08 | [voluma-labs.voluma-live-server](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-live-server) | Voluma Live Server – Live Reload & Loca… | 1.0.0 | A safe, maintained Live Server alternative: one click to preview HTML with live… |
+| 2026-12-30 00:57:54 | [flynt-theme.flynt](https://marketplace.visualstudio.com/items?itemName=flynt-theme.flynt) | Flynt | 2.0.0 | Warm tones. Zero visual noise. |
+| 2026-12-30 01:10:25 | [abdelrahman-magdy.one-row-tabs](https://marketplace.visualstudio.com/items?itemName=abdelrahman-magdy.one-row-tabs) | One Row Tabs | 1.1.0 | A calm, modern tab bar: one row, readable names, and every open tab one shortcu… |
 
 ## Data source
 
