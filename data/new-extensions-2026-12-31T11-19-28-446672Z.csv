@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T10:15:34.003Z,PrasertKana.presenter-typing-sidekick,PrasertKana,Presenter typing,0.2.5,"Perform clipboard and playlist code with smart pauses, live preview, and presentation-friendly controls."
+2026-12-31T10:19:52.1Z,castle-bird.for-nexacro-n,castle-bird,ForNexacroN,0.1.1,"넥사크로 N(Nexacro N) 비공식 VS Code 에디터 — XFDL 디자이너, Script, QuickView, MyBatis, API 테스트, ERD"
+2026-12-31T10:43:46.707Z,comeback-lang.comeback,comeback-lang,comeback,0.1.0,"The comeback programming language: highlighting, and the compiler's messages with their fixes."
+2026-12-31T10:46:56.023Z,richardfoltyn.stuff-formatter,richardfoltyn,Stuff Formatter,0.1.0,Format Stata .do and .ado files and apply lint fixes with Stuff.
+2026-12-31T10:48:17.693Z,polymorphicat.one-lsp,polymorphicat,One LSP Client,0.27.3,VS Code client for an independently installed One LSP server.
+2026-12-31T11:00:40.427Z,payamo.payamo-multi-db,payamo,Payamo MultiDB,0.2.0,"Database Client-style explorer for MySQL, MariaDB, SQLite, SQL Server, PostgreSQL, ClickHouse, MongoDB, and Redis, with SSH tunnels, SOCKS proxy, and HTTP proxy."
+2026-12-31T11:14:28.24Z,i-mabu.sabalang,i-mabu,SabaLang,0.3.2,"Syntax highlighting, snippets, completion, diagnostics, and formatting for SabaLang (.saba)"
+2026-12-31T11:15:03.907Z,EyadDev.structure-builder,EyadDev,Structure Builder,1.1.0,"Scaffold projects, install frameworks & libraries from the sidebar, and build folder structures from text."
