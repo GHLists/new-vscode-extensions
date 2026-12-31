@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T05:24:11.61Z,duynhannguyen.code-flows,duynhannguyen,Code Flows,0.2.1,"Walk a feature function by function: an AI writes the flow, the sidebar draws it and the editor marks it."
+2026-12-31T05:37:36.873Z,jwk000.happy-spine-preview,jwk000,happy-spine-preview,1.3.2,右键播放 Spine 3.8 动画，组合多个 .skel、切换皮肤和查看骨骼。
+2026-12-31T05:42:17.12Z,megumichai.hlchunk-vsc,megumichai,hlchunk.vsc,0.0.1,"Highlight the code chunk around the cursor, like hlchunk.nvim"
+2026-12-31T05:48:22.35Z,zhouyixiang.querygrid,zhouyixiang,QueryGrid,0.1.0,"Fast, full-featured MySQL database client for VS Code (architected for multi-database support)"
+2026-12-31T05:55:47.183Z,song-chaoyang.apple-container-studio,song-chaoyang,Apple Container Studio,0.1.1,"Manage Apple's native macOS Linux container VMs (apple/container) directly in VS Code — Container Machines (VMs), micro-VM Containers, OCI Images, BuildKit Builder, Kubernetes Clusters, Networks & Volumes."
+2026-12-31T05:56:42.337Z,DaikiArima.gemma4-coding-studio,DaikiArima,Gemma 4 Coding Studio (完全オフライン補助),2.0.2,Ollama上のGemma 4 (gemma4:12b等) を自動検出し、完全オフラインのSQLite FTS5コード検索・ネイティブDiff比較・インラインFIM補完を提供する既存プロジェクト専用コーディング補助拡張機能

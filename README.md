@@ -12,18 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 05:22 UTC
+## Latest list — 2026-12-31 06:21 UTC
 
-New extensions published between 2026-12-31 03:22 UTC and 2026-12-31 05:22 UTC.
+New extensions published between 2026-12-31 04:21 UTC and 2026-12-31 06:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T05-22-22-663221Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T06-21-36-345298Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 04:21:30 | [Vladimirzb.extension-folders](https://marketplace.visualstudio.com/items?itemName=Vladimirzb.extension-folders) | Extension Folders | 0.10.5 | Switch from React to Python without uninstalling a thing. Group extensions by t… |
-| 2026-12-31 04:32:38 | [LunaVerse-003.agent-footprint](https://marketplace.visualstudio.com/items?itemName=LunaVerse-003.agent-footprint) | Agent Footprint - AI Execution Map | 0.6.0 | See what your AI coding agent did, in plain words: which app and cloud account… |
-| 2026-12-31 04:45:35 | [Yukinoo.qoder-cli-chat](https://marketplace.visualstudio.com/items?itemName=Yukinoo.qoder-cli-chat) | Qoder CLI Chat (Unofficial) | 1.0.0 | Grouped Qoder CLI sessions in the sidebar, with independent editor chat tabs th… |
-| 2026-12-31 04:50:33 | [PHR-HUBTools.agentguard-shadowsave](https://marketplace.visualstudio.com/items?itemName=PHR-HUBTools.agentguard-shadowsave) | AgentGuard & ShadowSave | 1.0.1 | AI Agent Loop-Breaker Hook & Zero-Pollution Shadow Git Time-Machine for Cursor,… |
+| 2026-12-31 05:24:11 | [duynhannguyen.code-flows](https://marketplace.visualstudio.com/items?itemName=duynhannguyen.code-flows) | Code Flows | 0.2.1 | Walk a feature function by function: an AI writes the flow, the sidebar draws i… |
+| 2026-12-31 05:37:36 | [jwk000.happy-spine-preview](https://marketplace.visualstudio.com/items?itemName=jwk000.happy-spine-preview) | happy-spine-preview | 1.3.2 | 右键播放 Spine 3.8 动画，组合多个 .skel、切换皮肤和查看骨骼。 |
+| 2026-12-31 05:42:17 | [megumichai.hlchunk-vsc](https://marketplace.visualstudio.com/items?itemName=megumichai.hlchunk-vsc) | hlchunk.vsc | 0.0.1 | Highlight the code chunk around the cursor, like hlchunk.nvim |
+| 2026-12-31 05:48:22 | [zhouyixiang.querygrid](https://marketplace.visualstudio.com/items?itemName=zhouyixiang.querygrid) | QueryGrid | 0.1.0 | Fast, full-featured MySQL database client for VS Code (architected for multi-da… |
+| 2026-12-31 05:55:47 | [song-chaoyang.apple-container-studio](https://marketplace.visualstudio.com/items?itemName=song-chaoyang.apple-container-studio) | Apple Container Studio | 0.1.1 | Manage Apple's native macOS Linux container VMs (apple/container) directly in V… |
+| 2026-12-31 05:56:42 | [DaikiArima.gemma4-coding-studio](https://marketplace.visualstudio.com/items?itemName=DaikiArima.gemma4-coding-studio) | Gemma 4 Coding Studio (完全オフライン補助) | 2.0.2 | Ollama上のGemma 4 (gemma4:12b等) を自動検出し、完全オフラインのSQLite FTS5コード検索・ネイティブDiff比較・インライン… |
 
 ## Data source
 
