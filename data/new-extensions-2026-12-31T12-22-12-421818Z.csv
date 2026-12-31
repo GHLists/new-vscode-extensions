@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T11:30:45.66Z,xmikedigital.sql-formatter-tools,xmikedigital,SQL Formatter — Pretty & Minify,1.0.0,"Format and minify SQL selections or documents, re-case keywords, insert examples. Indent, keyword case and comma options. Fully offline."
+2026-12-31T11:33:19.403Z,loomor.vscode-loomor,loomor,Loomor Language Support,1.0.0,"Syntax highlighting, snippets, hover and validation for the Loomor framework"
+2026-12-31T11:41:38.937Z,luksys3.guided-review,luksys3,Guided Review,0.9.0,"Review a pull request in the order that explains it: its files grouped by what the change does, from a guide your coding agent writes and shares on the pull request."
+2026-12-31T11:54:31.57Z,winccoa-tools-pack.vscode-winccoa-oalint,winccoa-tools-pack,WinCC OA — OALint,0.2.1,Run OALint checks and show normalized SARIF findings in VS Code.
+2026-12-31T11:59:53.77Z,frontbyte.everwoods,frontbyte,Everwoods,1.0.0,"Two Everforest-inspired themes for VS Code. Warm ivory by day, charcoal by night, with matching ANSI palettes for the integrated terminal."
+2026-12-31T12:00:05.43Z,ArkarYan.shotverdict,ArkarYan,ShotVerdict,0.1.0,"Visual QA + passive web security QA for AI-built apps, inside VS Code: run ShotVerdict on a URL, browse findings grouped by route, open the annotated report. Phone + desktop, light + dark. Passive only — not a pentest. No cloud, no API key."
+2026-12-31T12:10:16.747Z,KunjalGarg.archsync-kunjalgarg,KunjalGarg,ArchSync by KunjalGarg,0.1.2,Automatically generate and maintain project architecture documentation inside VS Code.
