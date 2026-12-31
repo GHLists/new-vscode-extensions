@@ -1,0 +1,16 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T03:22:16.667Z,suiyue.stm32-link-flash,suiyue,碎月的嵌入式开发工具,2.1.0,管理 STM32CubeIDE 和 EIDE + MDK 开发链路，支持 ST-LINK、USB DFU 和 CDC 转 DFU 烧录。按调试场景推荐电机开发软件与 VS Code 插件。
+2026-12-31T03:24:45.947Z,lsp-nap.lsp-nap,lsp-nap,LSP Nap,0.1.2,Request idle shutdown of the Dart analysis server or rust-analyzer and restart it when needed. Manual setup required.
+2026-12-31T03:34:26.513Z,rpg.scons-tools,rpg,SCons Tools,0.0.2,"Build variants, target view and IntelliSense integration for SCons projects"
+2026-12-31T03:35:30.08Z,TarunVishwakarma.blood-toolkit,TarunVishwakarma,Blood Toolkit,0.4.0,"Full language support for Blood: LSP, auto-formatter, live diagnostics, quick fixes, inlay hints, semantic tokens, Test Explorer, scope-aware references/rename, guide viewer, effect trace, hotspots view, debugging, completions, and file icons."
+2026-12-31T03:35:33.327Z,Kotlin-Theme.kotlin-theme,Kotlin-Theme,Kotlin Theme,1.0.0,"Cores para Kotlin, Gradle (.kts) e Jetpack Compose. Projeto não oficial, sem vínculo com a JetBrains."
+2026-12-31T03:41:46.417Z,array2d.kvlang-vscode,array2d,kvlang-vscode,0.3.44,"Syntax highlighting for kvlang (.kv) files, including functions, read/write kernels, typed paths and value groups."
+2026-12-31T03:44:21.45Z,kb423.kb-java,kb423,KB Java & Kotlin Language Support,0.2.0,Unified Java & Kotlin/KTS LSP client and debugger powered by single-JVM kb-jvm-server
+2026-12-31T03:44:35.797Z,kb423.kb-gradle,kb423,KB Gradle Support,0.2.0,"Gradle project analyzer client, Groovy DSL support, and IDEA-style Gradle tool window for KB Java & Kotlin"
+2026-12-31T03:44:41.673Z,kb423.kb-maven,kb423,KB Maven Support,0.2.0,Maven project analyzer client and IDEA-style Maven tool window for kb-java
+2026-12-31T03:46:09.493Z,tanke99.pagejoy,tanke99,悦读 · PageJoy,1.0.0,在 VS Code 中离线阅读 TXT、EPUB 和文字版 PDF。支持大文件分章、断点续读、自动翻页、全文搜索与划线笔记。
+2026-12-31T03:50:24.18Z,danielverse-tw.taiwanlex-acceptance-desk,danielverse-tw,TaiwanLex Acceptance Desk,1.0.0,"Audit Traditional Chinese (zh-TW) text for mainland terms and wording issues, offline, right in your browser."
+2026-12-31T03:50:50.533Z,danielverse-tw.turtlepanda-abacus-trainer,danielverse-tw,TurtlePanda Abacus Trainer,1.0.0,"Offline interactive soroban/abacus trainer: click beads, timed drills and flash anzan, bilingual zh-TW/English."
+2026-12-31T03:56:22.66Z,ProdigyCorp.rootlist,ProdigyCorp,Rootlist,0.5.0,Browse every project under one root folder and open it in this window or a new one
+2026-12-31T04:13:30.72Z,ihciah.code-review-buddy,ihciah,Code Review Buddy,0.1.0,Understand a commit or pull request faster: native diffs with AI explanations next to the code.
+2026-12-31T04:16:13.093Z,anilkumar4.ssh-atlas,anilkumar4,SSH Atlas,0.6.0,"Agentless Remote SSH Explorer, Server X-Ray, SRE vitals, safe Ctrl+S editing & contract-gated MCP (zero external crates)."
