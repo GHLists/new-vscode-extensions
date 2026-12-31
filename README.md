@@ -12,19 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 02:20 UTC
+## Latest list — 2026-12-31 03:20 UTC
 
-New extensions published between 2026-12-31 00:20 UTC and 2026-12-31 02:20 UTC.
+New extensions published between 2026-12-31 01:20 UTC and 2026-12-31 03:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T02-20-52-995796Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T03-20-56-215459Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 01:25:27 | [smartmen.simsforce](https://marketplace.visualstudio.com/items?itemName=smartmen.simsforce) | SimSForce | 0.1.1 | Salesforce CLI actions, Apex/SOQL highlighting and completion, and Go to Defini… |
-| 2026-12-31 01:31:28 | [sofiagros.erisscript](https://marketplace.visualstudio.com/items?itemName=sofiagros.erisscript) | ErisScript | 1.3.3 | Official language support, LSP client, snippets, formatter, and test runner for… |
-| 2026-12-31 01:53:50 | [t-yokotsuka.ty-sp1](https://marketplace.visualstudio.com/items?itemName=t-yokotsuka.ty-sp1) | T.Y-SP1 | 1.0.2 | Dark where you work, light where you read. A deep navy workbench with a warm cr… |
-| 2026-12-31 02:00:23 | [neostream.school-typescript](https://marketplace.visualstudio.com/items?itemName=neostream.school-typescript) | School TypeScript | 0.0.1 | For Linux, macOS 12 or older, and school-owned laptops that block programs. On… |
-| 2026-12-31 02:15:34 | [MoosaPourghafariVSCODE.windows-explorer-actions](https://marketplace.visualstudio.com/items?itemName=MoosaPourghafariVSCODE.windows-explorer-actions) | Windows Explorer Actions | 0.1.1 | Paste files from Windows and extract ZIP archives from the VS Code Explorer con… |
+| 2026-12-31 02:20:20 | [jiyczy.csv-xlsx-lite](https://marketplace.visualstudio.com/items?itemName=jiyczy.csv-xlsx-lite) | CSV & Excel Viewer Lite | 0.1.0 | 100% free, ad-free, offline CSV, TSV, and Excel (.xlsx/.xls) table viewer & edi… |
+| 2026-12-31 02:21:34 | [ryu-nv.ryua](https://marketplace.visualstudio.com/items?itemName=ryu-nv.ryua) | Ryua (Ryu NV) | 0.15.3 | Ryua, el lenguaje de novelas visuales de Ryu NV: resaltado, autocompletado, err… |
+| 2026-12-31 02:32:14 | [dongxn.ai-coding-rules-manager](https://marketplace.visualstudio.com/items?itemName=dongxn.ai-coding-rules-manager) | AI Coding Rules Manager | 1.0.0 | Project-only skill library and instruction sync for Codex and Claude Code. |
+| 2026-12-31 02:36:31 | [chenjiaxin.lan-chat-local](https://marketplace.visualstudio.com/items?itemName=chenjiaxin.lan-chat-local) | 局域网聊天 | 0.2.0 | 在编辑器侧栏用六位房间码加入局域网聊天。可选网卡、粘贴截图、传输文件，房主离开后自动接任。 |
+| 2026-12-31 02:37:44 | [sherif-beshr.git-loom](https://marketplace.visualstudio.com/items?itemName=sherif-beshr.git-loom) | Git Loom | 1.0.0 | Commit graph, blame, line tracking, merge checks, submodule diffs, and a compar… |
+| 2026-12-31 03:06:18 | [ane-sidecar.ane-sidecar](https://marketplace.visualstudio.com/items?itemName=ane-sidecar.ane-sidecar) | ANE-Sidecar (Apple Neural Engine) | 0.2.0 | Zero-GPU Apple Neural Engine semantic search, context packing, similar-code loo… |
 
 ## Data source
 

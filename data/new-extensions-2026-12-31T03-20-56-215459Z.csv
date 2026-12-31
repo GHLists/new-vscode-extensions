@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T02:20:20.073Z,jiyczy.csv-xlsx-lite,jiyczy,CSV & Excel Viewer Lite,0.1.0,"100% free, ad-free, offline CSV, TSV, and Excel (.xlsx/.xls) table viewer & editor with multi-sheet tabs, CJK support, and transparent save status."
+2026-12-31T02:21:34.483Z,ryu-nv.ryua,ryu-nv,Ryua (Ryu NV),0.15.3,"Ryua, el lenguaje de novelas visuales de Ryu NV: resaltado, autocompletado, errores al escribir y navegación. Language support for Ryu NV visual novel scripts."
+2026-12-31T02:32:14.813Z,dongxn.ai-coding-rules-manager,dongxn,AI Coding Rules Manager,1.0.0,Project-only skill library and instruction sync for Codex and Claude Code.
+2026-12-31T02:36:31.123Z,chenjiaxin.lan-chat-local,chenjiaxin,局域网聊天,0.2.0,在编辑器侧栏用六位房间码加入局域网聊天。可选网卡、粘贴截图、传输文件，房主离开后自动接任。
+2026-12-31T02:37:44.82Z,sherif-beshr.git-loom,sherif-beshr,Git Loom,1.0.0,"Commit graph, blame, line tracking, merge checks, submodule diffs, and a compare tool for text, Excel, hex, images and folders. Light and fast."
+2026-12-31T03:06:18.29Z,ane-sidecar.ane-sidecar,ane-sidecar,ANE-Sidecar (Apple Neural Engine),0.2.0,"Zero-GPU Apple Neural Engine semantic search, context packing, similar-code lookup, and cross-agent shared memory for VS Code."
