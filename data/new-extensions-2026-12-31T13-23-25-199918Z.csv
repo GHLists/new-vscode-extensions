@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T12:21:17.067Z,AhmedRahsed.blackbox-viewer-extension,AhmedRahsed,Blackbox Viewer,0.1.1,Rust-powered multi-language code canvas that eliminates the black box in AI-accelerated development.
+2026-12-31T12:34:21.78Z,SteveVU.idev,SteveVU,iDev,0.10.6,"One place in VS Code for every project, machine (macOS, Windows/WSL2, Linux), and AI agent: Claude Code, Antigravity, and Codex."
+2026-12-31T12:39:15.193Z,mukesaurav.specflow,mukesaurav,SpecFlow for Spec Kit,0.1.0,"Run the spec-kit workflow as review-gated stages in VS Code — one git worktree per requirement, powered by GitHub Copilot models."
+2026-12-31T12:59:12.723Z,alpha-nu.captain-log,alpha-nu,Captain's Log,0.1.0,"The decisions your Claude Code sessions are waiting on you for, in VS Code's side bar, where you answer them."
+2026-12-31T13:08:38.473Z,JonaMohar.bluej-colors,JonaMohar,BlueJ Colors for Java,1.0.0,"BlueJ-style scope highlighting with rounded boxes, plus BlueJ light and dark themes."
+2026-12-31T13:12:19.753Z,ggangel.fubuki,ggangel,Fubuki,1.0.0,Dark and light themes inspired by Hololive's Shirakami Fubuki and Kurokami Fubuki

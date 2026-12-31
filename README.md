@@ -12,21 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 12:22 UTC
+## Latest list — 2026-12-31 13:23 UTC
 
-New extensions published between 2026-12-31 10:22 UTC and 2026-12-31 12:22 UTC.
+New extensions published between 2026-12-31 11:23 UTC and 2026-12-31 13:23 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T12-22-12-421818Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T13-23-25-199918Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 11:30:45 | [xmikedigital.sql-formatter-tools](https://marketplace.visualstudio.com/items?itemName=xmikedigital.sql-formatter-tools) | SQL Formatter — Pretty & Minify | 1.0.0 | Format and minify SQL selections or documents, re-case keywords, insert example… |
-| 2026-12-31 11:33:19 | [loomor.vscode-loomor](https://marketplace.visualstudio.com/items?itemName=loomor.vscode-loomor) | Loomor Language Support | 1.0.0 | Syntax highlighting, snippets, hover and validation for the Loomor framework |
-| 2026-12-31 11:41:38 | [luksys3.guided-review](https://marketplace.visualstudio.com/items?itemName=luksys3.guided-review) | Guided Review | 0.9.0 | Review a pull request in the order that explains it: its files grouped by what… |
-| 2026-12-31 11:54:31 | [winccoa-tools-pack.vscode-winccoa-oalint](https://marketplace.visualstudio.com/items?itemName=winccoa-tools-pack.vscode-winccoa-oalint) | WinCC OA — OALint | 0.2.1 | Run OALint checks and show normalized SARIF findings in VS Code. |
-| 2026-12-31 11:59:53 | [frontbyte.everwoods](https://marketplace.visualstudio.com/items?itemName=frontbyte.everwoods) | Everwoods | 1.0.0 | Two Everforest-inspired themes for VS Code. Warm ivory by day, charcoal by nigh… |
-| 2026-12-31 12:00:05 | [ArkarYan.shotverdict](https://marketplace.visualstudio.com/items?itemName=ArkarYan.shotverdict) | ShotVerdict | 0.1.0 | Visual QA + passive web security QA for AI-built apps, inside VS Code: run Shot… |
-| 2026-12-31 12:10:16 | [KunjalGarg.archsync-kunjalgarg](https://marketplace.visualstudio.com/items?itemName=KunjalGarg.archsync-kunjalgarg) | ArchSync by KunjalGarg | 0.1.2 | Automatically generate and maintain project architecture documentation inside V… |
+| 2026-12-31 12:21:17 | [AhmedRahsed.blackbox-viewer-extension](https://marketplace.visualstudio.com/items?itemName=AhmedRahsed.blackbox-viewer-extension) | Blackbox Viewer | 0.1.1 | Rust-powered multi-language code canvas that eliminates the black box in AI-acc… |
+| 2026-12-31 12:34:21 | [SteveVU.idev](https://marketplace.visualstudio.com/items?itemName=SteveVU.idev) | iDev | 0.10.6 | One place in VS Code for every project, machine (macOS, Windows/WSL2, Linux), a… |
+| 2026-12-31 12:39:15 | [mukesaurav.specflow](https://marketplace.visualstudio.com/items?itemName=mukesaurav.specflow) | SpecFlow for Spec Kit | 0.1.0 | Run the spec-kit workflow as review-gated stages in VS Code — one git worktree… |
+| 2026-12-31 12:59:12 | [alpha-nu.captain-log](https://marketplace.visualstudio.com/items?itemName=alpha-nu.captain-log) | Captain's Log | 0.1.0 | The decisions your Claude Code sessions are waiting on you for, in VS Code's si… |
+| 2026-12-31 13:08:38 | [JonaMohar.bluej-colors](https://marketplace.visualstudio.com/items?itemName=JonaMohar.bluej-colors) | BlueJ Colors for Java | 1.0.0 | BlueJ-style scope highlighting with rounded boxes, plus BlueJ light and dark th… |
+| 2026-12-31 13:12:19 | [ggangel.fubuki](https://marketplace.visualstudio.com/items?itemName=ggangel.fubuki) | Fubuki | 1.0.0 | Dark and light themes inspired by Hololive's Shirakami Fubuki and Kurokami Fubu… |
 
 ## Data source
 
