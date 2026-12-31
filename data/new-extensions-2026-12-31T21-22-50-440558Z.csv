@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T20:17:30.593Z,EnderHorror.unreal-angelscript-cjk,EnderHorror,Unreal Angelscript (CJK Identifier Support),1.9.5,Language Server and Debug Adapter for Unreal Engine Angelscript with CJK (Chinese) identifier & GameplayTags support (based on Hazelight/vscode-unreal-angelscript)
+2026-12-31T20:26:25.763Z,moriyama-dev.vscode-sukashi,moriyama-dev,Sukashi: OpenSCAD Part Viewer,0.1.0,"Look inside OpenSCAD assemblies: hide, fade, isolate and cut parts in a live 3D preview. Every part and every marked face has a short ID you can hand to an AI coding agent."
+2026-12-31T20:29:37.617Z,Brantley.diam-lang,Brantley,Diamond (.diam),0.1.0,"Colors, errors as you type, and tidying on save for the Diamond programming language."
+2026-12-31T20:33:42.89Z,assertix.assertix,assertix,Assertix – Unit Test Generator,0.9.1,"Generate Jest and Vitest tests locally. Explore React interactions, review test diffs and measure coverage. No AI required."
+2026-12-31T20:42:41.937Z,bmcreations.loupe-vscode,bmcreations,Loupe Device View,0.18.0,"Shows the Android or iOS device your agent is using, beside your code."
+2026-12-31T20:44:33.527Z,rezbouchabou.context-menu-plus,rezbouchabou,Context Menu Plus,0.1.0,"Create, edit, save, and manage files with sudo, locally or over Remote - SSH."
+2026-12-31T20:50:12.17Z,VirtualSapphireStore.contextvault-ai-packer,VirtualSapphireStore,ContextVault — AI Context Packer & Secret Shield,1.0.0,"Pack token-counted Markdown/Claude XML prompts from your codebase in 1 click while redacting API keys, secrets & global PII 100% locally (16 languages)."
+2026-12-31T21:06:23.6Z,starpeak.retro-emulator-amiga,starpeak,Retro Emulator: Amiga,0.0.4,"Amiga 500 to 4000 (OCS, ECS and AGA) for the extension Retro Emulator, by PUAE"
+2026-12-31T21:06:26.253Z,starpeak.retro-emulator-atari,starpeak,Retro Emulator: Atari,0.0.4,"Atari 400, 800, XL and XE for the extension Retro Emulator, by Atari800"
+2026-12-31T21:06:28.39Z,starpeak.retro-emulator-commodore,starpeak,Retro Emulator: Commodore,0.0.4,"C64, C64 with SuperCPU, C128, VIC-20, C16, C116, Plus/4 and PET for the extension Retro Emulator, by VICE"
+2026-12-31T21:06:31.673Z,starpeak.retro-emulator-sinclair,starpeak,Retro Emulator: Sinclair,0.0.4,"ZX Spectrum 16K, 48K, 128K, +2, +2A and +3 for the extension Retro Emulator, by Fuse"
+2026-12-31T21:11:30.333Z,starpeak.vcdspice-vscode,starpeak,vcdspice,0.7.1,"Edit SPICE netlists as schematics, simulate them with ngspice, and check them against logic-analyzer captures"
