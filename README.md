@@ -12,24 +12,30 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 18:19 UTC
+## Latest list — 2026-12-31 19:20 UTC
 
-New extensions published between 2026-12-31 16:19 UTC and 2026-12-31 18:19 UTC.
+New extensions published between 2026-12-31 17:20 UTC and 2026-12-31 19:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T18-19-40-161653Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T19-20-25-933903Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 17:22:15 | [crushjs.snaphop](https://marketplace.visualstudio.com/items?itemName=crushjs.snaphop) | SnapHop | 0.1.0 | Turn code into beautiful screenshots, in any theme you have installed. |
-| 2026-12-31 17:22:50 | [diloom.diloom](https://marketplace.visualstudio.com/items?itemName=diloom.diloom) | diloom | 0.1.1 | See what a change does to your product before you commit it: the routes that lo… |
-| 2026-12-31 17:29:01 | [woodbetweenstudio.wbs-pack](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.wbs-pack) | WBS Developer Tools Pack: JSON/CSV, Epo… | 1.0.0 | Install all 8 free, local-first Wood Between Studio VS Code tools at once: CSV/… |
-| 2026-12-31 17:33:14 | [polymorphicat.one-code](https://marketplace.visualstudio.com/items?itemName=polymorphicat.one-code) | One Code | 0.27.6 | Navigate, find references and edit across 13 languages. One Code discovers, ins… |
-| 2026-12-31 17:37:28 | [Quicksilver.problemdelta](https://marketplace.visualstudio.com/items?itemName=Quicksilver.problemdelta) | ProblemDelta | 0.1.0 | Find new errors and warnings after AI edits or refactors. Compare live VS Code… |
-| 2026-12-31 17:37:56 | [SharifulIslam.twosistech-mcpstudio](https://marketplace.visualstudio.com/items?itemName=SharifulIslam.twosistech-mcpstudio) | TwoSisTech MCP Studio | 0.18.1 | The intelligent engineering workbench for MCP developers. Run the MCP servers y… |
-| 2026-12-31 17:44:16 | [sake92.basamake-vscode](https://marketplace.visualstudio.com/items?itemName=sake92.basamake-vscode) | Basamake | 0.9.1 | Basamake language server for Scala |
-| 2026-12-31 17:50:50 | [SarveshPatil.suavecream](https://marketplace.visualstudio.com/items?itemName=SarveshPatil.suavecream) | SuaveCream | 1.0.1 | A warm paper light theme with ink-black controls, fine rules and electric viole… |
-| 2026-12-31 17:58:10 | [kelvipascoal.architecture-studio](https://marketplace.visualstudio.com/items?itemName=kelvipascoal.architecture-studio) | Architecture Studio | 0.2.2 | See your project by architecture: modules, files, Git changes and import diagno… |
-| 2026-12-31 17:58:53 | [GodwinJoseph.indexstudio](https://marketplace.visualstudio.com/items?itemName=GodwinJoseph.indexstudio) | IndexStudio: Elasticsearch and OpenSear… | 2027.0.0 | Search, understand and improve your Elasticsearch and OpenSearch data: plain-wo… |
+| 2026-12-31 18:16:51 | [DirFusion-AP.dirfusion](https://marketplace.visualstudio.com/items?itemName=DirFusion-AP.dirfusion) | DirFusion | 1.0.0 | Open, access, and manage any number of independent directories from different d… |
+| 2026-12-31 18:17:18 | [SarveshPatil.suave-cala](https://marketplace.visualstudio.com/items?itemName=SarveshPatil.suave-cala) | Suave Cala | 1.0.0 | A coastal light theme with chalk-white surfaces, lagoon selections, olive strin… |
+| 2026-12-31 18:20:46 | [MohamedRiaad.gitplex](https://marketplace.visualstudio.com/items?itemName=MohamedRiaad.gitplex) | GitPlex: Safe Visual Git | 0.1.0 | Use Git from a friendly interface. See what every action will do before it runs… |
+| 2026-12-31 18:27:02 | [sacharora99.decisionlens-ai-optimizer](https://marketplace.visualstudio.com/items?itemName=sacharora99.decisionlens-ai-optimizer) | DecisionLens AI Optimizer | 0.4.2 | Repository-aware Python LLM optimization with AI assessment and developer-appro… |
+| 2026-12-31 18:27:05 | [himanshu-guardrail.node-guardrail](https://marketplace.visualstudio.com/items?itemName=himanshu-guardrail.node-guardrail) | Guardrail | 1.0.0 | Stop AI from silently breaking, cheating, or bloating your codebase. Visual Nod… |
+| 2026-12-31 18:29:23 | [SarveshPatil.suave-pulse](https://marketplace.visualstudio.com/items?itemName=SarveshPatil.suave-pulse) | Suave Pulse | 1.0.0 | A warm charcoal theme with vermilion controls, gold functions and mint strings. |
+| 2026-12-31 18:29:35 | [silicts.silicts-typescript](https://marketplace.visualstudio.com/items?itemName=silicts.silicts-typescript) | SilicTS | 0.1.0 | Build embedded TypeScript apps and reactive TSX touchscreens. Simulate on your… |
+| 2026-12-31 18:33:30 | [SnowyPanda.laughing-dog](https://marketplace.visualstudio.com/items?itemName=SnowyPanda.laughing-dog) | Laughing Dog | 0.0.1 | A funny dog laugh when code has errors |
+| 2026-12-31 18:45:27 | [bitlogicforge.bitlogicforge-git-map](https://marketplace.visualstudio.com/items?itemName=bitlogicforge.bitlogicforge-git-map) | BitLogicForge: Git Map | 0.0.2 | A visual map of your Git repository: local and remote branches at a glance, how… |
+| 2026-12-31 18:45:38 | [bitlogicforge.bitlogicforge-project-bookmarks](https://marketplace.visualstudio.com/items?itemName=bitlogicforge.bitlogicforge-project-bookmarks) | BitLogicForge: Project Bookmarks | 0.0.5 | Bookmark projects (local, WSL, dev containers, SSH), group them in categories a… |
+| 2026-12-31 18:45:48 | [bitlogicforge.bitlogicforge-snippet-shelf](https://marketplace.visualstudio.com/items?itemName=bitlogicforge.bitlogicforge-snippet-shelf) | BitLogicForge: Snippet Shelf | 0.0.5 | Your own categorized snippets (mainly git commands) in one JSON file shared by… |
+| 2026-12-31 18:56:00 | [NerdyPorcupine.markedup](https://marketplace.visualstudio.com/items?itemName=NerdyPorcupine.markedup) | MarkedUp | 1.0.0 | Color-coded technical notes and focused Markdown editing tools. |
+| 2026-12-31 18:57:17 | [DennisArets.sbestudio](https://marketplace.visualstudio.com/items?itemName=DennisArets.sbestudio) | SBEStudio | 0.1.0 | CIF specifications and ToolDef scripts: language support, data-based supervisor… |
+| 2026-12-31 19:05:52 | [SarveshPatil.suave-sugarwing](https://marketplace.visualstudio.com/items?itemName=SarveshPatil.suave-sugarwing) | Suave Sugarwing | 1.0.0 | Two color themes for VS Code. Strawberry Milk pairs raspberry and cobalt on cre… |
+| 2026-12-31 19:06:08 | [SarveshPatil.suave-solstice](https://marketplace.visualstudio.com/items?itemName=SarveshPatil.suave-solstice) | Suave Solstice | 0.4.0 | Apricot Dawn and Indigo Tide for VS Code. A sunlit ivory editor and a midnight… |
+| 2026-12-31 19:08:42 | [dlplaza.atomic-punk-theme](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme) | Atomic Punk Theme | 1.0.0 | Editor themes with an underground retro punk look from the 80s and 90s, on the… |
 
 ## Data source
 
