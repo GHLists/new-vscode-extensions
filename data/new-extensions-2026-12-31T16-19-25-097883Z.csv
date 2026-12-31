@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T15:32:45.227Z,onratlgn.draftroom,onratlgn,DraftRoom,0.1.1,"System design in VS Code: map a system, plan how it behaves and present it, from one .sysfig file. With an MCP server for agents."
+2026-12-31T15:38:11.59Z,woodbetweenstudio.wbs-base64,woodbetweenstudio,"Base64 Encode & Decode: Selection, File & Data URI (Base64 Bench)",1.0.0,"Base64 encoder and decoder: encode or decode the selection or whole file in place, to a new file or the clipboard. URL-safe Base64, hex dump for binary results, Base64 inspector. Local only. All core features are free."
+2026-12-31T15:38:19.743Z,chon-lang.chon-language,chon-lang,CHON (CSS/HTML Object Notation),1.0.0,Language support and syntax highlighting for .chon (CSS/HTML Object Notation) files.
+2026-12-31T15:39:18.63Z,umairinam76.pqstamp,umairinam76,PQStamp • Verify signed files,0.1.0,Check a saved file and its detached ML-DSA-65 signature locally. Try an offline AI policy demo.
+2026-12-31T15:47:21.317Z,dvlup.dvlup,dvlup,dvlup,0.1.0,"Follow a dvlup skill plan beside your code: step instructions, verification, submission and an AI tutor that knows the step you are on."
+2026-12-31T15:49:20.307Z,AmirZehavi.openwave,AmirZehavi,OpenWave,0.1.16,"A fast, modern VCD waveform viewer for Verilog, SystemVerilog and VHDL simulations, right inside VS Code."
+2026-12-31T16:01:24.527Z,DanacoOfficial.nurt,DanacoOfficial,Danaco Nurt,0.1.16,"Language support for Danaco Nurt programs: syntax highlighting, diagnostics and completion from nurt lsp, and the Run File and Format File commands."
+2026-12-31T16:13:52.6Z,efficienteer.screen-reader-code-outline,efficienteer,Screen Reader Code Outline,1.0.0,Explore local code as headings with keyboard navigation and adjustable screen reader detail.

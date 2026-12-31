@@ -12,25 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 15:21 UTC
+## Latest list — 2026-12-31 16:19 UTC
 
-New extensions published between 2026-12-31 13:21 UTC and 2026-12-31 15:21 UTC.
+New extensions published between 2026-12-31 14:19 UTC and 2026-12-31 16:19 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T15-21-35-685802Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T16-19-25-097883Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 14:20:07 | [mcpride.susi-the-cat](https://marketplace.visualstudio.com/items?itemName=mcpride.susi-the-cat) | Susi the CAT | 0.36.0 | Edit Susi and Sisulizer translation projects (.slp): translate, scan, build and… |
-| 2026-12-31 14:20:33 | [SoftablyAssay.softably-assay-vscode](https://marketplace.visualstudio.com/items?itemName=SoftablyAssay.softably-assay-vscode) | Softably Assay for VS Code | 1.5.1 | Checks AI-written and hand-written code as you type, on your own machine: real… |
-| 2026-12-31 14:32:38 | [liebreich-software.liebreich-keystore-tls-studio](https://marketplace.visualstudio.com/items?itemName=liebreich-software.liebreich-keystore-tls-studio) | Keystore & TLS Cert Studio — Offline X.… | 1.0.0 | 100% offline, zero-egress X.509 certificate, PEM chain, JKS & PKCS#12 inspector… |
-| 2026-12-31 14:34:56 | [haykb.coral-ember-theme](https://marketplace.visualstudio.com/items?itemName=haykb.coral-ember-theme) | Coral Ember | 1.0.1 | A warm dark theme: near-black with a red-orange undertone, coral accents, sage… |
-| 2026-12-31 14:40:21 | [kantiai.kanti-tts](https://marketplace.visualstudio.com/items?itemName=kantiai.kanti-tts) | Kanti Tiny - Offline Text to Speech | 1.0.1 | A small English voice that speaks offline, 254 KB. Hear finished builds, errors… |
-| 2026-12-31 14:42:56 | [NamitSingh.snap-n-fix](https://marketplace.visualstudio.com/items?itemName=NamitSingh.snap-n-fix) | Snap n Fix | 0.0.1 | Offline snap-triggered code repair with bounded, validated patches. |
-| 2026-12-31 14:56:07 | [mortuzacreative.jabr](https://marketplace.visualstudio.com/items?itemName=mortuzacreative.jabr) | Jabr | 0.1.0 | Errors as you type, completion, rename, formatting and syntax colours for the J… |
-| 2026-12-31 15:03:01 | [OliwierJ.c-sikraken-extension](https://marketplace.visualstudio.com/items?itemName=OliwierJ.c-sikraken-extension) | Sikraken Test Generator | 0.2.0 | Generate and validate Unity C tests with Sikraken. |
-| 2026-12-31 15:08:05 | [cliap-it-solutions.flink-master](https://marketplace.visualstudio.com/items?itemName=cliap-it-solutions.flink-master) | flink-master: SQL pipelines for Apache… | 1.0.2 | Write, run and monitor Apache Flink SQL in VS Code through the Flink SQL Gatewa… |
-| 2026-12-31 15:09:33 | [zozuma.plannoro](https://marketplace.visualstudio.com/items?itemName=zozuma.plannoro) | Plannoro | 0.1.0 | Jobs and decision briefs from your Plannoro bench, in the editor: watch jobs, s… |
-| 2026-12-31 15:15:43 | [Rahulrajput0364.excel-workbook-mcp](https://marketplace.visualstudio.com/items?itemName=Rahulrajput0364.excel-workbook-mcp) | Excel MCP | 0.1.2 | Connect configured Excel workbooks to GitHub Copilot in VS Code with permission… |
+| 2026-12-31 15:32:45 | [onratlgn.draftroom](https://marketplace.visualstudio.com/items?itemName=onratlgn.draftroom) | DraftRoom | 0.1.1 | System design in VS Code: map a system, plan how it behaves and present it, fro… |
+| 2026-12-31 15:38:11 | [woodbetweenstudio.wbs-base64](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.wbs-base64) | Base64 Encode & Decode: Selection, File… | 1.0.0 | Base64 encoder and decoder: encode or decode the selection or whole file in pla… |
+| 2026-12-31 15:38:19 | [chon-lang.chon-language](https://marketplace.visualstudio.com/items?itemName=chon-lang.chon-language) | CHON (CSS/HTML Object Notation) | 1.0.0 | Language support and syntax highlighting for .chon (CSS/HTML Object Notation) f… |
+| 2026-12-31 15:39:18 | [umairinam76.pqstamp](https://marketplace.visualstudio.com/items?itemName=umairinam76.pqstamp) | PQStamp • Verify signed files | 0.1.0 | Check a saved file and its detached ML-DSA-65 signature locally. Try an offline… |
+| 2026-12-31 15:47:21 | [dvlup.dvlup](https://marketplace.visualstudio.com/items?itemName=dvlup.dvlup) | dvlup | 0.1.0 | Follow a dvlup skill plan beside your code: step instructions, verification, su… |
+| 2026-12-31 15:49:20 | [AmirZehavi.openwave](https://marketplace.visualstudio.com/items?itemName=AmirZehavi.openwave) | OpenWave | 0.1.16 | A fast, modern VCD waveform viewer for Verilog, SystemVerilog and VHDL simulati… |
+| 2026-12-31 16:01:24 | [DanacoOfficial.nurt](https://marketplace.visualstudio.com/items?itemName=DanacoOfficial.nurt) | Danaco Nurt | 0.1.16 | Language support for Danaco Nurt programs: syntax highlighting, diagnostics and… |
+| 2026-12-31 16:13:52 | [efficienteer.screen-reader-code-outline](https://marketplace.visualstudio.com/items?itemName=efficienteer.screen-reader-code-outline) | Screen Reader Code Outline | 1.0.0 | Explore local code as headings with keyboard navigation and adjustable screen r… |
 
 ## Data source
 
