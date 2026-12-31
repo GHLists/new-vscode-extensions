@@ -1,0 +1,12 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T14:20:07.8Z,mcpride.susi-the-cat,mcpride,Susi the CAT,0.36.0,"Edit Susi and Sisulizer translation projects (.slp): translate, scan, build and validate, on the desktop and in the browser."
+2026-12-31T14:20:33.79Z,SoftablyAssay.softably-assay-vscode,SoftablyAssay,Softably Assay for VS Code,1.5.1,"Checks AI-written and hand-written code as you type, on your own machine: real compilers and type checkers for C#, Python, TypeScript, Go, Rust and SQL, plus a security scan."
+2026-12-31T14:32:38.123Z,liebreich-software.liebreich-keystore-tls-studio,liebreich-software,"Keystore & TLS Cert Studio — Offline X.509, PEM & JKS",1.0.0,"100% offline, zero-egress X.509 certificate, PEM chain, JKS & PKCS#12 inspector for VS Code, Cursor & Windsurf. Expiry & weak-crypto diagnostics, key/cert match, SARIF/JUnit CI export. Raw .pem editing stays intact."
+2026-12-31T14:34:56.047Z,haykb.coral-ember-theme,haykb,Coral Ember,1.0.1,"A warm dark theme: near-black with a red-orange undertone, coral accents, sage strings and calm blue types."
+2026-12-31T14:40:21.98Z,kantiai.kanti-tts,kantiai,Kanti Tiny - Offline Text to Speech,1.0.1,"A small English voice that speaks offline, 254 KB. Hear finished builds, errors and selected text. Text to speech with no API key."
+2026-12-31T14:42:56.33Z,NamitSingh.snap-n-fix,NamitSingh,Snap n Fix,0.0.1,"Offline snap-triggered code repair with bounded, validated patches."
+2026-12-31T14:56:07.373Z,mortuzacreative.jabr,mortuzacreative,Jabr,0.1.0,"Errors as you type, completion, rename, formatting and syntax colours for the Jabr language"
+2026-12-31T15:03:01.203Z,OliwierJ.c-sikraken-extension,OliwierJ,Sikraken Test Generator,0.2.0,Generate and validate Unity C tests with Sikraken.
+2026-12-31T15:08:05.697Z,cliap-it-solutions.flink-master,cliap-it-solutions,flink-master: SQL pipelines for Apache Flink,1.0.2,"Write, run and monitor Apache Flink SQL in VS Code through the Flink SQL Gateway: catalogs and jobs in a tree, live results, completion, a visual pipeline designer, and an MCP server for AI agents."
+2026-12-31T15:09:33.33Z,zozuma.plannoro,zozuma,Plannoro,0.1.0,"Jobs and decision briefs from your Plannoro bench, in the editor: watch jobs, see the briefs waiting on you, file a ticket, read the receipt when the PR lands. Built & run by Zozuma."
+2026-12-31T15:15:43.827Z,Rahulrajput0364.excel-workbook-mcp,Rahulrajput0364,Excel MCP,0.1.2,Connect configured Excel workbooks to GitHub Copilot in VS Code with permission-controlled reads and confirmed writes.
