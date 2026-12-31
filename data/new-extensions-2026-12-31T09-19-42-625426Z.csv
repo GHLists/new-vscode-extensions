@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T08:15:58.25Z,sheetdiffhq.duckdiff,sheetdiffhq,"DuckDiff — SQLite, Parquet & JSONL Viewer, SQL Runner & Schema Diff",0.1.1,"Zero-dependency local SQLite (.sqlite, .db), Apache Parquet (.parquet) & JSONL grid viewer, SQL query runner, Git schema/data visual diff, and migration SQL generator."
+2026-12-31T08:32:21.33Z,Nu-Pie.datamondo-code,Nu-Pie,DataMondo Code,0.1.8,"DataMondo's AI coding assistant: chat, edit files, run commands, with your organization's models, billing and shared chats."
+2026-12-31T08:41:50.98Z,yomi-lang.yomi,yomi-lang,Yomi,0.5.1,"Syntax highlighting, a Language Server (diagnostics, completion, definitions, references, hover, rename, formatting, code actions) and a debugger for the Yomi scripting language"
+2026-12-31T08:47:02.217Z,jubayerhossaingalaxy.vscode-restexplorer,jubayerhossaingalaxy,REST Explorer,0.1.7,"Free REST API client for VS Code — send HTTP requests from .http/.rest files like Postman inside your editor: CodeLens, response viewer, environments, variables, history, GraphQL, OpenAPI import and code snippets."
+2026-12-31T09:03:17.397Z,pulkitxm.rasp-lsp,pulkitxm,rasp for every language,0.1.8,"Findings, formatting and fixes from rasp as you type, for every language rasp checks"
+2026-12-31T09:08:07.62Z,cybrsoldier.quantum-check,cybrsoldier,Quantum Check,0.1.0,"Shows RSA, elliptic curves, weak TLS settings and old hashes in your code, with the quantum-check program on your computer."
