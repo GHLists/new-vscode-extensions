@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T19:26:34.283Z,SarveshPatil.suave-buzzinga,SarveshPatil,Suave Buzzinga,1.0.2,"A light VS Code theme with sky-blue panels, honey-gold highlights, ink-black controls and a white editor."
+2026-12-31T19:28:28.737Z,CindysWorldLLC.ged-editor,CindysWorldLLC,GED-Editor,0.1.0,"Genealogy research, editing, media preservation, and Ancestry sync toolbox"
+2026-12-31T19:29:19.777Z,KairoGateway.kairo-code,KairoGateway,Kairo,0.1.1,"Kairo coding assistant, based on Continue (Apache 2.0)."
+2026-12-31T19:38:15.427Z,SarveshPatil.suave-rainforest,SarveshPatil,Suave Rainforest,1.0.0,"A dark VS Code theme with a leaf-green activity bar, evergreen editor, misty mint syntax and sun-gold highlights."
+2026-12-31T19:56:53.313Z,VolcanForge.poweron-forge,VolcanForge,PowerOn Forge,1.4.0,"Write, run, and debug PowerOn specfiles for Symitar Episys without a live core. IntelliSense, error checking, mock data, HTML preview, and a step debugger."
+2026-12-31T20:08:51.293Z,retro-nav.cal-language,retro-nav,C/AL Language for Dynamics NAV,2026.1231.2006,"C/AL (CAL) for Microsoft Dynamics NAV 2018, Navision and C/SIDE: navigation, completion, error checking and code rules for exported objects."
+2026-12-31T20:08:54.723Z,MDMS.modelfit,MDMS,ModelFit — Right-Size Your LLM for Every Prompt,1.0.0,"Quiet, zero-cost (<5ms, 0 extra tokens) LLM advisor for VS Code across writing, research, math, and coding. Reads your live dropdown and nudges when a better model fits."
+2026-12-31T20:14:36.027Z,itsfred.raylib-cheatsheet,itsfred,raylib Cheatsheet,0.3.0,"Examples, search, hover cards, warnings, colors and a playground for raylib, in C, C++, C#, Python, Rust and Odin."
