@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 16:19 UTC
+## Latest list — 2026-12-31 17:21 UTC
 
-New extensions published between 2026-12-31 14:19 UTC and 2026-12-31 16:19 UTC.
+New extensions published between 2026-12-31 15:21 UTC and 2026-12-31 17:21 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T16-19-25-097883Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T17-21-25-019473Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 15:32:45 | [onratlgn.draftroom](https://marketplace.visualstudio.com/items?itemName=onratlgn.draftroom) | DraftRoom | 0.1.1 | System design in VS Code: map a system, plan how it behaves and present it, fro… |
-| 2026-12-31 15:38:11 | [woodbetweenstudio.wbs-base64](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.wbs-base64) | Base64 Encode & Decode: Selection, File… | 1.0.0 | Base64 encoder and decoder: encode or decode the selection or whole file in pla… |
-| 2026-12-31 15:38:19 | [chon-lang.chon-language](https://marketplace.visualstudio.com/items?itemName=chon-lang.chon-language) | CHON (CSS/HTML Object Notation) | 1.0.0 | Language support and syntax highlighting for .chon (CSS/HTML Object Notation) f… |
-| 2026-12-31 15:39:18 | [umairinam76.pqstamp](https://marketplace.visualstudio.com/items?itemName=umairinam76.pqstamp) | PQStamp • Verify signed files | 0.1.0 | Check a saved file and its detached ML-DSA-65 signature locally. Try an offline… |
-| 2026-12-31 15:47:21 | [dvlup.dvlup](https://marketplace.visualstudio.com/items?itemName=dvlup.dvlup) | dvlup | 0.1.0 | Follow a dvlup skill plan beside your code: step instructions, verification, su… |
-| 2026-12-31 15:49:20 | [AmirZehavi.openwave](https://marketplace.visualstudio.com/items?itemName=AmirZehavi.openwave) | OpenWave | 0.1.16 | A fast, modern VCD waveform viewer for Verilog, SystemVerilog and VHDL simulati… |
-| 2026-12-31 16:01:24 | [DanacoOfficial.nurt](https://marketplace.visualstudio.com/items?itemName=DanacoOfficial.nurt) | Danaco Nurt | 0.1.16 | Language support for Danaco Nurt programs: syntax highlighting, diagnostics and… |
-| 2026-12-31 16:13:52 | [efficienteer.screen-reader-code-outline](https://marketplace.visualstudio.com/items?itemName=efficienteer.screen-reader-code-outline) | Screen Reader Code Outline | 1.0.0 | Explore local code as headings with keyboard navigation and adjustable screen r… |
+| 2026-12-31 16:15:51 | [mmontagnana.basic-clay](https://marketplace.visualstudio.com/items?itemName=mmontagnana.basic-clay) | Basic Clay | 1.0.0 | A light and a dark theme that are easy on the eyes: warm ivory instead of pure… |
+| 2026-12-31 16:39:30 | [diogocrespi.sheetgrid](https://marketplace.visualstudio.com/items?itemName=diogocrespi.sheetgrid) | SheetGrid — Local CSV, JSONL & Excel (.… | 1.0.0 | Fast, 100% local table viewer, inspector, and code/format converter for CSV, TS… |
+| 2026-12-31 16:50:02 | [ddckiler.pravopys](https://marketplace.visualstudio.com/items?itemName=ddckiler.pravopys) | Pravopys: український правопис | 0.1.0 | Перевірка українського правопису без інтернету: підкреслює помилки й кальки та… |
+| 2026-12-31 16:50:07 | [JamesWright.agentide](https://marketplace.visualstudio.com/items?itemName=JamesWright.agentide) | AgentIDE | 0.3.12 | The AgentIDE AI tutor in VS Code: chat, notes on your code, guided plans. Works… |
+| 2026-12-31 16:51:27 | [diogocrespi.parquetgrid](https://marketplace.visualstudio.com/items?itemName=diogocrespi.parquetgrid) | ParquetGrid — Local Apache Parquet (.pa… | 1.0.0 | Fast, 100% local Apache Parquet (.parquet) viewer, schema profiler, nested cell… |
+| 2026-12-31 16:53:16 | [diogocrespi.sqlitegrid](https://marketplace.visualstudio.com/items?itemName=diogocrespi.sqlitegrid) | SQLiteGrid — Local SQLite (.db / .sqlit… | 1.0.0 | 100% local SQLite (.sqlite, .sqlite3, .db) viewer, inline editor, SQL query run… |
+| 2026-12-31 17:05:37 | [AhmadAlhajYhya.code-steps](https://marketplace.visualstudio.com/items?itemName=AhmadAlhajYhya.code-steps) | Code Steps | 0.5.1 | Review Claude Code edits in place, one step at a time. Ask questions, undo a ch… |
+| 2026-12-31 17:05:45 | [EnzoItaliano.mission-accomplished-theme](https://marketplace.visualstudio.com/items?itemName=EnzoItaliano.mission-accomplished-theme) | Mission Accomplished | 0.1.2 | Dark military theme: matte black, smoked greys, crimson accent, muted field col… |
 
 ## Data source
 
