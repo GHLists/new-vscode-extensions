@@ -12,22 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 01:23 UTC
+## Latest list — 2026-12-31 02:20 UTC
 
-New extensions published between 2026-12-30 23:23 UTC and 2026-12-31 01:23 UTC.
+New extensions published between 2026-12-31 00:20 UTC and 2026-12-31 02:20 UTC.
 
-[Full CSV](data/new-extensions-2026-12-31T01-23-11-77349Z.csv)
+[Full CSV](data/new-extensions-2026-12-31T02-20-52-995796Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 00:16:25 | [inkisi.inkisi-code](https://marketplace.visualstudio.com/items?itemName=inkisi.inkisi-code) | Inkisi Code | 0.3.0 | Agentic coding with the Inkisi model: write, run, debug and test code. |
-| 2026-12-31 00:41:58 | [rsym-dev.rsym](https://marketplace.visualstudio.com/items?itemName=rsym-dev.rsym) | rsym — Ultra-Low-Memory Rust LSP | 0.1.0 | Fast, ultra-low-memory Rust navigation language server (rsym lsp) with multi-ro… |
-| 2026-12-31 00:48:59 | [woodbetweenstudio.wbs-ship-log](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.wbs-ship-log) | 2027 Dev Goals, Streaks & Daily Ship Lo… | 1.0.0 | Set 2027 goals and resolutions, keep a daily shipping streak, log today's wins,… |
-| 2026-12-31 00:50:37 | [woodbetweenstudio.wbs-focus-cadence](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.wbs-focus-cadence) | Pomodoro & Deep Work Focus Timer + 2027… | 1.0.0 | Pomodoro and deep work timer in the status bar, session goals, daily focus targ… |
-| 2026-12-31 00:51:22 | [devSparkle.beehaviour](https://marketplace.visualstudio.com/items?itemName=devSparkle.beehaviour) | BeeHaviour: Behavior Tree Editor | 0.3.0 | Visual behavior tree editor for Roblox projects using Rojo. |
-| 2026-12-31 00:56:53 | [RexLLins.ziro](https://marketplace.visualstudio.com/items?itemName=RexLLins.ziro) | Ziro | 0.5.0 | Ziro language support: completion, problems, documentation on hover, go to defi… |
-| 2026-12-31 01:03:13 | [dialect-x.dialect-x](https://marketplace.visualstudio.com/items?itemName=dialect-x.dialect-x) | dialect-X | 0.1.4 | Navigate dX code, run tests and build WebAssembly on desktop or the web. |
-| 2026-12-31 01:06:47 | [pmguyot.scriban-html-preview](https://marketplace.visualstudio.com/items?itemName=pmguyot.scriban-html-preview) | Scriban HTML Preview | 0.1.0 | Preview HTML Scriban templates without server-side data |
+| 2026-12-31 01:25:27 | [smartmen.simsforce](https://marketplace.visualstudio.com/items?itemName=smartmen.simsforce) | SimSForce | 0.1.1 | Salesforce CLI actions, Apex/SOQL highlighting and completion, and Go to Defini… |
+| 2026-12-31 01:31:28 | [sofiagros.erisscript](https://marketplace.visualstudio.com/items?itemName=sofiagros.erisscript) | ErisScript | 1.3.3 | Official language support, LSP client, snippets, formatter, and test runner for… |
+| 2026-12-31 01:53:50 | [t-yokotsuka.ty-sp1](https://marketplace.visualstudio.com/items?itemName=t-yokotsuka.ty-sp1) | T.Y-SP1 | 1.0.2 | Dark where you work, light where you read. A deep navy workbench with a warm cr… |
+| 2026-12-31 02:00:23 | [neostream.school-typescript](https://marketplace.visualstudio.com/items?itemName=neostream.school-typescript) | School TypeScript | 0.0.1 | For Linux, macOS 12 or older, and school-owned laptops that block programs. On… |
+| 2026-12-31 02:15:34 | [MoosaPourghafariVSCODE.windows-explorer-actions](https://marketplace.visualstudio.com/items?itemName=MoosaPourghafariVSCODE.windows-explorer-actions) | Windows Explorer Actions | 0.1.1 | Paste files from Windows and extract ZIP archives from the VS Code Explorer con… |
 
 ## Data source
 
