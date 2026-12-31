@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T00:16:25.39Z,inkisi.inkisi-code,inkisi,Inkisi Code,0.3.0,"Agentic coding with the Inkisi model: write, run, debug and test code."
+2026-12-31T00:41:58.237Z,rsym-dev.rsym,rsym-dev,rsym — Ultra-Low-Memory Rust LSP,0.1.0,"Fast, ultra-low-memory Rust navigation language server (rsym lsp) with multi-root workspaces, feature selection, opt-in diagnostics, and portable runnables."
+2026-12-31T00:48:59.193Z,woodbetweenstudio.wbs-ship-log,woodbetweenstudio,"2027 Dev Goals, Streaks & Daily Ship Log (Ship Log 2027)",1.0.0,"Set 2027 goals and resolutions, keep a daily shipping streak, log today's wins, and import today's git commits. 2027 dashboard with heatmap. 100% local, no telemetry. All core features are free."
+2026-12-31T00:50:37.707Z,woodbetweenstudio.wbs-focus-cadence,woodbetweenstudio,Pomodoro & Deep Work Focus Timer + 2027 Habit Log (Focus Cadence),1.0.0,"Pomodoro and deep work timer in the status bar, session goals, daily focus target, streaks, a 2027 habit dashboard and CSV/Markdown export. 100% local, no telemetry. All core features are free."
+2026-12-31T00:51:22.133Z,devSparkle.beehaviour,devSparkle,BeeHaviour: Behavior Tree Editor,0.3.0,Visual behavior tree editor for Roblox projects using Rojo.
+2026-12-31T00:56:53.96Z,RexLLins.ziro,RexLLins,Ziro,0.5.0,"Ziro language support: completion, problems, documentation on hover, go to definition, debugging and syntax colouring for .zi files and .zhtml pages."
+2026-12-31T01:03:13.967Z,dialect-x.dialect-x,dialect-x,dialect-X,0.1.4,"Navigate dX code, run tests and build WebAssembly on desktop or the web."
+2026-12-31T01:06:47.627Z,pmguyot.scriban-html-preview,pmguyot,Scriban HTML Preview,0.1.0,Preview HTML Scriban templates without server-side data
