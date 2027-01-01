@@ -12,16 +12,16 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 07:21 UTC
+## Latest list — 2027-01-01 08:22 UTC
 
-New extensions published between 2027-01-01 05:21 UTC and 2027-01-01 07:21 UTC.
+New extensions published between 2027-01-01 06:22 UTC and 2027-01-01 08:22 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T07-21-56-708614Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T08-22-25-371602Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 06:50:50 | [afnanafsal.mockwire](https://marketplace.visualstudio.com/items?itemName=afnanafsal.mockwire) | MockWire - Live API Contract Studio | 0.1.0 | Capture API traffic, generate types, run a local mock server, switch scenarios,… |
-| 2027-01-01 07:07:20 | [Ethan-YU.moshen-review](https://marketplace.visualstudio.com/items?itemName=Ethan-YU.moshen-review) | Moshen · Markdown Review | 1.0.0 | Review Markdown in VS Code with tracked changes, threaded comments, and AI sugg… |
+| 2027-01-01 08:09:48 | [youssef-ali-elfar.suitedrift](https://marketplace.visualstudio.com/items?itemName=youssef-ali-elfar.suitedrift) | SuiteDrift | 0.2.0 | Inspect stale test results, changed files and suggested tests in Explorer using… |
+| 2027-01-01 08:15:20 | [SamipMishra.latex-overleaf-helper](https://marketplace.visualstudio.com/items?itemName=SamipMishra.latex-overleaf-helper) | LaTeX Build Assistant | 0.0.1 | A Visual Studio Code extension for LaTeX providing Overleaf-like features: type… |
 
 ## Data source
 
