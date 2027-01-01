@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T17:41:21.243Z,MarselOtska.marsel-lens,MarselOtska,Marsel Lens,0.2.1,"Explore TypeScript callers, dependencies and change impact offline."
+2027-01-01T17:59:37.803Z,jamesafh99.tatrix,jamesafh99,Tatrix,0.18.0,"Interactive DataFrame viewer for Jupyter notebooks: explore, format, filter and export tabular data."
+2027-01-01T18:04:04.587Z,raqu1n.typstwriter,raqu1n,TypstWriter,0.1.21,Build and navigate multi-file Typst documents with a companion preview.
+2027-01-01T18:09:15.537Z,durjay.ftlc-kernel,durjay,C++ notebooks (FTLC),0.4.1,"For ftlc-kernel: replay a C++ cell step by step, drag its numbers, turn surfaces, play animations, and complete members"
+2027-01-01T18:16:29.403Z,krischuang.git-undo-assistant,krischuang,Git Undo Assistant,0.1.0,"Describes what you want to undo in plain language and shows the safe git commands for your repository's actual state. Read-only: it never runs a git command that changes anything. 100% local, no network calls."
