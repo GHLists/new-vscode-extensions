@@ -1,0 +1,4 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T02:15:34.97Z,liebreich-software.liebreich-zerograph,liebreich-software,"ZeroGraph — Offline Git Graph, Blame & Signed-Commit Audit",1.0.0,"Zero-account, zero-telemetry Git commit graph (public AND private repos FREE forever), inline blame, file history, stashes, and %G? signed-commit compliance audit with SARIF 2.1.0."
+2027-01-01T02:24:26.743Z,zeb.claude-aloud,zeb,Claude Aloud,0.1.0,"Hear Claude Code's replies read aloud in the one chat you choose. It skips code and tables, and uses your computer's own free voices."
+2027-01-01T02:51:57.553Z,dltphatdev.pydantic-theme,dltphatdev,Pydantic Theme,1.0.0,"Theme Editor có tùy chọn chữ gradient, hợp với font ligature và tiếng Việt"

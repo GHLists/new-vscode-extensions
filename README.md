@@ -12,20 +12,17 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 02:20 UTC
+## Latest list — 2027-01-01 03:21 UTC
 
-New extensions published between 2027-01-01 00:20 UTC and 2027-01-01 02:20 UTC.
+New extensions published between 2027-01-01 01:21 UTC and 2027-01-01 03:21 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T02-20-13-487585Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T03-21-23-647251Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 01:23:58 | [hares1ru.v2-file-templates](https://marketplace.visualstudio.com/items?itemName=hares1ru.v2-file-templates) | V2 File Templates | 0.0.1 | Создание файлов из собственных шаблонов через контекстное меню проводника VS Co… |
-| 2027-01-01 01:25:19 | [fpgaedudesign.fpgaedudesign](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign) | FPGAeduDesign HDL Workbench | 0.26.3 | Entorno HDL para VHDL, Verilog y SystemVerilog con RTL jerárquico, FSM, simulac… |
-| 2027-01-01 01:40:02 | [zeb.inline-output](https://marketplace.visualstudio.com/items?itemName=zeb.inline-output) | Inline Output | 0.2.0 | See what your code prints right next to the line that printed it, live as you t… |
-| 2027-01-01 02:08:20 | [DesignAmbience.uue](https://marketplace.visualstudio.com/items?itemName=DesignAmbience.uue) | Uue | 0.1.0 | Uue support for Unity UI Toolkit: USS properties and BEM class names in USS and… |
-| 2027-01-01 02:14:45 | [liebreich-software.liebreich-openapi-contract-studio](https://marketplace.visualstudio.com/items?itemName=liebreich-software.liebreich-openapi-contract-studio) | OpenAPI Diff & Contract Studio — Offlin… | 1.0.0 | 100% offline, zero-egress OpenAPI 2.0/3.0/3.1 contract validator, breaking-chan… |
-| 2027-01-01 02:16:02 | [liebreich-software.liebreich-zerosqlite](https://marketplace.visualstudio.com/items?itemName=liebreich-software.liebreich-zerosqlite) | ZeroSQLite — Offline SQLite Viewer, Sch… | 1.0.0 | Zero-account, zero-telemetry pure-JS SQLite 3 binary reader (unlimited file siz… |
+| 2027-01-01 02:15:34 | [liebreich-software.liebreich-zerograph](https://marketplace.visualstudio.com/items?itemName=liebreich-software.liebreich-zerograph) | ZeroGraph — Offline Git Graph, Blame &… | 1.0.0 | Zero-account, zero-telemetry Git commit graph (public AND private repos FREE fo… |
+| 2027-01-01 02:24:26 | [zeb.claude-aloud](https://marketplace.visualstudio.com/items?itemName=zeb.claude-aloud) | Claude Aloud | 0.1.0 | Hear Claude Code's replies read aloud in the one chat you choose. It skips code… |
+| 2027-01-01 02:51:57 | [dltphatdev.pydantic-theme](https://marketplace.visualstudio.com/items?itemName=dltphatdev.pydantic-theme) | Pydantic Theme | 1.0.0 | Theme Editor có tùy chọn chữ gradient, hợp với font ligature và tiếng Việt |
 
 ## Data source
 
