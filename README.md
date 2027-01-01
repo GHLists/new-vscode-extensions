@@ -12,23 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 12:21 UTC
+## Latest list — 2027-01-01 13:19 UTC
 
-New extensions published between 2027-01-01 10:21 UTC and 2027-01-01 12:21 UTC.
+New extensions published between 2027-01-01 11:19 UTC and 2027-01-01 13:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T12-21-49-000559Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T13-19-36-167964Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 11:15:46 | [TobblezTech.tobblez-sentinel](https://marketplace.visualstudio.com/items?itemName=TobblezTech.tobblez-sentinel) | Tobblez Sentinel | 0.2.0 | Tactical AI Coding Agent & Architectural Copilot - Tobblez Tech |
-| 2027-01-01 11:17:59 | [xmikedigital.yaml-json-tools-xmike](https://marketplace.visualstudio.com/items?itemName=xmikedigital.yaml-json-tools-xmike) | YAML ↔ JSON Converter | 1.0.0 | Convert YAML to JSON and JSON to YAML in the editor: Docker Compose, GitHub Act… |
-| 2027-01-01 11:18:18 | [itcostnavi.env-example-check](https://marketplace.visualstudio.com/items?itemName=itcostnavi.env-example-check) | Env Example Check | 0.1.1 | See which keys differ between .env and .env.example. Values are never shown, lo… |
-| 2027-01-01 11:20:18 | [claugram.claugram](https://marketplace.visualstudio.com/items?itemName=claugram.claugram) | Claugram | 0.1.6 | Use Claude Code from Telegram: chat with your open VS Code sessions, approve pe… |
-| 2027-01-01 11:28:26 | [MustafaHi.meridian-welcome](https://marketplace.visualstudio.com/items?itemName=MustafaHi.meridian-welcome) | Meridian — Project Welcome | 1.0.1 | Replaces the built-in VS Code welcome screen with a zero-setup local project la… |
-| 2027-01-01 11:32:47 | [dotclasp.dotclasp](https://marketplace.visualstudio.com/items?itemName=dotclasp.dotclasp) | DotClasp — MCP Config Sync, Token Profi… | 1.0.0 | Sync MCP configs across Claude Code, Cursor, VS Code, Codex & Windsurf, profile… |
-| 2027-01-01 11:34:03 | [RetakJunior.retak](https://marketplace.visualstudio.com/items?itemName=RetakJunior.retak) | Retak | 0.6.2 | Write, check and run Retak programs. Preview web pages with Retak styles and br… |
-| 2027-01-01 12:01:23 | [MostafaRastegar.mrc-board](https://marketplace.visualstudio.com/items?itemName=MostafaRastegar.mrc-board) | MRCode Board — Project Task & Bug Board | 0.1.0 | Local kanban for this project: tasks, bugs and ideas in .opencode/mrc-board/boa… |
-| 2027-01-01 12:03:47 | [foxdenlabs.difffox](https://marketplace.visualstudio.com/items?itemName=foxdenlabs.difffox) | DiffFox JSON Compare | 0.2.0 | Compare JSON files and API responses offline. See a JSON diff by position or ma… |
+| 2027-01-01 12:17:29 | [bcosn.nami-glass](https://marketplace.visualstudio.com/items?itemName=bcosn.nami-glass) | Nami Glass — Liquid Glass for VS Code | 1.4.0 | A dark theme with clear syntax and optional, pointer-lit glass over Hokusai’s G… |
+| 2027-01-01 12:33:15 | [rainageorge.reqly-studio](https://marketplace.visualstudio.com/items?itemName=rainageorge.reqly-studio) | Reqly Studio — API Testing & Security | 0.1.1 | Local-first API discovery, automated testing, deterministic security scanning,… |
+| 2027-01-01 12:35:41 | [nvy-dev.sftp-pilot](https://marketplace.visualstudio.com/items?itemName=nvy-dev.sftp-pilot) | SFTP Pilot | 0.1.2 | Multi-connection SFTP extension for VS Code with stage-on-save, one-click Uploa… |
+| 2027-01-01 12:44:52 | [Infinity-Phantom.notesbar](https://marketplace.visualstudio.com/items?itemName=Infinity-Phantom.notesbar) | NotesBar | 0.2.0 | Take workspace notes in VS Code's right-hand Secondary Side Bar, autosaved to .… |
+| 2027-01-01 13:01:52 | [PraveenSutagatti.ghostshape](https://marketplace.visualstudio.com/items?itemName=PraveenSutagatti.ghostshape) | GhostShape — Private AI JSON & CSV Tran… | 0.1.0 | Transform massive JSON & CSV files locally using GitHub Copilot—without a singl… |
+| 2027-01-01 13:08:54 | [mohibfaeq.old-nights](https://marketplace.visualstudio.com/items?itemName=mohibfaeq.old-nights) | Old Nights | 1.1.0 | 10 themes by Mohib Faeq. Graphite Dark, Midnight Dark and the Forest, Violet, O… |
 
 ## Data source
 

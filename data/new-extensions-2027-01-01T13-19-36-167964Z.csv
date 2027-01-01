@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T12:17:29.37Z,bcosn.nami-glass,bcosn,Nami Glass — Liquid Glass for VS Code,1.4.0,"A dark theme with clear syntax and optional, pointer-lit glass over Hokusai’s Great Wave. Full glass on Windows modifies VS Code installation files."
+2027-01-01T12:33:15.023Z,rainageorge.reqly-studio,rainageorge,Reqly Studio — API Testing & Security,0.1.1,"Local-first API discovery, automated testing, deterministic security scanning, and optional consent-gated Gemini failure analysis inside your IDE."
+2027-01-01T12:35:41.33Z,nvy-dev.sftp-pilot,nvy-dev,SFTP Pilot,0.1.2,"Multi-connection SFTP extension for VS Code with stage-on-save, one-click Upload/Diff/Revert, project groups, local backups, SSH config import, and SecretStorage auth."
+2027-01-01T12:44:52.12Z,Infinity-Phantom.notesbar,Infinity-Phantom,NotesBar,0.2.0,"Take workspace notes in VS Code's right-hand Secondary Side Bar, autosaved to .vscode/notes.md."
+2027-01-01T13:01:52.333Z,PraveenSutagatti.ghostshape,PraveenSutagatti,GhostShape — Private AI JSON & CSV Transformer,0.1.0,Transform massive JSON & CSV files locally using GitHub Copilot—without a single row of raw data ever leaving your machine.
+2027-01-01T13:08:54.337Z,mohibfaeq.old-nights,mohibfaeq,Old Nights,1.1.0,"10 themes by Mohib Faeq. Graphite Dark, Midnight Dark and the Forest, Violet, Olive and Aurora dark and light pairs."
