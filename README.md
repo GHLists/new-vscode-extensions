@@ -12,20 +12,20 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 00:19 UTC
+## Latest list — 2027-01-01 01:19 UTC
 
-New extensions published between 2026-12-31 22:19 UTC and 2027-01-01 00:19 UTC.
+New extensions published between 2026-12-31 23:19 UTC and 2027-01-01 01:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T00-19-12-908686Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T01-19-04-715851Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2026-12-31 23:14:35 | [krischuang.spreadsheet-risk-linter](https://marketplace.visualstudio.com/items?itemName=krischuang.spreadsheet-risk-linter) | Spreadsheet Risk Linter | 0.1.0 | Scans .xlsx workbooks for hardcoded values inside formula regions, inconsistent… |
-| 2026-12-31 23:20:17 | [isopodlabs.scad-mesh-viewer](https://marketplace.visualstudio.com/items?itemName=isopodlabs.scad-mesh-viewer) | OpenSCAD & Mesh Viewer | 0.1.1 | Preview OpenSCAD files as you type them, and view and convert meshes (STL, OBJ,… |
-| 2026-12-31 23:20:42 | [isopodlabs.svg-font-editor](https://marketplace.visualstudio.com/items?itemName=isopodlabs.svg-font-editor) | SVG & Font Editor | 0.1.1 | Edit SVG drawings and fonts (TTF, OTF, TTC, WOFF, WOFF2), with their colour gly… |
-| 2027-01-01 00:03:25 | [trackd.diagramma](https://marketplace.visualstudio.com/items?itemName=trackd.diagramma) | Diagramma for Mermaid | 0.1.0 | Draw Mermaid diagrams while you write them: live preview, mistakes in the Probl… |
-| 2027-01-01 00:07:19 | [revise-verify.revise-verify](https://marketplace.visualstudio.com/items?itemName=revise-verify.revise-verify) | ReVISE Verify - Static AST and CPG Code… | 1.0.0 | Static AST and CPG architecture verification, causal dependency analysis, and u… |
-| 2027-01-01 00:07:55 | [dmsql.litemd](https://marketplace.visualstudio.com/items?itemName=dmsql.litemd) | LiteMD — Markdown Editor for Obsidian &… | 1.0.0 | A Markdown live-preview editor compatible with Obsidian & Typora syntax. Lightw… |
+| 2027-01-01 00:15:54 | [shiyueqq1023261581.csmdl-viewer](https://marketplace.visualstudio.com/items?itemName=shiyueqq1023261581.csmdl-viewer) | CS MDL 模型预览 · GoldSrc | 1.2.0 | 可视化编辑 CS 1.6 / Half-Life 的 GoldSrc v10 模型，移动、旋转、缩放部件，替换贴图、调整粒子颜色并另存 MDL。支持动画预览和… |
+| 2027-01-01 00:17:55 | [oaklm.oaklm](https://marketplace.visualstudio.com/items?itemName=oaklm.oaklm) | OakLM: DeepSeek, GLM and Kimi for Copil… | 0.1.0 | Use DeepSeek V4.1 Flash, GLM 5.4, Kimi and more in VS Code chat and agent mode… |
+| 2027-01-01 00:25:35 | [lpdfdev.lpdf-vscode](https://marketplace.visualstudio.com/items?itemName=lpdfdev.lpdf-vscode) | Lpdf: PDF viewer, PDF diff, Markdown to… | 0.42.1 | PDF as code: build templates in XML with data binding and live preview, export… |
+| 2027-01-01 00:50:31 | [mobiprise.coderevpro](https://marketplace.visualstudio.com/items?itemName=mobiprise.coderevpro) | CodeRevPro by Mobiprise | 0.3.0 | Free. Review the code your AI wrote before it ships: every changed line put in… |
+| 2027-01-01 00:54:19 | [mirapgl-lang.mirapgl-lang](https://marketplace.visualstudio.com/items?itemName=mirapgl-lang.mirapgl-lang) | MiraPGL Language Support & LSP | 1.1.0 | Zero-dependency LSP, syntax highlighting, snippets, safety checks, formatting,… |
+| 2027-01-01 01:06:03 | [zeb.claude-chat-manager](https://marketplace.visualstudio.com/items?itemName=zeb.claude-chat-manager) | Chat Manager for Claude Code | 1.8.1 | See all your Claude Code chats in one place: progress, sounds, search, skills,… |
 
 ## Data source
 
