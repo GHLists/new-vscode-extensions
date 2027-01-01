@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2026-12-31T23:14:35.1Z,krischuang.spreadsheet-risk-linter,krischuang,Spreadsheet Risk Linter,0.1.0,"Scans .xlsx workbooks for hardcoded values inside formula regions, inconsistent formulas, circular references, and external workbook links. 100% local, no network calls."
+2026-12-31T23:20:17.797Z,isopodlabs.scad-mesh-viewer,isopodlabs,OpenSCAD & Mesh Viewer,0.1.1,"Preview OpenSCAD files as you type them, and view and convert meshes (STL, OBJ, PLY, OFF, AMF, 3MF, glTF, DXF, DWG, G-code)."
+2026-12-31T23:20:42.11Z,isopodlabs.svg-font-editor,isopodlabs,SVG & Font Editor,0.1.1,"Edit SVG drawings and fonts (TTF, OTF, TTC, WOFF, WOFF2), with their colour glyphs and hints."
+2027-01-01T00:03:25.31Z,trackd.diagramma,trackd,Diagramma for Mermaid,0.1.0,"Draw Mermaid diagrams while you write them: live preview, mistakes in the Problems panel, a designer worked by mouse, and export to SVG, PNG, text and C#. Works offline."
+2027-01-01T00:07:19.697Z,revise-verify.revise-verify,revise-verify,ReVISE Verify - Static AST and CPG Code Verification,1.0.0,"Static AST and CPG architecture verification, causal dependency analysis, and unified diff patch previews for Rust, Go, and polyglot workspaces."
+2027-01-01T00:07:55.663Z,dmsql.litemd,dmsql,LiteMD — Markdown Editor for Obsidian & Typora Syntax,1.0.0,"A Markdown live-preview editor compatible with Obsidian & Typora syntax. Lightweight, with visual editing for a clean writing flow, plus document tasks aggregated into a calendar view."
