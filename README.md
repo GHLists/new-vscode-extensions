@@ -12,23 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 11:20 UTC
+## Latest list — 2027-01-01 12:21 UTC
 
-New extensions published between 2027-01-01 09:20 UTC and 2027-01-01 11:20 UTC.
+New extensions published between 2027-01-01 10:21 UTC and 2027-01-01 12:21 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T11-20-57-519243Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T12-21-49-000559Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 10:17:20 | [rattlery.rattlery](https://marketplace.visualstudio.com/items?itemName=rattlery.rattlery) | Rattle Packages and Proofs (Rattlery) | 0.1.0 | See what each Rattle call promises and whether it is proved. In Rattle, functio… |
-| 2027-01-01 10:17:26 | [puvlichenko007.luma-nvim](https://marketplace.visualstudio.com/items?itemName=puvlichenko007.luma-nvim) | Luma Nvim · 星落 | 1.0.1 | Luma 深蓝夜色、薄荷绿语法、暖黄行号与粉色方块光标。附可关闭的星落输入动画。 |
-| 2027-01-01 10:21:06 | [ncoding.ncoding](https://marketplace.visualstudio.com/items?itemName=ncoding.ncoding) | NCoding - AI Coding Agent | 0.1.0 | NCoding — Autonomous AI Coding Agent for VS Code with 1-click Google sign-in, f… |
-| 2027-01-01 10:25:30 | [blamewhy.blamewhy](https://marketplace.visualstudio.com/items?itemName=blamewhy.blamewhy) | blamewhy | 0.1.1 | See why a line of code exists: its real commit, pull request, linked issue and… |
-| 2027-01-01 10:28:48 | [sleepbanana.sleepbanana-monkey](https://marketplace.visualstudio.com/items?itemName=sleepbanana.sleepbanana-monkey) | SleepBanana Monkey | 1.0.1 | A blue monkey lives in your editor. It eats a banana while you type, sleeps whe… |
-| 2027-01-01 10:35:07 | [integrations-at.class-teacher](https://marketplace.visualstudio.com/items?itemName=integrations-at.class-teacher) | Class Teacher | 0.4.0 | Browse and download Class Builder classes, demos, labs and assets in VS Code, a… |
-| 2027-01-01 11:04:37 | [oddball-studio.csp-waf-edge-headers-guard](https://marketplace.visualstudio.com/items?itemName=oddball-studio.csp-waf-edge-headers-guard) | CSP, WAF, Edge Middleware & Security He… | 1.0.0 | 100% offline 12-rule HTTP security header, CSP & Edge WAF linter: catches unsaf… |
-| 2027-01-01 11:10:10 | [cxi09l.focus-audit-vscode](https://marketplace.visualstudio.com/items?itemName=cxi09l.focus-audit-vscode) | Focus Audit | 0.1.0 | Audit keyboard focus in the page you are working on: traps, invisible focus, mi… |
-| 2027-01-01 11:10:51 | [lucas-riechelmann.vscode-jsonsharp](https://marketplace.visualstudio.com/items?itemName=lucas-riechelmann.vscode-jsonsharp) | JsonSharp Live Visualizer & IntelliSense | 1.0.0 | Pixel-accurate live SkiaSharp preview, layout inspector, C# $model & @theme Int… |
+| 2027-01-01 11:15:46 | [TobblezTech.tobblez-sentinel](https://marketplace.visualstudio.com/items?itemName=TobblezTech.tobblez-sentinel) | Tobblez Sentinel | 0.2.0 | Tactical AI Coding Agent & Architectural Copilot - Tobblez Tech |
+| 2027-01-01 11:17:59 | [xmikedigital.yaml-json-tools-xmike](https://marketplace.visualstudio.com/items?itemName=xmikedigital.yaml-json-tools-xmike) | YAML ↔ JSON Converter | 1.0.0 | Convert YAML to JSON and JSON to YAML in the editor: Docker Compose, GitHub Act… |
+| 2027-01-01 11:18:18 | [itcostnavi.env-example-check](https://marketplace.visualstudio.com/items?itemName=itcostnavi.env-example-check) | Env Example Check | 0.1.1 | See which keys differ between .env and .env.example. Values are never shown, lo… |
+| 2027-01-01 11:20:18 | [claugram.claugram](https://marketplace.visualstudio.com/items?itemName=claugram.claugram) | Claugram | 0.1.6 | Use Claude Code from Telegram: chat with your open VS Code sessions, approve pe… |
+| 2027-01-01 11:28:26 | [MustafaHi.meridian-welcome](https://marketplace.visualstudio.com/items?itemName=MustafaHi.meridian-welcome) | Meridian — Project Welcome | 1.0.1 | Replaces the built-in VS Code welcome screen with a zero-setup local project la… |
+| 2027-01-01 11:32:47 | [dotclasp.dotclasp](https://marketplace.visualstudio.com/items?itemName=dotclasp.dotclasp) | DotClasp — MCP Config Sync, Token Profi… | 1.0.0 | Sync MCP configs across Claude Code, Cursor, VS Code, Codex & Windsurf, profile… |
+| 2027-01-01 11:34:03 | [RetakJunior.retak](https://marketplace.visualstudio.com/items?itemName=RetakJunior.retak) | Retak | 0.6.2 | Write, check and run Retak programs. Preview web pages with Retak styles and br… |
+| 2027-01-01 12:01:23 | [MostafaRastegar.mrc-board](https://marketplace.visualstudio.com/items?itemName=MostafaRastegar.mrc-board) | MRCode Board — Project Task & Bug Board | 0.1.0 | Local kanban for this project: tasks, bugs and ideas in .opencode/mrc-board/boa… |
+| 2027-01-01 12:03:47 | [foxdenlabs.difffox](https://marketplace.visualstudio.com/items?itemName=foxdenlabs.difffox) | DiffFox JSON Compare | 0.2.0 | Compare JSON files and API responses offline. See a JSON diff by position or ma… |
 
 ## Data source
 

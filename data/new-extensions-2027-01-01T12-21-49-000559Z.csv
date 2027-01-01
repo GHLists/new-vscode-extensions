@@ -1,0 +1,10 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T11:15:46.707Z,TobblezTech.tobblez-sentinel,TobblezTech,Tobblez Sentinel,0.2.0,Tactical AI Coding Agent & Architectural Copilot - Tobblez Tech
+2027-01-01T11:17:59.237Z,xmikedigital.yaml-json-tools-xmike,xmikedigital,YAML ↔ JSON Converter,1.0.0,"Convert YAML to JSON and JSON to YAML in the editor: Docker Compose, GitHub Actions, config files. Indent and sort-keys options. Offline."
+2027-01-01T11:18:18.11Z,itcostnavi.env-example-check,itcostnavi,Env Example Check,0.1.1,"See which keys differ between .env and .env.example. Values are never shown, logged or sent anywhere."
+2027-01-01T11:20:18.383Z,claugram.claugram,claugram,Claugram,0.1.6,"Use Claude Code from Telegram: chat with your open VS Code sessions, approve permissions and answer questions from your phone."
+2027-01-01T11:28:26.887Z,MustafaHi.meridian-welcome,MustafaHi,Meridian — Project Welcome,1.0.1,"Replaces the built-in VS Code welcome screen with a zero-setup local project launcher, pinned Quick Open cards, merged project tasks, local Git activity, and 5 customizable themes."
+2027-01-01T11:32:47.977Z,dotclasp.dotclasp,dotclasp,"DotClasp — MCP Config Sync, Token Profiler & Agent Rules Guard",1.0.0,"Sync MCP configs across Claude Code, Cursor, VS Code, Codex & Windsurf, profile live MCP context-window token cost, and block hidden-Unicode CLAUDE.md/AGENTS.md backdoors — 100% offline."
+2027-01-01T11:34:03.493Z,RetakJunior.retak,RetakJunior,Retak,0.6.2,"Write, check and run Retak programs. Preview web pages with Retak styles and browser scripts."
+2027-01-01T12:01:23.037Z,MostafaRastegar.mrc-board,MostafaRastegar,MRCode Board — Project Task & Bug Board,0.1.0,"Local kanban for this project: tasks, bugs and ideas in .opencode/mrc-board/board.db. View it in VS Code or the browser, and let AI agents (mrc-agent / OpenCode) read and change it through MCP."
+2027-01-01T12:03:47.237Z,foxdenlabs.difffox,foxdenlabs,DiffFox JSON Compare,0.2.0,Compare JSON files and API responses offline. See a JSON diff by position or match reordered rows by a unique field like id or sku.
