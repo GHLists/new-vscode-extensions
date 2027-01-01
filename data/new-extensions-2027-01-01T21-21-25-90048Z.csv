@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T20:21:07.653Z,theheadofcontent.content-claim-checker,theheadofcontent,Content Claim Checker,0.1.0,"Find Markdown and MDX claims that go stale: years, prices, percentages, superlatives, dated phrases, and version numbers."
+2027-01-01T20:22:15.157Z,SidAlbertaodasmassa.albertool-pasc,SidAlbertaodasmassa,Albertool-Pasc,0.0.1,Gera a estrutura de projetos Delphi 7 em MVC
+2027-01-01T20:28:32.34Z,ajayvnkt.agent-vcr,ajayvnkt,Agent VCR,0.5.0,Step through recorded tool calls and compare two Agent VCR traces offline.
+2027-01-01T20:31:22.86Z,Mconsult.mconsult-mia,Mconsult,MConsult MIA,0.2.1,"Claude Code pela MIA: configuração, ambientes do Protheus, verificação e compilação de fontes AdvPL/TLPP."
+2027-01-01T20:55:11.377Z,aiwen.jai-icon,aiwen,Jai File Icon,0.0.2,
+2027-01-01T20:57:56.9Z,Burnlang.burn-language-server,Burnlang,Burn Language Support,26.5.0,"Burn language support: diagnostics, completion, signature help, inlay type hints, hover, go to definition (also into the standard library and built-ins), find references, rename, formatting, quick fixes and a debugger"
+2027-01-01T21:13:44.007Z,sfujiwara.vscode-beacon,sfujiwara,Beacon — Cursor Highlight,0.1.0,Never lose your cursor again — Emacs beacon-inspired fading gradient highlight for VS Code.
+2027-01-01T21:15:39.563Z,zelmu.zelmu-compliance,zelmu,"Zelmu India, UAE & USA BFSI Compliance",0.1.1,"Audit-ready India (RBI, SEBI, DPDP), UAE (CBUAE, VARA) & USA (OCC, CFPB, SEC, FinCEN) search, Verbatim Quote-Lock audit & hosted MCP integration."

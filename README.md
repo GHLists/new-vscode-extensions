@@ -12,22 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 20:19 UTC
+## Latest list — 2027-01-01 21:21 UTC
 
-New extensions published between 2027-01-01 18:19 UTC and 2027-01-01 20:19 UTC.
+New extensions published between 2027-01-01 19:21 UTC and 2027-01-01 21:21 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T20-19-53-354274Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T21-21-25-90048Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 19:22:33 | [SidAlbertaodasmassa.albertool-front](https://marketplace.visualstudio.com/items?itemName=SidAlbertaodasmassa.albertool-front) | Albertool-Front | 0.0.1 | Crie um frontend pela barra lateral, sem digitar comando |
-| 2027-01-01 19:25:48 | [SriRaghuram.grepless](https://marketplace.visualstudio.com/items?itemName=SriRaghuram.grepless) | Grepless — Deterministic Code Intellige… | 1.0.0 | Deterministic AST repository intelligence, sub-15ms live watcher, route explore… |
-| 2027-01-01 19:28:38 | [RadwanAlmsora.aws-cmd-center](https://marketplace.visualstudio.com/items?itemName=RadwanAlmsora.aws-cmd-center) | AWS Cmd Center | 0.8.0 | AWS accounts, profiles, regions and production guardrails inside VS Code. Unoff… |
-| 2027-01-01 19:29:05 | [edi856check.edi856-sqep-validator](https://marketplace.visualstudio.com/items?itemName=edi856check.edi856-sqep-validator) | EDI 856 ASN & GS1-128 SQEP Validator | 1.0.0 | Validate X12 856 ASN HL hierarchies and GS1-128 SSCC-18 Mod-10 check digits loc… |
-| 2027-01-01 19:43:32 | [vladislav-negara.view-your-code](https://marketplace.visualstudio.com/items?itemName=vladislav-negara.view-your-code) | ViewYourCode | 1.0.1 | A lightweight HTML and CSS live previewer. It helps you see your code as you co… |
-| 2027-01-01 19:47:37 | [smart1line.parquet-file-table-viewer](https://marketplace.visualstudio.com/items?itemName=smart1line.parquet-file-table-viewer) | Parquet Viewer: Filter, Sort and Export… | 1.0.0 | Open .parquet files as tables: filter, sort, search, copy, export CSV, and see… |
-| 2027-01-01 19:49:53 | [debughero.debughero-vscode](https://marketplace.visualstudio.com/items?itemName=debughero.debughero-vscode) | DebugHero - Debug Apps on Kubernetes | 0.1.3 | Debug Go services that run in Kubernetes: attach Delve to a running pod and set… |
-| 2027-01-01 20:07:32 | [Steamfield.relay-diagrams](https://marketplace.visualstudio.com/items?itemName=Steamfield.relay-diagrams) | Relay Diagrams | 0.2.0 | Read, inspect and export animated diagrams in Markdown beside the editor. |
+| 2027-01-01 20:21:07 | [theheadofcontent.content-claim-checker](https://marketplace.visualstudio.com/items?itemName=theheadofcontent.content-claim-checker) | Content Claim Checker | 0.1.0 | Find Markdown and MDX claims that go stale: years, prices, percentages, superla… |
+| 2027-01-01 20:22:15 | [SidAlbertaodasmassa.albertool-pasc](https://marketplace.visualstudio.com/items?itemName=SidAlbertaodasmassa.albertool-pasc) | Albertool-Pasc | 0.0.1 | Gera a estrutura de projetos Delphi 7 em MVC |
+| 2027-01-01 20:28:32 | [ajayvnkt.agent-vcr](https://marketplace.visualstudio.com/items?itemName=ajayvnkt.agent-vcr) | Agent VCR | 0.5.0 | Step through recorded tool calls and compare two Agent VCR traces offline. |
+| 2027-01-01 20:31:22 | [Mconsult.mconsult-mia](https://marketplace.visualstudio.com/items?itemName=Mconsult.mconsult-mia) | MConsult MIA | 0.2.1 | Claude Code pela MIA: configuração, ambientes do Protheus, verificação e compil… |
+| 2027-01-01 20:55:11 | [aiwen.jai-icon](https://marketplace.visualstudio.com/items?itemName=aiwen.jai-icon) | Jai File Icon | 0.0.2 |  |
+| 2027-01-01 20:57:56 | [Burnlang.burn-language-server](https://marketplace.visualstudio.com/items?itemName=Burnlang.burn-language-server) | Burn Language Support | 26.5.0 | Burn language support: diagnostics, completion, signature help, inlay type hint… |
+| 2027-01-01 21:13:44 | [sfujiwara.vscode-beacon](https://marketplace.visualstudio.com/items?itemName=sfujiwara.vscode-beacon) | Beacon — Cursor Highlight | 0.1.0 | Never lose your cursor again — Emacs beacon-inspired fading gradient highlight… |
+| 2027-01-01 21:15:39 | [zelmu.zelmu-compliance](https://marketplace.visualstudio.com/items?itemName=zelmu.zelmu-compliance) | Zelmu India, UAE & USA BFSI Compliance | 0.1.1 | Audit-ready India (RBI, SEBI, DPDP), UAE (CBUAE, VARA) & USA (OCC, CFPB, SEC, F… |
 
 ## Data source
 
