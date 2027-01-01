@@ -12,21 +12,26 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 22:20 UTC
+## Latest list — 2027-01-01 23:22 UTC
 
-New extensions published between 2027-01-01 20:20 UTC and 2027-01-01 22:20 UTC.
+New extensions published between 2027-01-01 21:22 UTC and 2027-01-01 23:22 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T22-20-01-204702Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T23-22-10-874842Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 21:38:00 | [LocalSaturAI.localsatur-ai](https://marketplace.visualstudio.com/items?itemName=LocalSaturAI.localsatur-ai) | LocalSatur AI | 0.1.0 | Conversational AI coding assistant with live streaming, tool calling and Ask/Pl… |
-| 2027-01-01 21:39:25 | [squadoo.squadoo](https://marketplace.visualstudio.com/items?itemName=squadoo.squadoo) | Squadoo: the boardroom for your AI agen… | 0.18.0 | The boardroom for your AI agents. See your project's Claude Code agents, skills… |
-| 2027-01-01 21:47:48 | [jiayihua.tmux-runs](https://marketplace.visualstudio.com/items?itemName=jiayihua.tmux-runs) | Tmux Runs | 1.0.0 | All your tmux sessions in one list, on this machine and on other ssh hosts. Cli… |
-| 2027-01-01 21:52:11 | [itek-ai.pidesk-vscode](https://marketplace.visualstudio.com/items?itemName=itek-ai.pidesk-vscode) | piDesk - VS Code | 0.1.1 | Lista sesiones de piDesk, manda prompts y muestra tokens sin salir de VS Code. |
-| 2027-01-01 21:55:43 | [simon-ai-labs.selvage-live-verification](https://marketplace.visualstudio.com/items?itemName=simon-ai-labs.selvage-live-verification) | Selvage: Live Verification for C# | 1.5.1 | Shows while you type whether your C# methods keep the rules written on them. |
-| 2027-01-01 22:02:16 | [fewparts.gitcore](https://marketplace.visualstudio.com/items?itemName=fewparts.gitcore) | GitCore: Git log, graph and branches | 0.1.0 | Git branches, commit graph and changes side by side in the bottom panel: compar… |
-| 2027-01-01 22:09:26 | [filepico.filepico-studio](https://marketplace.visualstudio.com/items?itemName=filepico.filepico-studio) | FilePico Studio | 1.2.0 | Local browser tools for images, PDFs and QR codes. |
+| 2027-01-01 22:23:19 | [trimegix.hermes-onglets](https://marketplace.visualstudio.com/items?itemName=trimegix.hermes-onglets) | Hermes Tabs (unofficial) | 1.1.0 | Hermes Agent sessions in VS Code editor tabs, as a chat: images, tool calls, ap… |
+| 2027-01-01 22:26:02 | [farhadhp.rastkhan](https://marketplace.visualstudio.com/items?itemName=farhadhp.rastkhan) | Rastkhan: RTL Markdown Preview | 1.0.0 | Automatic right-to-left Markdown preview for Persian, Arabic and Hebrew. Mixed… |
+| 2027-01-01 22:26:48 | [farhadhp.rangin](https://marketplace.visualstudio.com/items?itemName=farhadhp.rangin) | Rangin: Project Colors | 1.0.0 | Gives every project its own window color automatically, so you always know whic… |
+| 2027-01-01 22:27:45 | [MiguelAngelCorzoOrtiz.runtime-lens](https://marketplace.visualstudio.com/items?itemName=MiguelAngelCorzoOrtiz.runtime-lens) | Runtime Lens | 0.0.1 | See live JavaScript and TypeScript values, errors and requests next to your cod… |
+| 2027-01-01 22:27:59 | [ddlc-fan.steins-gate-extension](https://marketplace.visualstudio.com/items?itemName=ddlc-fan.steins-gate-extension) | Steins;Gate Extension | 0.2.5 | Steins;Gate fan-made extension for IDE's. |
+| 2027-01-01 22:30:32 | [tnejmandev.cpp-colon-wrap](https://marketplace.visualstudio.com/items?itemName=tnejmandev.cpp-colon-wrap) | C++ colon wrap | 0.0.1 | Typing : on selected C++ text wraps it in colons, like quotes and brackets |
+| 2027-01-01 22:38:35 | [adrianfg92.carbonveil](https://marketplace.visualstudio.com/items?itemName=adrianfg92.carbonveil) | Carbonveil | 0.1.73 | A refined dark theme for Visual Studio Code, inspired by carbon tones and desig… |
+| 2027-01-01 22:38:38 | [automatio.problem-lookup](https://marketplace.visualstudio.com/items?itemName=automatio.problem-lookup) | Problem Lookup | 1.0.0 | Look up an error or a warning on the web from the lightbulb: what causes it, ho… |
+| 2027-01-01 23:01:53 | [VolthreadTechnology.urelease-java-publisher](https://marketplace.visualstudio.com/items?itemName=VolthreadTechnology.urelease-java-publisher) | uRelease - Java Publisher | 0.5.1 | Publish Java changes from VS Code to uRelease, Volthread's release and deployme… |
+| 2027-01-01 23:07:54 | [irwinarruda.folha-theme](https://marketplace.visualstudio.com/items?itemName=irwinarruda.folha-theme) | Folha | 0.1.0 | Leaf green on stone: Folha Shade for the dark and Folha Dew for the light, with… |
+| 2027-01-01 23:13:25 | [Ollyxar.ollyxar-vscode-db](https://marketplace.visualstudio.com/items?itemName=Ollyxar.ollyxar-vscode-db) | Ollyxar Database Tool | 1.0.0 | Database tool: MySQL/MariaDB, PostgreSQL and SQLite with table editing, import/… |
+| 2027-01-01 23:19:02 | [Andrex.fatality-lua-api](https://marketplace.visualstudio.com/items?itemName=Andrex.fatality-lua-api) | Fatality Lua API | 1.0.0 | Autocomplete, hover documentation, signature help, and type inference for the F… |
 
 ## Data source
 

@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T22:23:19.77Z,trimegix.hermes-onglets,trimegix,Hermes Tabs (unofficial),1.1.0,"Hermes Agent sessions in VS Code editor tabs, as a chat: images, tool calls, approvals, history. Unofficial."
+2027-01-01T22:26:02.583Z,farhadhp.rastkhan,farhadhp,Rastkhan: RTL Markdown Preview,1.0.0,"Automatic right-to-left Markdown preview for Persian, Arabic and Hebrew. Mixed text, tables and lists read correctly in any theme."
+2027-01-01T22:26:48.59Z,farhadhp.rangin,farhadhp,Rangin: Project Colors,1.0.0,"Gives every project its own window color automatically, so you always know which VS Code window you are in. Keeps git status clean."
+2027-01-01T22:27:45.31Z,MiguelAngelCorzoOrtiz.runtime-lens,MiguelAngelCorzoOrtiz,Runtime Lens,0.0.1,"See live JavaScript and TypeScript values, errors and requests next to your code. Local, open source, no telemetry."
+2027-01-01T22:27:59.897Z,ddlc-fan.steins-gate-extension,ddlc-fan,Steins;Gate Extension,0.2.5,Steins;Gate fan-made extension for IDE's.
+2027-01-01T22:30:32.06Z,tnejmandev.cpp-colon-wrap,tnejmandev,C++ colon wrap,0.0.1,"Typing : on selected C++ text wraps it in colons, like quotes and brackets"
+2027-01-01T22:38:35.053Z,adrianfg92.carbonveil,adrianfg92,Carbonveil,0.1.73,"A refined dark theme for Visual Studio Code, inspired by carbon tones and designed for a clean, distraction-free coding experience."
+2027-01-01T22:38:38.98Z,automatio.problem-lookup,automatio,Problem Lookup,1.0.0,"Look up an error or a warning on the web from the lightbulb: what causes it, how to fix it, and the pages that say so"
+2027-01-01T23:01:53.91Z,VolthreadTechnology.urelease-java-publisher,VolthreadTechnology,uRelease - Java Publisher,0.5.1,"Publish Java changes from VS Code to uRelease, Volthread's release and deployment management platform, and trace every change from commit to production."
+2027-01-01T23:07:54.153Z,irwinarruda.folha-theme,irwinarruda,Folha,0.1.0,"Leaf green on stone: Folha Shade for the dark and Folha Dew for the light, with the contrast to read code all day."
+2027-01-01T23:13:25.857Z,Ollyxar.ollyxar-vscode-db,Ollyxar,Ollyxar Database Tool,1.0.0,"Database tool: MySQL/MariaDB, PostgreSQL and SQLite with table editing, import/export, and SSH and Teleport access that reuses your existing config."
+2027-01-01T23:19:02.583Z,Andrex.fatality-lua-api,Andrex,Fatality Lua API,1.0.0,"Autocomplete, hover documentation, signature help, and type inference for the Fatality Lua API."
