@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T14:21:10.74Z,ziyuanchong.vscode-3d-model-viewer,ziyuanchong,3D Model Viewer — Ziyuanchong,0.1.1,"Preview common 3D model formats in VS Code with orbit, pan, zoom, lighting, wireframe, and animation controls."
+2027-01-01T14:33:34.79Z,FengshiZheng.pbrt-v4-language-support,FengshiZheng,PBRT v4 Language Support,0.2.0,Syntax highlighting for pbrt-v4 and pbrt-v3 scene files
+2027-01-01T14:38:01.45Z,pcorna.ai-peerlight,pcorna,AI Peerlight,1.0.0,"See the code reviews you ask Claude Code and GitHub Copilot for while they run: who is reviewing, with which model, what it is doing now, and when it ends."
+2027-01-01T14:39:18.677Z,thetemirbolatov.karaaj-language,thetemirbolatov,KaraAj Language Support,1.0.0,"Официальная подсветка синтаксиса, автодополнение и сниппеты для карачаево-балкарского языка программирования KaraAj (.aj)"
+2027-01-01T14:43:21.367Z,x360aitech.x360-rover,x360aitech,X360 Rover,1.0.1,"Create, edit, and run git-friendly API collections in VS Code, Cursor, and other VS Code forks."
+2027-01-01T14:44:20.353Z,phcodesage.blood-vscode,phcodesage,Blood Language (phcodesage),0.1.2,"Unofficial Blood language support: highlighting, live errors, hover, go to definition, outline, and check/test/run/build commands."
+2027-01-01T14:46:42.423Z,netkrex.netkrex-smart-git-commit,netkrex,Smart Git Commit,1.2.0,"Conventional Commits & Gitmoji sidebar with hybrid AI/Rule-based auto suggestions, quick staging, branch/PR shortcuts, and one-click Commit & Push — built by NetkrEx."
+2027-01-01T15:02:29.213Z,wzohny.schemacast-vscode,wzohny,Schemacast — JSON & Diff Visual Viewer,0.1.0,"Instant offline JSON visualization, before/after visual diffs, and SVG export right inside VS Code — powered by Schemacast."

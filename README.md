@@ -12,27 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 14:21 UTC
+## Latest list — 2027-01-01 15:19 UTC
 
-New extensions published between 2027-01-01 12:21 UTC and 2027-01-01 14:21 UTC.
+New extensions published between 2027-01-01 13:19 UTC and 2027-01-01 15:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T14-21-00-086715Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T15-19-13-845726Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 13:19:09 | [YogeshSalunke.appium-action-recorder](https://marketplace.visualstudio.com/items?itemName=YogeshSalunke.appium-action-recorder) | Appium Action Recorder | 0.3.2 | Standalone Appium action recorder that generates Java Selenium/Appium scripts |
-| 2027-01-01 13:24:34 | [RRedR.droidforge](https://marketplace.visualstudio.com/items?itemName=RRedR.droidforge) | DroidForge — Android (Kotlin) Toolkit | 0.1.5 | Unified Android (Kotlin) development for VS Code: SDK Doctor, real-time ADB & A… |
-| 2027-01-01 13:26:30 | [Wareeday.checkflow](https://marketplace.visualstudio.com/items?itemName=Wareeday.checkflow) | CheckFlow | 0.2.0 | Predict workflow triggers, inspect required checks and explore job dependencies. |
-| 2027-01-01 13:32:49 | [KOFK.aspire-feature-toggle](https://marketplace.visualstudio.com/items?itemName=KOFK.aspire-feature-toggle) | Aspire Feature Toggle | 0.1.1 | Turn the features of an Aspire AppHost on and off, and start or stop it. |
-| 2027-01-01 13:33:51 | [mero-lang.mero-lang](https://marketplace.visualstudio.com/items?itemName=mero-lang.mero-lang) | Mero Language | 0.1.1 | Highlighting, errors, completion, renaming, formatting and debugging for Mero f… |
-| 2027-01-01 13:42:57 | [nbkdevs.coa-lot-verifier](https://marketplace.visualstudio.com/items?itemName=nbkdevs.coa-lot-verifier) | COA Lot & HPLC Purity Verifier | 1.0.0 | Validate CAS Registry Number check digits, grade HPLC purity, and compute MS pp… |
-| 2027-01-01 13:44:30 | [nbkdevs.coa-purity-verifier](https://marketplace.visualstudio.com/items?itemName=nbkdevs.coa-purity-verifier) | COA Purity & Lot Record Verifier | 1.0.0 | Audit laboratory Certificate of Analysis (COA) HPLC purity, Mass Spectrometry m… |
-| 2027-01-01 13:45:16 | [nbkdevs.coa-purity-auditor](https://marketplace.visualstudio.com/items?itemName=nbkdevs.coa-purity-auditor) | COA Purity & Lot Record Auditor | 1.0.0 | Audit laboratory COA HPLC purity, MS mass deviation (Da/ppm), and net content r… |
-| 2027-01-01 13:46:01 | [nbkdevs.analizador-secuencia-masa-cr](https://marketplace.visualstudio.com/items?itemName=nbkdevs.analizador-secuencia-masa-cr) | Analizador de Secuencia y Masa Molecular | 1.0.0 | Calcula masa molecular (Da), carga neta a pH 7, pI y GRAVY de secuencias de ami… |
-| 2027-01-01 13:47:24 | [nbkdevs.cr-coa-purity-verifier](https://marketplace.visualstudio.com/items?itemName=nbkdevs.cr-coa-purity-verifier) | COA Purity & Mass-Spec Verifier | 1.0.0 | Verify analytical laboratory Certificate of Analysis (COA) JSON records for HPL… |
-| 2027-01-01 13:53:46 | [waqasali.privacy-chapters](https://marketplace.visualstudio.com/items?itemName=waqasali.privacy-chapters) | Privacy Chapters | 1.3.0 | Hide Cursor, Grok Build, VS Code Copilot Chat, Windsurf Cascade, Devin Desktop… |
-| 2027-01-01 13:54:05 | [suminwell.harcat](https://marketplace.visualstudio.com/items?itemName=suminwell.harcat) | Harcat | 0.2.1 | Explore HAR and Reqable captures, compare requests and responses, and review HA… |
-| 2027-01-01 14:04:53 | [IliaKustov.shell-in-yaml](https://marketplace.visualstudio.com/items?itemName=IliaKustov.shell-in-yaml) | Shell in YAML | 0.1.1 | Highlight Bash and sh scripts directly in YAML across 15 formats, including Git… |
+| 2027-01-01 14:21:10 | [ziyuanchong.vscode-3d-model-viewer](https://marketplace.visualstudio.com/items?itemName=ziyuanchong.vscode-3d-model-viewer) | 3D Model Viewer — Ziyuanchong | 0.1.1 | Preview common 3D model formats in VS Code with orbit, pan, zoom, lighting, wir… |
+| 2027-01-01 14:33:34 | [FengshiZheng.pbrt-v4-language-support](https://marketplace.visualstudio.com/items?itemName=FengshiZheng.pbrt-v4-language-support) | PBRT v4 Language Support | 0.2.0 | Syntax highlighting for pbrt-v4 and pbrt-v3 scene files |
+| 2027-01-01 14:38:01 | [pcorna.ai-peerlight](https://marketplace.visualstudio.com/items?itemName=pcorna.ai-peerlight) | AI Peerlight | 1.0.0 | See the code reviews you ask Claude Code and GitHub Copilot for while they run:… |
+| 2027-01-01 14:39:18 | [thetemirbolatov.karaaj-language](https://marketplace.visualstudio.com/items?itemName=thetemirbolatov.karaaj-language) | KaraAj Language Support | 1.0.0 | Официальная подсветка синтаксиса, автодополнение и сниппеты для карачаево-балка… |
+| 2027-01-01 14:43:21 | [x360aitech.x360-rover](https://marketplace.visualstudio.com/items?itemName=x360aitech.x360-rover) | X360 Rover | 1.0.1 | Create, edit, and run git-friendly API collections in VS Code, Cursor, and othe… |
+| 2027-01-01 14:44:20 | [phcodesage.blood-vscode](https://marketplace.visualstudio.com/items?itemName=phcodesage.blood-vscode) | Blood Language (phcodesage) | 0.1.2 | Unofficial Blood language support: highlighting, live errors, hover, go to defi… |
+| 2027-01-01 14:46:42 | [netkrex.netkrex-smart-git-commit](https://marketplace.visualstudio.com/items?itemName=netkrex.netkrex-smart-git-commit) | Smart Git Commit | 1.2.0 | Conventional Commits & Gitmoji sidebar with hybrid AI/Rule-based auto suggestio… |
+| 2027-01-01 15:02:29 | [wzohny.schemacast-vscode](https://marketplace.visualstudio.com/items?itemName=wzohny.schemacast-vscode) | Schemacast — JSON & Diff Visual Viewer | 0.1.0 | Instant offline JSON visualization, before/after visual diffs, and SVG export r… |
 
 ## Data source
 
