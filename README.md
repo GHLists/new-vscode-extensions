@@ -12,20 +12,18 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 09:19 UTC
+## Latest list — 2027-01-01 10:19 UTC
 
-New extensions published between 2027-01-01 07:19 UTC and 2027-01-01 09:19 UTC.
+New extensions published between 2027-01-01 08:19 UTC and 2027-01-01 10:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T09-19-48-658896Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T10-19-42-858968Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 08:42:50 | [pipsqk.pipsqk](https://marketplace.visualstudio.com/items?itemName=pipsqk.pipsqk) | Pipsqk: Hands-Free Voice, Talk to Type… | 0.1.0 | Talk to Claude Code out loud and hear every reply, with no hands. Speech to tex… |
-| 2027-01-01 08:46:03 | [burksribs.fovea-theme](https://marketplace.visualstudio.com/items?itemName=burksribs.fovea-theme) | Fovea Theme | 0.1.0 | Optically calibrated, anti-halation colorscheme ecosystem for long coding sessi… |
-| 2027-01-01 08:52:31 | [nishic0des.cmd-vault](https://marketplace.visualstudio.com/items?itemName=nishic0des.cmd-vault) | Cmd Vault | 0.1.0 | Find, reuse and understand your terminal commands: searchable history, Tab comp… |
-| 2027-01-01 09:08:22 | [luckykuku.lucky-md](https://marketplace.visualstudio.com/items?itemName=luckykuku.lucky-md) | LuckyMD - Markdown WYSIWYG & Split Prev… | 0.1.21 | A Markdown editor with WYSIWYG and split preview, inspired by Typora. |
-| 2027-01-01 09:10:17 | [SamipMishra.latex-pdf-tool](https://marketplace.visualstudio.com/items?itemName=SamipMishra.latex-pdf-tool) | LaTeX PDF Tool | 1.0.0 | A Visual Studio Code extension for LaTeX typesetting and PDF generation |
-| 2027-01-01 09:10:54 | [FluffyCZ.logprism](https://marketplace.visualstudio.com/items?itemName=FluffyCZ.logprism) | LogPrism | 0.1.0 | High-performance visual log & JSONL explorer for VS Code with interactive histo… |
+| 2027-01-01 09:20:40 | [yasar669.udf-belge-goruntuleyici](https://marketplace.visualstudio.com/items?itemName=yasar669.udf-belge-goruntuleyici) | UDF Belge Görüntüleyici | 1.0.0 | UYAP'tan indirilen .udf belgelerini VS Code içinde sayfa düzeniyle açar ve dosy… |
+| 2027-01-01 09:31:59 | [joeydash.oplo-todo](https://marketplace.visualstudio.com/items?itemName=joeydash.oplo-todo) | Oplo Todo | 0.5.0 | See, tick, add and arrange your Oplo todos in the side bar, and work on them wi… |
+| 2027-01-01 09:55:28 | [trust-lang.trust-lang](https://marketplace.visualstudio.com/items?itemName=trust-lang.trust-lang) | Trust Language | 0.1.0 | Highlighting, errors, completion, renaming, formatting and debugging for trust… |
+| 2027-01-01 10:02:49 | [ArkarYan.flutter-ui-peek](https://marketplace.visualstudio.com/items?itemName=ArkarYan.flutter-ui-peek) | Flutter UI Peek | 0.1.0 | Preview Flutter screens in a phone frame inside VS Code, without an emulator. M… |
 
 ## Data source
 
