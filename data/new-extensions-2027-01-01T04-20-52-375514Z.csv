@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T03:18:39.05Z,limeline.limeline-httpcraft,limeline,Limeline HttpCraft — Git-Native .http API Client,1.0.0,"Git-native visual API client for .http files: CodeLens Send, visual request studio, env variables, response diff, Postman import & cURL/fetch/Python codegen."
+2027-01-01T03:22:53.717Z,limeline.limeline-datalens,limeline,"Limeline DataLens — CSV, TSV & JSONL Workbench",1.0.0,"Fast local workbench for CSV, TSV, JSONL & NDJSON files inside VS Code: sortable grid, column stats, live filtering, deduplication, and SQL/Markdown/JSON/Excel export."
+2027-01-01T03:23:36.49Z,limeline.limeline-envguard,limeline,Limeline EnvGuard — .env Matrix & Secret Blur,1.0.0,"100% local .env drift matrix, missing-key diagnostics, 1-click screen-share secret blur, .env.example sync & TypeScript/Zod schema generator."
+2027-01-01T03:24:03.09Z,limeline.limeline-litestudio,limeline,Limeline LiteStudio — Visual SQLite Studio & ER Diagrams,1.0.0,"Zero-driver WASM SQLite browser, SQL query runner, inline editor, auto-generated Mermaid ER diagrams & CSV/JSON/SQL export inside VS Code & Cursor."
+2027-01-01T03:39:09.667Z,tinker-lang.tinker-language,tinker-lang,Tinker Programming Language,0.6.1,"IntelliSense, diagnostics, and an offline command guide for Tinker."
+2027-01-01T03:46:33.227Z,yashwanthkumar02.day-one,yashwanthkumar02,Day One: understand any codebase,0.1.0,"Follow any project from its entry point through real use cases, and click a line to see when it runs and what it does."
+2027-01-01T03:57:43.963Z,uxtaste.uxtaste,uxtaste,uxtaste: try tastes on your project,0.1.0,"Try a design taste on your own app, live. Spin through looks, keep the one you like, or reset."
