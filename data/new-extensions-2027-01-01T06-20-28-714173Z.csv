@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T05:18:49.383Z,jalmonter.mermade-vscode,jalmonter,Mermade,0.3.1,"Drag, style, and save the layout of Mermaid flowcharts in your Markdown files"
+2027-01-01T05:19:13.817Z,sinowealth-semiconductor.sh8915-ide,sinowealth-semiconductor,SH8915 IDE,1.0.23,"Sets up the SH8915 SDK for SinoWealth SH87F8915 boards on Windows, Windows + WSL2 and Linux: Git, the SDK, the build tools, VS Code extensions and AI agents, in one page."
+2027-01-01T05:34:42.933Z,sqjian.clip,sqjian,Clip,0.0.1,Paste Mac clipboard images into Codex CLI and Claude Code in Dev Container terminals.
+2027-01-01T05:52:42.003Z,Lovis.ipynb-block-preview,Lovis,Notebook Block Preview · 局部预览,0.4.3,Preview tables and Mermaid diagrams while editing Markdown cells in Jupyter notebooks. Move the cursor into a block to edit its source.
+2027-01-01T05:53:21.15Z,ruisen.warm-paper-markdown,ruisen,Warm Paper Markdown,1.0.0,"A warm, minimal and readable Markdown preview theme."
+2027-01-01T06:02:52.773Z,nooskuyh.codex-session-editor,nooskuyh,Codex Session Editor,0.9.0,Browse Codex sessions in the side bar and open them as editor tabs.
+2027-01-01T06:07:20.483Z,AMAMazing.mydailytodo-vscode,AMAMazing,My Daily To Do (MDTD),1.0.0,"My Daily To Do (MDTD) sidebar for VS Code — stay focused while coding with your live tasks, workspace-pinned items, and inline journal prompts."
+2027-01-01T06:10:55.557Z,aivance-labs.specdiff-guard,aivance-labs,SpecDiff Guard — OpenAPI 3.1 & Swagger Breaking-Change Diff,1.0.0,"Zero-login local OpenAPI 2.0/3.0/3.1 preview, $ref workspace linter, 42-rule semantic breaking-change Git diff, multi-file bundler, and SARIF 2.1.0 CI export."
