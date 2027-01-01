@@ -1,0 +1,5 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T16:30:23.217Z,Keep-Flying.shinydoc,Keep-Flying,ShinyDoc,1.0.10,"Write, keep and publish your .NET documentation: XML comments from templates, Claude or GitHub Copilot, and a help site made of your comments and your own pages. Uses your own AI sign-in; no telemetry."
+2027-01-01T16:51:58.263Z,moonwiraja.openbot-vscode,moonwiraja,OpenBot Agents (unofficial),1.0.0,"Unofficial. Give tasks to your own OpenBot agents from VS Code, watch them write code, and keep or undo each change."
+2027-01-01T17:07:49.843Z,omumarvaishya005.context-curtain,omumarvaishya005,Context Curtain,0.1.0,Mark comments as human-only and leave them out when you copy code for AI.
+2027-01-01T17:12:05.193Z,DeusSixik.minecraft-zenscript,DeusSixik,ZenScript (CraftTweaker),0.9.1,"ZenScript for CraftTweaker on Minecraft 1.21.1, and the syntax of 1.12.2: completion of items, tags, recipe types, events and methods exported from the game, type checks, icons of items, usages, rename and generated code."
