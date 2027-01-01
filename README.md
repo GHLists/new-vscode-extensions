@@ -12,22 +12,23 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 15:19 UTC
+## Latest list — 2027-01-01 16:22 UTC
 
-New extensions published between 2027-01-01 13:19 UTC and 2027-01-01 15:19 UTC.
+New extensions published between 2027-01-01 14:22 UTC and 2027-01-01 16:22 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T15-19-13-845726Z.csv)
+[Full CSV](data/new-extensions-2027-01-01T16-22-23-612135Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 14:21:10 | [ziyuanchong.vscode-3d-model-viewer](https://marketplace.visualstudio.com/items?itemName=ziyuanchong.vscode-3d-model-viewer) | 3D Model Viewer — Ziyuanchong | 0.1.1 | Preview common 3D model formats in VS Code with orbit, pan, zoom, lighting, wir… |
-| 2027-01-01 14:33:34 | [FengshiZheng.pbrt-v4-language-support](https://marketplace.visualstudio.com/items?itemName=FengshiZheng.pbrt-v4-language-support) | PBRT v4 Language Support | 0.2.0 | Syntax highlighting for pbrt-v4 and pbrt-v3 scene files |
-| 2027-01-01 14:38:01 | [pcorna.ai-peerlight](https://marketplace.visualstudio.com/items?itemName=pcorna.ai-peerlight) | AI Peerlight | 1.0.0 | See the code reviews you ask Claude Code and GitHub Copilot for while they run:… |
-| 2027-01-01 14:39:18 | [thetemirbolatov.karaaj-language](https://marketplace.visualstudio.com/items?itemName=thetemirbolatov.karaaj-language) | KaraAj Language Support | 1.0.0 | Официальная подсветка синтаксиса, автодополнение и сниппеты для карачаево-балка… |
-| 2027-01-01 14:43:21 | [x360aitech.x360-rover](https://marketplace.visualstudio.com/items?itemName=x360aitech.x360-rover) | X360 Rover | 1.0.1 | Create, edit, and run git-friendly API collections in VS Code, Cursor, and othe… |
-| 2027-01-01 14:44:20 | [phcodesage.blood-vscode](https://marketplace.visualstudio.com/items?itemName=phcodesage.blood-vscode) | Blood Language (phcodesage) | 0.1.2 | Unofficial Blood language support: highlighting, live errors, hover, go to defi… |
-| 2027-01-01 14:46:42 | [netkrex.netkrex-smart-git-commit](https://marketplace.visualstudio.com/items?itemName=netkrex.netkrex-smart-git-commit) | Smart Git Commit | 1.2.0 | Conventional Commits & Gitmoji sidebar with hybrid AI/Rule-based auto suggestio… |
-| 2027-01-01 15:02:29 | [wzohny.schemacast-vscode](https://marketplace.visualstudio.com/items?itemName=wzohny.schemacast-vscode) | Schemacast — JSON & Diff Visual Viewer | 0.1.0 | Instant offline JSON visualization, before/after visual diffs, and SVG export r… |
+| 2027-01-01 15:20:21 | [longshot-studio.longshot-office](https://marketplace.visualstudio.com/items?itemName=longshot-studio.longshot-office) | Longshot Office: Pixel Office for Claud… | 0.2.14 | Watch your Claude Code, Codex, OpenCode and Cursor agents at work in one pixel… |
+| 2027-01-01 15:24:14 | [tranhuuhuy297.cspell-rs](https://marketplace.visualstudio.com/items?itemName=tranhuuhuy297.cspell-rs) | cspell-rs | 0.1.1 | Fast spell checker for code. Reads the cspell configuration of the project and… |
+| 2027-01-01 15:25:08 | [luma-lang.luma-vscode](https://marketplace.visualstudio.com/items?itemName=luma-lang.luma-vscode) | Luma Language Support (luma-lang.org) | 0.9.0 | Language support, syntax highlighting, live compiler diagnostics, formatting (l… |
+| 2027-01-01 15:26:50 | [autoworks-lab.ai-rules-vault](https://marketplace.visualstudio.com/items?itemName=autoworks-lab.ai-rules-vault) | AI Rules Vault (.cursorrules / CLAUDE.m… | 1.0.0 | One-click drop-in production rule templates for Cursor, Claude Code, Antigravit… |
+| 2027-01-01 15:48:45 | [NeelODE.submarine-web](https://marketplace.visualstudio.com/items?itemName=NeelODE.submarine-web) | Submarine Web | 0.1.0 | Lightweight room-based plain-text sync utility for VS Code for the Web. |
+| 2027-01-01 15:50:28 | [AntoineWillerval.acts-language-support](https://marketplace.visualstudio.com/items?itemName=AntoineWillerval.acts-language-support) | Atian Tools GSC Support | 0.0.1 | Syntax highlighting and ACTS compiler support for GSC, CSC, and GSH scripts. |
+| 2027-01-01 16:00:09 | [WilsonPilon.gobadig-editor](https://marketplace.visualstudio.com/items?itemName=WilsonPilon.gobadig-editor) | go BADIG editor for MSX / ZX-81 / ZX-Sp… | 2.1.0 | MSX, ZX-81 and ZX Spectrum Basic Dignified: syntax highlighting, snippets and b… |
+| 2027-01-01 16:12:44 | [DE9856.tracewave](https://marketplace.visualstudio.com/items?itemName=DE9856.tracewave) | Tracewave | 0.1.0 | See your code run: a map of your project that lights up the code as it executes. |
+| 2027-01-01 16:13:48 | [blagojevicboban.codelab-moodle](https://marketplace.visualstudio.com/items?itemName=blagojevicboban.codelab-moodle) | CodeLab for Moodle | 0.4.0 | Work on the CodeLab assignments of your Moodle in VS Code. |
 
 ## Data source
 
