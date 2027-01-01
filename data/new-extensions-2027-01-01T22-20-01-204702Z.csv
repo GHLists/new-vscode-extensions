@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T21:38:00.483Z,LocalSaturAI.localsatur-ai,LocalSaturAI,LocalSatur AI,0.1.0,"Conversational AI coding assistant with live streaming, tool calling and Ask/Plan/Agent modes."
+2027-01-01T21:39:25.837Z,squadoo.squadoo,squadoo,Squadoo: the boardroom for your AI agents,0.18.0,"The boardroom for your AI agents. See your project's Claude Code agents, skills, tools and tasks on one board, build teams, decide what each agent may do, and put them to work."
+2027-01-01T21:47:48.55Z,jiayihua.tmux-runs,jiayihua,Tmux Runs,1.0.0,"All your tmux sessions in one list, on this machine and on other ssh hosts. Click to attach, see what is still running, kill with a button."
+2027-01-01T21:52:11.467Z,itek-ai.pidesk-vscode,itek-ai,piDesk - VS Code,0.1.1,"Lista sesiones de piDesk, manda prompts y muestra tokens sin salir de VS Code."
+2027-01-01T21:55:43.61Z,simon-ai-labs.selvage-live-verification,simon-ai-labs,Selvage: Live Verification for C#,1.5.1,Shows while you type whether your C# methods keep the rules written on them.
+2027-01-01T22:02:16.32Z,fewparts.gitcore,fewparts,"GitCore: Git log, graph and branches",0.1.0,"Git branches, commit graph and changes side by side in the bottom panel: compare, merge, pull and push."
+2027-01-01T22:09:26.53Z,filepico.filepico-studio,filepico,FilePico Studio,1.2.0,"Local browser tools for images, PDFs and QR codes."
