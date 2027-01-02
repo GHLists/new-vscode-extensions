@@ -12,22 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 01:21 UTC
+## Latest list — 2027-01-02 02:19 UTC
 
-New extensions published between 2027-01-01 23:21 UTC and 2027-01-02 01:21 UTC.
+New extensions published between 2027-01-02 00:19 UTC and 2027-01-02 02:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-02T01-21-20-367125Z.csv)
+[Full CSV](data/new-extensions-2027-01-02T02-19-50-480686Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-02 00:15:52 | [KlutzyNinja.retrocore](https://marketplace.visualstudio.com/items?itemName=KlutzyNinja.retrocore) | Retrocore | 0.1.0 | Assembly and BASIC with source-level debugging for Apple, Commodore, TRS-80, BB… |
-| 2027-01-02 00:21:59 | [surensth.sero](https://marketplace.visualstudio.com/items?itemName=surensth.sero) | Sero | 0.1.0 | Language support and LSP client for Sero (.sr) and XDN (.xdn) |
-| 2027-01-02 00:43:19 | [EuphoriaMT.eumt-vscode](https://marketplace.visualstudio.com/items?itemName=EuphoriaMT.eumt-vscode) | Euphoria MT | 0.1.0 | Language support, syntax highlighting (.e/.ex/.eup), runner, ex.err diagnostics… |
-| 2027-01-02 00:43:54 | [kayki.atthis](https://marketplace.visualstudio.com/items?itemName=kayki.atthis) | Atthis | 0.15.0 | Neutral grey interface, petrol accent, Snazzy-inspired syntax colors. Light and… |
-| 2027-01-02 00:56:00 | [nightskill.nightskill-copilot](https://marketplace.visualstudio.com/items?itemName=nightskill.nightskill-copilot) | nightskill copilot for Claude Code, Cod… | 0.11.0 | Learns from your sessions with Claude Code, Codex, Gemini CLI and OpenClaw, mak… |
-| 2027-01-02 00:56:48 | [revbook-dev.revbook](https://marketplace.visualstudio.com/items?itemName=revbook-dev.revbook) | RevBook | 0.4.0 | Story-driven local code review cockpit inside VS Code, Cursor, and Windsurf |
-| 2027-01-02 00:59:34 | [larimar-lang.larimar-lang](https://marketplace.visualstudio.com/items?itemName=larimar-lang.larimar-lang) | Larimar Language | 0.9.5 | Larimar language support: errors as you type, completion, hover, go to definiti… |
-| 2027-01-02 01:13:06 | [fusis.fusis-ai](https://marketplace.visualstudio.com/items?itemName=fusis.fusis-ai) | Fusis AI | 0.1.1 | Ask coding questions about selected text and stream answers from open models in… |
+| 2027-01-02 01:24:36 | [aav.aav-code-course](https://marketplace.visualstudio.com/items?itemName=aav.aav-code-course) | AAV Code Course | 1.0.29980878 | Learn to code from the very first line, right inside the editor. 11 languages. |
+| 2027-01-02 01:25:41 | [aav.aav-kodekurs](https://marketplace.visualstudio.com/items?itemName=aav.aav-kodekurs) | AAV Kodekurs | 1.0.29980878 | Lær å kode fra aller første linje, rett i editoren. 11 språk. |
+| 2027-01-02 01:27:46 | [AdamNoir.mircalla-theme](https://marketplace.visualstudio.com/items?itemName=AdamNoir.mircalla-theme) | Mircalla Theme | 0.0.1 | theme based on Dracula theme and Material theme |
+| 2027-01-02 01:29:13 | [salplabs.salp-vscode](https://marketplace.visualstudio.com/items?itemName=salplabs.salp-vscode) | Salp | 0.1.10001 | Build and playtest Minecraft Bedrock add-ons with Salp. Get project diagnostics… |
+| 2027-01-02 01:43:38 | [ChrisWiegman.vscode-kana-cms](https://marketplace.visualstudio.com/items?itemName=ChrisWiegman.vscode-kana-cms) | Kana CMS | 0.1.0 | Run a Hugo site from VS Code. Find any page, write without front matter in the… |
+| 2027-01-02 01:56:29 | [TuongXL.sql-editor-assisstant-for-sqlserver](https://marketplace.visualstudio.com/items?itemName=TuongXL.sql-editor-assisstant-for-sqlserver) | SQL Editor Assistant for SQL Server | 1.0.0 | Browse SQL Server modules and cached table metadata, with table and column comp… |
+| 2027-01-02 02:04:05 | [russlank.brain-tornado](https://marketplace.visualstudio.com/items?itemName=russlank.brain-tornado) | BrainTornado | 0.8.0 | Think in branches: edit .braintornado files as diagrams, also together with an… |
 
 ## Data source
 
