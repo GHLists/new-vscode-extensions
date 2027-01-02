@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T00:15:52.603Z,KlutzyNinja.retrocore,KlutzyNinja,Retrocore,0.1.0,"Assembly and BASIC with source-level debugging for Apple, Commodore, TRS-80, BBC, Atari, Altair, IMSAI, Kaypro, Lisa, Macintosh, Coleco, TI-99, MSX, ZX Spectrum, ZX81, Jupiter Ace, Amstrad CPC, IBM PC, PCjr and Tandy 1000 machines."
+2027-01-02T00:21:59.553Z,surensth.sero,surensth,Sero,0.1.0,Language support and LSP client for Sero (.sr) and XDN (.xdn)
+2027-01-02T00:43:19.1Z,EuphoriaMT.eumt-vscode,EuphoriaMT,Euphoria MT,0.1.0,"Language support, syntax highlighting (.e/.ex/.eup), runner, ex.err diagnostics, and LSP integration for Euphoria MT and OpenEuphoria 4.2."
+2027-01-02T00:43:54.51Z,kayki.atthis,kayki,Atthis,0.15.0,"Neutral grey interface, petrol accent, Snazzy-inspired syntax colors. Light and dark."
+2027-01-02T00:56:00.23Z,nightskill.nightskill-copilot,nightskill,"nightskill copilot for Claude Code, Codex and more",0.11.0,"Learns from your sessions with Claude Code, Codex, Gemini CLI and OpenClaw, makes the next ones cheaper, and shows how many tokens were not sent."
+2027-01-02T00:56:48.17Z,revbook-dev.revbook,revbook-dev,RevBook,0.4.0,"Story-driven local code review cockpit inside VS Code, Cursor, and Windsurf"
+2027-01-02T00:59:34.97Z,larimar-lang.larimar-lang,larimar-lang,Larimar Language,0.9.5,"Larimar language support: errors as you type, completion, hover, go to definition, debugger, tests and the generated C."
+2027-01-02T01:13:06.16Z,fusis.fusis-ai,fusis,Fusis AI,0.1.1,Ask coding questions about selected text and stream answers from open models in a read-only editor.
