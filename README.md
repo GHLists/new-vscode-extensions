@@ -12,21 +12,25 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 04:20 UTC
+## Latest list — 2027-01-02 05:20 UTC
 
-New extensions published between 2027-01-02 02:20 UTC and 2027-01-02 04:20 UTC.
+New extensions published between 2027-01-02 03:20 UTC and 2027-01-02 05:20 UTC.
 
-[Full CSV](data/new-extensions-2027-01-02T04-20-12-696534Z.csv)
+[Full CSV](data/new-extensions-2027-01-02T05-20-18-1367Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-02 03:21:33 | [JVMStudio.jvm-codex-quota-monitor](https://marketplace.visualstudio.com/items?itemName=JVMStudio.jvm-codex-quota-monitor) | JVM Codex Quota Monitor | 1.0.0 | Track Codex usage, weekly and 5-hour limits, and reset alerts by profile. Built… |
-| 2027-01-02 03:38:09 | [NoogKim.gdocs-markdown](https://marketplace.visualstudio.com/items?itemName=NoogKim.gdocs-markdown) | GDocs Markdown | 0.2.0 | Google Docs-style WYSIWYG Markdown editor with real-time synchronized split pre… |
-| 2027-01-02 03:41:36 | [LibreDevOps.libre-devops-hcl](https://marketplace.visualstudio.com/items?itemName=LibreDevOps.libre-devops-hcl) | Libre DevOps HCL | 0.1.0 | Fast rename, navigation, checks, tooltips and formatting for Terraform configur… |
-| 2027-01-02 03:53:23 | [searcheek.tanee](https://marketplace.visualstudio.com/items?itemName=searcheek.tanee) | Tanee | 0.1.0 | Frontend focused VS Code AI agent |
-| 2027-01-02 04:00:56 | [DangoWeb.vscode-format-cli](https://marketplace.visualstudio.com/items?itemName=DangoWeb.vscode-format-cli) | Format from CLI & Context Menus | 1.0.5 | Format multiple VSCode files using your default formatters from the CLI and con… |
-| 2027-01-02 04:01:38 | [ultronstudio.open-code-provenance](https://marketplace.visualstudio.com/items?itemName=ultronstudio.open-code-provenance) | Open Code Provenance | 0.4.0 | Review and declare source-code origins in a Git repository |
-| 2027-01-02 04:08:39 | [SaranshBhatta.project-home](https://marketplace.visualstudio.com/items?itemName=SaranshBhatta.project-home) | Project Home | 0.5.0 | A lightweight startup tab listing every project you have opened, most recent fi… |
+| 2027-01-02 04:25:53 | [ultronstudio.brnoskript](https://marketplace.visualstudio.com/items?itemName=ultronstudio.brnoskript) | BrnoSkript | 1.0.9 | Zvýraznění syntaxe, úryvky kódu a konfigurace jazyka pro BrnoSkript ve Visual S… |
+| 2027-01-02 04:26:20 | [griffinseibold.wedge](https://marketplace.visualstudio.com/items?itemName=griffinseibold.wedge) | Wedge | 1.0.4 | Put all your AI subscriptions to work as one team: each kind of work goes to th… |
+| 2027-01-02 04:26:46 | [masisz.wisteria-theme](https://marketplace.visualstudio.com/items?itemName=masisz.wisteria-theme) | Wisteria Theme | 1.0.0 | Soft purple, blue, and green color themes ported from wisteria.nvim (Dark & Lig… |
+| 2027-01-02 04:28:58 | [autoworks-lab.json-csv-instant-toolkit](https://marketplace.visualstudio.com/items?itemName=autoworks-lab.json-csv-instant-toolkit) | JSON & CSV Instant Toolkit (to TS / Mar… | 1.0.0 | 100% offline JSON & CSV power toolkit: convert JSON to TypeScript interfaces, J… |
+| 2027-01-02 04:29:21 | [autoworks-lab.env-secret-leak-shield](https://marketplace.visualstudio.com/items?itemName=autoworks-lab.env-secret-leak-shield) | Env & Secret Leak Shield (.env.example… | 1.0.0 | 100% offline real-time scanner for leaked API keys (OpenAI, AWS, Stripe, GitHub… |
+| 2027-01-02 04:33:44 | [LibreDevOps.libre-devops-theme](https://marketplace.visualstudio.com/items?itemName=LibreDevOps.libre-devops-theme) | Libre DevOps Theme | 0.1.0 | A dark and a light colour theme in the colours of libredevops.org. Violet keywo… |
+| 2027-01-02 04:49:44 | [splatlabsgames.splatscript](https://marketplace.visualstudio.com/items?itemName=splatlabsgames.splatscript) | Splat Script | 0.15.0 | Colors, error checks, autocomplete and help for Splat Script, the game scriptin… |
+| 2027-01-02 04:50:26 | [NandanBH.devnexus](https://marketplace.visualstudio.com/items?itemName=NandanBH.devnexus) | DevNexus | 1.0.2 | Local-first VS Code extension that turns your open workspace into a secure MCP… |
+| 2027-01-02 04:58:23 | [blankhz.mask-subset](https://marketplace.visualstudio.com/items?itemName=blankhz.mask-subset) | MaskSubset — SQL Relational PII Mask &… | 1.0.0 | Review masking rules and export related SQLite or SQL Server rows locally. Opti… |
+| 2027-01-02 05:09:15 | [virgil-language-server.virgil-lsp-vscode](https://marketplace.visualstudio.com/items?itemName=virgil-language-server.virgil-lsp-vscode) | Virgil Language Server | 1.3.1 | Virgil language support with a bundled language server on Linux x64 and macOS. |
+| 2027-01-02 05:13:47 | [mozart1319.moza-session-diff](https://marketplace.visualstudio.com/items?itemName=mozart1319.moza-session-diff) | MoZa Session Diff | 0.1.0 | Review what your Claude Code and Codex sessions changed: per-file timelines and… |
 
 ## Data source
 
