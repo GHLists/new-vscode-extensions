@@ -12,19 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 03:20 UTC
+## Latest list — 2027-01-02 04:20 UTC
 
-New extensions published between 2027-01-02 01:20 UTC and 2027-01-02 03:20 UTC.
+New extensions published between 2027-01-02 02:20 UTC and 2027-01-02 04:20 UTC.
 
-[Full CSV](data/new-extensions-2027-01-02T03-20-46-49439Z.csv)
+[Full CSV](data/new-extensions-2027-01-02T04-20-12-696534Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-02 02:14:25 | [AFTGG.evaluation-t2](https://marketplace.visualstudio.com/items?itemName=AFTGG.evaluation-t2) | Evaluation T2 | 1.0.3 | Create and run the Evaluation T2 Nuxt and Express project in VS Code. |
-| 2027-01-02 02:31:11 | [bfpcruz.bonsai-viewer](https://marketplace.visualstudio.com/items?itemName=bfpcruz.bonsai-viewer) | Bonsai Viewer | 0.3.1 | View and compare Bonsai workflow graphs in VS Code. |
-| 2027-01-02 02:50:49 | [TF2Tech.oimate-tutor](https://marketplace.visualstudio.com/items?itemName=TF2Tech.oimate-tutor) | OIMate Tutor | 0.7.2 | 算法竞赛学习助手：苏格拉底式引导、部分分路线、C++ 代码提示与多模型支持。 |
-| 2027-01-02 03:00:41 | [Flarial.flarial](https://marketplace.visualstudio.com/items?itemName=Flarial.flarial) | Flarial | 0.1.0 | Write Flarial plugins in AngelScript with completion, documentation and checks… |
-| 2027-01-02 03:07:48 | [panolayer.panolayer-verify](https://marketplace.visualstudio.com/items?itemName=panolayer.panolayer-verify) | Panolayer Verification | 0.1.75 | Catch bugs, regressions, and vulnerabilities in your AI agent's code as you bui… |
+| 2027-01-02 03:21:33 | [JVMStudio.jvm-codex-quota-monitor](https://marketplace.visualstudio.com/items?itemName=JVMStudio.jvm-codex-quota-monitor) | JVM Codex Quota Monitor | 1.0.0 | Track Codex usage, weekly and 5-hour limits, and reset alerts by profile. Built… |
+| 2027-01-02 03:38:09 | [NoogKim.gdocs-markdown](https://marketplace.visualstudio.com/items?itemName=NoogKim.gdocs-markdown) | GDocs Markdown | 0.2.0 | Google Docs-style WYSIWYG Markdown editor with real-time synchronized split pre… |
+| 2027-01-02 03:41:36 | [LibreDevOps.libre-devops-hcl](https://marketplace.visualstudio.com/items?itemName=LibreDevOps.libre-devops-hcl) | Libre DevOps HCL | 0.1.0 | Fast rename, navigation, checks, tooltips and formatting for Terraform configur… |
+| 2027-01-02 03:53:23 | [searcheek.tanee](https://marketplace.visualstudio.com/items?itemName=searcheek.tanee) | Tanee | 0.1.0 | Frontend focused VS Code AI agent |
+| 2027-01-02 04:00:56 | [DangoWeb.vscode-format-cli](https://marketplace.visualstudio.com/items?itemName=DangoWeb.vscode-format-cli) | Format from CLI & Context Menus | 1.0.5 | Format multiple VSCode files using your default formatters from the CLI and con… |
+| 2027-01-02 04:01:38 | [ultronstudio.open-code-provenance](https://marketplace.visualstudio.com/items?itemName=ultronstudio.open-code-provenance) | Open Code Provenance | 0.4.0 | Review and declare source-code origins in a Git repository |
+| 2027-01-02 04:08:39 | [SaranshBhatta.project-home](https://marketplace.visualstudio.com/items?itemName=SaranshBhatta.project-home) | Project Home | 0.5.0 | A lightweight startup tab listing every project you have opened, most recent fi… |
 
 ## Data source
 

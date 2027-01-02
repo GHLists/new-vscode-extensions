@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T03:21:33.09Z,JVMStudio.jvm-codex-quota-monitor,JVMStudio,JVM Codex Quota Monitor,1.0.0,"Track Codex usage, weekly and 5-hour limits, and reset alerts by profile. Built by Jimmy Videla at JVM Studio."
+2027-01-02T03:38:09.617Z,NoogKim.gdocs-markdown,NoogKim,GDocs Markdown,0.2.0,"Google Docs-style WYSIWYG Markdown editor with real-time synchronized split preview, document outline, slash commands, table/checklist editing, image paste, and inline comments."
+2027-01-02T03:41:36.39Z,LibreDevOps.libre-devops-hcl,LibreDevOps,Libre DevOps HCL,0.1.0,"Fast rename, navigation, checks, tooltips and formatting for Terraform configuration and templates. No init, no terraform binary, no telemetry."
+2027-01-02T03:53:23.023Z,searcheek.tanee,searcheek,Tanee,0.1.0,Frontend focused VS Code AI agent
+2027-01-02T04:00:56.287Z,DangoWeb.vscode-format-cli,DangoWeb,Format from CLI & Context Menus,1.0.5,Format multiple VSCode files using your default formatters from the CLI and context menus
+2027-01-02T04:01:38.983Z,ultronstudio.open-code-provenance,ultronstudio,Open Code Provenance,0.4.0,Review and declare source-code origins in a Git repository
+2027-01-02T04:08:39.363Z,SaranshBhatta.project-home,SaranshBhatta,Project Home,0.5.0,"A lightweight startup tab listing every project you have opened, most recent first, with custom names and simple stats."
