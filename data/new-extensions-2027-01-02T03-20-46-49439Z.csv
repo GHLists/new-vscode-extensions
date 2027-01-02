@@ -1,0 +1,6 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T02:14:25.843Z,AFTGG.evaluation-t2,AFTGG,Evaluation T2,1.0.3,Create and run the Evaluation T2 Nuxt and Express project in VS Code.
+2027-01-02T02:31:11.27Z,bfpcruz.bonsai-viewer,bfpcruz,Bonsai Viewer,0.3.1,View and compare Bonsai workflow graphs in VS Code.
+2027-01-02T02:50:49.923Z,TF2Tech.oimate-tutor,TF2Tech,OIMate Tutor,0.7.2,算法竞赛学习助手：苏格拉底式引导、部分分路线、C++ 代码提示与多模型支持。
+2027-01-02T03:00:41.1Z,Flarial.flarial,Flarial,Flarial,0.1.0,"Write Flarial plugins in AngelScript with completion, documentation and checks for the whole script API"
+2027-01-02T03:07:48.74Z,panolayer.panolayer-verify,panolayer,Panolayer Verification,0.1.75,"Catch bugs, regressions, and vulnerabilities in your AI agent's code as you build. With function-level verification, Panolayer checks each changed function and the code that calls it. Every issue shows up in your editor with the line, the rule it breaks, and why. Free to start, and it works with the"

@@ -12,21 +12,19 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 02:19 UTC
+## Latest list — 2027-01-02 03:20 UTC
 
-New extensions published between 2027-01-02 00:19 UTC and 2027-01-02 02:19 UTC.
+New extensions published between 2027-01-02 01:20 UTC and 2027-01-02 03:20 UTC.
 
-[Full CSV](data/new-extensions-2027-01-02T02-19-50-480686Z.csv)
+[Full CSV](data/new-extensions-2027-01-02T03-20-46-49439Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-02 01:24:36 | [aav.aav-code-course](https://marketplace.visualstudio.com/items?itemName=aav.aav-code-course) | AAV Code Course | 1.0.29980878 | Learn to code from the very first line, right inside the editor. 11 languages. |
-| 2027-01-02 01:25:41 | [aav.aav-kodekurs](https://marketplace.visualstudio.com/items?itemName=aav.aav-kodekurs) | AAV Kodekurs | 1.0.29980878 | Lær å kode fra aller første linje, rett i editoren. 11 språk. |
-| 2027-01-02 01:27:46 | [AdamNoir.mircalla-theme](https://marketplace.visualstudio.com/items?itemName=AdamNoir.mircalla-theme) | Mircalla Theme | 0.0.1 | theme based on Dracula theme and Material theme |
-| 2027-01-02 01:29:13 | [salplabs.salp-vscode](https://marketplace.visualstudio.com/items?itemName=salplabs.salp-vscode) | Salp | 0.1.10001 | Build and playtest Minecraft Bedrock add-ons with Salp. Get project diagnostics… |
-| 2027-01-02 01:43:38 | [ChrisWiegman.vscode-kana-cms](https://marketplace.visualstudio.com/items?itemName=ChrisWiegman.vscode-kana-cms) | Kana CMS | 0.1.0 | Run a Hugo site from VS Code. Find any page, write without front matter in the… |
-| 2027-01-02 01:56:29 | [TuongXL.sql-editor-assisstant-for-sqlserver](https://marketplace.visualstudio.com/items?itemName=TuongXL.sql-editor-assisstant-for-sqlserver) | SQL Editor Assistant for SQL Server | 1.0.0 | Browse SQL Server modules and cached table metadata, with table and column comp… |
-| 2027-01-02 02:04:05 | [russlank.brain-tornado](https://marketplace.visualstudio.com/items?itemName=russlank.brain-tornado) | BrainTornado | 0.8.0 | Think in branches: edit .braintornado files as diagrams, also together with an… |
+| 2027-01-02 02:14:25 | [AFTGG.evaluation-t2](https://marketplace.visualstudio.com/items?itemName=AFTGG.evaluation-t2) | Evaluation T2 | 1.0.3 | Create and run the Evaluation T2 Nuxt and Express project in VS Code. |
+| 2027-01-02 02:31:11 | [bfpcruz.bonsai-viewer](https://marketplace.visualstudio.com/items?itemName=bfpcruz.bonsai-viewer) | Bonsai Viewer | 0.3.1 | View and compare Bonsai workflow graphs in VS Code. |
+| 2027-01-02 02:50:49 | [TF2Tech.oimate-tutor](https://marketplace.visualstudio.com/items?itemName=TF2Tech.oimate-tutor) | OIMate Tutor | 0.7.2 | 算法竞赛学习助手：苏格拉底式引导、部分分路线、C++ 代码提示与多模型支持。 |
+| 2027-01-02 03:00:41 | [Flarial.flarial](https://marketplace.visualstudio.com/items?itemName=Flarial.flarial) | Flarial | 0.1.0 | Write Flarial plugins in AngelScript with completion, documentation and checks… |
+| 2027-01-02 03:07:48 | [panolayer.panolayer-verify](https://marketplace.visualstudio.com/items?itemName=panolayer.panolayer-verify) | Panolayer Verification | 0.1.75 | Catch bugs, regressions, and vulnerabilities in your AI agent's code as you bui… |
 
 ## Data source
 
