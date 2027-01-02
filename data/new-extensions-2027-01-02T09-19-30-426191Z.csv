@@ -1,0 +1,8 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T08:24:18.623Z,Fastctx.fastctx,Fastctx,Fastctx,0.1.39,"Use Fastctx conversations, projects, machines and agents alongside your code."
+2027-01-02T08:26:00.39Z,boygr.grok-companion,boygr,Grok Companion,0.1.0,"Unofficial Grok Build coding agent (ACP) & multi-account switcher for VS Code-compatible IDEs — Secondary Side Bar chat, live session history, native diff viewer, and Quick Fix."
+2027-01-02T08:33:37.67Z,12Juice.chm-reader-vscode,12Juice,CHM Reader,0.1.0,"Read Microsoft Compiled HTML Help (.chm) files in VS Code with TOC, index, full-text search and encoding switching."
+2027-01-02T08:42:36.007Z,speleoalex.myagent,speleoalex,MyAgent,0.5.0,"Chat with your MyAgent agents in editor tabs, several at a time."
+2027-01-02T08:47:19.113Z,dsa-dojo.dsa-dojo,dsa-dojo,DSA Dojo,1.1.0,"Lessons, problems and progress of DSA Dojo inside VS Code. Write, run, debug and submit real Java files."
+2027-01-02T09:08:13.18Z,princxydvv.routedrift,princxydvv,RouteDrift,0.1.0,Warns you when fetch calls don't match your Next.js API routes.
+2027-01-02T09:14:05.68Z,dentolos19.sourceman,dentolos19,Sourceman,1.0.0,"Manage local projects, Git repositories, and worktrees with a dedicated visual Git workbench inside VS Code."

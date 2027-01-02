@@ -12,20 +12,21 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 08:21 UTC
+## Latest list — 2027-01-02 09:19 UTC
 
-New extensions published between 2027-01-02 06:21 UTC and 2027-01-02 08:21 UTC.
+New extensions published between 2027-01-02 07:19 UTC and 2027-01-02 09:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-02T08-21-39-528786Z.csv)
+[Full CSV](data/new-extensions-2027-01-02T09-19-30-426191Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-02 07:19:40 | [mddarmawan.bloodoas-vscode](https://marketplace.visualstudio.com/items?itemName=mddarmawan.bloodoas-vscode) | BloodOAS | 0.21.0 | Catch breaking OpenAPI changes in VS Code with BloodOAS diagnostics compared ag… |
-| 2027-01-02 07:22:10 | [cto-af.cto-af-tasks](https://marketplace.visualstudio.com/items?itemName=cto-af.cto-af-tasks) | t: Tasks by @cto.af | 0.0.4 | Manage project tasks in a live sidebar, link them to source code, and share the… |
-| 2027-01-02 07:27:06 | [StephenMott.dependency-vuln](https://marketplace.visualstudio.com/items?itemName=StephenMott.dependency-vuln) | OSV Vulnerabilities | 0.2.1 | Highlights known vulnerabilities (OSV.dev) in dependency manifests and lockfile… |
-| 2027-01-02 07:27:49 | [StephenMott.eol-scan](https://marketplace.visualstudio.com/items?itemName=StephenMott.eol-scan) | EOL Scan: End-of-Life Runtime & Image C… | 0.3.2 | Flags end-of-life and soon-to-expire runtimes, Docker images and tools where yo… |
-| 2027-01-02 08:02:23 | [tnkmemo.tclvet](https://marketplace.visualstudio.com/items?itemName=tnkmemo.tclvet) | TclVet — Tcl Linter with SDC Support | 1.0.0 | Offline Tcl linter with diagnostics, completion, quick fixes and SDC timing con… |
-| 2027-01-02 08:07:21 | [xiaomo31.markdown-ok](https://marketplace.visualstudio.com/items?itemName=xiaomo31.markdown-ok) | Markdown OK | 0.1.0 | A minimal Markdown reading and editing workspace for VS Code. |
+| 2027-01-02 08:24:18 | [Fastctx.fastctx](https://marketplace.visualstudio.com/items?itemName=Fastctx.fastctx) | Fastctx | 0.1.39 | Use Fastctx conversations, projects, machines and agents alongside your code. |
+| 2027-01-02 08:26:00 | [boygr.grok-companion](https://marketplace.visualstudio.com/items?itemName=boygr.grok-companion) | Grok Companion | 0.1.0 | Unofficial Grok Build coding agent (ACP) & multi-account switcher for VS Code-c… |
+| 2027-01-02 08:33:37 | [12Juice.chm-reader-vscode](https://marketplace.visualstudio.com/items?itemName=12Juice.chm-reader-vscode) | CHM Reader | 0.1.0 | Read Microsoft Compiled HTML Help (.chm) files in VS Code with TOC, index, full… |
+| 2027-01-02 08:42:36 | [speleoalex.myagent](https://marketplace.visualstudio.com/items?itemName=speleoalex.myagent) | MyAgent | 0.5.0 | Chat with your MyAgent agents in editor tabs, several at a time. |
+| 2027-01-02 08:47:19 | [dsa-dojo.dsa-dojo](https://marketplace.visualstudio.com/items?itemName=dsa-dojo.dsa-dojo) | DSA Dojo | 1.1.0 | Lessons, problems and progress of DSA Dojo inside VS Code. Write, run, debug an… |
+| 2027-01-02 09:08:13 | [princxydvv.routedrift](https://marketplace.visualstudio.com/items?itemName=princxydvv.routedrift) | RouteDrift | 0.1.0 | Warns you when fetch calls don't match your Next.js API routes. |
+| 2027-01-02 09:14:05 | [dentolos19.sourceman](https://marketplace.visualstudio.com/items?itemName=dentolos19.sourceman) | Sourceman | 1.0.0 | Manage local projects, Git repositories, and worktrees with a dedicated visual… |
 
 ## Data source
 
