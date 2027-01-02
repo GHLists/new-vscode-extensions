@@ -1,0 +1,9 @@
+created_at,extension,publisher,title,version,description
+2027-01-01T23:22:22.173Z,BerrevoetsSystems.workspace-guides,BerrevoetsSystems,Workspace Guides,0.4.0,"Open the interactive HTML guides that live in your project in a VS Code tab. Ticks and answers are stored as text next to the guide, so they can go into git."
+2027-01-01T23:28:27.243Z,ostapchenko.tiny-ai-usage-bar,ostapchenko,Tiny AI Usage Bar,0.1.1,"Shows how much of your AI plan limits you have used, right in the status bar."
+2027-01-01T23:37:05.93Z,jbdk.scss-comment-cleaner,jbdk,SCSS Comment Cleaner,3.0.0,Remove commented-out styles from .scss files in the workspace
+2027-01-01T23:43:37.657Z,knight-owl-llc.pandoc-language-tools,knight-owl-llc,Pandoc Language Tools,0.10.0,"Color for Pandoc Markdown: divs, spans, attributes, and annotations in comments"
+2027-01-01T23:45:02.813Z,gitapprove.gitapprove,gitapprove,GitApprove,0.1.0,"GitApprove for VS Code: PRs waiting on you,review threads, chunks, local change outlines and PR splitting."
+2027-01-02T00:00:39.493Z,workspace-architect.workspace-architect,workspace-architect,Workspace Architect,0.9.1,"Manage Copilot assets, inspect recorded executions and review routing recommendations in VS Code."
+2027-01-02T00:09:44.087Z,hostlinku.hostlinku,hostlinku,Hostlinku,0.1.0,Use Hostlinku Priority and Serverless models in VS Code Chat.
+2027-01-02T00:14:09.87Z,lusignan.lunar-daylight-theme,lusignan,Lunar Daylight,0.1.0,"A monochromatic light theme for code. Includes Dark, Strict, Mineral, and Outline file icons."

@@ -12,26 +12,22 @@ runs every hour and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 23:22 UTC
+## Latest list — 2027-01-02 00:19 UTC
 
-New extensions published between 2027-01-01 21:22 UTC and 2027-01-01 23:22 UTC.
+New extensions published between 2027-01-01 22:19 UTC and 2027-01-02 00:19 UTC.
 
-[Full CSV](data/new-extensions-2027-01-01T23-22-10-874842Z.csv)
+[Full CSV](data/new-extensions-2027-01-02T00-19-00-092444Z.csv)
 
 | Created (UTC) | Extension | Title | Version | Description |
 | :------------ | :-------- | :---- | :------ | :---------- |
-| 2027-01-01 22:23:19 | [trimegix.hermes-onglets](https://marketplace.visualstudio.com/items?itemName=trimegix.hermes-onglets) | Hermes Tabs (unofficial) | 1.1.0 | Hermes Agent sessions in VS Code editor tabs, as a chat: images, tool calls, ap… |
-| 2027-01-01 22:26:02 | [farhadhp.rastkhan](https://marketplace.visualstudio.com/items?itemName=farhadhp.rastkhan) | Rastkhan: RTL Markdown Preview | 1.0.0 | Automatic right-to-left Markdown preview for Persian, Arabic and Hebrew. Mixed… |
-| 2027-01-01 22:26:48 | [farhadhp.rangin](https://marketplace.visualstudio.com/items?itemName=farhadhp.rangin) | Rangin: Project Colors | 1.0.0 | Gives every project its own window color automatically, so you always know whic… |
-| 2027-01-01 22:27:45 | [MiguelAngelCorzoOrtiz.runtime-lens](https://marketplace.visualstudio.com/items?itemName=MiguelAngelCorzoOrtiz.runtime-lens) | Runtime Lens | 0.0.1 | See live JavaScript and TypeScript values, errors and requests next to your cod… |
-| 2027-01-01 22:27:59 | [ddlc-fan.steins-gate-extension](https://marketplace.visualstudio.com/items?itemName=ddlc-fan.steins-gate-extension) | Steins;Gate Extension | 0.2.5 | Steins;Gate fan-made extension for IDE's. |
-| 2027-01-01 22:30:32 | [tnejmandev.cpp-colon-wrap](https://marketplace.visualstudio.com/items?itemName=tnejmandev.cpp-colon-wrap) | C++ colon wrap | 0.0.1 | Typing : on selected C++ text wraps it in colons, like quotes and brackets |
-| 2027-01-01 22:38:35 | [adrianfg92.carbonveil](https://marketplace.visualstudio.com/items?itemName=adrianfg92.carbonveil) | Carbonveil | 0.1.73 | A refined dark theme for Visual Studio Code, inspired by carbon tones and desig… |
-| 2027-01-01 22:38:38 | [automatio.problem-lookup](https://marketplace.visualstudio.com/items?itemName=automatio.problem-lookup) | Problem Lookup | 1.0.0 | Look up an error or a warning on the web from the lightbulb: what causes it, ho… |
-| 2027-01-01 23:01:53 | [VolthreadTechnology.urelease-java-publisher](https://marketplace.visualstudio.com/items?itemName=VolthreadTechnology.urelease-java-publisher) | uRelease - Java Publisher | 0.5.1 | Publish Java changes from VS Code to uRelease, Volthread's release and deployme… |
-| 2027-01-01 23:07:54 | [irwinarruda.folha-theme](https://marketplace.visualstudio.com/items?itemName=irwinarruda.folha-theme) | Folha | 0.1.0 | Leaf green on stone: Folha Shade for the dark and Folha Dew for the light, with… |
-| 2027-01-01 23:13:25 | [Ollyxar.ollyxar-vscode-db](https://marketplace.visualstudio.com/items?itemName=Ollyxar.ollyxar-vscode-db) | Ollyxar Database Tool | 1.0.0 | Database tool: MySQL/MariaDB, PostgreSQL and SQLite with table editing, import/… |
-| 2027-01-01 23:19:02 | [Andrex.fatality-lua-api](https://marketplace.visualstudio.com/items?itemName=Andrex.fatality-lua-api) | Fatality Lua API | 1.0.0 | Autocomplete, hover documentation, signature help, and type inference for the F… |
+| 2027-01-01 23:22:22 | [BerrevoetsSystems.workspace-guides](https://marketplace.visualstudio.com/items?itemName=BerrevoetsSystems.workspace-guides) | Workspace Guides | 0.4.0 | Open the interactive HTML guides that live in your project in a VS Code tab. Ti… |
+| 2027-01-01 23:28:27 | [ostapchenko.tiny-ai-usage-bar](https://marketplace.visualstudio.com/items?itemName=ostapchenko.tiny-ai-usage-bar) | Tiny AI Usage Bar | 0.1.1 | Shows how much of your AI plan limits you have used, right in the status bar. |
+| 2027-01-01 23:37:05 | [jbdk.scss-comment-cleaner](https://marketplace.visualstudio.com/items?itemName=jbdk.scss-comment-cleaner) | SCSS Comment Cleaner | 3.0.0 | Remove commented-out styles from .scss files in the workspace |
+| 2027-01-01 23:43:37 | [knight-owl-llc.pandoc-language-tools](https://marketplace.visualstudio.com/items?itemName=knight-owl-llc.pandoc-language-tools) | Pandoc Language Tools | 0.10.0 | Color for Pandoc Markdown: divs, spans, attributes, and annotations in comments |
+| 2027-01-01 23:45:02 | [gitapprove.gitapprove](https://marketplace.visualstudio.com/items?itemName=gitapprove.gitapprove) | GitApprove | 0.1.0 | GitApprove for VS Code: PRs waiting on you,review threads, chunks, local change… |
+| 2027-01-02 00:00:39 | [workspace-architect.workspace-architect](https://marketplace.visualstudio.com/items?itemName=workspace-architect.workspace-architect) | Workspace Architect | 0.9.1 | Manage Copilot assets, inspect recorded executions and review routing recommend… |
+| 2027-01-02 00:09:44 | [hostlinku.hostlinku](https://marketplace.visualstudio.com/items?itemName=hostlinku.hostlinku) | Hostlinku | 0.1.0 | Use Hostlinku Priority and Serverless models in VS Code Chat. |
+| 2027-01-02 00:14:09 | [lusignan.lunar-daylight-theme](https://marketplace.visualstudio.com/items?itemName=lusignan.lunar-daylight-theme) | Lunar Daylight | 0.1.0 | A monochromatic light theme for code. Includes Dark, Strict, Mineral, and Outli… |
 
 ## Data source
 
