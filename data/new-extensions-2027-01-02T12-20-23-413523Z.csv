@@ -1,0 +1,11 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T11:17:20.24Z,yash-saini.kovrent-vscode,yash-saini,Kovrent,4.1.0,"Syntax highlighting, autocomplete, hover docs, and diagnostics for Kovrent (.kvt)"
+2027-01-02T11:24:09.04Z,QuietOperatorsLab.open-in-default-app,QuietOperatorsLab,Open In Default App,1.1.0,"Press Ctrl+1 to open the current PDF, Office, HWP, video, image or HTML file in your computer's default app."
+2027-01-02T11:41:18.187Z,lilinhuang.carmine-ink-theme,lilinhuang,Carmine & Ink Theme,1.0.0,"Six carmine, cobalt and blush palettes as VS Code variants: Lavender Pink, Razzmatazz, Cobalt Blue, Bubblegum Pink, Lobster Pink and Old Rose."
+2027-01-02T11:44:31.827Z,rustcode.rustcode,rustcode,RustCode,0.2.0,A lightweight Rust project manager and toolkit for Visual Studio Code.
+2027-01-02T11:45:23.127Z,SahabatDev.karyacode,SahabatDev,KaryaCode — AI Coding Agent,0.1.0,"Zero-dependency AI coding agent for VS Code with BYOK multi-provider LLM support, local codebase indexing, inline editing, ghost-text autocomplete, and diff-reviewed multi-file edits."
+2027-01-02T11:45:47.623Z,SahabatDev.mcp-api-studio,SahabatDev,MCP & API Studio,0.1.0,"Zero-dependency REST API client, Model Context Protocol (MCP) debugger, SSE inspector, and code generator inside VS Code."
+2027-01-02T11:49:59.407Z,driftwave.driftwave-focus-radio,driftwave,DriftWave Focus Radio,1.0.0,"Ad-free 24/7 focus radio (Flow, Deep, Calm) with a 0 KB Web Audio ambient mixer, Pomodoro timer, and Sleep timer inside your editor."
+2027-01-02T12:05:10.563Z,adamdelman.hubsmith,adamdelman,Hubsmith,0.0.1,"Review GitHub pull requests: inbox, diffs, comments and merge, and after a force push only what the author changed."
+2027-01-02T12:10:08.817Z,yaman-694.explain-selection,yaman-694,Explain Selection,0.1.0,"Select code, click Explain, and read a plain-language explanation right under it. Uses the AI login you already have, with no API keys."
+2027-01-02T12:14:10.097Z,520dlrow.dot88,520dlrow,DOT88 · Root Cause and Impact,1.0.0,Find the cause. See the impact. DOT88 traces errors back to where they most likely started and maps what they affect. Runs offline with no telemetry.
