@@ -1,0 +1,13 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T09:27:01.713Z,minabeyrami.promptrefine-ai,minabeyrami,PromptRefine - Offline AI Prompt Enhancer & Templates,1.0.0,"100% offline AI prompt enhancer, template library, token counter, and secret redactor for Cursor, Antigravity, Claude Code & VS Code. Zero API key required."
+2027-01-02T09:27:29.393Z,minabeyrami.mcp-rules-guard,minabeyrami,"MCP & Rules Guard - Security Linter for mcp.json, CLAUDE.md & AGENTS.md",1.0.0,"Real-time security & token-bloat linter for mcp.json, .cursorrules, .mdc, CLAUDE.md, AGENTS.md, and SKILL.md. Catch hardcoded API keys, broken JSON/YAML, risky npx commands & sync rules across AI IDEs."
+2027-01-02T09:28:30.903Z,farhnkrnapratma.mdrs,farhnkrnapratma,MDRS,0.1.101,"MDRS (Markdown Rich Syntax) language support: diagnostics, completion, hover, outline, folding and go to definition from mdrs-language-server."
+2027-01-02T09:47:58.923Z,thimorrow.bloodtest,thimorrow,Bloodtest,0.1.0,Discover and run JavaScript and TypeScript tests with Bloodtest.
+2027-01-02T09:50:06.49Z,revealiq.kautilya-coder,revealiq,Kautilya Coder,0.1.1,"A coding agent next to your code. Say what you need, in Hinglish too: it reads your project, makes the changes, shows you each diff and runs the checks."
+2027-01-02T09:51:50.417Z,StephenMott.vulnerable-dependencies,StephenMott,Vulnerable Dependencies,0.3.0,"Highlights known vulnerabilities (OSV.dev) in dependency manifests and lockfiles, with one-click fixes."
+2027-01-02T09:59:19.423Z,lilinhuang.damask-vellum-theme,lilinhuang,Damask & Vellum Theme,1.0.0,"Five rose, terracotta, mauve and wine palettes as VS Code variants: Rose Keepsake, Terracotta Archive, Mauve Canvas, Mauve Letter and Wine Guide."
+2027-01-02T10:03:09.157Z,MarcelloPagano.secret-agent,MarcelloPagano,Secret Agent,1.0.1,"Automatically detect installed CLI AI agents (Claude Code, Codex, Gemini, Aider, OpenCode) and launch them in a dedicated Windows Terminal window for your current project."
+2027-01-02T10:05:20.43Z,ajcrz16.harness-deck,ajcrz16,Harness Deck,0.1.1,"See, steer and review every AI coding thread from one customisable VS Code dashboard."
+2027-01-02T10:05:40.567Z,EricCardere.fountain-screenplay-studio,EricCardere,Fountain Screenplay Studio,0.32.0,"Write screenplays in Fountain: live page preview, formatting checks, Final Draft and Fade In export."
+2027-01-02T10:09:32.977Z,rdctxt.next-sync-vs,rdctxt,Next Sync VS,0.8.0,"Push and pull project folders to your Nextcloud, like git without version control. Not an official Nextcloud product."
+2027-01-02T10:15:45.42Z,ChanduGangadhararao.git-branch-stash-explorer,ChanduGangadhararao,Git Branch & Stash Explorer,0.1.0,Native Source Control views for browsing Git branches and stashes across repositories.
