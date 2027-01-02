@@ -1,0 +1,7 @@
+created_at,extension,publisher,title,version,description
+2027-01-02T07:19:40.643Z,mddarmawan.bloodoas-vscode,mddarmawan,BloodOAS,0.21.0,Catch breaking OpenAPI changes in VS Code with BloodOAS diagnostics compared against a git base ref.
+2027-01-02T07:22:10.033Z,cto-af.cto-af-tasks,cto-af,t: Tasks by @cto.af,0.0.4,"Manage project tasks in a live sidebar, link them to source code, and share them with the t CLI from @cto.af/tasks."
+2027-01-02T07:27:06.467Z,StephenMott.dependency-vuln,StephenMott,OSV Vulnerabilities,0.2.1,"Highlights known vulnerabilities (OSV.dev) in dependency manifests and lockfiles, with one-click fixes."
+2027-01-02T07:27:49.937Z,StephenMott.eol-scan,StephenMott,EOL Scan: End-of-Life Runtime & Image Checker,0.3.2,"Flags end-of-life and soon-to-expire runtimes, Docker images and tools where you declare them, using endoflife.date data."
+2027-01-02T08:02:23.46Z,tnkmemo.tclvet,tnkmemo,TclVet — Tcl Linter with SDC Support,1.0.0,"Offline Tcl linter with diagnostics, completion, quick fixes and SDC timing constraint checks. TclとSDCの静的検査に対応。"
+2027-01-02T08:07:21.823Z,xiaomo31.markdown-ok,xiaomo31,Markdown OK,0.1.0,A minimal Markdown reading and editing workspace for VS Code.
